@@ -1,0 +1,1514 @@
+{
+ "about": "flight 2's secondary rivals (Table 6's rival rows)",
+ "source_sha256": "8293a61cb08289f22ee428aba2a7f6dc6105fff255ebcb2f25d303a92b94512b",
+ "removed": [
+  "/states/E0",
+  "/states/E5",
+  "/rivals/E0",
+  "/rivals/E5"
+ ],
+ "result": {
+  "what": "flight 2 READ-OPEN SECONDARIES (A12.4 item 4); secondary, outside the verdict",
+  "states": {
+   "AKT": "OK",
+   "simpleKT": "OK",
+   "IEKT": "OK",
+   "DKT": "OK",
+   "LPKT": "OK",
+   "BKT": "OK",
+   "PFA": "OK",
+   "Elo-g": "OK",
+   "running-proportion": "OK"
+  },
+  "rivals": {
+   "AKT": {
+    "rival": "AKT",
+    "rows_scored": 956561,
+    "contrasts": {
+     "auc_minus_e3": {
+      "U": {
+       "d": 0.009212861141878248,
+       "ci": [
+        0.008244816274808794,
+        0.010222765175565453
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": 0.010710110045403565,
+       "ci": [
+        0.009514853439203445,
+        0.01189365215176994
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "> 0",
+       "p": 0.95,
+       "size": [
+        0.00911326731548168,
+        0.017088625548131394
+       ]
+      },
+      "size": "INSIDE"
+     },
+     "auc_minus_bestlr1000": {
+      "U": {
+       "d": 0.009654058626942574,
+       "ci": [
+        0.008329533757793304,
+        0.010978813408894342
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": 0.012260940265877762,
+       "ci": [
+        0.010718347652828414,
+        0.013746666843420014
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "> 0",
+       "p": 0.95,
+       "size": [
+        0.007861584220640986,
+        0.01488180370425329
+       ]
+      },
+      "size": "INSIDE"
+     },
+     "logloss_minus_e3": {
+      "U": {
+       "d": -0.00839993644304926,
+       "ci": [
+        -0.009378333101755894,
+        -0.007367991424199398
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": -0.009755943540873502,
+       "ci": [
+        -0.0109212781856128,
+        -0.008635026985090378
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "< 0",
+       "p": 0.85,
+       "size": [
+        -0.013223011050899621,
+        -0.002604752643596167
+       ]
+      },
+      "size": "INSIDE"
+     },
+     "logloss_minus_bestlr1000": {
+      "U": {
+       "d": -0.007084202851929178,
+       "ci": [
+        -0.00811284538834125,
+        -0.0059907143045942425
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": -0.009613759005374534,
+       "ci": [
+        -0.011055837138128573,
+        -0.008256340185532418
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "< 0",
+       "p": 0.85,
+       "size": [
+        -0.01097099911914656,
+        -0.002330543931085674
+       ]
+      },
+      "size": "INSIDE"
+     }
+    },
+    "T": {
+     "U": {
+      "T": -0.031481926705441324,
+      "ci": [
+       -0.03650527492382474,
+       -0.02728714001638963
+      ],
+      "T_E3": 0.0028212197709291185,
+      "T_Best-LR": -0.06285926089241066,
+      "rival_minus_E3": {
+       "T": -0.03430314647637044,
+       "ci": [
+        -0.036741461769350045,
+        -0.03191847601640273
+       ]
+      },
+      "sign": "RIGHT",
+      "band": "OUTSIDE",
+      "side": "Best-LR",
+      "side_reading": "RIGHT",
+      "label": "(no clock) (report only: not separable at half B's size)",
+      "scored": false
+     },
+     "all": {
+      "T": -0.039989106084742806,
+      "ci": [
+       -0.044704356421614355,
+       -0.03567964825803083
+      ],
+      "T_E3": -0.005249635052684794,
+      "T_Best-LR": -0.0711290323782745,
+      "rival_minus_E3": {
+       "T": -0.03473947103205801,
+       "ci": [
+        -0.03718780515607607,
+        -0.03255731509510893
+       ]
+      },
+      "sign": "RIGHT",
+      "band": "OUTSIDE",
+      "side": "Best-LR",
+      "side_reading": "RIGHT",
+      "label": "(no clock) (report only: not separable at half B's size)",
+      "scored": false
+     }
+    },
+    "string": "SECONDARY AKT: auc_minus_e3 +0.0107 [+0.0095, +0.0119] RIGHT; auc_minus_bestlr1000 +0.0123 [+0.0107, +0.0137] RIGHT; logloss_minus_e3 -0.0098 [-0.0109, -0.0086] RIGHT; logloss_minus_bestlr1000 -0.0096 [-0.0111, -0.0083] RIGHT; T U -0.0315 [-0.0365, -0.0273] RIGHT (no clock) (report only: not separable at half B's size); T all -0.0400 [-0.0447, -0.0357] RIGHT (no clock) (report only: not separable at half B's size)",
+    "role": "SECONDARY comparator (order W): never in the verdict, a suffix or a tier (A12.4 item 6)"
+   },
+   "simpleKT": {
+    "rival": "simpleKT",
+    "rows_scored": 956561,
+    "contrasts": {
+     "auc_minus_e3": {
+      "U": {
+       "d": 0.004938145602465083,
+       "ci": [
+        0.0038998445774769074,
+        0.005975022424671153
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": 0.005980322224995116,
+       "ci": [
+        0.004758644882409108,
+        0.007119011896585361
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "> 0",
+       "p": 0.95,
+       "size": [
+        0.007113375769602584,
+        0.01694562074742045
+       ]
+      },
+      "size": "OUTSIDE"
+     },
+     "auc_minus_bestlr1000": {
+      "U": {
+       "d": 0.005379343087529409,
+       "ci": [
+        0.004261409865217916,
+        0.0065140049410465865
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": 0.0075311524454693135,
+       "ci": [
+        0.00628496948289895,
+        0.00884506206623957
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "> 0",
+       "p": 0.85,
+       "size": [
+        0.0058616926747618895,
+        0.014738798903542346
+       ]
+      },
+      "size": "INSIDE"
+     },
+     "logloss_minus_e3": {
+      "U": {
+       "d": 0.002678465850141698,
+       "ci": [
+        0.0013784409119194667,
+        0.003786993707749241
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": -0.0006200352079462346,
+       "ci": [
+        -0.001664738702259788,
+        0.0003922497375919991
+       ],
+       "n_rows": 956561
+      },
+      "direction": "WRONG",
+      "predicted": {
+       "predict": "> 0",
+       "p": 0.55,
+       "size": [
+        -0.01517287317534155,
+        0.00528154276646875
+       ]
+      },
+      "size": "INSIDE"
+     },
+     "logloss_minus_bestlr1000": {
+      "U": {
+       "d": 0.003994199441261781,
+       "ci": [
+        0.0029717774994340597,
+        0.004953182435644381
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": -0.0004778506724472664,
+       "ci": [
+        -0.0016447140826121142,
+        0.00093710160214939
+       ],
+       "n_rows": 956561
+      },
+      "direction": "WRONG",
+      "predicted": {
+       "predict": "> 0",
+       "p": 0.55,
+       "size": [
+        -0.011931959633967204,
+        0.0045668498693579584
+       ]
+      },
+      "size": "INSIDE"
+     }
+    },
+    "T": {
+     "U": {
+      "T": -0.034270780586982186,
+      "ci": [
+       -0.03923807219977175,
+       -0.029569456472161457
+      ],
+      "T_E3": 0.0028212197709291185,
+      "T_Best-LR": -0.06285926089241066,
+      "rival_minus_E3": {
+       "T": -0.037092000357911305,
+       "ci": [
+        -0.04008847002909,
+        -0.03470087602361379
+       ]
+      },
+      "sign": "RIGHT",
+      "band": "OUTSIDE",
+      "side": "Best-LR",
+      "side_reading": "RIGHT",
+      "label": "(no clock) (report only: not separable at half B's size)",
+      "scored": false
+     },
+     "all": {
+      "T": -0.04243161616549598,
+      "ci": [
+       -0.04702407551202788,
+       -0.03787530478185933
+      ],
+      "T_E3": -0.005249635052684794,
+      "T_Best-LR": -0.0711290323782745,
+      "rival_minus_E3": {
+       "T": -0.03718198111281119,
+       "ci": [
+        -0.04011802103863283,
+        -0.03469034292846483
+       ]
+      },
+      "sign": "RIGHT",
+      "band": "OUTSIDE",
+      "side": "Best-LR",
+      "side_reading": "RIGHT",
+      "label": "(no clock) (report only: not separable at half B's size)",
+      "scored": false
+     }
+    },
+    "string": "SECONDARY simpleKT: auc_minus_e3 +0.0060 [+0.0048, +0.0071] RIGHT; auc_minus_bestlr1000 +0.0075 [+0.0063, +0.0088] RIGHT; logloss_minus_e3 -0.0006 [-0.0017, +0.0004] WRONG; logloss_minus_bestlr1000 -0.0005 [-0.0016, +0.0009] WRONG; T U -0.0343 [-0.0392, -0.0296] RIGHT (no clock) (report only: not separable at half B's size); T all -0.0424 [-0.0470, -0.0379] RIGHT (no clock) (report only: not separable at half B's size)",
+    "role": "SECONDARY comparator (order W): never in the verdict, a suffix or a tier (A12.4 item 6)"
+   },
+   "IEKT": {
+    "rival": "IEKT",
+    "rows_scored": 956561,
+    "contrasts": {
+     "auc_minus_e3": {
+      "U": {
+       "d": -0.001998854132174599,
+       "ci": [
+        -0.003155162411099166,
+        -0.0009916609345592261
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": -0.00025207902221746625,
+       "ci": [
+        -0.0015142460593194906,
+        0.0009907817890844968
+       ],
+       "n_rows": 956561
+      },
+      "direction": "WRONG",
+      "predicted": {
+       "predict": "> 0",
+       "p": 0.65,
+       "size": "report-only"
+      },
+      "size": "report-only",
+      "label": "device-sensitive (within 2x the A5000 band 0.0169; trained on cuda)"
+     },
+     "auc_minus_bestlr1000": {
+      "U": {
+       "d": -0.0015576566471102726,
+       "ci": [
+        -0.002847645933301929,
+        -9.400391021743247e-05
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": 0.0012987511982567312,
+       "ci": [
+        -0.00014331912588462777,
+        0.0028964111744952175
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "> 0",
+       "p": 0.65,
+       "size": "report-only"
+      },
+      "size": "report-only",
+      "label": "device-sensitive (within 2x the A5000 band 0.0169; trained on cuda)"
+     },
+     "logloss_minus_e3": {
+      "U": {
+       "d": -0.0006840597479709221,
+       "ci": [
+        -0.001587885065228424,
+        0.0002578910698254738
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": -0.0013582924136518182,
+       "ci": [
+        -0.002336258199244448,
+        -0.00039559406060386235
+       ],
+       "n_rows": 956561
+      },
+      "direction": "WRONG",
+      "predicted": {
+       "predict": "> 0",
+       "p": 0.55,
+       "size": "report-only"
+      },
+      "size": "report-only",
+      "label": "device-sensitive (within 2x the A5000 band 0.0169; trained on cuda)"
+     },
+     "logloss_minus_bestlr1000": {
+      "U": {
+       "d": 0.0006316738431491609,
+       "ci": [
+        -0.00036742131213837596,
+        0.0016734529205581106
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": -0.00121610787815285,
+       "ci": [
+        -0.0025492269093653984,
+        -4.558533517292207e-05
+       ],
+       "n_rows": 956561
+      },
+      "direction": "WRONG",
+      "predicted": {
+       "predict": "> 0",
+       "p": 0.65,
+       "size": "report-only"
+      },
+      "size": "report-only",
+      "label": "device-sensitive (within 2x the A5000 band 0.0169; trained on cuda)"
+     }
+    },
+    "T": {
+     "U": {
+      "T": -0.04091226216955407,
+      "ci": [
+       -0.04674475600846118,
+       -0.035928077913168655
+      ],
+      "T_E3": 0.0028212197709291185,
+      "T_Best-LR": -0.06285926089241066,
+      "rival_minus_E3": {
+       "T": -0.043733481940483196,
+       "ci": [
+        -0.045929407936552986,
+        -0.041582845614992
+       ]
+      },
+      "sign": "RIGHT",
+      "band": "OUTSIDE",
+      "side": "Best-LR",
+      "side_reading": "RIGHT",
+      "label": "(no clock) (report only: not separable at half B's size)",
+      "scored": false
+     },
+     "all": {
+      "T": -0.049353529231923106,
+      "ci": [
+       -0.054562335841457144,
+       -0.044164960165528275
+      ],
+      "T_E3": -0.005249635052684794,
+      "T_Best-LR": -0.0711290323782745,
+      "rival_minus_E3": {
+       "T": -0.0441038941792383,
+       "ci": [
+        -0.046559792319515354,
+        -0.04184081426777558
+       ]
+      },
+      "sign": "RIGHT",
+      "band": "OUTSIDE",
+      "side": "Best-LR",
+      "side_reading": "RIGHT",
+      "label": "(no clock) (report only: not separable at half B's size)",
+      "scored": false
+     }
+    },
+    "string": "SECONDARY IEKT: auc_minus_e3 -0.0003 [-0.0015, +0.0010] WRONG device-sensitive; auc_minus_bestlr1000 +0.0013 [-0.0001, +0.0029] RIGHT device-sensitive; logloss_minus_e3 -0.0014 [-0.0023, -0.0004] WRONG device-sensitive; logloss_minus_bestlr1000 -0.0012 [-0.0025, -0.0000] WRONG device-sensitive; T U -0.0409 [-0.0467, -0.0359] RIGHT (no clock) (report only: not separable at half B's size); T all -0.0494 [-0.0546, -0.0442] RIGHT (no clock) (report only: not separable at half B's size)",
+    "role": "SECONDARY comparator (order W): never in the verdict, a suffix or a tier (A12.4 item 6)"
+   },
+   "DKT": {
+    "rival": "DKT",
+    "rows_scored": 956561,
+    "contrasts": {
+     "auc_minus_e3": {
+      "U": {
+       "d": -0.010468773477982807,
+       "ci": [
+        -0.0116665452755855,
+        -0.009311345660015504
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": -0.009063847974499328,
+       "ci": [
+        -0.010273907877243296,
+        -0.0077707068169031385
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "< 0",
+       "p": 0.85,
+       "size": [
+        -0.013874882529116228,
+        -0.0010451798534090728
+       ]
+      },
+      "size": "INSIDE"
+     },
+     "auc_minus_bestlr1000": {
+      "U": {
+       "d": -0.01002757599291848,
+       "ci": [
+        -0.011461365709418112,
+        -0.008482338856960751
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": -0.007513017754025131,
+       "ci": [
+        -0.008973107320682327,
+        -0.0060846135461773195
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "< 0",
+       "p": 0.85,
+       "size": [
+        -0.014919139955030133,
+        -0.0034594273662139656
+       ]
+      },
+      "size": "INSIDE"
+     },
+     "logloss_minus_e3": {
+      "U": {
+       "d": 0.0063518934765546264,
+       "ci": [
+        0.005273191863315606,
+        0.007366822375582065
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": 0.006887946170365977,
+       "ci": [
+        0.00586609231271727,
+        0.007932308444088853
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "> 0",
+       "p": 0.85,
+       "size": [
+        0.00022763490075139448,
+        0.016169076873496224
+       ]
+      },
+      "size": "INSIDE"
+     },
+     "logloss_minus_bestlr1000": {
+      "U": {
+       "d": 0.007667627067674709,
+       "ci": [
+        0.006485529523295744,
+        0.008723883360509676
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": 0.007030130705864945,
+       "ci": [
+        0.005837374384611598,
+        0.008160091449578525
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "> 0",
+       "p": 0.85,
+       "size": [
+        0.0034650073256906637,
+        0.015457925092820509
+       ]
+      },
+      "size": "INSIDE"
+     }
+    },
+    "T": {
+     "U": {
+      "T": -0.041750637406056786,
+      "ci": [
+       -0.047692722128303854,
+       -0.036116034302526204
+      ],
+      "T_E3": 0.0028212197709291185,
+      "T_Best-LR": -0.06285926089241066,
+      "rival_minus_E3": {
+       "T": -0.044571857176985905,
+       "ci": [
+        -0.04707877823648434,
+        -0.042294771153686864
+       ]
+      },
+      "sign": "RIGHT",
+      "band": "OUTSIDE",
+      "side": "Best-LR",
+      "side_reading": "RIGHT",
+      "label": "(no clock) (report only: not separable at half B's size)",
+      "scored": false
+     },
+     "all": {
+      "T": -0.05019833078094345,
+      "ci": [
+       -0.055223337201906836,
+       -0.04501390576036407
+      ],
+      "T_E3": -0.005249635052684794,
+      "T_Best-LR": -0.0711290323782745,
+      "rival_minus_E3": {
+       "T": -0.04494869572825866,
+       "ci": [
+        -0.04754983663830488,
+        -0.04250642664909852
+       ]
+      },
+      "sign": "RIGHT",
+      "band": "OUTSIDE",
+      "side": "Best-LR",
+      "side_reading": "RIGHT",
+      "label": "(no clock) (report only: not separable at half B's size)",
+      "scored": false
+     }
+    },
+    "string": "SECONDARY DKT: auc_minus_e3 -0.0091 [-0.0103, -0.0078] RIGHT; auc_minus_bestlr1000 -0.0075 [-0.0090, -0.0061] RIGHT; logloss_minus_e3 +0.0069 [+0.0059, +0.0079] RIGHT; logloss_minus_bestlr1000 +0.0070 [+0.0058, +0.0082] RIGHT; T U -0.0418 [-0.0477, -0.0361] RIGHT (no clock) (report only: not separable at half B's size); T all -0.0502 [-0.0552, -0.0450] RIGHT (no clock) (report only: not separable at half B's size)",
+    "role": "SECONDARY comparator (order W): never in the verdict, a suffix or a tier (A12.4 item 6)"
+   },
+   "LPKT": {
+    "rival": "LPKT",
+    "rows_scored": 956561,
+    "contrasts": {
+     "auc_minus_e3": {
+      "U": {
+       "d": -0.0042730807421064165,
+       "ci": [
+        -0.005073807930592114,
+        -0.0034514300531347823
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": -0.0024379178475464336,
+       "ci": [
+        -0.003453626770918,
+        -0.0012891309307645757
+       ],
+       "n_rows": 956561
+      },
+      "direction": "WRONG",
+      "predicted": {
+       "predict": "> 0",
+       "p": 0.65,
+       "size": [
+        -0.0023966961181907664,
+        0.010325507172390391
+       ]
+      },
+      "size": "OUTSIDE"
+     },
+     "auc_minus_bestlr1000": {
+      "U": {
+       "d": -0.00383188325704209,
+       "ci": [
+        -0.004724871162920466,
+        -0.002994731326438063
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": -0.0008870876270722361,
+       "ci": [
+        -0.001946559157981409,
+        0.00035764056179312943
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "< 0",
+       "p": 0.55,
+       "size": [
+        -0.0034678283903861714,
+        0.007938134505866997
+       ]
+      },
+      "size": "INSIDE"
+     },
+     "logloss_minus_e3": {
+      "U": {
+       "d": 0.003171954872231375,
+       "ci": [
+        0.0022647285692378436,
+        0.003964784951117198
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": 0.002933575326920068,
+       "ci": [
+        0.002011769721736094,
+        0.0038462845993066765
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "> 0",
+       "p": 0.55,
+       "size": [
+        -0.008572004088713059,
+        0.0061373142120298985
+       ]
+      },
+      "size": "INSIDE"
+     },
+     "logloss_minus_bestlr1000": {
+      "U": {
+       "d": 0.004487688463351458,
+       "ci": [
+        0.0037613451806831357,
+        0.005357447446521305
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": 0.0030757598624190363,
+       "ci": [
+        0.0021128892899410986,
+        0.003915416399507206
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "> 0",
+       "p": 0.55,
+       "size": [
+        -0.005642662581774258,
+        0.005734193349354652
+       ]
+      },
+      "size": "INSIDE"
+     }
+    },
+    "T": {
+     "U": {
+      "T": -0.0398299956756408,
+      "ci": [
+       -0.04463750871843808,
+       -0.035082372844628895
+      ],
+      "T_E3": 0.0028212197709291185,
+      "T_Best-LR": -0.06285926089241066,
+      "rival_minus_E3": {
+       "T": -0.04265121544656992,
+       "ci": [
+        -0.044756033953904324,
+        -0.04063141630884154
+       ]
+      },
+      "sign": "RIGHT",
+      "band": "OUTSIDE",
+      "side": "Best-LR",
+      "side_reading": "RIGHT",
+      "label": "(no clock) (report only: not separable at half B's size)",
+      "scored": false
+     },
+     "all": {
+      "T": -0.04895337534810841,
+      "ci": [
+       -0.05376526808610247,
+       -0.04371240566542943
+      ],
+      "T_E3": -0.005249635052684794,
+      "T_Best-LR": -0.0711290323782745,
+      "rival_minus_E3": {
+       "T": -0.04370374029542362,
+       "ci": [
+        -0.04574768081142362,
+        -0.04188960750720921
+       ]
+      },
+      "sign": "RIGHT",
+      "band": "OUTSIDE",
+      "side": "Best-LR",
+      "side_reading": "RIGHT",
+      "label": "(no clock) (report only: not separable at half B's size)",
+      "scored": false
+     }
+    },
+    "string": "SECONDARY LPKT: auc_minus_e3 -0.0024 [-0.0035, -0.0013] WRONG; auc_minus_bestlr1000 -0.0009 [-0.0019, +0.0004] RIGHT; logloss_minus_e3 +0.0029 [+0.0020, +0.0038] RIGHT; logloss_minus_bestlr1000 +0.0031 [+0.0021, +0.0039] RIGHT; T U -0.0398 [-0.0446, -0.0351] RIGHT (no clock) (report only: not separable at half B's size); T all -0.0490 [-0.0538, -0.0437] RIGHT (no clock) (report only: not separable at half B's size)",
+    "role": "SECONDARY comparator (order W): never in the verdict, a suffix or a tier (A12.4 item 6)"
+   },
+   "BKT": {
+    "rival": "BKT",
+    "rows_scored": 956561,
+    "contrasts": {
+     "auc_minus_e3": {
+      "U": {
+       "d": -0.05437486034408656,
+       "ci": [
+        -0.05608322182857705,
+        -0.052450277911193964
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": -0.05370245753809366,
+       "ci": [
+        -0.05542337959533457,
+        -0.051612468058301844
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "< 0",
+       "p": 0.95,
+       "size": [
+        -0.053668078330879054,
+        -0.04439579917771819
+       ]
+      },
+      "size": "OUTSIDE"
+     },
+     "auc_minus_bestlr1000": {
+      "U": {
+       "d": -0.053933662859022236,
+       "ci": [
+        -0.05535770814193028,
+        -0.052318549593338974
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": -0.052151627317619464,
+       "ci": [
+        -0.053733025332134636,
+        -0.050464401190485876
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "< 0",
+       "p": 0.95,
+       "size": [
+        -0.05491976142571975,
+        -0.04660262102159629
+       ]
+      },
+      "size": "INSIDE"
+     },
+     "logloss_minus_e3": {
+      "U": {
+       "d": 0.03468565441698018,
+       "ci": [
+        0.033063436190970796,
+        0.03607233221950322
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": 0.037255791373719704,
+       "ci": [
+        0.0354101162067807,
+        0.038757493195893715
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "> 0",
+       "p": 0.95,
+       "size": [
+        0.017884152714388146,
+        0.0444973585998526
+       ]
+      },
+      "size": "INSIDE"
+     },
+     "logloss_minus_bestlr1000": {
+      "U": {
+       "d": 0.036001388008100266,
+       "ci": [
+        0.03475377614368725,
+        0.0370645560679488
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": 0.03739797590921867,
+       "ci": [
+        0.035906774889501884,
+        0.038610985643691274
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "> 0",
+       "p": 0.95,
+       "size": [
+        0.021125066255762492,
+        0.04378266570274181
+       ]
+      },
+      "size": "INSIDE"
+     }
+    },
+    "T": {
+     "U": {
+      "T": -0.0807944287551699,
+      "ci": [
+       -0.08650836145306148,
+       -0.07553311523187822
+      ],
+      "T_E3": 0.0028212197709291185,
+      "T_Best-LR": -0.06285926089241066,
+      "rival_minus_E3": {
+       "T": -0.083615648526099,
+       "ci": [
+        -0.08592592037162067,
+        -0.0816378661403563
+       ]
+      },
+      "sign": "RIGHT",
+      "band": "INSIDE",
+      "side": "Best-LR",
+      "side_reading": "RIGHT",
+      "label": "(no clock)",
+      "scored": true
+     },
+     "all": {
+      "T": -0.08886694022371716,
+      "ci": [
+       -0.09454833217161751,
+       -0.08327241992007829
+      ],
+      "T_E3": -0.005249635052684794,
+      "T_Best-LR": -0.0711290323782745,
+      "rival_minus_E3": {
+       "T": -0.08361730517103239,
+       "ci": [
+        -0.08599331762762626,
+        -0.08166289672719668
+       ]
+      },
+      "sign": "RIGHT",
+      "band": "INSIDE",
+      "side": "Best-LR",
+      "side_reading": "RIGHT",
+      "label": "(no clock)",
+      "scored": true
+     }
+    },
+    "string": "SECONDARY BKT: auc_minus_e3 -0.0537 [-0.0554, -0.0516] RIGHT; auc_minus_bestlr1000 -0.0522 [-0.0537, -0.0505] RIGHT; logloss_minus_e3 +0.0373 [+0.0354, +0.0388] RIGHT; logloss_minus_bestlr1000 +0.0374 [+0.0359, +0.0386] RIGHT; T U -0.0808 [-0.0865, -0.0755] RIGHT (no clock); T all -0.0889 [-0.0945, -0.0833] RIGHT (no clock)",
+    "role": "SECONDARY comparator (order W): never in the verdict, a suffix or a tier (A12.4 item 6)"
+   },
+   "PFA": {
+    "rival": "PFA",
+    "rows_scored": 956561,
+    "contrasts": {
+     "auc_minus_e3": {
+      "U": {
+       "d": -0.05537610128158088,
+       "ci": [
+        -0.057148571375914906,
+        -0.053423442444732024
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": -0.05475489087365948,
+       "ci": [
+        -0.05643292745285387,
+        -0.05275904369032851
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "< 0",
+       "p": 0.95,
+       "size": [
+        -0.05501369463089906,
+        -0.04022453563847078
+       ]
+      },
+      "size": "INSIDE"
+     },
+     "auc_minus_bestlr1000": {
+      "U": {
+       "d": -0.054934903796516554,
+       "ci": [
+        -0.056182512786483285,
+        -0.05345982345435937
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": -0.05320406065318528,
+       "ci": [
+        -0.05450840865767734,
+        -0.05165294764580536
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "< 0",
+       "p": 0.95,
+       "size": [
+        -0.05578780835122105,
+        -0.04290892685686759
+       ]
+      },
+      "size": "INSIDE"
+     },
+     "logloss_minus_e3": {
+      "U": {
+       "d": 0.03538223931142381,
+       "ci": [
+        0.0337643114069801,
+        0.0368399655819308
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": 0.037699262270683376,
+       "ci": [
+        0.035883753182364864,
+        0.039224479769685336
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "> 0",
+       "p": 0.95,
+       "size": [
+        0.01856365714101174,
+        0.04400636154146534
+       ]
+      },
+      "size": "INSIDE"
+     },
+     "logloss_minus_bestlr1000": {
+      "U": {
+       "d": 0.036697972902543896,
+       "ci": [
+        0.03537106262110376,
+        0.037613798268669014
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": 0.037841446806182344,
+       "ci": [
+        0.036339531690949924,
+        0.03886878952965498
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "> 0",
+       "p": 0.95,
+       "size": [
+        0.021804570682386087,
+        0.04329166864435455
+       ]
+      },
+      "size": "INSIDE"
+     }
+    },
+    "T": {
+     "U": {
+      "T": -0.08253439001178088,
+      "ci": [
+       -0.08838269226323876,
+       -0.07699852244879565
+      ],
+      "T_E3": 0.0028212197709291185,
+      "T_Best-LR": -0.06285926089241066,
+      "rival_minus_E3": {
+       "T": -0.08535560978271,
+       "ci": [
+        -0.08779941493179477,
+        -0.08307913100611981
+       ]
+      },
+      "sign": "RIGHT",
+      "band": "INSIDE",
+      "side": "Best-LR",
+      "side_reading": "RIGHT",
+      "label": "(no clock)",
+      "scored": true
+     },
+     "all": {
+      "T": -0.09071413918024882,
+      "ci": [
+       -0.09621069049042845,
+       -0.08521082236734026
+      ],
+      "T_E3": -0.005249635052684794,
+      "T_Best-LR": -0.0711290323782745,
+      "rival_minus_E3": {
+       "T": -0.08546450412756403,
+       "ci": [
+        -0.08780181097125032,
+        -0.08357719297422583
+       ]
+      },
+      "sign": "RIGHT",
+      "band": "INSIDE",
+      "side": "Best-LR",
+      "side_reading": "RIGHT",
+      "label": "(no clock)",
+      "scored": true
+     }
+    },
+    "string": "SECONDARY PFA: auc_minus_e3 -0.0548 [-0.0564, -0.0528] RIGHT; auc_minus_bestlr1000 -0.0532 [-0.0545, -0.0517] RIGHT; logloss_minus_e3 +0.0377 [+0.0359, +0.0392] RIGHT; logloss_minus_bestlr1000 +0.0378 [+0.0363, +0.0389] RIGHT; T U -0.0825 [-0.0884, -0.0770] RIGHT (no clock); T all -0.0907 [-0.0962, -0.0852] RIGHT (no clock)",
+    "role": "SECONDARY comparator (order W): never in the verdict, a suffix or a tier (A12.4 item 6)"
+   },
+   "Elo-g": {
+    "rival": "Elo-g",
+    "rows_scored": 956561,
+    "contrasts": {
+     "auc_minus_e3": {
+      "U": {
+       "d": -0.013418127261292878,
+       "ci": [
+        -0.014313112923689395,
+        -0.012556001735340975
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": -0.013134514238246409,
+       "ci": [
+        -0.0139387391712155,
+        -0.012287039147676107
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "< 0",
+       "p": 0.85,
+       "size": [
+        -0.013138816747130352,
+        -0.006666177441047363
+       ]
+      },
+      "size": "INSIDE"
+     },
+     "auc_minus_bestlr1000": {
+      "U": {
+       "d": -0.012976929776228552,
+       "ci": [
+        -0.013901550412306628,
+        -0.011957927587053751
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": -0.011583684017772211,
+       "ci": [
+        -0.012567056077120475,
+        -0.010505348267242415
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "< 0",
+       "p": 0.95,
+       "size": [
+        -0.014872999284925466,
+        -0.008390499841971048
+       ]
+      },
+      "size": "INSIDE"
+     },
+     "logloss_minus_e3": {
+      "U": {
+       "d": 0.008596183223003873,
+       "ci": [
+        0.007836277732859824,
+        0.00937481472627444
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": 0.009702041236302028,
+       "ci": [
+        0.00888336915985548,
+        0.010460703022555931
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "> 0",
+       "p": 0.85,
+       "size": [
+        0.004656149408023061,
+        0.014971500960658964
+       ]
+      },
+      "size": "INSIDE"
+     },
+     "logloss_minus_bestlr1000": {
+      "U": {
+       "d": 0.009911916814123956,
+       "ci": [
+        0.009129978972508253,
+        0.01062559036315185
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": 0.009844225771800996,
+       "ci": [
+        0.00906976666056631,
+        0.01064387438865121
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "> 0",
+       "p": 0.85,
+       "size": [
+        0.0069081613397761225,
+        0.015245709673169457
+       ]
+      },
+      "size": "INSIDE"
+     }
+    },
+    "T": {
+     "U": {
+      "T": -0.06877649701256724,
+      "ci": [
+       -0.07416464642852509,
+       -0.06371586672473413
+      ],
+      "T_E3": 0.0028212197709291185,
+      "T_Best-LR": -0.06285926089241066,
+      "rival_minus_E3": {
+       "T": -0.07159771678349637,
+       "ci": [
+        -0.07311288688703463,
+        -0.07009987805473411
+       ]
+      },
+      "sign": "RIGHT",
+      "band": "INSIDE",
+      "side": "Best-LR",
+      "side_reading": "RIGHT",
+      "label": "(no clock)",
+      "scored": true
+     },
+     "all": {
+      "T": -0.07697745724453549,
+      "ci": [
+       -0.0820651953073767,
+       -0.07145872515889476
+      ],
+      "T_E3": -0.005249635052684794,
+      "T_Best-LR": -0.0711290323782745,
+      "rival_minus_E3": {
+       "T": -0.0717278221918507,
+       "ci": [
+        -0.07316956687590385,
+        -0.07024050093701
+       ]
+      },
+      "sign": "RIGHT",
+      "band": "INSIDE",
+      "side": "Best-LR",
+      "side_reading": "RIGHT",
+      "label": "(no clock)",
+      "scored": true
+     }
+    },
+    "string": "SECONDARY Elo-g: auc_minus_e3 -0.0131 [-0.0139, -0.0123] RIGHT; auc_minus_bestlr1000 -0.0116 [-0.0126, -0.0105] RIGHT; logloss_minus_e3 +0.0097 [+0.0089, +0.0105] RIGHT; logloss_minus_bestlr1000 +0.0098 [+0.0091, +0.0106] RIGHT; T U -0.0688 [-0.0742, -0.0637] RIGHT (no clock); T all -0.0770 [-0.0821, -0.0715] RIGHT (no clock)",
+    "role": "SECONDARY comparator (order W): never in the verdict, a suffix or a tier (A12.4 item 6)"
+   },
+   "running-proportion": {
+    "rival": "running-proportion",
+    "rows_scored": 956561,
+    "contrasts": {
+     "auc_minus_e3": {
+      "U": {
+       "d": -0.07938438165335027,
+       "ci": [
+        -0.0816607058263078,
+        -0.07751958230785719
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": -0.07403608916875193,
+       "ci": [
+        -0.0761816852216637,
+        -0.07213843915940267
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "< 0",
+       "p": 0.95,
+       "size": [
+        -0.07556447945564898,
+        -0.061817033210825045
+       ]
+      },
+      "size": "INSIDE"
+     },
+     "auc_minus_bestlr1000": {
+      "U": {
+       "d": -0.07894318416828594,
+       "ci": [
+        -0.08101903003109265,
+        -0.07714795546247948
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": -0.07248525894827773,
+       "ci": [
+        -0.07454301984614899,
+        -0.07053345825989156
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "< 0",
+       "p": 0.95,
+       "size": [
+        -0.0763793009892837,
+        -0.06446071661590913
+       ]
+      },
+      "size": "INSIDE"
+     },
+     "logloss_minus_e3": {
+      "U": {
+       "d": 0.07714881193229572,
+       "ci": [
+        0.07542268018252753,
+        0.0790178725503634
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": 0.07190051627570976,
+       "ci": [
+        0.07020317338988255,
+        0.07380491250181218
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "> 0",
+       "p": 0.95,
+       "size": [
+        0.059290816811063296,
+        0.07724396087848073
+       ]
+      },
+      "size": "INSIDE"
+     },
+     "logloss_minus_bestlr1000": {
+      "U": {
+       "d": 0.07846454552341581,
+       "ci": [
+        0.07687417905749801,
+        0.07996879864364279
+       ],
+       "n_rows": 933768
+      },
+      "all": {
+       "d": 0.07204270081120873,
+       "ci": [
+        0.07043880461309107,
+        0.07355192003751845
+       ],
+       "n_rows": 956561
+      },
+      "direction": "RIGHT",
+      "predicted": {
+       "predict": "> 0",
+       "p": 0.95,
+       "size": [
+        0.06253173035243764,
+        0.07652926798136994
+       ]
+      },
+      "size": "INSIDE"
+     }
+    },
+    "T": {
+     "U": {
+      "T": -0.08959187037140943,
+      "ci": [
+       -0.09566912219786267,
+       -0.08427822348300153
+      ],
+      "T_E3": 0.0028212197709291185,
+      "T_Best-LR": -0.06285926089241066,
+      "rival_minus_E3": {
+       "T": -0.09241309014233855,
+       "ci": [
+        -0.09590275912946443,
+        -0.08965929787213327
+       ]
+      },
+      "sign": "RIGHT",
+      "band": "INSIDE",
+      "side": "Best-LR",
+      "side_reading": "RIGHT",
+      "label": "(no clock)",
+      "scored": true
+     },
+     "all": {
+      "T": -0.09779011721050239,
+      "ci": [
+       -0.10351639717081344,
+       -0.09218578659324263
+      ],
+      "T_E3": -0.005249635052684794,
+      "T_Best-LR": -0.0711290323782745,
+      "rival_minus_E3": {
+       "T": -0.09254048215781759,
+       "ci": [
+        -0.09565612085722848,
+        -0.08999859174858252
+       ]
+      },
+      "sign": "RIGHT",
+      "band": "INSIDE",
+      "side": "Best-LR",
+      "side_reading": "RIGHT",
+      "label": "(no clock)",
+      "scored": true
+     }
+    },
+    "string": "SECONDARY running-proportion: auc_minus_e3 -0.0740 [-0.0762, -0.0721] RIGHT; auc_minus_bestlr1000 -0.0725 [-0.0745, -0.0705] RIGHT; logloss_minus_e3 +0.0719 [+0.0702, +0.0738] RIGHT; logloss_minus_bestlr1000 +0.0720 [+0.0704, +0.0736] RIGHT; T U -0.0896 [-0.0957, -0.0843] RIGHT (no clock); T all -0.0978 [-0.1035, -0.0922] RIGHT (no clock)",
+    "role": "SECONDARY comparator (order W): never in the verdict, a suffix or a tier (A12.4 item 6)"
+   }
+  },
+  "manifest_sha256": "0c4ddf4fcc62fb83254f4d1a837f7baa51e8860e6ab02a79020cd3d6b1bb5418",
+  "read_utc": "2026-11-19T07:06:49Z"
+ }
+}

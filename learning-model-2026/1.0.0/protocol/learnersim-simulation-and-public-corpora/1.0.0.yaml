@@ -1,0 +1,243 @@
+# ============================================================================
+# Governs release learning-model-2026 (LearnerSim version 1): a learner
+# simulator that reads no data, calibrated and checked against published
+# findings, and secondary analysis of archival, de-identified practice logs
+# and survey files that their depositors published for research. Nothing is
+# collected; nobody is recruited, contacted or assigned. The governing
+# instruments are each depositor's terms, recorded in data/data-sources.json.
+# Written for scope decision D11.
+# ============================================================================
+
+schema_version: 1
+
+protocol:
+  id: learnersim-simulation-and-public-corpora
+  version: 1.0.0
+  title: >-
+    Simulation of learners, and secondary analysis of published practice logs
+    and survey files, to specify, calibrate and test a learner model
+  effective_from: 2026-11-28
+  note: >-
+    Governs the LearnerSim version 1 work: a simulator whose inputs are its
+    settings and a random seed, tuned and checked against findings published
+    by others, and the reuse of de-identified corpora their depositors
+    published for research (tutor logs for the test flights and for sizing
+    settings; survey files for target bands). Nothing is collected here. The
+    rules this protocol records were in force when the analyses ran (October
+    to November 2026); the protocol itself was written on 2026-11-28, with
+    the release, and is therefore a record of the conditions rather than a
+    plan made beforehand. The knowledge-tracing-tutor-logs protocol cannot
+    govern this work because it forbids reading half B of Algebra I 2006-07,
+    which flight 2 read under its own registration.
+
+participants:
+  population: >-
+    No participant of ours. The simulator's learners are simulated. The
+    corpora describe students who used Carnegie Learning's Cognitive Tutor
+    for Algebra I and Bridge to Algebra in 2006-07 (KDD Cup 2010, PSLC
+    DataShop), students who used ASSISTments (2012-13 skill builders; EDM Cup
+    2023), students who used a Chinese primary-school mathematics platform
+    (XES3G5M), and the Grade 4-5 students of the TIMSS 2023 Longitudinal
+    study. Ages are not recorded per student in the tutor logs; all are
+    school mathematics, so most were minors. We did not meet them and have no
+    route to them.
+  recruitment: >-
+    None by us. Collection, consent and de-identification were the
+    depositors' and are documented, where they are, by the depositors.
+  inclusion:
+    - >-
+      Each analysis's inclusion rule is registered in its own script or
+      registration file before it ran, and named in the release file
+      (analyses). The Algebra I 2006-07 training file is split by learner
+      with a fixed seed before any outcome was read; half A was used for
+      development and flight 1's reflight, half B only by flight 2's
+      registered scorer, which refuses a second read.
+  exclusion:
+    - >-
+      No exclusion is applied on an outcome being predicted.
+  vulnerable_populations:
+    - group: >-
+        School-age students, most of them minors, in the tutor logs and the
+        TIMSS files
+      safeguards:
+        - >-
+          The files arrive de-identified (anonymous ids). No identifier and no
+          free text leaves the analysis machine; the published outputs are
+          aggregates (per fold, per slice, or per simulated world).
+        - >-
+          No per-row prediction is published.
+        - >-
+          NOT ESTABLISHED by us: the safeguards of the original collections,
+          which are the depositors'.
+  age_assurance:
+    method: not-established
+    jurisdiction: >-
+      NOT ESTABLISHED per participant: the tutor deposits do not record it
+      (United States and China school deployments; TIMSS 2023 Longitudinal
+      covers its participating countries). Recorded as unknown rather than
+      guessed.
+  compensation:
+    kind: none
+    detail: We did not meet these participants.
+
+consent:
+  # Several depositors' terms govern different corpora, so the sources are not
+  # uniformly governed and the licence basis's relaxation is not claimed.
+  basis: terms-of-use
+  terms_of_use:
+    id: PSLC-DataShop-terms-of-use-2012-01-16
+    ref: "https://pslcdatashop.web.cmu.edu/Terms"
+    holder: >-
+      The Pittsburgh Science of Learning Center DataShop (Carnegie Mellon
+      University), the repository of the two KDD Cup 2010 corpora, which carry
+      the test flights. Not a participant, and does not speak for the
+      participants.
+  sources_uniformly_governed: false
+  additional_bases:
+    - source: KDD Cup 2010 Bridge to Algebra 2006-07 and Algebra I 2006-07 (PSLC DataShop)
+      basis: terms-of-use
+      note: >-
+        DataShop's general terms (effective 2012-01-16, read 2026-11-10):
+        research, not commercial, purposes; no attempt to de-anonymize; no
+        distribution of data obtained from DataShop; cite Stamper et al.
+        (2010). The project's Terms of Use tab reads "There are no additional
+        terms associated with this project." (read 2026-11-10).
+    - source: EDM Cup 2023 (ASSISTments)
+      basis: terms-of-use
+      note: >-
+        The ASSISTments Data Terms of Use (effective 2020-10-30, license.txt
+        on osf.io/yrwuh): cite ASSISTments and the dataset DOI; no commercial
+        use; outcomes made public with free and open access; no
+        de-anonymization; no redistribution. Read only by the knowledge-tracing
+        benchmark's E3 rows that this release reports.
+    - source: ASSISTments 2012-13 skill builders
+      basis: terms-of-use
+      note: >-
+        The WPI IRB-approved ASSISTments data terms of use
+        (sites.google.com/site/assistmentsdata/termsofuseforusingdata, read
+        2026-11-04): no giving the data to anyone else; use only for the
+        purpose given; no attempt to re-identify students, and delete and
+        report any identifying information; data and algorithms made public
+        in papers published; acknowledge the ASSISTments TestBed (Feng,
+        Heffernan & Koedinger 2009). Commercial use is not mentioned; treated
+        as non-commercial research use with no redistribution. Used here to
+        size two settings; aggregates only are published, and the code that
+        computed them is public.
+    - source: XES3G5M (Liu et al., 2023)
+      basis: licence
+      note: >-
+        MIT licence, stated in the dataset paper (section 3.1, read
+        2026-11-12) and the repository.
+    - source: TIMSS 2023 Longitudinal International Database, Grades 4-5 (IEA)
+      basis: terms-of-use
+      note: >-
+        IEA copyright notice on timss2023.org (read 2026-11-04): open
+        download; non-commercial, educational and research purposes; no
+        redistribution. Used for target bands only.
+  required: false
+  mechanism: not-applicable
+  permitted_uses:
+    internal-pipeline-validation: permitted
+    research-analysis: permitted
+    research-publication: permitted
+    secondary-research-by-others: unspecified
+    product-improvement: prohibited
+    model-training: permitted
+  permitted_uses_note: >-
+    Every depositor's terms permit research use, and those read prohibit
+    commercial use and redistribution. Fitting models for research falls
+    within research use. No file or row-level extract of any corpus is
+    redistributed; the release publishes aggregates, and a reader obtains each
+    corpus from its depositor. The masked production-engine arms (E0, E5) are
+    removed from every published output.
+  secondary_use_caveats:
+    - >-
+      NOT ESTABLISHED whether the students or their parents were told that the
+      logs might be analysed by third parties, or with the help of an AI
+      coding agent. The original consent documents are not available to us.
+    - >-
+      The ASSISTments terms for EDM Cup 2023 require every outcome to be made
+      public; every E3 result on that corpus is reported.
+  ai_processing_disclosed: not-applicable
+  ai_processing_detail: >-
+    An AI coding agent wrote and ran the analysis code. The corpora were read
+    by that code on the analysis machines, never sent to a model: what entered
+    the agent's context was column names, counts and aggregate outputs.
+
+data:
+  collected:
+    - item: >-
+        From the tutor logs, per row: anonymous learner id, problem and step,
+        skill tags, timestamp, correctness of the first attempt, and the help
+        fields used to mark assisted rows. From TIMSS: the published scale
+        scores and questionnaire scales the target bands need. Nothing else
+        is read
+      purpose: >-
+        Test flights of the state estimation model; sizing settings; target
+        bands for calibration and checks
+      identifiability: deidentified
+  prohibited:
+    - Redistribution of any file of any corpus, or of any row-level extract.
+    - Linking the corpora to one another at the learner level, or to any other dataset.
+    - Re-identification attempts of any kind.
+    - Any commercial use of the data.
+  deidentification:
+    applied: true
+    method: >-
+      The depositors' anonymous ids are used as grouping keys only and never
+      written to a published output.
+  retention:
+    raw: >-
+      In a session-scoped scratch directory, or on a rented machine's volume,
+      for the duration of the analysis; destroyed with the container or the
+      machine. Re-fetched from the depositor when needed; data/data-sources.json
+      records each file's checksum.
+    derived: Aggregates only, in version control.
+    basis: The depositors' terms.
+  storage:
+    location: >-
+      Ephemeral analysis containers and rented machines (destroyed after each
+      job), local disk only.
+    encryption_at_rest: unspecified
+    encryption_in_transit: unspecified
+    access_logging: unspecified
+  access:
+    raw:
+      - The analysis sessions and the machines they rented.
+    derived:
+      - The analysis sessions, and the private research repository for aggregates alone.
+    published:
+      - anyone
+  identifiability:
+    collected: deidentified
+    published: aggregate
+
+risks:
+  classification: minimal
+  identified:
+    - risk: >-
+        A raw file or per-row extract leaves the analysis machine.
+      mitigation: >-
+        Files are held outside version control by path; jobs commit
+        aggregates only; rented machines are destroyed after each job.
+    - risk: >-
+        A simulated result is read as a finding about real learners, or the
+        simulator's design advice as tested advice.
+      mitigation: >-
+        The article labels every simulated result as such, reports which
+        settings rest on judgement, and states that the advice is the
+        simulator's until tested on learners.
+
+external_review:
+  status: not-required
+  determination: >-
+    Determined by the maintainer (human:david, 2026-11-28): no external review
+    is required. The work is simulation and secondary analysis of
+    de-identified, published corpora, with no intervention, no contact and no
+    re-identification.
+
+deviations: []
+
+provenance:
+  source_type: research
+  created_at: 2026-11-28

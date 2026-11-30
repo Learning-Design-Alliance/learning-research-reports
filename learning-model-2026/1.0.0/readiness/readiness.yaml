@@ -1,0 +1,155 @@
+# Publication readiness for learning-model-2026 1.0.0
+# (research/article/an-open-learning-model-specification.md). Skeleton 2026-11-28: no independent check has run.
+# See docs/specs/PUBLICATION-READINESS.md. Agents never sign explain_back or waive a review.
+release: learning-model-2026
+version: 1.0.0
+
+# Analyses declared in the release file (1.0.0.yaml, analyses:), each with its learning-simulator script and commit,
+# and the reproduce.py step that reruns it:
+#   registries          model/mechanisms_registry.py, constants_registry.py, target_registry.py @852f612   registries
+#   fast-tier           checks/fast_tier.py @852f612                                                        fast-tier
+#   final-calibration   model/diag/final_calibration.py s/j/c @1bc0d35                                       final-calibration
+#   fingerprints        model/discrimination_v2.py run/report/heldout @1bc0d35 (outputs 4b56870)            fingerprints
+#   rival-sort          model/diag/row417 @81cee9d, row425 @968ce0d, row426 @e703f4f                         rival-sort
+#   advice-b1           model/diag/row26_b1_advice.py @f026cf5 (result f87097c)                              advice-b1
+#   world-ensemble      model/emulator/emulator_v6.py @ec3b678 (registration 1e06b05; result 25a8216)       world-ensemble
+#   component-appendix  model/release/component_appendix.py --check @da58edc                                component-appendix
+#   flight1, reflight, flight2, flight2-secondaries, flight-aggregates                                      flights (hashes only)
+# Drafting agent's own run (not an independent reproduction), 28 Nov 2026, from a copy of the release folder alone
+# with a local clone of learning-simulator: copies, registries, component-appendix, flights MATCH (seconds);
+# fast-tier MATCH (3 min 19 s). The five long steps were NOT run end to end; each output comes from its own registered
+# run at the commit named. The four notebooks executed in the report build and from a copy of the release folder; in
+# an empty folder they stop with the "could not find the code package" message, as designed.
+
+disclosure: {section: "AI use (written by the maintainer, David Porcaro, 2026-11-29; one typographical fix by the agent, corrections-8.md)", present: true}
+explain_back: {signed_by: "human:david", date: "2026-11-28"}
+# Scope audit 1 ran in three parts (scope-audit-1a.md 11 open, -1b.md 7, -1c.md 11) at 2a562c392, with reproduction 1
+# and the precedence sweep; corrections-1.md answers them. Round 2 (the verification audit of corrections 1) ran at
+# 673279e08: scope audit 2 (3 open), reproduction 2 (0 unexplained), precedence 2 (0 overclaimed); corrections-2.md
+# answers them, and a fresh scope audit and reproduction must run on a commit containing the last headline correction.
+# Round 3 (verification of corrections 2) at 9cf6eed22: scope audit 3 (1 open), reproduction 3 (0 unexplained);
+# corrections-3.md answers them; a narrow scope audit 4 verifies it.
+# Round 4 (narrow verification of corrections 3) at 96771c609: scope audit 4 (1 open); corrections-4.md answers it.
+# Round 5 (narrow verification of corrections 4) at ad31dbe8b: scope audit 5, 0 open (two optional wording notes,
+# left unchanged so the audited text stands).
+scope_audit:     {date: 2026-11-30, by: agent, report: scope-audit-11.md, open_findings: 0, audited_commit: e8936006e74d290e0906784f014c519d16a7cb11}
+# Scope audit 11's notes N1-N2 (release file: summary.json also carries run 5's verdicts; a rerun's match stage writes
+# an uncompacted runs.json) are wording in the ensemble's record, left for 1.0.1 so the audited text stands.
+precedence:      {date: 2026-11-28, by: agent, report: precedence-2.md, overclaimed_open: 0, audited_commit: 673279e08d439434280538dcf55f16c260633104}
+reproduction:    {date: 2026-11-30, by: agent, report: reproduction-6.md, unexplained_mismatches: 0, audited_commit: 094bcad4c5c34b4c3e107128926d40f2bd67cb61}
+corrections:
+  # 2026-11-28 (corrections-1.md: scope audit 1's 29 open findings and 37 notes, reproduction 1's O1-O2 and notes,
+  # the precedence sweep's four OVERCLAIMED items): headline wording changed in the subtitle, the Abstract, the
+  # Conclusion and the Answers to RQ3 and RQ4; no headline number changed. E3's benchmark-protocol rows (Tables 7
+  # and 8) now ship (studies/models/e3-benchmark-protocol/), EDM Cup 2023 is in Table 1 and the release file, the
+  # 0.295 is replaced by stage C's shipped 0.308, the rival-sort classes are restated from the registered rule, and
+  # every HTML comment moved to source-notes.md. The precedence items are credited in Sections 2.1, 2.3, 4.2, 4.5, 4.6
+  # and 6.
+  - {date: 2026-11-28, by: agent, report: corrections-1.md}
+  # 2026-11-29 (corrections-2.md: scope audit 2's F1-F3 and notes, reproduction 2's notes, precedence 2's notes):
+  # headline wording changed in the subtitle, the Abstract, the Conclusion and the Answer to RQ4 (the state estimation
+  # pass is of the form that flew; version 1's default form of forgetting has not flown); no headline number changed.
+  # Seven development records behind Disclosures 4, 14, 22, 24, 28 and 31 now ship in code/.
+  - {date: 2026-11-29, by: agent, report: corrections-2.md}
+  # 2026-11-29 (corrections-3.md: scope audit 3's F1 and reproduction 3's notes): Section 4.6's account of when the
+  # flown form's changes were adopted, and two disclosure wordings; no headline wording or number changed.
+  - {date: 2026-11-29, by: agent, report: corrections-3.md}
+  # 2026-11-29 (corrections-4.md: scope audit 4's F1): Disclosure 4's sentence on the four constants restored with its basis.
+  - {date: 2026-11-29, by: agent, report: corrections-4.md}
+  # 2026-11-29 (corrections-5.md: David's decisions R0716): E0 and E5 unmasked (Table 6's two engine rows, the
+  # prior-only arm's AUCs, Sections 4.7, 7.6 and 9), licences MIT for code and CC BY 4.0 for text, the held-out read's
+  # departure from the plan disclosed, R7's post hoc size reading in Section 7.4, Disclosure 4's counts dated, and
+  # Disclosure 13's sample sizes corrected; repinned to learning-simulator 83ad851. No headline wording or number
+  # changed.
+  - {date: 2026-11-29, by: agent, report: corrections-5.md}
+  # 2026-11-29 (corrections-6.md: David's approved front-section edit, R0717 and R0719, and his notes during the round):
+  # headline wording changed in the title (now "An Open, Bottom-Up Simulator of Learning", no subtitle), the Abstract,
+  # the Answers to RQ3 and RQ4 and the Conclusion; no headline number changed. Process models, layers and subsystems
+  # defined; Figures 1 and 2 drawn by a committed script; flight 3 removed; formal statements in expandable blocks;
+  # Tables 3a-3c; the advice comparisons labelled A1-A10; shared tooling in 6ec707030.
+  - {date: 2026-11-29, by: agent, report: corrections-6.md}
+  # 2026-11-29 (corrections-7.md): repinned to learning-simulator c79d80f (the explorer's and the appendix's wording
+  # only; the readers' labels now come from the pin), and the production engine's benchmark rows (E0 as it runs, E5
+  # refitted; the benchmark's own runs, R0716) added to Tables 7 and 8 and Figure 3 from engine_benchmark_rows.py.
+  # No headline wording or number changed; cooling_off is unchanged.
+  - {date: 2026-11-29, by: agent, report: corrections-7.md}
+  # 2026-11-29 (corrections-8.md: David's notes (a) to (c), (e) and (f), and R0720): the production engine (E0, E5) left
+  # out of the article, report and release (reversing R0716; Tables 6 to 9, Figure 3, Sections 4.6, 4.7, 7.6, 9, the
+  # glossary, the flight aggregates' secondaries file); the Abstract's count of models whose retention was read is now
+  # 12, not 13 (a headline number); Disclosure 28 rewritten with a table; Section 7.5's table of datasets and their
+  # terms; Section 7's long sentences split, with tables; Section 7.6's marker removed; David's AI-use section inserted.
+  - {date: 2026-11-29, by: agent, report: corrections-8.md}
+  # 2026-11-29 (corrections-9.md): version 1's form of E3 on EDM Cup 2023 (R0718) added to the Abstract (a headline
+  # number), Sections 4.6 and 5.4, Table 7, Figure 3 and the Answer to RQ4.
+  - {date: 2026-11-29, by: agent, report: corrections-9.md}
+  # 2026-11-30 (corrections-10.md: scope audit 6's F1-F6 and notes): version 1's form ranks fourth on EDM Cup 2023, not
+  # third (Abstract, Section 5.4, Figure 3; a headline correction, cooling_off updated); its per-job records and collector
+  # ship, so its aggregate can be rebuilt; Table 9 and REPRODUCE.md map its Table 8 row; the flight scripts' three kinds
+  # of change; REPRODUCE.md no longer states the embargo in words.
+  - {date: 2026-11-30, by: agent, report: corrections-10.md}
+  # 2026-11-30 (corrections-11.md: reproduction 4's U1-U2 and notes): U1 was corrections 10's F1; reproduce.py sets
+  # aside the top-level `commit` field the lab-based long steps record (U2), stated in REPRODUCE.md; the paper says the
+  # E3 registration and the half-B size-check record are not shipped. No headline wording or number changed.
+  - {date: 2026-11-30, by: agent, report: corrections-11.md}
+  # 2026-11-30 (corrections-12.md): repinned to LearnerSim 0119d08 from f95eea9 (the world ensemble's freeze now copies
+  # from LearnerSim's own files; site and prose changes are not pinned); reproduce.py's world-ensemble-quick step (freeze,
+  # check, trace, corners) and REPRODUCE.md's account of the frozen copy. No headline wording or number changed.
+  - {date: 2026-11-30, by: agent, report: corrections-12.md}
+  # 2026-11-30 (corrections-13.md: scope audit 8's F1-F2 and notes): the full world-ensemble step sets aside every
+  # measurement of the machine, drops the hand-committed placement table, and reports NOT COMPARABLE when the plan cuts
+  # the design; Section 9 says three of the 22 copied files differ in content. No headline change.
+  - {date: 2026-11-30, by: agent, report: corrections-13.md}
+  # 2026-11-30 (corrections-14.md: scope audit 9's F1-F2 and notes): the full world-ensemble step compares only the
+  # files its stages write and finishes its run stages in one pass. No headline change.
+  - {date: 2026-11-30, by: agent, report: corrections-14.md}
+  # 2026-11-30 (corrections-15.md: scope audit 10's F1-F2 and notes): the release file records the ensemble's
+  # EMU4_HOURS and which files its stages write; Section 9's list of set-aside values is an example. No headline change.
+  - {date: 2026-11-30, by: agent, report: corrections-15.md}
+  # 2026-11-30 (corrections-16.md): two quoted markers rewritten in code; no text change.
+  - {date: 2026-11-30, by: agent, report: corrections-16.md}
+cooling_off:
+  # 2026-11-28: the draft with every results placeholder filled (baseline, 116288447).
+  # 2026-11-28 (corrections-1): headline wording corrected in 8e05c5fff. This field first named its parent, a484604ac,
+  # which an audit could have read without reading the correction; the gate requires the audited commit to CONTAIN the
+  # correcting commit, so the field names the correcting commit itself (corrections-2, scope audit 2 N7).
+  # 2026-11-29 (corrections-2): headline wording corrected again. A commit cannot name its own hash, so the correcting
+  # commit (b050f0b8e) sets the date and a follow-up commit, touching only this field, names it.
+  # 2026-11-29 (corrections-6): headline wording corrected again (title, Abstract, Answers to RQ3 and RQ4, Conclusion);
+  # the same routine: the corrections commit sets the date, and a follow-up commit names it here.
+  # 2026-11-29 (corrections-8): a headline number corrected (the Abstract's "13 models" is now 12, with the production
+  # engine left out, R0720); the same routine again.
+  # 2026-11-29 (corrections-9): a headline number added (the Abstract's EDM Cup reading of version 1's form, R0718);
+  # the same routine again.
+  # 2026-11-30 (corrections-10): a headline corrected (the Abstract's rank of version 1's form on EDM Cup 2023 is fourth,
+  # not third; scope audit 6 F1); the same routine again.
+  last_headline_correction: 2026-11-30
+  last_headline_correction_commit: da2349e16a02b7e17699fd13c462809b91836121
+
+# D12 (David, 12 Nov 2026): David is the learning-sciences reviewer; every other specialist review is a
+# nice-to-have, listed here as an optional post-publication review, never a step or a blocker.
+specialist_reviews:
+  - claim: "the joint calibration (history matching with an emulator, implausibility below 3) and the world ensemble
+      support the reading of the release base and of the advice's stability on spent targets"
+    role: simulation-calibration specialist (precedence elements 3 and 5)
+    status: optional, post-publication
+  - claim: "the model-coded evidence grades of the targets (D13)"
+    role: human coding panel
+    status: optional, post-publication
+
+for_the_maintainer:
+  - "The explain-back is signed (human:david, 2026-11-28) and the AI-use section is written (corrections 8)."
+  - "The flight code (David, 28 Nov: port, but nothing for the production engine): ported to learning-simulator
+     model/flights/; the release cites it there at the v1.0.0 tag. It computes E3's prior-only arm (key E0 in flight
+     1's, the re-flight's and flight 2's primary outputs) as it flew. Since R0720 (29 Nov) the production engine and
+     its refit (flight 2's secondary E0 and E5) are left out of the article, report and release, and removed from the
+     shipped secondaries aggregate; learning-simulator's flight code drops them in a separate change, after which the
+     release is repinned. Flight 1 and the re-flight rerun from it (reproduce.py flight-reruns); flight 2's reading is
+     not rerun (half B read once), and its secondary rivals' training (the benchmark's code) is not ported."
+  - "The production engine's benchmark rows (engine_benchmark_rows.py, out/engine-benchmark.json, ENGINE-ROWS.md in
+     studies/models/e3-benchmark-protocol/) stay in this repository, unshipped and uncited (R0720)."
+  - "Protocol (D11): no protocol object exists yet; the release carries no_protocol_reason. The existing
+     knowledge-tracing-tutor-logs protocol says half B of Algebra I 2006-07 is never read under it, and flight 2
+     reads half B, so it cannot be reused."
+  - "Evidence: the release declares evidence: [] (no observation records or claim pages yet)."
+  - "Placeholder 10a (the per-component appendix) is the main session's; the appendix's generator ran at
+     learning-simulator da58edc, whose registry holds 31 records (Table 2's 29 plus two default-off switches)."
