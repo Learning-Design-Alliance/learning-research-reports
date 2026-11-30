@@ -1,0 +1,491 @@
+{
+ "F0": {
+  "A15": {
+   "D": -0.13859892934559098,
+   "FR": true,
+   "base": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+   "candidate": true,
+   "class_change": true,
+   "rival": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+   "se": 0.007646570553489439,
+   "z": -18.125632710253708
+  },
+  "ALL31": {
+   "D": -0.14464675258843618,
+   "FR": true,
+   "base": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+   "candidate": true,
+   "class_change": true,
+   "rival": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+   "se": 0.004553293466824331,
+   "z": -31.767500522938892
+  },
+  "S16": {
+   "D": -0.15031658687860355,
+   "FR": true,
+   "base": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+   "candidate": true,
+   "class_change": true,
+   "rival": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+   "se": 0.0049747295636221505,
+   "z": -30.216031837750098
+  },
+  "status": "CHANGES"
+ },
+ "F1": {
+  "ALL31": {
+   "D": 7.834235052798483e-19,
+   "FR": true,
+   "base": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+   "candidate": false,
+   "class_change": false,
+   "rival": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+   "se": 0.009650884269989637,
+   "z": 8.117634440151561e-17
+  },
+  "E7_se_31": 0.009650884269989637,
+  "candidate31": false,
+  "candidate_S16": false,
+  "row417_E7_se_31": 0.018841149397922446
+ },
+ "F2": {
+  "cells": {
+   "CURR": {
+    "D_417": 0.0416157049531913,
+    "D_426": 0.03244152868854539,
+    "SE_417": 0.013433353952815636,
+    "SE_426": 0.008494026858417233,
+    "agrees": true,
+    "se_ratio": 0.6323087211319167,
+    "smaller_se": true,
+    "z_diff": -0.577228022086417
+   },
+   "GHARD": {
+    "D_417": -0.0022902603214250443,
+    "D_426": 0.008193518050269341,
+    "SE_417": 0.011738811262944083,
+    "SE_426": 0.007380608343534077,
+    "agrees": true,
+    "se_ratio": 0.6287355830340718,
+    "smaller_se": true,
+    "z_diff": 0.7560640732380053
+   },
+   "M1F": {
+    "D_417": 0.03417770279218667,
+    "D_426": 0.028542453092793484,
+    "SE_417": 0.011646841081705519,
+    "SE_426": 0.008318456130433284,
+    "agrees": true,
+    "se_ratio": 0.7142242323113386,
+    "smaller_se": true,
+    "z_diff": -0.3937311939565651
+   },
+   "NIG": {
+    "D_417": 0.05408385333358741,
+    "D_426": 0.02100573105909807,
+    "SE_417": 0.01390129502345831,
+    "SE_426": 0.007586494742636616,
+    "agrees": true,
+    "se_ratio": 0.5457401436221931,
+    "smaller_se": true,
+    "z_diff": -2.08870111178167
+   },
+   "O2PL": {
+    "D_417": -0.004393317936029781,
+    "D_426": 0.011775801376435508,
+    "SE_417": 0.016284746506182037,
+    "SE_426": 0.008052884761341344,
+    "agrees": true,
+    "se_ratio": 0.49450476605726085,
+    "smaller_se": true,
+    "z_diff": 0.8900241932652794
+   },
+   "PL_ADV": {
+    "D_417": -0.11976435603843731,
+    "D_426": -0.14464675258843618,
+    "SE_417": 0.010020697936525295,
+    "SE_426": 0.004553293466824331,
+    "agrees": true,
+    "se_ratio": 0.45438885551351105,
+    "smaller_se": true,
+    "z_diff": -2.260664480662296
+   },
+   "RCOM": {
+    "D_417": 0.08094673809383562,
+    "D_426": 0.07840411629451621,
+    "SE_417": 0.014533273709262086,
+    "SE_426": 0.007494029065238678,
+    "agrees": true,
+    "se_ratio": 0.5156463172136309,
+    "smaller_se": true,
+    "z_diff": -0.15549632731939617
+   }
+  },
+  "chi2": 11.349447726310949,
+  "df": 7,
+  "median_se_ratio": 0.5457401436221931,
+  "p": 0.1240859644089443
+ },
+ "F3": {
+  "bad": [],
+  "masked_installs": {},
+  "n_bad": 0
+ },
+ "F4": {
+  "PL_ADV": {
+   "E6": {
+    "equal": true,
+    "new": -0.07204917205750683,
+    "row417": -0.07204917205750683
+   },
+   "E7": {
+    "equal": true,
+    "new": -0.15525039630667936,
+    "row417": -0.15525039630667936
+   }
+  },
+  "REL": {
+   "E6": {
+    "equal": true,
+    "new": 0.04703601452578982,
+    "row417": 0.04703601452578982
+   },
+   "E7": {
+    "equal": true,
+    "new": -0.004535667173668484,
+    "row417": -0.004535667173668484
+   }
+  }
+ },
+ "beside": {
+  "REL_E7_g_mean_N1600": 0.024350782200639118,
+  "REL_E7_g_sd_N1600": 0.03258961663670017
+ },
+ "clone_commit": "ad224c61a3d7dabb01cb782e2f4bc755df0da4a3",
+ "e7_se_31": {
+  "AEINT": 0.0066522432678935185,
+  "EXPR": 0.006671187404672339,
+  "NSPAN": 0.006819505293452674,
+  "SUSE": 0.005958152976304856,
+  "VR1": 0.006797723918572716
+ },
+ "floor": {
+  "F0": true,
+  "F1": true,
+  "F2": true,
+  "F3": true,
+  "F4": true,
+  "FN": true
+ },
+ "n_learners": 1600,
+ "per_cell": {
+  "AEINT": {
+   "E6_beside": {
+    "D": 0.0038598833555425487,
+    "FR": true,
+    "base": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "candidate": false,
+    "class_change": false,
+    "rival": "SETTLED FOR ADVICE: ARM AHEAD",
+    "se": 0.0022784668078136778,
+    "z": 1.694070478580433
+   },
+   "E7": {
+    "A15": {
+     "D": -0.006571877771698344,
+     "FR": true,
+     "base": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "candidate": false,
+     "class_change": false,
+     "rival": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "se": 0.007813987024990568,
+     "z": -0.8410402718458925
+    },
+    "ALL31": {
+     "D": -0.0015918002126607826,
+     "FR": true,
+     "base": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "candidate": false,
+     "class_change": false,
+     "rival": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "se": 0.0066522432678935185,
+     "z": -0.23928773325886468
+    },
+    "FR31": true,
+    "S16": {
+     "D": 0.0030770224989369334,
+     "FR": true,
+     "base": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "candidate": false,
+     "class_change": false,
+     "rival": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "se": 0.010726064439670054,
+     "z": 0.286873392961975
+    },
+    "candidate": false,
+    "candidate31": false,
+    "status": "NO CHANGE"
+   },
+   "class": "(a)",
+   "line": "ROW 426 belonging-identity/ae-interest: E7 NO CHANGE (D -0.002, SE 0.0067; row 417: D +0.031, SE 0.0167); with row 417's other six comparisons: (a) DOES NOT CHANGE THE ADVICE; row 417: (b)",
+   "rival": "belonging-identity/ae-interest",
+   "row417_class": "(b)"
+  },
+  "EXPR": {
+   "E6_beside": {
+    "D": 0.003366106635674105,
+    "FR": true,
+    "base": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "candidate": false,
+    "class_change": false,
+    "rival": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "se": 0.002717388977645042,
+    "z": 1.2387283025602238
+   },
+   "E7": {
+    "A15": {
+     "D": -0.005430098609001977,
+     "FR": true,
+     "base": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "candidate": false,
+     "class_change": false,
+     "rival": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "se": 0.007906612855297063,
+     "z": -0.6867793716956894
+    },
+    "ALL31": {
+     "D": -0.004144581306180179,
+     "FR": true,
+     "base": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "candidate": false,
+     "class_change": false,
+     "rival": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "se": 0.006671187404672339,
+     "z": -0.6212659088661509
+    },
+    "FR31": true,
+    "S16": {
+     "D": -0.0029394088347847423,
+     "FR": true,
+     "base": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "candidate": false,
+     "class_change": false,
+     "rival": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "se": 0.010842303622448184,
+     "z": -0.27110556364598704
+    },
+    "candidate": false,
+    "candidate31": false,
+    "status": "NO CHANGE"
+   },
+   "class": "(a)",
+   "line": "ROW 426 peer-help-networks/explain-competence-rate: E7 NO CHANGE (D -0.004, SE 0.0067; row 417: D +0.044, SE 0.0178); with row 417's other six comparisons: (a) DOES NOT CHANGE THE ADVICE; row 417: (c?)",
+   "rival": "peer-help-networks/explain-competence-rate",
+   "row417_class": "(c?)"
+  },
+  "NSPAN": {
+   "E6_beside": {
+    "D": 0.002433178634703726,
+    "FR": true,
+    "base": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "candidate": false,
+    "class_change": false,
+    "rival": "SETTLED FOR ADVICE: ARM AHEAD",
+    "se": 0.00297889265438618,
+    "z": 0.8168064166800593
+   },
+   "E7": {
+    "A15": {
+     "D": -0.004031634163676634,
+     "FR": true,
+     "base": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "candidate": false,
+     "class_change": false,
+     "rival": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "se": 0.008440006987229702,
+     "z": -0.47768137748899586
+    },
+    "ALL31": {
+     "D": 0.0005210341067121481,
+     "FR": true,
+     "base": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "candidate": false,
+     "class_change": false,
+     "rival": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "se": 0.006819505293452674,
+     "z": 0.07640350498919427
+    },
+    "FR31": true,
+    "S16": {
+     "D": 0.004789160610201632,
+     "FR": true,
+     "base": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "candidate": false,
+     "class_change": false,
+     "rival": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "se": 0.010741043501538695,
+     "z": 0.4458747988047499
+    },
+    "candidate": false,
+    "candidate31": false,
+    "status": "NO CHANGE"
+   },
+   "class": "(a)",
+   "line": "ROW 426 transfer/no-span: E7 NO CHANGE (D +0.001, SE 0.0068; row 417: D +0.012, SE 0.0177); with row 417's other six comparisons: (a) DOES NOT CHANGE THE ADVICE; row 417: (c?)",
+   "rival": "transfer/no-span",
+   "row417_class": "(c?)"
+  },
+  "SUSE": {
+   "E6_beside": {
+    "D": 0.003590148483435228,
+    "FR": true,
+    "base": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "candidate": false,
+    "class_change": false,
+    "rival": "SETTLED FOR ADVICE: ARM AHEAD",
+    "se": 0.002352232886697146,
+    "z": 1.526272548836048
+   },
+   "E7": {
+    "A15": {
+     "D": 0.009139270797097804,
+     "FR": true,
+     "base": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "candidate": false,
+     "class_change": false,
+     "rival": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "se": 0.008235350395742568,
+     "z": 1.1097610129403281
+    },
+    "ALL31": {
+     "D": 0.002832417620540587,
+     "FR": true,
+     "base": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "candidate": false,
+     "class_change": false,
+     "rival": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "se": 0.005958152976304856,
+     "z": 0.4753851792333811
+    },
+    "FR31": true,
+    "S16": {
+     "D": -0.003080257232481803,
+     "FR": true,
+     "base": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "candidate": false,
+     "class_change": false,
+     "rival": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "se": 0.008567429865421057,
+     "z": -0.35953107067896845
+    },
+    "candidate": false,
+    "candidate31": false,
+    "status": "NO CHANGE"
+   },
+   "class": "(a)",
+   "line": "ROW 426 summer/use: E7 NO CHANGE (D +0.003, SE 0.0060; row 417: D +0.014, SE 0.0169); with row 417's other six comparisons: (a) DOES NOT CHANGE THE ADVICE; row 417: (c?)",
+   "rival": "summer/use",
+   "row417_class": "(c?)"
+  },
+  "VR1": {
+   "E6_beside": {
+    "D": 0.004891624598151327,
+    "FR": true,
+    "base": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "candidate": false,
+    "class_change": false,
+    "rival": "SETTLED FOR ADVICE: ARM AHEAD",
+    "se": 0.002589445746601185,
+    "z": 1.8890624005433982
+   },
+   "E7": {
+    "A15": {
+     "D": 0.000987015714886137,
+     "FR": true,
+     "base": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "candidate": false,
+     "class_change": false,
+     "rival": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "se": 0.011420424372837341,
+     "z": 0.08642548496128419
+    },
+    "ALL31": {
+     "D": 0.0016924986965466565,
+     "FR": true,
+     "base": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "candidate": false,
+     "class_change": false,
+     "rival": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "se": 0.006797723918572716,
+     "z": 0.24898020525994266
+    },
+    "FR31": true,
+    "S16": {
+     "D": 0.002353888991853393,
+     "FR": true,
+     "base": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "candidate": false,
+     "class_change": false,
+     "rival": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "se": 0.00805462415137905,
+     "z": 0.29224069895929017
+    },
+    "candidate": false,
+    "candidate31": false,
+    "status": "NO CHANGE"
+   },
+   "class": "(a)",
+   "line": "ROW 426 value/R1-slow-consolidation: E7 NO CHANGE (D +0.002, SE 0.0068; row 417: D +0.035, SE 0.0170); with row 417's other six comparisons: (a) DOES NOT CHANGE THE ADVICE; row 417: (b)",
+   "rival": "value/R1-slow-consolidation",
+   "row417_class": "(b)"
+  }
+ },
+ "seeds": {
+  "A15": [
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31
+  ],
+  "C8": [
+   8,
+   9,
+   10,
+   11,
+   13,
+   14,
+   15,
+   16
+  ],
+  "S8": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "verdicts": [
+  "ROW 426: FLOOR PASS",
+  "ROW 426: E7 RESOLVES FOR AEINT (E7 paired SE 0.0067), EXPR (E7 paired SE 0.0067), NSPAN (E7 paired SE 0.0068), SUSE (E7 paired SE 0.0060), VR1 (E7 paired SE 0.0068); N 1600, 31 seeds",
+  "ROW 426 belonging-identity/ae-interest: E7 NO CHANGE (D -0.002, SE 0.0067; row 417: D +0.031, SE 0.0167); with row 417's other six comparisons: (a) DOES NOT CHANGE THE ADVICE; row 417: (b)",
+  "ROW 426 peer-help-networks/explain-competence-rate: E7 NO CHANGE (D -0.004, SE 0.0067; row 417: D +0.044, SE 0.0178); with row 417's other six comparisons: (a) DOES NOT CHANGE THE ADVICE; row 417: (c?)",
+  "ROW 426 transfer/no-span: E7 NO CHANGE (D +0.001, SE 0.0068; row 417: D +0.012, SE 0.0177); with row 417's other six comparisons: (a) DOES NOT CHANGE THE ADVICE; row 417: (c?)",
+  "ROW 426 summer/use: E7 NO CHANGE (D +0.003, SE 0.0060; row 417: D +0.014, SE 0.0169); with row 417's other six comparisons: (a) DOES NOT CHANGE THE ADVICE; row 417: (c?)",
+  "ROW 426 value/R1-slow-consolidation: E7 NO CHANGE (D +0.002, SE 0.0068; row 417: D +0.035, SE 0.0170); with row 417's other six comparisons: (a) DOES NOT CHANGE THE ADVICE; row 417: (b)"
+ ]
+}

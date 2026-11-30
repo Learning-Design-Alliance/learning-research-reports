@@ -1,0 +1,259 @@
+{
+ "commit": "0119d088b9b604b673006324bdaa7539025006d8",
+ "phase_labels": {
+  "H _g9_wrap": "After any lesson, case lesson or restudy: the knowledge component's short-lived memory trace records the study",
+  "H _r56_wrap": "After any lesson, case lesson or restudy: a failed attempt on the knowledge component earlier that day makes the study's gain larger",
+  "H discuss_pairs": "Outside the school day: two learners discuss an item and settle on one answer",
+  "H fact_recall_p": "Outside the school day: the chance of recalling a learned fact, in a fact-recall test",
+  "H new_cycle": "Outside the school day: the next two grades begin, with a new curriculum",
+  "H refutation_lesson": "Outside the school day: a lesson that states a misconception and refutes it",
+  "H restudy": "Outside the school day: a knowledge component restudied without retrieval",
+  "H revise": "Outside the school day: a learner meets someone else's bare answer to an item and keeps or takes it",
+  "H to_middle_school": "Outside the school day: the move to a middle school (new classes, friends and teachers)",
+  "P0 day start": "Start of the school day, before forgetting: lessons missed through absence are caught up (a switch off by default)",
+  "P0 forgetting": "Start of the school day: forgetting since the last practice is applied",
+  "P1 lesson": "The day's lesson",
+  "P2 domain set-up": "Setting up each subject for the day: how many tasks are set, skipped or added, and the day's effort",
+  "P3 attempt: response": "While a learner answers a task, up to the outcome",
+  "P4 attempt: learning": "What the learner takes from an answer, after the outcome",
+  "P5 day close": "End of the school day: the day's accuracy, the state carried to the next day, growth without practice, chunks formed",
+  "P6 weekly": "End of the week (every fifth school day): beliefs, teaching, the week's whole task, engagement",
+  "P7 day end": "After the week's updates: the move to the next school day"
+ },
+ "source": "tools/build_explorer.py",
+ "step_terms": {
+  "A task makes demands": {
+   "defs": [
+    [
+     "&Dscr;<sub>j</sub>",
+     "The knowledge components task j needs: one, for a short item; two or three, for a composite item on a group of knowledge components a task binds together (five such groups in each taught domain)."
+    ],
+    [
+     "&Pscr;<sub>i</sub>(t)",
+     "Learner i's grain on day t (step 1): which knowledge components they have fused into chunks."
+    ],
+    [
+     "&Dscr;<sub>j</sub><sup>(i)</sup>",
+     "The same knowledge components as this learner meets them: a group the learner has fused into a chunk counts as one element (in the code, on an attempt where the learner takes the chunked way, with the probability given in step 1)."
+    ],
+    [
+     "n<sub>ij</sub>",
+     "Schematic: the number of elements task j poses to learner i. The code does not count one per knowledge component: a knowledge component not yet automated (below 0.75 of its limit) poses 1 + 3 (1 &minus; &theta;/L) elements, an automated one counts 0.3, a chunk counts as one automated element, and the item adds 0, 1 or 2 elements of its own that are not needed for the task (probabilities 0.6, 0.3, 0.1). Help that works steps out removes two."
+    ]
+   ],
+   "index": "i: a learner; j: a task (one item); t: a school day."
+  },
+  "Claims are made": {
+   "defs": [
+    [
+     "Pr(&middot;)",
+     "The probability a claim states. Not modelled in version 1: no part of the model makes claims about a domain."
+    ],
+    [
+     "&theta;&#772;<sub>iD</sub>",
+     "Learner i's level in domain D as a whole. Not modelled in version 1: the code holds no domain level; a domain is a set of knowledge components, and a test samples items across them."
+    ],
+    [
+     "c",
+     "The level a claim asserts. Not modelled in version 1 for a domain. The estimator (step 5) gives the related probability for one knowledge component: that its success level exceeds a threshold, given the answers."
+    ],
+    [
+     "Y",
+     "Every answer observed."
+    ],
+    [
+     "conditions",
+     "Not modelled in version 1: whether performance is with or without support, typical or best."
+    ]
+   ],
+   "index": "i: a learner; D: a domain."
+  },
+  "Performance meets the instrument": {
+   "defs": [
+    [
+     "&eta;",
+     "The answer's strength, in logits (log odds of producing the right answer) before the instrument acts. In the code it also carries item memory (a short boost after a recent attempt and a lasting trace), a fixed learner-by-item term, and any help received."
+    ],
+    [
+     "&Sigma;<sub>e</sub> &lambda;<sub>je</sub>",
+     "Schematic: a weight for each element of the item. The code has no per-item weights: every item combines its elements' levels by one fixed rule, half the lowest plus half the mean (on the chunked way, the mean times the learner's proficiency with it), and converts the result to logits once."
+    ],
+    [
+     "C<sub>e</sub>(&theta;<sub>i</sub>)",
+     "Learner i's level on element e, on the logit scale: 1.6 log(&theta;/0.6)."
+    ],
+    [
+     "&delta;<sub>j</sub>",
+     "Item j's difficulty, in logits, drawn once: a knowledge component's offset (SD 0.3) plus the item's own (SD 0.6; for a composite item, SD 0.5)."
+    ],
+    [
+     "&gamma;",
+     "The cost of overload: 0.5 logits per element beyond capacity."
+    ],
+    [
+     "(n<sub>ij</sub> &minus; b<sub>i</sub>)<sub>+</sub>",
+     "Overload: elements beyond working-memory capacity, zero when the task fits. Schematic in one respect: the code subtracts capacity, 3 + 0.8 b<sub>i</sub> plus growth with age (step 1), not b<sub>i</sub> itself."
+    ],
+    [
+     "&zeta;",
+     "How much effort counts: 0.4 logits per unit of &tau;."
+    ],
+    [
+     "&tau;<sub>it</sub>",
+     "The learner's effort that day (step 2)."
+    ],
+    [
+     "Y",
+     "What is observed: whether the answer is right, with its response time."
+    ],
+    [
+     "h",
+     "The instrument: the chance of a right answer given &eta;. In the code, a learner in the known state for the knowledge component (near or above 0.75 of its limit) answers right but for a 5% slip; otherwise the logistic chance of &eta;; either is multiplied by the chance of noticing that the knowledge component applies when the item is set away from the taught context. On multiple choice a failed recall can still be recognised, or a guess lands (1 in 4)."
+    ],
+    [
+     "&epsilon;",
+     "Noise: the logistic draw of each answer. A second part, fixed for each learner and item (SD 0.35), is drawn once and sits inside &eta;."
+    ]
+   ],
+   "index": "i: a learner; j: an item; e: one element of the item as this learner meets it (step 3); t: a school day."
+  },
+  "Practice changes the learner": {
+   "defs": [
+    [
+     "&theta;<sub>ik</sub>",
+     "Learner i's level on knowledge component k (step 1)."
+    ],
+    [
+     "a<sub>i</sub>",
+     "Schematic: a growth rate for each learner. In the code growth without practice has one rate for everyone (0.002 per school day); the learner's own rate, exp(0.3 b<sub>i</sub> + engagement), scales what lessons and practice add instead."
+    ],
+    [
+     "K<sub>ik</sub>",
+     "Learner i's own limit on knowledge component k: exp(0.25 b<sub>i</sub> + 0.15 h<sub>i</sub> + a part specific to the knowledge component with SD 0.2), fixed. Schematic in form: the code slows growth as &theta; nears L = K + &Sigma;<sub>l</sub> M<sub>kl</sub>&theta;<sub>il</sub> (the limit raised by related knowledge components), writing growth as r&theta;(1 &minus; &theta;/L); both forms come to rest at the same level."
+    ],
+    [
+     "M<sub>kl</sub>",
+     "How strongly knowledge component l supports growth in knowledge component k: the same for every learner, zero for a knowledge component with itself, larger for knowledge components that share a domain, with a weak link (0.08 before scaling) between every pair; the whole matrix is scaled so its largest eigenvalue is 0.8."
+    ],
+    [
+     "u<sub>ik</sub>",
+     "What practice and lessons add to knowledge component k. An attempt adds 0.04 &times; the learner's rate &times; an effort term &times; exp(&minus;0.6 &times; overload) &times; (1 &minus; &theta;/L), more after an effortful success and half as much after a failure; a lesson adds 0.35 &times; the rate &times; (1 &minus; &theta;/L), scaled by how well related knowledge prepares it."
+    ],
+    [
+     "&phi;<sub>k</sub>&theta;<sub>ik</sub>",
+     "Schematic: forgetting. The code has no constant rate. While a knowledge component is unused, its gain above a floor (the starting level, or half the highest level reached, whichever is higher) shrinks with calendar days since it was last practised, losing half in a half-life that starts at 195 days for each learner and knowledge component and grows with spaced practice (up to 2,000 days); a short-lived trace of each study fades as well."
+    ]
+   ],
+   "index": "i: a learner; k and l: knowledge components; the dot over &theta; is change per school day."
+  },
+  "The context sets incentives": {
+   "defs": [
+    [
+     "&tau;<sub>it</sub>",
+     "The learner's effort on day t, in logits, entering every answer that day."
+    ],
+    [
+     "g",
+     "How the parts combine. In the code a sum: 0.35 &times; value (per SD across the cohort) + 0.4 &times; conscientiousness + the class's incentive + a state carried from day to day + an engagement episode lasting weeks + goals (0.3 &times; a weighted sum of four achievement goals) + 0.4 &times; identity with the domain &times; yesterday's difficulty &minus; helplessness after failures put down to ability + fresh noise each day (SD 0.45)."
+    ],
+    [
+     "v<sub>i,d(j)</sub>",
+     "Learner i's value for the task's domain (step 1)."
+    ],
+    [
+     "&iota;<sub>c</sub>",
+     "The class's incentive: one number per class (drawn once, SD 0.3), added to every member's effort. It stands for relevance, stakes and recognition together; the code does not separate them."
+    ],
+    [
+     "f<sub>it</sub>",
+     "Fatigue. In practice, effort falls by 0.05 logits with each earlier practice attempt in the same subject that day; in a test, it falls with the item's position in the sitting (test stamina). The day-to-day state in g is separate: a carried state (SD 0.45, about a fifth of it carried to the next school day) and an engagement episode (SD 0.3, half-life 8 weeks)."
+    ],
+    [
+     "&chi;<sub>ic</sub>",
+     "Schematic: threat the setting carries. No threat term enters effort in version 1. The nearest is stereotype exposure: in maths and science, 30% of learners are exposed, and for them low standing in class costs more belonging; low belonging lowers effort only by making skipped work more likely."
+    ]
+   ],
+   "index": "i: a learner; t: a school day; j: a task; d(j): the domain task j belongs to; c: the learner's class (the context)."
+  },
+  "The estimate updates": {
+   "defs": [
+    [
+     "S<sub>t</sub>",
+     "The learner's state as the estimator represents it: for each knowledge component a success level on the logit scale, made of a general level shared by all knowledge components, a part specific to the knowledge component, and a term that grows with the number of earlier attempts on it. It is not the simulator's &theta;."
+    ],
+    [
+     "Y<sub>t</sub>",
+     "The t-th answer: right or wrong."
+    ],
+    [
+     "p(S<sub>t</sub> | Y<sub>1:t</sub>)",
+     "The estimator's belief about the state after t answers: a normal distribution, updated answer by answer."
+    ],
+    [
+     "p(Y<sub>t</sub> | S<sub>t</sub>)",
+     "The chance of the observed answer given the state: each item has a difficulty, a discrimination, a guessing floor and a ceiling below 1 (the floor and ceiling set per format)."
+    ],
+    [
+     "p(S<sub>t</sub> | S<sub>t&minus;1</sub>, u<sub>t</sub>)",
+     "Schematic: how the state moves between answers. E3 has no model of that change: between answers it discounts each knowledge component's earlier evidence for the time since the last answer on it (ACT-R's forgetting law by default) and counts the attempts."
+    ],
+    [
+     "u<sub>t</sub>",
+     "Schematic: what happened to the learner between answers (the task or lesson given). E3 reads it only as the count of earlier attempts on the knowledge component."
+    ]
+   ],
+   "index": "t: the learner's t-th answer; 1:t: every answer up to and including it. The estimator is E3 (model/estimator.py): it reads only the answer log (item, knowledge-component tag, format, time, correctness, help code), never the simulator's own state."
+  },
+  "The learner arrives": {
+   "defs": [
+    [
+     "S<sub>i</sub>(t)",
+     "Everything the model holds about learner i on day t: the list that follows."
+    ],
+    [
+     "b<sub>i</sub>",
+     "Capacity: working memory and speed. One number per learner, drawn once from a standard normal distribution (mean 0, SD 1) and never learned. Working-memory capacity is 3 + 0.8 b<sub>i</sub> task elements, rising by 0.25 every 180 school days with age; b<sub>i</sub> also raises the learner's ceilings and learning rate."
+    ],
+    [
+     "s<sub>i</sub>",
+     "Senses (sight, hearing). Not modelled in version 1: no part of the code holds them."
+    ],
+    [
+     "&pi;<sub>i</sub>",
+     "Traits. In the code, conscientiousness only: one number per learner (standard normal, fixed). It raises the day's effort (by 0.4 &pi;<sub>i</sub>), optional practice and persistence after errors. Open-mindedness, shown in the picture, is not modelled in version 1."
+    ],
+    [
+     "h<sub>i</sub>",
+     "Home: family resources. One number per learner (standard normal, fixed). It sorts learners into classes, raises their ceilings and starting levels, and makes help from a parent with homework more likely."
+    ],
+    [
+     "&theta;<sub>i</sub>(t)",
+     "Knowledge: the learner's level on each of 48 knowledge components (six domains of eight; maths, science, verbal and history are taught). A positive number with no units that grows towards a ceiling set by the learner's own limit and the levels of related knowledge components; in an answer it counts as 1.6 log(&theta;/0.6) logits."
+    ],
+    [
+     "&Pscr;<sub>i</sub>(t)",
+     "The learner's grain: which groups of knowledge components the learner has fused into a chunk, so that a task meets them as one element. In the code, for each group of knowledge components a task binds together, whether the learner has discovered the chunked way of doing it and the probability (0 to 1) of using it on an attempt."
+    ],
+    [
+     "&beta;<sub>i</sub>(t)",
+     "Self-concept: how able the learner believes they are in each of the six domains. A number with no units, centred near 0 (SD about 0.6 at the start), updated each week from the learner's standing in class."
+    ],
+    [
+     "v<sub>i</sub>(t)",
+     "Value: how much the learner values each domain, on a scale with no units. It starts equal to self-concept and is recomputed each week from parts that include self-concept, achievement and the teacher's support; it sets the motivational part of effort."
+    ],
+    [
+     "&tau;<sub>it</sub>",
+     "State that day: the learner's effort on day t, in logits (log odds of a correct answer). Step 2 says what makes it up."
+    ]
+   ],
+   "index": "i: one learner (a simulated cohort of 1,500 in classes of 25); t: time, in school days (two school years of 180 days with a summer break between)."
+  }
+ },
+ "tier_labels": {
+  "direct": "direct: a test on data",
+  "inferred": "inferred: literature and judgement",
+  "insufficient": "not yet established",
+  "none": "no process model covers it"
+ }
+}

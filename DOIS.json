@@ -88,5 +88,12 @@
   "published_at": "2026-10-22",
   "published_by": "human:david-porcaro",
   "zip_sha256": "37e408033a617b80d584b4ae6391c4ed23428f8413d3fc1d0ead59a5cfe79e19"
+ },
+ "learning-model-2026/1.0.0": {
+  "doi": "10.5281/zenodo.24693808",
+  "registrar": "zenodo",
+  "deposition": 24693808,
+  "state": "reserved",
+  "reserved_at": "2026-11-30"
  }
 }

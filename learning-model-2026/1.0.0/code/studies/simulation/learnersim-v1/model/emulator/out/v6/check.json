@@ -1,0 +1,36 @@
+{
+ "N": 1500,
+ "configs": {
+  "c000": {
+   "seconds": {
+    "full": 324.3,
+    "narrow": 94.9,
+    "sc": 87.2
+   },
+   "ok": {
+    "full": true,
+    "narrow": true,
+    "sc": true
+   },
+   "bit_identical": true,
+   "identical": "24/24",
+   "differ": {}
+  },
+  "c111": {
+   "seconds": {
+    "full": 335.8,
+    "narrow": 98.0,
+    "sc": 91.2
+   },
+   "ok": {
+    "full": true,
+    "narrow": true,
+    "sc": true
+   },
+   "bit_identical": true,
+   "identical": "24/24",
+   "differ": {}
+  }
+ },
+ "bit_identical": true
+}

@@ -1,0 +1,192 @@
+# Files packaged with release learning-model-2026 under code/, at the same paths as in the research
+# repository. Each file's SHA-256 is in code/SHA256SUMS. Four groups: (1) verbatim copies of the
+# LearnerSim files the article prints numbers from, and the scripts that ran and scored the
+# test flights, each at the commit named in studies/simulation/learnersim-v1/FILES.tsv (0119d08) (the simulator itself is cited by repository and commit, and
+# reproduce.py reruns it from a clone); (2) the three test flights' aggregate outputs, every arm of E3's included
+# (studies/simulation/flight-aggregates/); (3) E3 as flown in flight 2 under the
+# knowledge-tracing benchmark's protocol, as aggregates, with the script that computed them and the benchmark's
+# collector it calls (studies/models/e3-benchmark-protocol/); (4) the development records behind readings that
+# Section 7.3's disclosures print (Disclosures 4, 14, 22, 24, 28 and 31), each with the script that wrote it, made with the
+# program's development simulator before version 1; the scripts do not run from the package
+# (studies/simulation/whole-model/). No corpus file is packaged.
+studies/simulation/learnersim-v1/README.md
+studies/simulation/learnersim-v1/MEMORY.md
+studies/simulation/learnersim-v1/snapshot.py
+# Figures 1 and 2: the figure script, the extracts of the model explorer it draws from, the layout it shares with the
+# report's interactive views, and the figures it wrote.
+studies/simulation/learnersim-v1/explorer_figures.py
+research/article/an-open-learning-model-specification.report/figdata.py
+research/article/an-open-learning-model-specification.report/ls-views.yaml
+research/article/an-open-learning-model-specification.report/ls-labels.yaml
+research/article/figures/learning-model-2026-steps.png
+research/article/figures/learning-model-2026-subsystems.png
+shared/figstyle.py
+studies/simulation/learnersim-v1/FILES.tsv
+studies/simulation/learnersim-v1/model/mechanisms.yaml
+studies/simulation/learnersim-v1/model/mechanisms_registry.py
+studies/simulation/learnersim-v1/model/constants.yaml
+studies/simulation/learnersim-v1/model/constants_registry.py
+studies/simulation/learnersim-v1/model/targets.yaml
+studies/simulation/learnersim-v1/model/targets-2.yaml
+studies/simulation/learnersim-v1/model/targets-3.yaml
+studies/simulation/learnersim-v1/model/target_registry.py
+studies/simulation/learnersim-v1/model/release_base.py
+studies/simulation/learnersim-v1/model/flight.yaml
+studies/simulation/learnersim-v1/model/out/release/disclosures-draft.md
+studies/simulation/learnersim-v1/decisions/D0029-final-calibration-settled-changes.md
+studies/simulation/learnersim-v1/decisions/D0030-p8-reliability-matched.md
+studies/simulation/learnersim-v1/decisions/D0031-heldout-additions.md
+studies/simulation/learnersim-v1/decisions/D0032-d0030-diagnosis-corrected.md
+studies/simulation/learnersim-v1/decisions/D0033-v1-registry-fixes.md
+studies/simulation/learnersim-v1/decisions/D0034-cross-family-grades-on-full-text.md
+studies/simulation/learnersim-v1/checks/EQUIVALENCE.md
+studies/simulation/learnersim-v1/model/diag/final_calibration.py
+studies/simulation/learnersim-v1/model/diag/out/final-calibration/stage-s.json
+studies/simulation/learnersim-v1/model/diag/out/final-calibration/stage-s.md
+studies/simulation/learnersim-v1/model/diag/out/final-calibration/stage-j.json
+studies/simulation/learnersim-v1/model/diag/out/final-calibration/stage-j.md
+studies/simulation/learnersim-v1/model/diag/out/final-calibration/stage-c.json
+studies/simulation/learnersim-v1/model/diag/out/final-calibration/stage-c.md
+studies/simulation/learnersim-v1/model/diag/out/final-calibration/PLACEMENT.md
+studies/simulation/learnersim-v1/model/discrimination_v2.py
+studies/simulation/learnersim-v1/model/out/discrimination-v2/result-v4.json
+studies/simulation/learnersim-v1/model/out/discrimination-v2/heldout-v4.json
+studies/simulation/learnersim-v1/model/out/discrimination-v2/heldout-v4.md
+studies/simulation/learnersim-v1/model/out/discrimination-v2/placement-v4.md
+studies/simulation/learnersim-v1/model/diag/row417_e7_31.py
+studies/simulation/learnersim-v1/model/diag/out/row417/report.json
+studies/simulation/learnersim-v1/model/diag/out/row417/report.md
+studies/simulation/learnersim-v1/model/diag/row425_split_half.py
+studies/simulation/learnersim-v1/model/diag/out/row425/report.json
+studies/simulation/learnersim-v1/model/diag/row426_e7_variance.py
+studies/simulation/learnersim-v1/model/diag/out/row426/report.json
+studies/simulation/learnersim-v1/model/diag/out/row426/report.md
+studies/simulation/learnersim-v1/model/diag/row26_b1_advice.py
+studies/simulation/learnersim-v1/model/diag/out/row26-b1/report.json
+studies/simulation/learnersim-v1/model/diag/out/row26-b1/README.md
+studies/simulation/learnersim-v1/model/emulator/emulator_v6.py
+studies/simulation/learnersim-v1/model/emulator/out/v6/check.json
+studies/simulation/learnersim-v1/model/emulator/out/v6/computed-in.json
+studies/simulation/learnersim-v1/model/emulator/out/v6/corners.json
+studies/simulation/learnersim-v1/model/emulator/out/v6/design.json
+studies/simulation/learnersim-v1/model/emulator/out/v6/emulator.json
+studies/simulation/learnersim-v1/model/emulator/out/v6/floor.json
+studies/simulation/learnersim-v1/model/emulator/out/v6/freeze.json
+studies/simulation/learnersim-v1/model/emulator/out/v6/match.json
+studies/simulation/learnersim-v1/model/emulator/out/v6/placement.json
+studies/simulation/learnersim-v1/model/emulator/out/v6/runs.json
+studies/simulation/learnersim-v1/model/emulator/out/v6/summary.json
+studies/simulation/learnersim-v1/model/emulator/out/v6/trace.json
+studies/simulation/learnersim-v1/model/emulator/out/v6/worlds.json
+studies/simulation/learnersim-v1/model/release/component_appendix.py
+studies/simulation/learnersim-v1/model/out/release/component-appendix.md
+studies/simulation/learnersim-v1/model/world.py
+studies/simulation/learnersim-v1/model/code_anchors.yaml
+studies/simulation/learnersim-v1/model/flights/README.md
+studies/simulation/learnersim-v1/model/flights/flight1_bridge06.py
+studies/simulation/learnersim-v1/model/flights/kt_check.py
+studies/simulation/learnersim-v1/model/flights/dry_flight.py
+studies/simulation/learnersim-v1/model/flights/retention_v2.py
+studies/simulation/learnersim-v1/model/flights/flown_forgetting.py
+studies/simulation/learnersim-v1/model/flights/reflight.py
+studies/simulation/learnersim-v1/model/flights/score_reflight.py
+studies/simulation/learnersim-v1/model/flights/reflight_rehearsal.py
+studies/simulation/learnersim-v1/model/flights/reflight_floor_v3_rehearsal.py
+studies/simulation/learnersim-v1/model/flights/reflight_floor_v3_longbins.py
+studies/simulation/learnersim-v1/model/flights/flight2_secondaries.py
+studies/simulation/learnersim-v1/model/flights/compare_aggregate.py
+studies/simulation/learnersim-v1/model/flights/run_harness.sh
+studies/simulation/learnersim-v1/model/flights/run_rest.sh
+studies/simulation/learnersim-v1/model/flights/run_analyse.sh
+studies/simulation/learnersim-v1/model/flight2.py
+studies/simulation/learnersim-v1/model/score_flight2.py
+studies/simulation/learnersim-v1/model/preflight2.py
+studies/simulation/learnersim-v1/model/score_preflight2.py
+studies/simulation/learnersim-v1/model/reflight_loader.py
+studies/simulation/learnersim-v1/model/reflight_split.py
+studies/simulation/learnersim-v1/model/estimator.py
+studies/simulation/learnersim-v1/model/e3_core.py
+studies/simulation/learnersim-v1/model/e3_forgetting_laws.py
+studies/simulation/learnersim-v1/model/layout.py
+studies/simulation/flight-aggregates/README.md
+studies/simulation/flight-aggregates/MEMORY.md
+studies/simulation/flight-aggregates/flight_aggregates.py
+studies/simulation/flight-aggregates/out/flight1-bridge06-harness.json
+studies/simulation/flight-aggregates/out/flight1-bridge06.json
+studies/simulation/flight-aggregates/out/flight2-algebra0607-halfB-secondaries.json
+studies/simulation/flight-aggregates/out/flight2-algebra0607-halfB.json
+studies/simulation/flight-aggregates/out/reflight-algebra0607-halfA.json
+studies/models/e3-benchmark-protocol/README.md
+studies/models/e3-benchmark-protocol/MEMORY.md
+studies/models/e3-benchmark-protocol/e3_benchmark_protocol.py
+studies/models/e3-benchmark-protocol/out/e3a12-benchmark.json
+# Figure 3: its script, the published benchmark's tables it reads beside E3's aggregates, and the figure.
+studies/models/e3-benchmark-protocol/figure_auc.py
+studies/models/state-estimator-benchmark/rivals/out/tables.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/summary.json
+studies/models/state-estimator-benchmark/e3v1/collect.py
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/state.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup2023_F1-fiftieth_score/e3v1_edmcup2023_F1-fiftieth_score-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup2023_F1-quarter_score/e3v1_edmcup2023_F1-quarter_score-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d0_f0/e3v1_edmcup_E3-A12_fiftieth_d0_f0-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d0_f1/e3v1_edmcup_E3-A12_fiftieth_d0_f1-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d0_f2/e3v1_edmcup_E3-A12_fiftieth_d0_f2-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d0_f3/e3v1_edmcup_E3-A12_fiftieth_d0_f3-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d0_f4/e3v1_edmcup_E3-A12_fiftieth_d0_f4-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d1_f0/e3v1_edmcup_E3-A12_fiftieth_d1_f0-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d1_f1/e3v1_edmcup_E3-A12_fiftieth_d1_f1-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d1_f2/e3v1_edmcup_E3-A12_fiftieth_d1_f2-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d1_f3/e3v1_edmcup_E3-A12_fiftieth_d1_f3-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d1_f4/e3v1_edmcup_E3-A12_fiftieth_d1_f4-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d2_f0/e3v1_edmcup_E3-A12_fiftieth_d2_f0-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d2_f1/e3v1_edmcup_E3-A12_fiftieth_d2_f1-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d2_f2/e3v1_edmcup_E3-A12_fiftieth_d2_f2-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d2_f3/e3v1_edmcup_E3-A12_fiftieth_d2_f3-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d2_f4/e3v1_edmcup_E3-A12_fiftieth_d2_f4-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d3_f0/e3v1_edmcup_E3-A12_fiftieth_d3_f0-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d3_f1/e3v1_edmcup_E3-A12_fiftieth_d3_f1-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d3_f2/e3v1_edmcup_E3-A12_fiftieth_d3_f2-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d3_f3/e3v1_edmcup_E3-A12_fiftieth_d3_f3-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d3_f4/e3v1_edmcup_E3-A12_fiftieth_d3_f4-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d4_f0/e3v1_edmcup_E3-A12_fiftieth_d4_f0-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d4_f1/e3v1_edmcup_E3-A12_fiftieth_d4_f1-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d4_f2/e3v1_edmcup_E3-A12_fiftieth_d4_f2-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d4_f3/e3v1_edmcup_E3-A12_fiftieth_d4_f3-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d4_f4/e3v1_edmcup_E3-A12_fiftieth_d4_f4-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_history-twenty_f0/e3v1_edmcup_E3-A12_history-twenty_f0-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_history-twenty_f1/e3v1_edmcup_E3-A12_history-twenty_f1-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_history-twenty_f2/e3v1_edmcup_E3-A12_history-twenty_f2-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_history-twenty_f3/e3v1_edmcup_E3-A12_history-twenty_f3-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_history-twenty_f4/e3v1_edmcup_E3-A12_history-twenty_f4-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_main_f0/e3v1_edmcup_E3-A12_main_f0-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_main_f1/e3v1_edmcup_E3-A12_main_f1-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_main_f2/e3v1_edmcup_E3-A12_main_f2-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_main_f3/e3v1_edmcup_E3-A12_main_f3-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_main_f4/e3v1_edmcup_E3-A12_main_f4-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_quarter_f0/e3v1_edmcup_E3-A12_quarter_f0-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_quarter_f1/e3v1_edmcup_E3-A12_quarter_f1-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_quarter_f2/e3v1_edmcup_E3-A12_quarter_f2-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_quarter_f3/e3v1_edmcup_E3-A12_quarter_f3-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_quarter_f4/e3v1_edmcup_E3-A12_quarter_f4-0.json
+research/article/figures/learning-model-2026-benchmark-auc.png
+studies/models/state-estimator-benchmark/rivals/collect.py
+# (4) Development records behind Section 7.3's disclosures (aggregates of simulated learners; the scripts need the
+# development simulator, which is not packaged).
+studies/simulation/whole-model/judgement_screen.py
+studies/simulation/whole-model/out/judgement-screen/screen.json
+studies/simulation/whole-model/diag/row262_fam_half.py
+studies/simulation/whole-model/out/row262-fam-half/result.json
+studies/simulation/whole-model/diag/row188_followup.py
+studies/simulation/whole-model/diag/out/row188-followup/result.json
+studies/simulation/whole-model/diag/row188_ks_edge.py
+studies/simulation/whole-model/diag/out/row188-ks-edge/result.json
+studies/simulation/whole-model/diag/v1_release_base_reread.py
+studies/simulation/whole-model/out/v1-release-base-reread/result.json
+studies/simulation/whole-model/diag/row403b_open_cells.py
+studies/simulation/whole-model/diag/out/row403b/report.json
+studies/simulation/whole-model/diag/row204_goal_gaming.py
+studies/simulation/whole-model/diag/out/row204/report.json
+# The licences: MIT for the code (code/LICENSE) and CC BY 4.0 for the text, the records and documentation
+# included (code/LICENSE-CC-BY-4.0); R0716 (2).
+LICENSE <- board/licenses/MIT-LDA-code-package-cc-by.txt
+LICENSE-CC-BY-4.0 <- board/licenses/CC-BY-4.0.txt
