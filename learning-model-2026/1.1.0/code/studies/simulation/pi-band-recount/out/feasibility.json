@@ -1,0 +1,531 @@
+{
+ "schema": 1,
+ "script": "pi_band_recount.py",
+ "script_sha256": "0c764a72736f0f997126aba73c24220556d1e18e46c67ed617075a303b49b995",
+ "registration_sha256": "7df55939636a53450694eda72831e89ca8857f0c112de2d2ede87187c6ca48ad",
+ "written_at": "2026-12-06T00:08:07+00:00",
+ "verdicts": [
+  {
+   "name": "V1 v1.0.0",
+   "pass": "PI RECOUNT v1.0.0: THE COUNT RISES UNDER PREDICTION-INTERVAL BANDS",
+   "fail": "PI RECOUNT v1.0.0: THE COUNT IS UNCHANGED UNDER PREDICTION-INTERVAL BANDS",
+   "conditions": [
+    {
+     "statistic": "gain_est",
+     "op": "ge",
+     "threshold": 1.0
+    }
+   ],
+   "arms": [
+    {
+     "arm": "ESTIMATED",
+     "range": {
+      "gain_est": [
+       0.0,
+       3.0
+      ]
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "gain_est counts POOLED rows outside at tau^2 = 0 that the widening brings in: at most 3 at v1.0.0 (G1R_map, G1R_pap, G1R_pav); at least 0, since widening only adds rows",
+      "inputs": {
+       "pooled_outside": 3
+      }
+     },
+     "expected": null,
+     "reachable": "true"
+    }
+   ],
+   "floor_worlds": [
+    {
+     "kind": "pass",
+     "world": "F2 planted registry at tau^2 .01",
+     "values": {
+      "gain_est": 3.0
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "F2: three of four outside rows come inside at tau^2 = .01",
+      "inputs": {
+       "tau2": 0.01
+      }
+     },
+     "returns": "PI RECOUNT v1.0.0: THE COUNT RISES UNDER PREDICTION-INTERVAL BANDS",
+     "ok": true
+    },
+    {
+     "kind": "null",
+     "world": "F2 planted registry at tau^2 0",
+     "values": {
+      "gain_est": 0.0
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "F2 at tau^2 = 0: the registered band, no row moves",
+      "inputs": {
+       "tau2": 0.0
+      }
+     },
+     "returns": "PI RECOUNT v1.0.0: THE COUNT IS UNCHANGED UNDER PREDICTION-INTERVAL BANDS",
+     "ok": true
+    }
+   ],
+   "reachable": "true",
+   "status": "PRODUCIBLE"
+  },
+  {
+   "name": "V3 v1.0.0",
+   "pass": "ROBUST v1.0.0: THE SAME COUNT AT THE ESTIMATED TAU^2 AND AT TWICE IT",
+   "fail": "SENSITIVE v1.0.0: THE COUNT MOVES BETWEEN THE ESTIMATED TAU^2 AND TWICE IT",
+   "conditions": [
+    {
+     "statistic": "twice_minus_est",
+     "op": "band",
+     "band": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "arm": "TWICE",
+     "range": {
+      "twice_minus_est": [
+       0.0,
+       3.0
+      ]
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "doubling tau^2 only widens further, so the count at twice is the count at the estimate plus 0 to the POOLED rows still outside (3 at most)",
+      "inputs": {
+       "pooled_outside": 3
+      }
+     },
+     "expected": null,
+     "reachable": "partial"
+    }
+   ],
+   "floor_worlds": [
+    {
+     "kind": "pass",
+     "world": "F2 at .01 and .02",
+     "values": {
+      "twice_minus_est": 0.0
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "F2: D needs tau^2 near .064 and G .022 on z, so .01 and .02 give the same count",
+      "inputs": {
+       "tau2": 0.01
+      }
+     },
+     "returns": "ROBUST v1.0.0: THE SAME COUNT AT THE ESTIMATED TAU^2 AND AT TWICE IT",
+     "ok": true
+    },
+    {
+     "kind": "null",
+     "world": "F2 at .01 and .04",
+     "values": {
+      "twice_minus_est": 1.0
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "F2: tau^2 .04 brings G in as well (D needs .064)",
+      "inputs": {
+       "tau2": 0.04
+      }
+     },
+     "returns": "SENSITIVE v1.0.0: THE COUNT MOVES BETWEEN THE ESTIMATED TAU^2 AND TWICE IT",
+     "ok": true
+    }
+   ],
+   "reachable": "partial",
+   "status": "PARTIAL"
+  },
+  {
+   "name": "V1 1.1.0",
+   "pass": "PI RECOUNT 1.1.0: THE COUNT RISES UNDER PREDICTION-INTERVAL BANDS",
+   "fail": "PI RECOUNT 1.1.0: THE COUNT IS UNCHANGED UNDER PREDICTION-INTERVAL BANDS",
+   "conditions": [
+    {
+     "statistic": "gain_est",
+     "op": "ge",
+     "threshold": 1.0
+    }
+   ],
+   "arms": [
+    {
+     "arm": "ESTIMATED",
+     "range": {
+      "gain_est": [
+       0.0,
+       4.0
+      ]
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "gain_est counts POOLED rows outside at tau^2 = 0 that the widening brings in: at most 4 at 1.1.0 (G1R_map, G1R_pap, G1R_pav, RE1); at least 0, since widening only adds rows",
+      "inputs": {
+       "pooled_outside": 4
+      }
+     },
+     "expected": null,
+     "reachable": "true"
+    }
+   ],
+   "floor_worlds": [
+    {
+     "kind": "pass",
+     "world": "F2 planted registry at tau^2 .01",
+     "values": {
+      "gain_est": 3.0
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "F2: three of four outside rows come inside at tau^2 = .01",
+      "inputs": {
+       "tau2": 0.01
+      }
+     },
+     "returns": "PI RECOUNT 1.1.0: THE COUNT RISES UNDER PREDICTION-INTERVAL BANDS",
+     "ok": true
+    },
+    {
+     "kind": "null",
+     "world": "F2 planted registry at tau^2 0",
+     "values": {
+      "gain_est": 0.0
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "F2 at tau^2 = 0: the registered band, no row moves",
+      "inputs": {
+       "tau2": 0.0
+      }
+     },
+     "returns": "PI RECOUNT 1.1.0: THE COUNT IS UNCHANGED UNDER PREDICTION-INTERVAL BANDS",
+     "ok": true
+    }
+   ],
+   "reachable": "true",
+   "status": "PRODUCIBLE"
+  },
+  {
+   "name": "V3 1.1.0",
+   "pass": "ROBUST 1.1.0: THE SAME COUNT AT THE ESTIMATED TAU^2 AND AT TWICE IT",
+   "fail": "SENSITIVE 1.1.0: THE COUNT MOVES BETWEEN THE ESTIMATED TAU^2 AND TWICE IT",
+   "conditions": [
+    {
+     "statistic": "twice_minus_est",
+     "op": "band",
+     "band": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "arm": "TWICE",
+     "range": {
+      "twice_minus_est": [
+       0.0,
+       4.0
+      ]
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "doubling tau^2 only widens further, so the count at twice is the count at the estimate plus 0 to the POOLED rows still outside (4 at most)",
+      "inputs": {
+       "pooled_outside": 4
+      }
+     },
+     "expected": null,
+     "reachable": "partial"
+    }
+   ],
+   "floor_worlds": [
+    {
+     "kind": "pass",
+     "world": "F2 at .01 and .02",
+     "values": {
+      "twice_minus_est": 0.0
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "F2: D needs tau^2 near .064 and G .022 on z, so .01 and .02 give the same count",
+      "inputs": {
+       "tau2": 0.01
+      }
+     },
+     "returns": "ROBUST 1.1.0: THE SAME COUNT AT THE ESTIMATED TAU^2 AND AT TWICE IT",
+     "ok": true
+    },
+    {
+     "kind": "null",
+     "world": "F2 at .01 and .04",
+     "values": {
+      "twice_minus_est": 1.0
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "F2: tau^2 .04 brings G in as well (D needs .064)",
+      "inputs": {
+       "tau2": 0.04
+      }
+     },
+     "returns": "SENSITIVE 1.1.0: THE COUNT MOVES BETWEEN THE ESTIMATED TAU^2 AND TWICE IT",
+     "ok": true
+    }
+   ],
+   "reachable": "partial",
+   "status": "PARTIAL"
+  },
+  {
+   "name": "V1 1.1.0-base",
+   "pass": "PI RECOUNT 1.1.0-base: THE COUNT RISES UNDER PREDICTION-INTERVAL BANDS",
+   "fail": "PI RECOUNT 1.1.0-base: THE COUNT IS UNCHANGED UNDER PREDICTION-INTERVAL BANDS",
+   "conditions": [
+    {
+     "statistic": "gain_est",
+     "op": "ge",
+     "threshold": 1.0
+    }
+   ],
+   "arms": [
+    {
+     "arm": "ESTIMATED",
+     "range": {
+      "gain_est": [
+       0.0,
+       4.0
+      ]
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "gain_est counts POOLED rows outside at tau^2 = 0 that the widening brings in: at most 4 at 1.1.0-base (G1R_map, G1R_pav, BF1_context, RE1); at least 0, since widening only adds rows",
+      "inputs": {
+       "pooled_outside": 4
+      }
+     },
+     "expected": null,
+     "reachable": "true"
+    }
+   ],
+   "floor_worlds": [
+    {
+     "kind": "pass",
+     "world": "F2 planted registry at tau^2 .01",
+     "values": {
+      "gain_est": 3.0
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "F2: three of four outside rows come inside at tau^2 = .01",
+      "inputs": {
+       "tau2": 0.01
+      }
+     },
+     "returns": "PI RECOUNT 1.1.0-base: THE COUNT RISES UNDER PREDICTION-INTERVAL BANDS",
+     "ok": true
+    },
+    {
+     "kind": "null",
+     "world": "F2 planted registry at tau^2 0",
+     "values": {
+      "gain_est": 0.0
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "F2 at tau^2 = 0: the registered band, no row moves",
+      "inputs": {
+       "tau2": 0.0
+      }
+     },
+     "returns": "PI RECOUNT 1.1.0-base: THE COUNT IS UNCHANGED UNDER PREDICTION-INTERVAL BANDS",
+     "ok": true
+    }
+   ],
+   "reachable": "true",
+   "status": "PRODUCIBLE"
+  },
+  {
+   "name": "V3 1.1.0-base",
+   "pass": "ROBUST 1.1.0-base: THE SAME COUNT AT THE ESTIMATED TAU^2 AND AT TWICE IT",
+   "fail": "SENSITIVE 1.1.0-base: THE COUNT MOVES BETWEEN THE ESTIMATED TAU^2 AND TWICE IT",
+   "conditions": [
+    {
+     "statistic": "twice_minus_est",
+     "op": "band",
+     "band": [
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "arm": "TWICE",
+     "range": {
+      "twice_minus_est": [
+       0.0,
+       4.0
+      ]
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "doubling tau^2 only widens further, so the count at twice is the count at the estimate plus 0 to the POOLED rows still outside (4 at most)",
+      "inputs": {
+       "pooled_outside": 4
+      }
+     },
+     "expected": null,
+     "reachable": "partial"
+    }
+   ],
+   "floor_worlds": [
+    {
+     "kind": "pass",
+     "world": "F2 at .01 and .02",
+     "values": {
+      "twice_minus_est": 0.0
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "F2: D needs tau^2 near .064 and G .022 on z, so .01 and .02 give the same count",
+      "inputs": {
+       "tau2": 0.01
+      }
+     },
+     "returns": "ROBUST 1.1.0-base: THE SAME COUNT AT THE ESTIMATED TAU^2 AND AT TWICE IT",
+     "ok": true
+    },
+    {
+     "kind": "null",
+     "world": "F2 at .01 and .04",
+     "values": {
+      "twice_minus_est": 1.0
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "F2: tau^2 .04 brings G in as well (D needs .064)",
+      "inputs": {
+       "tau2": 0.04
+      }
+     },
+     "returns": "SENSITIVE 1.1.0-base: THE COUNT MOVES BETWEEN THE ESTIMATED TAU^2 AND TWICE IT",
+     "ok": true
+    }
+   ],
+   "reachable": "partial",
+   "status": "PARTIAL"
+  },
+  {
+   "name": "V2",
+   "pass": "VAN YPEREN: ALL THREE GOAL CORRELATIONS INSIDE THEIR PREDICTION-INTERVAL BANDS",
+   "fail": "VAN YPEREN: AT LEAST ONE GOAL CORRELATION OUTSIDE ITS PREDICTION-INTERVAL BAND",
+   "conditions": [
+    {
+     "statistic": "g1r_inside_est",
+     "op": "ge",
+     "threshold": 3.0
+    }
+   ],
+   "arms": [
+    {
+     "arm": "ESTIMATED",
+     "range": {
+      "g1r_inside_est": [
+       0.0,
+       3.0
+      ]
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "three rows, each inside or outside: 0 to 3",
+      "inputs": {
+       "rows": 3
+      }
+     },
+     "expected": null,
+     "reachable": "partial"
+    }
+   ],
+   "floor_worlds": [
+    {
+     "kind": "pass",
+     "world": "F2 planted A, B, E at .01",
+     "values": {
+      "g1r_inside_est": 3.0
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "F2: the three planted near misses come in",
+      "inputs": {
+       "tau2": 0.01
+      }
+     },
+     "returns": "VAN YPEREN: ALL THREE GOAL CORRELATIONS INSIDE THEIR PREDICTION-INTERVAL BANDS",
+     "ok": true
+    },
+    {
+     "kind": "null",
+     "world": "F2 at tau^2 0",
+     "values": {
+      "g1r_inside_est": 0.0
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "F2: none comes in at tau^2 = 0",
+      "inputs": {
+       "tau2": 0.0
+      }
+     },
+     "returns": "VAN YPEREN: AT LEAST ONE GOAL CORRELATION OUTSIDE ITS PREDICTION-INTERVAL BAND",
+     "ok": true
+    }
+   ],
+   "reachable": "partial",
+   "status": "PARTIAL"
+  }
+ ],
+ "floor_checks": [
+  {
+   "name": "F2",
+   "what": "the count rises by exactly 3 on the planted registry at tau^2 .01, and is 2 at tau^2 0",
+   "mutations": [
+    {
+     "input": "widening that ignores tau^2",
+     "returned": false
+    },
+    {
+     "input": "widening that moves the midpoint by .2",
+     "returned": false
+    },
+    {
+     "input": "raw-scale widening on Fisher-z rows",
+     "returned": false
+    },
+    {
+     "input": "sign-flipped band before widening",
+     "returned": false
+    }
+   ],
+   "can_fail": true
+  },
+  {
+   "name": "F1",
+   "what": "the printed-quantity DL estimator recovers planted tau^2 within 15% (equal n)",
+   "mutations": [
+    {
+     "input": "planted tau^2 .01 read as 0 (estimator returning 0)",
+     "returned": false,
+     "basis": "mean estimate 0 against planted .01 fails the 15% rule by construction"
+    }
+   ],
+   "can_fail": true
+  }
+ ]
+}

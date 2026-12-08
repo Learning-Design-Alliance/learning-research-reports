@@ -1,0 +1,354 @@
+# Code anchors: each mechanism's equation code as spans of world.py statements (code_anchors.py; 5 Nov 2026).
+# fn: the top-level function (its first def; <module> for module level); from / to: the stripped first line
+# (a prefix) of the first and last statement of the span, each matching exactly one statement in fn. `was`
+# records the equation line reference it was migrated from. Edit by hand when a mechanism's code moves.
+mechanisms:
+  age-development:
+  - fn: World
+    from: return 3.0 + 0.8 * self.b + 0.25 * (self.day + 360 * self.cycle) / 180
+    to: return 3.0 + 0.8 * self.b + 0.25 * (self.day + 360 * self.cycle) / 180
+    was: 'world.py 805-806 at an earlier commit'
+  - fn: puberty
+    from: return 1 / (1 + np.exp(-(age(w) - w.onset) / P_WIDTH)) if w.adol else np.zeros(N_LEARNERS)
+    to: return 1 / (1 + np.exp(-(age(w) - w.onset) / P_WIDTH)) if w.adol else np.zeros(N_LEARNERS)
+    was: 'world.py 2156-2157 at an earlier commit'
+  - fn: age_precycles
+    from: start_adolescence(w, seed)
+    to: 'if V8_ADOL and (V8E or V8E2):'
+    was: 'added 11 Nov 2026 (AGE_CYCLES, step 2; simulator targets registration); V8_ADOL (c)''s tally reset added 11
+           Nov 2026 (part 3)'
+  - fn: new_cycle
+    from: 'if V8_ADOL and V8F:'
+    to: 'if V8_ADOL and V8F:'
+    was: 'added 11 Nov 2026 (V8_ADOL (c), part 3)'
+  attribution-persistence:
+  - fn: attribute
+    from: '"""How each learner in idx explains an outcome (v6b): 0 ability, 1 effort or strategy, 2 external."""'
+    to: return cat
+    was: 'world.py 2272-2316 at an earlier commit'
+  - fn: quit_chance
+    from: g = goals(w, idx, d)
+    to: return 1 / (1 + np.exp(-logit))
+    was: 'world.py 2272-2316 at an earlier commit'
+  belonging-identity:
+  - fn: belonging
+    from: '"""Belonging per learner and domain, in (0, 1): affordance times appraisal."""'
+    to: return w.afford[w.cls][:, None] / (1 + np.exp(-(w.app_trait + w.app_state)))
+    was: 'world.py 1239-1241 at an earlier commit'
+  - fn: weekly_belonging
+    from: w.ident += RHO_ID * (bel_logit(w) + ID_REC * z - w.ident)
+    to: w.help_recv_year += w.help_recv
+    was: 'world.py 2140-2141 at an earlier commit'
+  chunking:
+  - fn: readiness
+    from: comps = list(w.hyper[e][1])
+    to: return frac / CHUNK_LEVEL * np.minimum(1.0, w.together[idx, e] / CHUNK_COUNT)
+    was: 'world.py 1455-1458 at an earlier commit'
+  - fn: attempt
+    from: found = w.disc[i, e]
+    to: w.prof[i[used], e] += PROF_RATE * (1 - w.prof[i[used], e])
+    was: 'world.py 1705-1717 at an earlier commit'
+  cognitive-load:
+  - fn: attempt
+    from: eta = (item_eta_v(w, ability(level), item, var)
+    to: eta = (item_eta_v(w, ability(level), item, var)
+    was: 'world.py 1508 at an earlier commit (p_of''s eta, re-anchored by hand 5 Nov after its text changed; again 10
+           Nov for Part M''s item_eta_v, which is item_eta when SPARSE_ITEMS is off)'
+  - fn: elements
+    from: '"""Levels and overload for each attempt at the learner''s own grain. k_short: component (or -1);'
+    to: return level, n_un, n_auto, route
+    was: 'world.py 1425-1452 at an earlier commit'
+  - fn: attempt
+    from: n_un = n_un + (w.item_ext[item] if EXT_ALL_ROUTES else np.where(route, 0, w.item_ext[item]))
+    to: n_un = n_un + (w.item_ext[item] if EXT_ALL_ROUTES else np.where(route, 0, w.item_ext[item]))
+    was: 'world.py 1489-1489 at an earlier commit'
+  - fn: attempt
+    from: load = np.where(assist, np.maximum(0, un - 2), un) + 0.3 * n_auto
+    to: over = np.maximum(0.0, load - cap)
+    was: 'world.py 1507-1507 at an earlier commit'
+  - fn: attempt
+    from: gain = (G_PRACTICE * rate(w, idx) * (1 / (1 + np.exp(-(1.5 + tau)))) * np.exp(-GAMMA_L * overload)
+    to: gain = (G_PRACTICE * rate(w, idx) * (1 / (1 + np.exp(-(1.5 + tau)))) * np.exp(-GAMMA_L * overload)
+    was: 'world.py 1666-1666 at an earlier commit'
+  - fn: World
+    from: return 3.0 + 0.8 * self.b + 0.25 * (self.day + 360 * self.cycle) / 180
+    to: return 3.0 + 0.8 * self.b + 0.25 * (self.day + 360 * self.cycle) / 180
+    was: 'world.py 805-806 at an earlier commit'
+  coupling:
+  - fn: build
+    from: omega = np.zeros((K, N_DOMAINS))
+    to: M = raw * C_COUPLING / max(abs(np.linalg.eigvals(raw)))
+    was: 'world.py 819-830 at an earlier commit'
+  - fn: World
+    from: return self.k_tilde + self.theta @ self.M.T
+    to: return self.k_tilde + self.theta @ self.M.T
+    was: 'world.py 802-803 at an earlier commit'
+  - fn: school_day
+    from: L = w.limit()
+    to: w.theta += R_INTRINSIC * w.theta * np.maximum(0, 1 - w.theta / L)
+    was: 'world.py 1824-1825 at an earlier commit'
+  - fn: lessons
+    from: gain = G_LESSON * rate(w)[:, None] * prep * np.maximum(0, 1 - w.theta[:, ks] / L[:, ks])
+    to: gain = G_LESSON * rate(w)[:, None] * prep * np.maximum(0, 1 - w.theta[:, ks] / L[:, ks])
+    was: 'world.py 1331-1331 at an earlier commit'
+  - fn: attempt
+    from: g9_dg = g * np.maximum(0, 1 - w.theta[i, k] / L[i, k])
+    to: w.theta[i, k] += g9_dg
+    was: 'world.py 1674-1674 at an earlier commit'
+  - fn: attempt
+    from: w.theta[np.ix_(i, comps)] = th + 0.7 * gain[m][:, None] * mult * np.maximum(0, 1 - th / Lm)
+    to: w.theta[np.ix_(i, comps)] = th + 0.7 * gain[m][:, None] * mult * np.maximum(0, 1 - th / Lm)
+    was: 'world.py 1697-1697 at an earlier commit'
+  - fn: lessons
+    from: ks = [comp(d, q) for d in TAUGHT]
+    to: ks = [comp(d, q) for d in TAUGHT]
+    was: 'world.py 1327-1327 at an earlier commit'
+  - fn: anchor_strength
+    from: '"""Coupled knowledge, weighted by how recently each anchor was used (or fully, with an organiser),'
+    to: return A
+    was: 'world.py 1347-1355 at an earlier commit; the switch ABL_ANCHOR added 11 Nov 2026 (calib-ablation patch)'
+  - fn: xfer_matrix
+    from: S = np.zeros((K, K))
+    to: return np.where(deg > 0, S / np.maximum(deg, 1), 0.0)
+    was: 'world.py 2521-2556 at an earlier commit'
+  - fn: <module>
+    from: _attempt_direct, _lessons_direct = attempt, lessons
+    to: _attempt_direct, _lessons_direct = attempt, lessons
+    was: 'world.py 2521-2556 at an earlier commit'
+  - fn: _xfer
+    from: gain = np.maximum(w.theta - th0, 0)
+    to: w.theta += XFER_TAU * (gain @ xfer_matrix().T) * np.maximum(0, 1 - w.theta / w.limit())
+    was: 'world.py 2521-2556 at an earlier commit'
+  discrimination:
+  - fn: attempt
+    from: choose_it = is_short & ~np.asarray(cued) & (support != ANSWER_AI) & ~guess
+    to: np.add.at(w.discrim, (idx[has_r], k_c[has_r]), inc[has_r])
+    was: 'world.py 1578-1588 at an earlier commit'
+  - fn: attempt
+    from: 'if GUESS_NO_RETRIEVAL:'
+    to: 'if GUESS_NO_RETRIEVAL:'
+    was: added by hand 5 Nov (the GUESS_NO_RETRIEVAL increments; the equation's disc += line)
+  discussion-persuasion:
+  - fn: discuss_pairs
+    from: '"""Discussion of one short item in pairs (a[j], b[j]), given every learner''s first answer y and'
+    to: return na, nb
+    was: 'world.py 1956-1973 at an earlier commit'
+  effort-state:
+  - fn: effort
+    from: g = goals(w, idx, d)
+    to: return tau
+    was: 'world.py 1380-1391 at an earlier commit'
+  - fn: school_day
+    from: phi = 0.5 ** (1 / (STATE_HL_SHORT or EFF_HALF))
+    to: w.state = phi * w.state + np.sqrt(1 - phi ** 2) * w.rng.normal(scale=state_sd(), size=n)
+    was: 'world.py 1822-1823 at an earlier commit'
+  - fn: school_day
+    from: phi_e = 0.5 ** (1 / ENGAGE_HALF_LIFE)
+    to: w.engage = phi_e * w.engage + np.sqrt(1 - phi_e ** 2) * w.rng.normal(scale=ENGAGE_SD * ENG_EPISODE, size=n)
+    was: 'world.py 1834-1835 at an earlier commit'
+  - fn: attempt
+    from: guess = ((v8e2_floor_tau(w, idx, d, tau) if V8E2 else tau) < -1.8) & (support != ANSWER_AI)
+    to: np.add.at(w.rapid_d, (idx[rapid], d), 1)
+    was: 'world.py 1558-1569 at an earlier commit'
+  - fn: test_score
+    from: 'mot = V8E2_BV * w.value[:, d] / w.value[:, d].std() if V8E2 else 0.5 * w.value[:, d]  # v8e2: value only (Penk)'
+    to: span = np.take_along_axis(w.span, k, 1)
+    was: 'world.py 2364-2376 at an earlier commit'
+  familiarity-recognition: []
+  goals-behaviour:
+  - fn: attempt
+    from: careless = ~on & automated & (w.rng.random(n) < CARELESS * np.exp(GOAL_SCALE * GOAL_SCALE_GB * CARELESS_PAP * g[:, PAP]))
+    to: harvest = ~on & ~careless & (w.rng.random(n) < 1 / (1 + np.exp(-(HARV_BASE + w.harv_disp[idx] + GOAL_SCALE * GOAL_SCALE_GB * (HARV_WA
+      * g[:, WA]
+    was: 'world.py 1626-1628 at an earlier commit'
+  - fn: school_day
+    from: g = goals(w, np.arange(n), d)
+    to: w.assigned[:, d] += base
+    was: 'world.py 1767-1774 at an earlier commit'
+  help-seeking-gaming:
+  - fn: attempt
+    from: prop = HELP_PROP * np.exp(GOAL_SCALE * GOAL_SCALE_HSG * (HELP_MAP * g0[:, MAP] - HELP_PAV * g0[:, PAV]))
+    to: ask = self_help & (w.rng.random(n) < np.minimum(1, prop / (1 + np.exp(-3 * (0.5 - ph))))) & (ph < 0.6)
+    was: 'world.py 1521-1522 at an earlier commit'
+  - fn: attempt
+    from: start = w.rng.random(n) < 1 / (1 + np.exp(-(GAME_BASE + w.game_disp[idx] + GOAL_SCALE * GOAL_SCALE_HSG * (-GAME_VALUE * value_units(w,
+      idx, d)
+    to: start = w.rng.random(n) < 1 / (1 + np.exp(-(GAME_BASE + w.game_disp[idx] + GOAL_SCALE * GOAL_SCALE_HSG * (-GAME_VALUE * value_units(w,
+      idx, d)
+    was: 'world.py 1618-1620 at an earlier commit'
+  item-memory:
+  - fn: retrievability
+    from: return np.where(S > 0, (1 + FSRS_F * np.maximum(t, 0) / np.maximum(S, 1e-6)) ** -FSRS_C, 0.0)
+    to: return np.where(S > 0, (1 + FSRS_F * np.maximum(t, 0) / np.maximum(S, 1e-6)) ** -FSRS_C, 0.0)
+    was: 'world.py 673-675 at an earlier commit'
+  - fn: update_stability
+    from: '"""Durable item memory: grows with effortful success, halves on failure; restudy grows it a little.'
+    to: w.rev_day[idx, item] = cal
+    was: 'world.py 1461-1474 at an earlier commit'
+  - fn: r401_parts
+    from: s = w.wd_seen[idx, item]
+    to: return lab, st
+    was: 'added 23 Nov 2026 (R401_CS, row 401''s sleep form built into world.py; adopts C3-ND)'
+  - fn: _r401_E
+    from: bd, wk = _wd_per(w.wd_bd, idx, s) / 86400.0, _wd_per(w.wd_wk, idx, s) / 86400.0
+    to: return wake + rho * (tot - wake)
+    was: 'added 23 Nov 2026 (R401_CS, row 401''s sleep form built into world.py; adopts C3-ND)'
+  known-state:
+  - fn: known
+    from: '"""Chance the learner is in the known state for a component (v7d)."""'
+    to: return USE_KNOWN / (1 + np.exp(-KN_K * (frac - auto_at(ROLE_AUTO_KNOW))))
+    was: 'world.py 1174-1180 at an earlier commit'
+  - fn: respond
+    from: return kn * (1 - SLIP) + (1 - kn) * q
+    to: return kn * (1 - SLIP) + (1 - kn) * q
+    was: 'world.py 1174-1180 at an earlier commit'
+  lesson-attachment:
+  - fn: lessons
+    from: 'if w.day % DAYS_PER_COMP or w.day // DAYS_PER_COMP >= PER_DOMAIN:'
+    to: w.span[:, ks] += SPAN_CASE * (1 - w.span[:, ks])
+    was: 'world.py 1322-1344 at an earlier commit'
+  memory-forgetting:
+  - fn: decay_to
+    from: '"""Forgetting of each component''s learned gain while unused, from the last call up to calendar day cal."""'
+    to: w.decay_cal = cal
+    was: 'world.py 1290-1311 at an earlier commit'
+  - fn: <module>
+    from: SUMMER_DAYS, SUMMER_AT = 84, 180
+    to: SUMMER_DAYS, SUMMER_AT = 84, 180
+    was: 'world.py 377-377 at an earlier commit'
+  - fn: decay_to
+    from: hf = FAM_HALF_X * w.half
+    to: w.fam = np.where(used & (w.fam > floor_f), floor_f + (w.fam - floor_f) * factor_f, w.fam)
+    was: 'world.py 1307-1310 at an earlier commit'
+  - fn: lessons
+    from: w.theta[:, ks] += np.where(hybrid, 0.5 * gain, gain)
+    to: w.theta[:, ks] += np.where(hybrid, 0.5 * gain, gain)
+    was: 'world.py 1339-1339 at an earlier commit'
+  misconceptions:
+  - fn: fires
+    from: '"""Whether the intuitive fragment answers trap item(s) instead of the schema: a stable readout'
+    to: return (w.prim_of[k] >= 0) & (pr > w.readout_u[i, j, ctx])
+    was: 'world.py 1367-1373 at an earlier commit'
+  - fn: correct_error
+    from: '"""After a trap error with feedback: the fragment weakens and the schema''s cue rises in the error''s'
+    to: np.minimum(w.sc, SC_MAX, out=w.sc)
+    was: 'world.py 1209-1220 at an earlier commit'
+  observation-measurement:
+  - fn: build
+    from: order = np.argsort(h + rng.normal(scale=1.0, size=n))
+    to: incentive = rng.normal(scale=0.3, size=cls.max() + 1)
+    was: 'world.py 845-849 at an earlier commit'
+  - fn: build
+    from: omega = np.zeros((K, N_DOMAINS))
+    to: omega = np.zeros((K, N_DOMAINS))
+    was: 'world.py 850-850 at an earlier commit'
+  option-elimination: []
+  parental-help:
+  - fn: school_day
+    from: homework = (slot >= own[idx]) & (w.parent[idx] > 0) & (w.rng.random(len(idx)) < PARENT_HELP)
+    to: sup = np.where(homework, np.where(w.parent[idx] == 2, ANSWER_AI, HINT_AI), -1)
+    was: 'world.py 1800-1801 at an earlier commit'
+  peer-help-networks:
+  - fn: attempt
+    from: wgt = np.where(has, np.exp(HELP_SEL * w.theta[fr0, ak[:, None]] / L[fr0, ak[:, None]]), 0.0)
+    to: wgt = np.where(has, np.exp(HELP_SEL * w.theta[fr0, ak[:, None]] / L[fr0, ak[:, None]]), 0.0)
+    was: 'world.py 1534-1534 at an earlier commit'
+  - fn: attempt
+    from: 'passes = on_trap & fires(w, best, ak, item[to_peer], frac_h)  # telling, not answering: FRAG does not apply'
+    to: 'support[sub[answers]] = ANSWER_AI  # the friend gives the answer'
+    was: 'world.py 1541-1548 at an earlier commit'
+  response-and-within-task-learning:
+  - fn: attempt
+    from: load = np.where(assist, np.maximum(0, un - 2), un) + 0.3 * n_auto
+    to: return RSP.observed(q, mc, fam_f), over, q
+    was: 'world.py 1506-1511 at an earlier commit'
+  - fn: ability
+    from: return 1.6 * np.log(np.maximum(theta, 1e-3) / 0.6)
+    to: return 1.6 * np.log(np.maximum(theta, 1e-3) / 0.6)
+    was: 'world.py 1358-1359 at an earlier commit'
+  - fn: elements
+    from: level[m] = np.where(ch, th.mean(1) * w.prof[idx[m], e], 0.5 * th.min(1) + 0.5 * th.mean(1))
+    to: level[m] = np.where(ch, th.mean(1) * w.prof[idx[m], e], 0.5 * th.min(1) + 0.5 * th.mean(1))
+    was: 'world.py 1446-1446 at an earlier commit'
+  - fn: attempt
+    from: gen = np.select([support == ANSWER_AI, hinted & ~bottom, bottom], [0.0, HINT_GEN, 0.0], 1.0)
+    to: gain = (G_PRACTICE * rate(w, idx) * (1 / (1 + np.exp(-(1.5 + tau)))) * np.exp(-GAMMA_L * overload)
+    was: 'world.py 1662-1667 at an earlier commit'
+  - fn: attempt
+    from: 'if KT_FAIL_CREDIT < 0 and REC_LEARN < 0:'
+    to: retrieved = np.where(is_short, np.where(via_recall, effort_bonus, not_recalled), 1.0)
+    was: 'world.py 1665-1665 at an earlier commit'
+  self-concept-comparison:
+  - fn: weekly_beliefs
+    from: have = w.week_n > 0
+    to: w.beta[ok, d] += (RHO_SELF * (scale * target - w.beta[ok, d])
+    was: 'world.py 1994-2036 at an earlier commit'
+  - fn: weekly_beliefs
+    from: w.sc_resid = sc_residual(w)
+    to: zc = (acc - np.nanmean(acc, 0)) / (np.nanstd(acc, 0) + 1e-6)
+    was: 'world.py 2016-2021 at an earlier commit'
+  - fn: weekly_beliefs
+    from: far = [o for o in TAUGHT if o not in (d, near)]
+    to: own, other, nb = zs[ok, d], zs[ok][:, far].mean(1), zs[ok, near]
+    was: 'world.py 2028-2031 at an earlier commit'
+  - fn: <module>
+    from: SC_V7W, SC_LAMBDA, SC_A, SC_C, SC_SIGMA, SC_PHI, SC_SCALE = 0, 0.45, 0.296, 0.062, 1.0, 0.4, 1.0
+    to: SC_V7W, SC_LAMBDA, SC_A, SC_C, SC_SIGMA, SC_PHI, SC_SCALE = 0, 0.45, 0.296, 0.062, 1.0, 0.4, 1.0
+    was: 'world.py 391-391 at an earlier commit'
+  spacing:
+  - fn: space
+    from: '"""Spacing: a new day''s first retrieval of a component changes its half-life, more after a harder'
+    to: w.half[ii, kk] = np.minimum(HALF_MAX, w.half[ii, kk] * np.where(ok, 1 + SP_G2 * sat * (1 - R), fail))
+    was: 'world.py 1154-1171 at an earlier commit'
+  - fn: <module>
+    from: 'SP_G2, SP_FAIL, RG0, RG_K = 2.0, 0.85, -3.0, 4.0  # v7h'
+    to: 'SP_G2, SP_FAIL, RG0, RG_K = 2.0, 0.85, -3.0, 4.0  # v7h'
+    was: 'world.py 576-576 at an earlier commit'
+  state-estimation: []
+  summer-break:
+  - fn: calendar
+    from: return day + 2 * (day // 5) + (SUMMER_DAYS if day >= SUMMER_AT else 0)
+    to: return day + 2 * (day // 5) + (SUMMER_DAYS if day >= SUMMER_AT else 0)
+    was: 'world.py 642-643 at an earlier commit'
+  task-class-rich-tasks:
+  - fn: rich_score
+    from: '"""A rich task scored on a continuous scale by a rater: elements across domains, a setting the'
+    to: return eta + w.rng.normal(scale=0.3, size=len(idx))
+    was: 'world.py 2457-2488 at an earlier commit'
+  transfer-span:
+  - fn: attempt
+    from: notice = np.where(is_short, 1 / (1 + np.exp(-(NOTICE_K * (w.span[idx, k_c] - w.item_dist[item]) + NOTICE_0))),
+      1.0)
+    to: notice = np.where(is_short, 1 / (1 + np.exp(-(NOTICE_K * (w.span[idx, k_c] - w.item_dist[item]) + NOTICE_0))), 1.0)
+    was: 'world.py 1495-1495 at an earlier commit'
+  - fn: attempt
+    from: far = y[is_short] & r & (w.item_dist[item[is_short]] > 0)
+    to: w.span[i[far], k[far]] += SPAN_G * w.item_dist[item[is_short]][far] * (1 - w.span[i[far], k[far]])
+    was: 'world.py 1684-1685 at an earlier commit'
+  value-achievement:
+  - fn: v8f_value
+    from: '"""v8f''s value from its parts (weekly cohort z per domain; shares exact by construction)."""'
+    to: return v8e_sig0() * (np.sqrt(V8F_HS) * z(T) + V8F_CS * z(r) + V8F_CP * z(P - Pc)[:, None]
+    was: 'world.py 1037-1050 at an earlier commit'
+  - fn: v8f_ca
+    from: '"""Value''s achievement weight under V8F: V8F_CA, or P''s c_A(age) under V8F_AF 1."""'
+    to: return V8F_CA
+    was: 'world.py 1030-1034 at an earlier commit'
+  - fn: value_update
+    from: '"""Value''s weekly update, the one place value relaxes. Runs before weekly_belonging, so P reads last week''s
+      tsup.'
+    to: w.value = v0 + RHO_VALUE * (target - v0) - X
+    was: 'world.py 2080-2110 at an earlier commit'
+  - fn: v8f_value_update
+    from: 'if V8_ADOL and w.adol:'
+    to: 'if V8_ADOL and w.adol:'
+    was: 'added 11 Nov 2026 (V8_ADOL (b), part 3)'
+  - fn: weekly_adolescence
+    from: stack = V8_ADOL and (V8E or V8E2)
+    to: w.value[:, T] += TV_W * sup[:, None] * (1 + LOW_W * low)
+    was: 'added 11 Nov 2026 (V8_ADOL (a), part 3)'
+  - fn: weekly_adolescence
+    from: 'if stack and V8F:'
+    to: 'if stack and V8F:'
+    was: 'added 11 Nov 2026 (V8_ADOL (b), part 3)'
+version: 1
