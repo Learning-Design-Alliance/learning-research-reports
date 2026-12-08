@@ -7,7 +7,7 @@
             "date": "2026-12-01",
             "kind": "metadata",
             "changes_findings": false,
-            "approved_by": "human:david-porcaro"
+            "approved_by": "human:david-porcaro",
             "summary": "The world ensemble's two after-the-run files described incompletely",
             "note": "Two descriptions of files in the world ensemble's output folder are incomplete. summary.json is a summary of emulator.json and also carries run 5's verdicts. runs.json is written in full by the ensemble's match stage; the published copy was compacted after the run (a note added, the design and validation rows' unit-cube inputs removed), so a rerun writes a longer file. Neither file is compared after a rerun, and both are checked against their published checksums. No finding, number, verdict, data or code is affected. Found by the release's final scope audit (scope audit 11, notes N1 and N2).",
             "locations": [
