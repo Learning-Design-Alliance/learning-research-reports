@@ -1,0 +1,35 @@
+{
+    "release": "learning-model-2026",
+    "version": "1.0.0",
+    "errata": [
+        {
+            "id": 1,
+            "date": "2026-12-01",
+            "kind": "metadata",
+            "changes_findings": false,
+            "approved_by": "human:david-porcaro",
+            "summary": "The world ensemble's two after-the-run files described incompletely",
+            "note": "Two descriptions of files in the world ensemble's output folder are incomplete. summary.json is a summary of emulator.json and also carries run 5's verdicts. runs.json is written in full by the ensemble's match stage; the published copy was compacted after the run (a note added, the design and validation rows' unit-cube inputs removed), so a rerun writes a longer file. Neither file is compared after a rerun, and both are checked against their published checksums. No finding, number, verdict, data or code is affected. Found by the release's final scope audit (scope audit 11, notes N1 and N2).",
+            "locations": [
+                {
+                    "path": "1.0.0.yaml",
+                    "line": 491,
+                    "published": "        worlds, computed-in, emulator and freeze files; summary.json (a summary\n        of emulator.json) and the compacted runs.json were made from them after\n        the run, and placement.json was committed before it. The result was",
+                    "reads": "        worlds, computed-in, emulator and freeze files; summary.json (a summary\n        of emulator.json, carrying run 5's verdicts besides) and runs.json (a\n        rerun's match stage writes it in full; the published one was compacted\n        afterwards) were made from them after the run, and placement.json was\n        committed before it. The result was"
+                },
+                {
+                    "path": "REPRODUCE.md",
+                    "line": 105,
+                    "published": "`summary.json`, a summary of `emulator.json` made after the run; and `runs.json`, compacted after the run",
+                    "reads": "`summary.json`, a summary of `emulator.json`, carrying run 5's verdicts besides, made after the run; and `runs.json`, which a rerun's `match` stage writes in full, compacted after the run"
+                },
+                {
+                    "path": "reproduce.py",
+                    "line": 77,
+                    "published": "summary of emulator.json made after the run; runs.json was compacted",
+                    "reads": "summary of emulator.json (with run 5's verdicts besides) made after the run; runs.json, which a rerun's match stage writes in full, was compacted"
+                }
+            ]
+        }
+    ]
+}
