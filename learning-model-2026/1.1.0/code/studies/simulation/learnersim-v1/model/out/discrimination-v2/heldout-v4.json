@@ -1,0 +1,40 @@
+{
+ "rows": {
+  "IL1_d1": {
+   "read": true,
+   "key": "IL1_d1",
+   "mean": 0.2909882943824059,
+   "se": 0.038777461956536544,
+   "band": [
+    0.51,
+    1.91
+   ],
+   "verdict": "OUT (5.6 SE outside)"
+  },
+  "PS1_spin": {
+   "read": true,
+   "key": "PS1_spin",
+   "mean": 0.1382833333333333,
+   "se": 0.005322735419469862,
+   "band": [
+    0.005,
+    0.12
+   ],
+   "verdict": "OUT (3.4 SE outside)"
+  }
+ },
+ "new": {
+  "PS1_spin": {
+   "read": true,
+   "key": "PS1_spin",
+   "mean": 0.1382833333333333,
+   "se": 0.005322735419469862,
+   "band": [
+    0.005,
+    0.12
+   ],
+   "verdict": "OUT (3.4 SE outside)",
+   "floor": "PASS"
+  }
+ }
+}

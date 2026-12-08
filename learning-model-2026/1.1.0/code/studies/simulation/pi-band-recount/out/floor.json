@@ -1,0 +1,127 @@
+{
+ "F1": {
+  "cells": [
+   {
+    "k": 65,
+    "n": "equal 300",
+    "planted": 0.0,
+    "mean_estimate": 0.00024218404830325403,
+    "sd_estimate": 0.0003664985586566174
+   },
+   {
+    "k": 65,
+    "n": "equal 300",
+    "planted": 0.005,
+    "mean_estimate": 0.0049676132597298575,
+    "sd_estimate": 0.001459800424070315
+   },
+   {
+    "k": 65,
+    "n": "equal 300",
+    "planted": 0.01,
+    "mean_estimate": 0.010011024276344257,
+    "sd_estimate": 0.0023182373405456827
+   },
+   {
+    "k": 65,
+    "n": "equal 300",
+    "planted": 0.02,
+    "mean_estimate": 0.019920913804174753,
+    "sd_estimate": 0.004163671448036328
+   },
+   {
+    "k": 65,
+    "n": "log-uniform 60-600",
+    "planted": 0.0,
+    "mean_estimate": 0.00032255582799559096,
+    "sd_estimate": 0.0005140495319923136
+   },
+   {
+    "k": 65,
+    "n": "log-uniform 60-600",
+    "planted": 0.005,
+    "mean_estimate": 0.005591517879815731,
+    "sd_estimate": 0.001860549168794849
+   },
+   {
+    "k": 65,
+    "n": "log-uniform 60-600",
+    "planted": 0.01,
+    "mean_estimate": 0.010967301383039321,
+    "sd_estimate": 0.0028726114289860907
+   },
+   {
+    "k": 65,
+    "n": "log-uniform 60-600",
+    "planted": 0.02,
+    "mean_estimate": 0.02139084411890319,
+    "sd_estimate": 0.005034793467617437
+   },
+   {
+    "k": 106,
+    "n": "equal 300",
+    "planted": 0.0,
+    "mean_estimate": 0.0001860287183034018,
+    "sd_estimate": 0.00027677496063430873
+   },
+   {
+    "k": 106,
+    "n": "equal 300",
+    "planted": 0.005,
+    "mean_estimate": 0.005055928167889839,
+    "sd_estimate": 0.0011635286306792337
+   },
+   {
+    "k": 106,
+    "n": "equal 300",
+    "planted": 0.01,
+    "mean_estimate": 0.010038296486575693,
+    "sd_estimate": 0.0018259816891826775
+   },
+   {
+    "k": 106,
+    "n": "equal 300",
+    "planted": 0.02,
+    "mean_estimate": 0.02000840671814936,
+    "sd_estimate": 0.003212767595856235
+   },
+   {
+    "k": 106,
+    "n": "log-uniform 60-600",
+    "planted": 0.0,
+    "mean_estimate": 0.00024248730107933486,
+    "sd_estimate": 0.0003766996374262645
+   },
+   {
+    "k": 106,
+    "n": "log-uniform 60-600",
+    "planted": 0.005,
+    "mean_estimate": 0.005563385656527266,
+    "sd_estimate": 0.0015193391775172318
+   },
+   {
+    "k": 106,
+    "n": "log-uniform 60-600",
+    "planted": 0.01,
+    "mean_estimate": 0.010977229199713124,
+    "sd_estimate": 0.002337648592965884
+   },
+   {
+    "k": 106,
+    "n": "log-uniform 60-600",
+    "planted": 0.02,
+    "mean_estimate": 0.02140998587335619,
+    "sd_estimate": 0.003891848366692403
+   }
+  ],
+  "pass": true
+ },
+ "F2": {
+  "true_rule": true,
+  "ignores_tau": false,
+  "moves_centre": false,
+  "raw_everywhere": false,
+  "flipped_transform": false
+ },
+ "pass": true
+}

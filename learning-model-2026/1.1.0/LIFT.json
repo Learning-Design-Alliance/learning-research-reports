@@ -1,0 +1,902 @@
+{
+ "release": "learning-model-2026",
+ "version": "1.1.0",
+ "lifted_by": "human:david",
+ "lifted_at": "2026-12-08T21:31:15Z",
+ "source_commit": "52e9f5f0cb24df2d5a0d07d3086fa19398ce8317",
+ "files": [
+  {
+   "path": "1.1.0.yaml",
+   "sha256": "d6f1d8ce2c01739abd0362b0fbbe60823e03e44802d6a6a78f5647dbbd2bbe5b"
+  },
+  {
+   "path": "INFERENCE-STANCE.md",
+   "sha256": "66495c78e9c317aa1fe88726c9c9320dbfcb853b90ca4f15f339fefcfd4bffc0"
+  },
+  {
+   "path": "REPRODUCE.md",
+   "sha256": "1ee12d2dc887970c8af3ce2a36cf585bc10e44273e4cbddc492a19775726f9e7"
+  },
+  {
+   "path": "article/an-open-learning-model-specification.md",
+   "sha256": "6f03b4de340d0ba9a2d144b27f627b2b200d9d7520932c21d56fa8049abceae4"
+  },
+  {
+   "path": "article/figures/learning-model-2026-benchmark-auc.png",
+   "sha256": "c9be95050f001136a7ff568a53298c98f8454ab6bd3569a355063935ba589ed4"
+  },
+  {
+   "path": "article/figures/learning-model-2026-steps.png",
+   "sha256": "cf6b084dd2182940ce0f12561220bc8e9c85be02fbdd40c3a496a70ccc0696ac"
+  },
+  {
+   "path": "article/figures/learning-model-2026-subsystems.png",
+   "sha256": "f3af342a25715b4c930888eeec3fd7eb0c08cf4ffcdbf271fc2ff3b719eab2ed"
+  },
+  {
+   "path": "code-manifest.txt",
+   "sha256": "dc46cee986136dc7e8cba7a2e68c582bb286e7439be3fe1c287bcf8cb59f0429"
+  },
+  {
+   "path": "code/LICENSE",
+   "sha256": "ef7bb46cede8155e007519c5b91b1192178f85ab1ad85e2a1d93aa454c813c3a"
+  },
+  {
+   "path": "code/LICENSE-CC-BY-4.0",
+   "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+  },
+  {
+   "path": "code/SEALED.json",
+   "sha256": "f36a43c3e351fdf88499515c154e1b3387e6d3e81e0e924e2d5e256a41edecd7"
+  },
+  {
+   "path": "code/SHA256SUMS",
+   "sha256": "b8773af966698c105be30417d163d4c5ffae23129587061639811ce31bb50883"
+  },
+  {
+   "path": "code/research/article/an-open-learning-model-specification.report/figdata.py",
+   "sha256": "04e08eaf09f9794d8409de3738eba759128e4eb3033fec9056e8ebecab36a0b7"
+  },
+  {
+   "path": "code/research/article/an-open-learning-model-specification.report/ls-labels.yaml",
+   "sha256": "d6d7caae933cdd16a34db3f36796e6e18bc74e724b40d4a8fee2c12e7773a198"
+  },
+  {
+   "path": "code/research/article/an-open-learning-model-specification.report/ls-views.yaml",
+   "sha256": "030ab8c828c3775554639d1a9cf062c8757b52421e9912de29bf3d5ee26c5fb2"
+  },
+  {
+   "path": "code/research/article/figures/learning-model-2026-benchmark-auc.png",
+   "sha256": "c9be95050f001136a7ff568a53298c98f8454ab6bd3569a355063935ba589ed4"
+  },
+  {
+   "path": "code/research/article/figures/learning-model-2026-steps.png",
+   "sha256": "cf6b084dd2182940ce0f12561220bc8e9c85be02fbdd40c3a496a70ccc0696ac"
+  },
+  {
+   "path": "code/research/article/figures/learning-model-2026-subsystems.png",
+   "sha256": "f3af342a25715b4c930888eeec3fd7eb0c08cf4ffcdbf271fc2ff3b719eab2ed"
+  },
+  {
+   "path": "code/shared/feasibility.py",
+   "sha256": "1e31bbcab90eb8df35044c7148240153c419492011d4bbeb4d9fc31b10602ae1"
+  },
+  {
+   "path": "code/shared/figstyle.py",
+   "sha256": "6a05294e455bb69a05dd05f6b5671a3611851b562c00be5407eb5639ce832ab3"
+  },
+  {
+   "path": "code/shared/sealed.py",
+   "sha256": "f54d29c66c9744468d301e37a6e78fe84d2d29fdd4ed5f29b1f02b9aeecf6b9f"
+  },
+  {
+   "path": "code/studies/models/e3-benchmark-protocol/MEMORY.md",
+   "sha256": "bbcf4063c8a1acae959d4e14e638b45a0b3e378ac1abe69b53a985eec99d887b"
+  },
+  {
+   "path": "code/studies/models/e3-benchmark-protocol/README.md",
+   "sha256": "36c24ef04aef6fc2500b76bf47a7f520957467a421411efa4199ea16a0379bca"
+  },
+  {
+   "path": "code/studies/models/e3-benchmark-protocol/e3_benchmark_protocol.py",
+   "sha256": "8a2755452be86a06d073be25356fa2f9c2008841b92088e0ba312834b5e1b2c9"
+  },
+  {
+   "path": "code/studies/models/e3-benchmark-protocol/figure_auc.py",
+   "sha256": "846203f573c8bcfca278b7f39a74a5990a49ac7229295e1da7472c41771ecfec"
+  },
+  {
+   "path": "code/studies/models/e3-benchmark-protocol/out/e3a12-benchmark.json",
+   "sha256": "12dc06268e5b3166a18a44d0587227cfaf0d5180c268e7590fcf630d4d93ccd3"
+  },
+  {
+   "path": "code/studies/models/e3-gap-decomposition/README.md",
+   "sha256": "3b2a37fb8f0caf071706cc13075ec3c1e0657902ab48dbba6fa3cec5542ef33e"
+  },
+  {
+   "path": "code/studies/models/e3-gap-decomposition/out/bands-1d.json",
+   "sha256": "88574e29663567ba514939fb91c2795f0afedeeb116b4a7a691acf4f26145894"
+  },
+  {
+   "path": "code/studies/models/e3-gap-decomposition/retention_ref.py",
+   "sha256": "7e0ded881817433152bed5fb94dcabd229d5463e87958180d03692dc123712db"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/e3v1/collect.py",
+   "sha256": "0b0931578378fdb6e91c8936ea82ef7eeb93cfda486a14da52d500f1d4819941"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup2023_F1-fiftieth_score/e3v1_edmcup2023_F1-fiftieth_score-0.json",
+   "sha256": "2c31920d2b121f2d1d822fa631ecb431ca9cf69809a05678f30cd1a23594e8ab"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup2023_F1-quarter_score/e3v1_edmcup2023_F1-quarter_score-0.json",
+   "sha256": "7342ada3d4ff00cb3ee8cbbad352c2ab4c32ee578a95e81f40f4ed96f9c71704"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d0_f0/e3v1_edmcup_E3-A12_fiftieth_d0_f0-0.json",
+   "sha256": "a1ab6ac76ef8acef6c4f711e2a5f63207f90d8f93b1584ccb533387393c5f5a3"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d0_f1/e3v1_edmcup_E3-A12_fiftieth_d0_f1-0.json",
+   "sha256": "ccf160fb980dd639cce069e32b0ed425075521ca65fb23537cd487f79077162d"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d0_f2/e3v1_edmcup_E3-A12_fiftieth_d0_f2-0.json",
+   "sha256": "cf0b515b6edecff7bebf0e695bab5952d01bb0c2de8551e0fb36dedd48cd1e65"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d0_f3/e3v1_edmcup_E3-A12_fiftieth_d0_f3-0.json",
+   "sha256": "5f56d1b599feffb779ff4b1897b263f3b1004ee986aa271cd0ebb47c54fca120"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d0_f4/e3v1_edmcup_E3-A12_fiftieth_d0_f4-0.json",
+   "sha256": "d6eb9e25e8ad5b03e92d35e150e67f7881e333f47f84cec91af153869f732b97"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d1_f0/e3v1_edmcup_E3-A12_fiftieth_d1_f0-0.json",
+   "sha256": "59efc838ea3b5d99c23df7f0038131ba95d5193bfa96dcc292b4a6e3cafa1daa"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d1_f1/e3v1_edmcup_E3-A12_fiftieth_d1_f1-0.json",
+   "sha256": "e85b21b98dfb905bc89ce1b425a691c2d3e647df6efbfdbc6dc75803901d4b8f"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d1_f2/e3v1_edmcup_E3-A12_fiftieth_d1_f2-0.json",
+   "sha256": "2f4c2b755f0a0a03acf1bcc9e9e64cb0a40854292024e6c0b6215ac196f9c5af"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d1_f3/e3v1_edmcup_E3-A12_fiftieth_d1_f3-0.json",
+   "sha256": "5459f5d65da2d8fb0307be7c1aee60a837097843b49eb31bf805927c3a0a8149"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d1_f4/e3v1_edmcup_E3-A12_fiftieth_d1_f4-0.json",
+   "sha256": "3d423e946cb5e3342096437cb93b4114425d377cfaf78d2fe91a7e83935048ca"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d2_f0/e3v1_edmcup_E3-A12_fiftieth_d2_f0-0.json",
+   "sha256": "fb380575b5f4c3b11b9b8f8c02ef00ea8de00060b371fe8c606f17774f001ad7"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d2_f1/e3v1_edmcup_E3-A12_fiftieth_d2_f1-0.json",
+   "sha256": "aebde75039fb5ff8060dc75ed4ac5b4881aba44e2a1f4d0809f42d9b561a95bc"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d2_f2/e3v1_edmcup_E3-A12_fiftieth_d2_f2-0.json",
+   "sha256": "da0a9670b893319b2853cbc5c396df4865667e245de6d955d7a9d030d5334716"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d2_f3/e3v1_edmcup_E3-A12_fiftieth_d2_f3-0.json",
+   "sha256": "13e70a0cb4b9336c9fafe0529be68020e089eb4a53fc5014b3911ffc97698e4f"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d2_f4/e3v1_edmcup_E3-A12_fiftieth_d2_f4-0.json",
+   "sha256": "18348aa141131191f2201f2f389905e03e0daae3f7d451028b916a9a824bccda"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d3_f0/e3v1_edmcup_E3-A12_fiftieth_d3_f0-0.json",
+   "sha256": "7d0893868e7d77650745a3f89eec89596006fc803cf54c6851dbcb5b89bc7aa0"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d3_f1/e3v1_edmcup_E3-A12_fiftieth_d3_f1-0.json",
+   "sha256": "13c7546a61ffede45aaa4b5c9c62d2503d8d8d16ef82e08f06da8feb43f7b58f"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d3_f2/e3v1_edmcup_E3-A12_fiftieth_d3_f2-0.json",
+   "sha256": "ad71b26b32ebfca29677a180909c570f6717508bc6f419f1323c5d7b626f7078"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d3_f3/e3v1_edmcup_E3-A12_fiftieth_d3_f3-0.json",
+   "sha256": "4a776d014640b3d7caec4d184e1026bb81db1b99a61a43aec35711c92c169598"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d3_f4/e3v1_edmcup_E3-A12_fiftieth_d3_f4-0.json",
+   "sha256": "6e0dbbc0ba40f7ef891a69d93591ec094e4bdb364d514dbb2512e100c11825f4"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d4_f0/e3v1_edmcup_E3-A12_fiftieth_d4_f0-0.json",
+   "sha256": "971fb3bf4b99ec905d81bbf654dec46d2323dbf1b2ac8c9a86ba537d0b86727d"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d4_f1/e3v1_edmcup_E3-A12_fiftieth_d4_f1-0.json",
+   "sha256": "9bff8936b35feeb4e12157f1ffc2d72305696be6dc78accb226215f0c35999d9"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d4_f2/e3v1_edmcup_E3-A12_fiftieth_d4_f2-0.json",
+   "sha256": "5a2a570bfa9ed12594af3bdbf720f613786bfcbdc831e8ca6e39b187a9dd96e9"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d4_f3/e3v1_edmcup_E3-A12_fiftieth_d4_f3-0.json",
+   "sha256": "67cc3723273ca555db873062c5d58885940517c8ec6a9e07703b1aee354844f1"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d4_f4/e3v1_edmcup_E3-A12_fiftieth_d4_f4-0.json",
+   "sha256": "89d53249988474b6b6f39e77b751180eaaab36919d3543a4f2809461740b24a1"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_history-twenty_f0/e3v1_edmcup_E3-A12_history-twenty_f0-0.json",
+   "sha256": "3a7dc467a6fcde4c6c1c2b426537f7564db212cef5f36949e9fb8e42d299193e"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_history-twenty_f1/e3v1_edmcup_E3-A12_history-twenty_f1-0.json",
+   "sha256": "68bd152cef97118b622be106d311016e19645395c6c54097a7529df99c6f3d30"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_history-twenty_f2/e3v1_edmcup_E3-A12_history-twenty_f2-0.json",
+   "sha256": "5d719da572468b3beb79ea9ae5ee33f18a90a857b0b2e0af4863d81de6ebfcdc"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_history-twenty_f3/e3v1_edmcup_E3-A12_history-twenty_f3-0.json",
+   "sha256": "1910742875a5a6f79345a26698a3b178f504565114ae445c6e5a28dd7ec0eeb4"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_history-twenty_f4/e3v1_edmcup_E3-A12_history-twenty_f4-0.json",
+   "sha256": "ace719a0354baf8d86c968a7bf9f57c11d8b218624b52f2aa5df7d0ad0eb13ea"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_main_f0/e3v1_edmcup_E3-A12_main_f0-0.json",
+   "sha256": "e22a8f374784223c83c574cbd3a520bfa879a2ff45167449080c2c5fadb9066b"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_main_f1/e3v1_edmcup_E3-A12_main_f1-0.json",
+   "sha256": "e82ebc79ced0726f4f313e2c5934e8af4768f2adfde13ffeffc59ef0f30907a8"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_main_f2/e3v1_edmcup_E3-A12_main_f2-0.json",
+   "sha256": "87f8af79794f1b746943c35f24047d795b39ac9d59a02c2acd6ecdf66a1e49e5"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_main_f3/e3v1_edmcup_E3-A12_main_f3-0.json",
+   "sha256": "945b6c69ee585f7049665b9e9a25c80f3fa1b87399ee3da934a9a25ac5255b88"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_main_f4/e3v1_edmcup_E3-A12_main_f4-0.json",
+   "sha256": "b35a2e64265012a1b466b6ca044019424a28fbce97e0d45448fb536b0b659274"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_quarter_f0/e3v1_edmcup_E3-A12_quarter_f0-0.json",
+   "sha256": "9810122876950cffc849767695b5d61176799c36269f22c9dc80082820d1ed40"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_quarter_f1/e3v1_edmcup_E3-A12_quarter_f1-0.json",
+   "sha256": "95939a29d2303246d627729cdf886312f3ebcd616757115a287e16fad9aac64a"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_quarter_f2/e3v1_edmcup_E3-A12_quarter_f2-0.json",
+   "sha256": "ece668f73e3aeae5d82a5afd16676b443d167eaadd2538dc0c36333b6876dd5e"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_quarter_f3/e3v1_edmcup_E3-A12_quarter_f3-0.json",
+   "sha256": "5d2fcc5ecf2415efed594e33d28a7092446c4428ead77b8f4ce47bea805ceed4"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_quarter_f4/e3v1_edmcup_E3-A12_quarter_f4-0.json",
+   "sha256": "50d470a1611a07c79a0d0195c5399995e4e76d38023d10ced485ee8e4d659211"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/state.json",
+   "sha256": "70629e0aafc411e0cfe8cd41b831c7bec823d639021aa61e8adc4118bc15a820"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/summary.json",
+   "sha256": "8f44c6395f6209e095c8e0b2550f8db45393e992f7df2ad21c157fef4c42ebc1"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/rivals/collect.py",
+   "sha256": "4491dc84ba6359c2f16b02ba90faf5a1cef8081e1d3054933e85256e2c5dc305"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/rivals/out/tables.json",
+   "sha256": "6ec407cd7e7ef0b807841f97b547cf10398badb646995f6394baca70ea4427da"
+  },
+  {
+   "path": "code/studies/simulation/consolidation/README.md",
+   "sha256": "c9f74b0eb93cc78455bb9596947b7c2b5e745b8fe1a0b2baaf0451fbce693691"
+  },
+  {
+   "path": "code/studies/simulation/consolidation/consolidation.py",
+   "sha256": "13411c4650b19130908857da0d7df2779f61ba04ac4eae40f372adf790e35dfd"
+  },
+  {
+   "path": "code/studies/simulation/consolidation/out/consolidation.json",
+   "sha256": "0d1c4492c7ea9c01e2e9c6b17e6445c46d3b1c75a9bbcbc7a66e54711c1e71d6"
+  },
+  {
+   "path": "code/studies/simulation/flight-aggregates/MEMORY.md",
+   "sha256": "f542b4bbcec9c2f74c37af596f536e17ea5a7afccf9a45bbf7e8458299a81470"
+  },
+  {
+   "path": "code/studies/simulation/flight-aggregates/README.md",
+   "sha256": "88d7b34076b9deb24082a30db586ee8fb0ecc932da31e48d0c373e2d012cbce5"
+  },
+  {
+   "path": "code/studies/simulation/flight-aggregates/flight_aggregates.py",
+   "sha256": "a311ccafbcf11611f963813cfe30dd10f8d44e28cd141084e54eaa223f7caa60"
+  },
+  {
+   "path": "code/studies/simulation/flight-aggregates/out/flight1-bridge06-harness.json",
+   "sha256": "29c6e159fbb8b88f10ed8fc5ac19f438302bc0c4118ae8eb011f6440ab33a486"
+  },
+  {
+   "path": "code/studies/simulation/flight-aggregates/out/flight1-bridge06.json",
+   "sha256": "eb5c283b64a1d828067f03cc709c8053e1b2aab34078a28426e94d06ba9606ad"
+  },
+  {
+   "path": "code/studies/simulation/flight-aggregates/out/flight2-algebra0607-halfB-secondaries.json",
+   "sha256": "e9ab8135a86ae05bced38279072e4201ed7789a53a2411fedab8730d102f838e"
+  },
+  {
+   "path": "code/studies/simulation/flight-aggregates/out/flight2-algebra0607-halfB.json",
+   "sha256": "d7312aea0cc1210a4c4e374e3d729e67f77903374e2f141d839d206bbc570592"
+  },
+  {
+   "path": "code/studies/simulation/flight-aggregates/out/reflight-algebra0607-halfA.json",
+   "sha256": "327f69b8fa4ca6aa6b7232070a7ba563bcc248973ffb9a101679e39d2ba365d8"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/FILES.tsv",
+   "sha256": "0ea58d4996b4017c27de7c724552c52e96c2ff5d0ccf8cf5bafd8d67f092b4bf"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/MEMORY.md",
+   "sha256": "f3744640015db312ec593c20f8050a1d64d635cb228335551d5196d11f223327"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/README.md",
+   "sha256": "a581ed11f90098c95629e6795444a86ae404dfeaaaf9442e746604060af28cd8"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/checks/EQUIVALENCE.md",
+   "sha256": "96deadb301cd47489d43398f0fa7192c17ca9aa614ee95e633496caf8a7342d1"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/decisions/D0029-final-calibration-settled-changes.md",
+   "sha256": "729b94dffb6ef4afef766e66e06e81b2c64a691e3e4c908ef2ac9cf56573bded"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/decisions/D0030-p8-reliability-matched.md",
+   "sha256": "c0fdd43e3002b9f35c374e3a4ab9c2df19630cf5be82a17c9f00df7b676b43d5"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/decisions/D0031-heldout-additions.md",
+   "sha256": "68931ce12afbec094716d4b02edcd02a4549dab2e262022832535d1cb4e93698"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/decisions/D0032-d0030-diagnosis-corrected.md",
+   "sha256": "e6714c8f3a220ce6a5f2b3b25ab6bdb3600732fe097dd811316c670ee7a73419"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/decisions/D0033-v1-registry-fixes.md",
+   "sha256": "66b86fe82b5b6530af2549f8a05172cfb758e37a97f7b178e29f95ac216c3539"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/decisions/D0034-cross-family-grades-on-full-text.md",
+   "sha256": "fe2e92f4c407904256f7d4f2f590ed8a937dcabbf6a9c6a2753962424da436b1"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/explorer_figures.py",
+   "sha256": "366d848c0e7d148c18fbdde3e64ed468d9ab2eb99a1b91a1d883bb67628b2f7b"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/code_anchors.yaml",
+   "sha256": "d5966ae3041c0c82862ed645d0d667bf1b7ac3c84bf6fe72f8d615859f2bb224"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/constants.yaml",
+   "sha256": "2b8c36cfe0713498de614296a33676a68cd6654059636ba7dbf60f703f3eb04b"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/constants_registry.py",
+   "sha256": "8ded12253fef0303b738d41c2d8aec3a8d4fa4e23551f37f84eb266beec947ca"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/final_calibration.py",
+   "sha256": "5dd05af50dcccfc84afe05a37697766c61a0d655aa45403783ca16292bd8ce7c"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/out/final-calibration/PLACEMENT.md",
+   "sha256": "5310203ffd569f8382b17840a63bb2639ffca36d155a3fa5fa4ac98463e94bb8"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/out/final-calibration/stage-c.json",
+   "sha256": "93ee77ac22d0df021632d66af9c220f4de085c91611c73722a3d3148f47d2fb0"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/out/final-calibration/stage-c.md",
+   "sha256": "b144357dfee7a6be762e0673470856de82cb591b30c866e10afec4e2238744c2"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/out/final-calibration/stage-j.json",
+   "sha256": "4ddad02207cab7ed7cc3a060cebef29c00feb9dfeea6090b68492469413d5058"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/out/final-calibration/stage-j.md",
+   "sha256": "6f96758be7a323197008db3449bc92e39915c5e903185e1ea50f8352a1fdb3e8"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/out/final-calibration/stage-s.json",
+   "sha256": "9e9744ecc152e41de318c43319e12949f050cb3cbf9a864daea4778517a0adaf"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/out/final-calibration/stage-s.md",
+   "sha256": "7fe7d7f57ad7d6cca6ed1949b8bcbf1ac216b15b9f97df995fc5b3ef82df2372"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/out/row26-b1/README.md",
+   "sha256": "306bda48cd4e03470c94d2cb6997efa664ead48eb8985aa344955d6ac1d4ed75"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/out/row26-b1/report.json",
+   "sha256": "c0b84d222ab3ac3ee861c4b3c067720246b2d252177714e905b1710f452a3011"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/out/row417/report.json",
+   "sha256": "634555b02ab462b098795a6a38f2ae3503d3865035b5e0fdc6c3cfd5d809a677"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/out/row417/report.md",
+   "sha256": "3f5fc277cb3b2f0588939caf8c944b040c4676d3d7743faada42433f8dade7a2"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/out/row425/report.json",
+   "sha256": "f326858d36c43506355259e993e46d6c76ce34c49b9b9d46324e8e3c6e068094"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/out/row426/report.json",
+   "sha256": "33a570fc7f98a9945d49b6cc55815249aabedc92dcb92d5e72cf892d6c46fcbe"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/out/row426/report.md",
+   "sha256": "40f604174e37c8c3c1e311c300fd96672078a9b52c3666705cd203c436f51eb3"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/row26_b1_advice.py",
+   "sha256": "c41822a101ec146bf861b7e18bdb0a50e9846e498cf34778ea011c0334538729"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/row417_e7_31.py",
+   "sha256": "38181fef8975109ad183cf9ca9c65be5be481744051057fe3651072ba15ef1f1"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/row425_split_half.py",
+   "sha256": "113470369e280bb0747b4d28a1eba21fedb3f50c93f2d8ec8320cc79efa47e02"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/row426_e7_variance.py",
+   "sha256": "313ea2a39a698f7b5dda902c2b00994b5a8b5e8a098cb9cf8d9f0efb51d5aceb"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/discrimination_v2.py",
+   "sha256": "860cda4c0a43ef763ba722b06f68360d1473a65bf3d936881dcb2c4390132073"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/e3_core.py",
+   "sha256": "989004cd28d52974d6b4aff9897b3cb9bf89153307cd8e8c1678dcddbb21d373"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/e3_forgetting_laws.py",
+   "sha256": "f6f5a8ad842e1d3d4ea891ec44d584d456d2f67fdda5dd4dd10340a249da0a57"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/emulator/emulator_v6.py",
+   "sha256": "82e95647c473eb63994cd3bef38d39b146eae28222182cfbe286dc4150187c97"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/emulator/out/v6/check.json",
+   "sha256": "914cf8876f1655226804dd6414e9e5c297e4576309f7e52f70c8de1afd643950"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/emulator/out/v6/computed-in.json",
+   "sha256": "9c7644bbfa6dfb8f8741b744efd798eb07182251958a990e80d8b68363ebd4ea"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/emulator/out/v6/corners.json",
+   "sha256": "c626fa89fff774f875cd3fefcca3b03a08621c2aaa79b1622e9b5ef3ea6669a9"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/emulator/out/v6/design.json",
+   "sha256": "c724a0fdfcdd4fabb151f219f2a2c3014bb86b16bf01c6fcaff933276cffb8c9"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/emulator/out/v6/emulator.json",
+   "sha256": "9c6cb4ae8729a0c8daf1c1633c28b7235ca3f6692beed27becc2e872cc13b9a9"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/emulator/out/v6/floor.json",
+   "sha256": "9ad12af55de7b9dfc723604458f7384428a61cfdbbd0690821002800329b6775"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/emulator/out/v6/freeze.json",
+   "sha256": "3d5526769b7e479901065df69e651cda10ae640f99d220b8e586109244a89304"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/emulator/out/v6/match.json",
+   "sha256": "5c202bda264f36c66aa6b328f3adcea0c4b1943a31a45f4eec1ddbb8b2c7d7c6"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/emulator/out/v6/placement.json",
+   "sha256": "551b0a447744ca1fa55caf54d0b091802e6b2d8da0fcd488d933dd8d1cf5e6e7"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/emulator/out/v6/runs.json",
+   "sha256": "e93a5dfe6222bcd885b7bcf4db1c1d78d8c0015f7ab972f3a23fc1d34c720849"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/emulator/out/v6/summary.json",
+   "sha256": "4c19755a86f3177503e45ace0e7beeae1de08653842fa46eb48233a2eaa06713"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/emulator/out/v6/trace.json",
+   "sha256": "c70735f358db7b97c3940e655c877ddcab893c13449689587cf49e76f35d5246"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/emulator/out/v6/worlds.json",
+   "sha256": "12f29d75a30b10dfa87e6fc01a0027461af7263899ebcbfb82d280917e3522b1"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/estimator.py",
+   "sha256": "86b4802dc1ddb2ad332c8b366f56329b4b68d598f1d20653ad07327ad94453d2"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flight.yaml",
+   "sha256": "ee0b3e5c716cdf1b409753120d303f6fae4bba7029ef8ffd6ed30577f1b46adb"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flight2.py",
+   "sha256": "13dcd75e204274892358e3d5f19eb7e629886d234c23b23850205ce680d70345"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/README.md",
+   "sha256": "b10ac3eb5c35b4b64c616fd003fa71b17a7a67bcc02f8d332a25e24b7858611d"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/compare_aggregate.py",
+   "sha256": "5eb55a125c59bb943a98124ad4fd0fb7159ddcc87d19519d73401a5d756fe82c"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/dry_flight.py",
+   "sha256": "61f52b6276ed150ca6f9e2a76b04e6cacfc93aed8682ab554b844ecfd4df74b7"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/flight1_bridge06.py",
+   "sha256": "ad530c895d317ccf5dfced7dacfe3e2882ec840b340d2b3c111b304dde6ab16a"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/flight2_secondaries.py",
+   "sha256": "3ac4bea5f31266d258eb9e41337dc0ca61b97be0e6f3252eb0a8c349211afd7a"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/flown_forgetting.py",
+   "sha256": "8a2b4110a82c5365bbd553ce0908d4058300d5084b97b921ccdd6a81f4e4f7b0"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/kt_check.py",
+   "sha256": "3fbdb91e9efd18ae62734514fa5c3bcdc210c66c9f06f98137f9d8b135b7a262"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/reflight.py",
+   "sha256": "042345f8ce786ef5bc0826bd6c857e21afe1fb2fa47402daba04d69bbd8776d5"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/reflight_floor_v3_longbins.py",
+   "sha256": "ea2d671778cd5eae58d676ebc973e087083375833c06dcb395d8b180a07e3a2f"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/reflight_floor_v3_rehearsal.py",
+   "sha256": "06ade09a6addc095fded2eba36ad8bb8224502707836bf22feec6724f3cdbec6"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/reflight_rehearsal.py",
+   "sha256": "5a3f43bdcb4d6faa921b9ffc938422b03800f24a73388083785d714df8316206"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/retention_v2.py",
+   "sha256": "2ef79cd29b08326e2ff79d853ba22eb0fc6327bd48e7511f123c673a8affd9a6"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/run_analyse.sh",
+   "sha256": "5d546254e7e73d4e14a10c61a8b7ab1551c02e2135472b831974e44bbc990377"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/run_harness.sh",
+   "sha256": "ef933f09151f8d9fb70123596ab1aa3fee6412bc94312adf1597e7f5af59fe5b"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/run_rest.sh",
+   "sha256": "045c48d0862d7858a9fad3c2d7a1a9c781edeacd0d8b6b3a17bf26257377dc96"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/score_reflight.py",
+   "sha256": "a0fabd85ad2f65b0ae29cd22694b703f70c922c10be5c349cfedb1561a6c5887"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/layout.py",
+   "sha256": "f6c3d22dc6675d314d2949fad9ee43e632b3891fbf1c550d8908c9e9b0ad7a88"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/mechanisms.yaml",
+   "sha256": "2695979136ff204aa073fabbe0c685d86f2f1d25ebdd03559d03803b38779f56"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/mechanisms_registry.py",
+   "sha256": "6b7f4b0afc2c1092e07e88c3d75aa66796f282834da8f758ab52ef3154db86dc"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/out/discrimination-v2/heldout-v4.json",
+   "sha256": "fe552700390a3ba63bc6fc59df87070b6a6c815ef70a8b69db9ec8a0ce9eb2ef"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/out/discrimination-v2/heldout-v4.md",
+   "sha256": "093c18f9e3b933ed53ba85022acdf5f0d6d7ce7a1d77590a285f2faf60ef4dc3"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/out/discrimination-v2/placement-v4.md",
+   "sha256": "ec24b81f6b3a78b02bd570a33eb00bc25ffd5e77b86f01fc3939e3f94e6d8e47"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/out/discrimination-v2/result-v4.json",
+   "sha256": "a631b6fa9b7896b8ea0b0d8d7b8d40557bbe741d1b6a92a14a8baffbcc1de498"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/out/release/component-appendix.md",
+   "sha256": "b8276219f926b334284edaadc5ab6dacba09e0115b704c05ff43d9c5091b64e3"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/out/release/disclosures-draft.md",
+   "sha256": "b2e82db448797dcfd883dbc0d9b519e13faeb1a0414b301e4e745d772d89ac35"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/preflight2.py",
+   "sha256": "fdb3ab1315841bbc901394f62b8339f8324dd44ce3c7a8226d737781802394f1"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/reflight_loader.py",
+   "sha256": "8a3e86527b36dc661628442121273aa67473fce3b18164147641993f3ae5d8de"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/reflight_split.py",
+   "sha256": "45519743922bebd0404c34e37f529e73d0f2777e143d9cf10bffb8c3a2f0139e"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/release/component_appendix.py",
+   "sha256": "326c0da0bce2a216c87c79b3ac1b861d15bdb6fd8c4c6977819ac1ce88849400"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/release_base.py",
+   "sha256": "a5dd3eb1d46ca027e28678902f406551e3cb8234af06fea90d825a7d1290a0f6"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/score_flight2.py",
+   "sha256": "111939cb78d33b6cbbbf9438a65de3c35bd26e9238c44955145fee55d540d338"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/score_preflight2.py",
+   "sha256": "489e551edb0aa7a5bca33040b136d2f8b356382aa873415b95c675df7eca747a"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/target_registry.py",
+   "sha256": "234ab3eb5ced71b15693196716a66ce8210383d960611a9832fc10023e9636fa"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/targets-2.yaml",
+   "sha256": "a3c4a566c5b4985691c5d4cb4ce2af963f3cb7b8321a749f7dfb42f747d06b9a"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/targets-3.yaml",
+   "sha256": "4083171c27ecd669dc506dee0c2b851ade048aa2fa21cd6e69edef5ecfe4478c"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/targets.yaml",
+   "sha256": "eb0ccd588bf7e86e40db29087b6255c98661ff82bfba721759697c4d43370ad1"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/world.py",
+   "sha256": "1c3782a9fdad02102cefb42f540e271164dfe91db0eabdef25706c0113f5d688"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/snapshot.py",
+   "sha256": "87aaa379d8472614ed10e3a8861d5fceb6b55e46509c4fcfe53abce793bcc313"
+  },
+  {
+   "path": "code/studies/simulation/pi-band-recount/README.md",
+   "sha256": "bccf1f4c3ec365c024a7080108707fe003185adcc744f2549c24a21f58bc14b1"
+  },
+  {
+   "path": "code/studies/simulation/pi-band-recount/out/feasibility.json",
+   "sha256": "b0bbe36a23b7fc7a3d7c9d7d3630bddfbc1943d1bf4d4d4f7e8f749842e03490"
+  },
+  {
+   "path": "code/studies/simulation/pi-band-recount/out/floor.json",
+   "sha256": "b5b2e2c3fff8a32e428c3971ecbd6a8017a002b4283fd345b131501022107941"
+  },
+  {
+   "path": "code/studies/simulation/pi-band-recount/out/recount-1.1.0-base.json",
+   "sha256": "f118c36abfcdec6b30c652bafddfed1b59843cfc3465413ec0dfaf3bf74fd98a"
+  },
+  {
+   "path": "code/studies/simulation/pi-band-recount/out/recount.json",
+   "sha256": "58369f395cc1c85d38615166ae52da6539386f528604f3ad702b51cfbe4ffcd4"
+  },
+  {
+   "path": "code/studies/simulation/pi-band-recount/pi_band_recount.py",
+   "sha256": "0c764a72736f0f997126aba73c24220556d1e18e46c67ed617075a303b49b995"
+  },
+  {
+   "path": "code/studies/simulation/release-1-1-0-reread/README.md",
+   "sha256": "859a5132b9cdaba48af74f111c3fdd46de4c275d27f2387aba1ba8cefd03471f"
+  },
+  {
+   "path": "code/studies/simulation/release-1-1-0-reread/out/rescore-3b3c-1.1.0-650ff54.json",
+   "sha256": "f0bb0fecb395d0acfb92a9f7b0d2f08a045bcf47b11ad1e795bf0479b19badf8"
+  },
+  {
+   "path": "code/studies/simulation/release-1-1-0-reread/out/rescore-3b3c-1.1.0.json",
+   "sha256": "be16e3f0caa146efff90ad0da8f8690e1608180640665193537ec6ef36365170"
+  },
+  {
+   "path": "code/studies/simulation/release-1-1-0-reread/out/rescore-3b3c-v1readings-e136119.json",
+   "sha256": "cee8fef99c100ecced78b8dc5c957a208596454f3fd90bb05a7458dfb5841e7f"
+  },
+  {
+   "path": "code/studies/simulation/release-1-1-0-reread/out/stage-c-b1-1.1.0.json",
+   "sha256": "d6f7d6e1fb7dca24b904e5b8726f823f70133c548ffef412b864488d39bea58d"
+  },
+  {
+   "path": "code/studies/simulation/release-1-1-0-reread/out/triage-ka.json",
+   "sha256": "859614d44bd3dd490395e8ede3008a4bb2e4483030c3aa59e2ce7875006f90fe"
+  },
+  {
+   "path": "code/studies/simulation/release-1-1-0-reread/reread.py",
+   "sha256": "055a7b5d01283c9cc68f7e62851018e6f47ec2ed36038289775092952ddabfd7"
+  },
+  {
+   "path": "code/studies/simulation/release-1-1-0-reread/triage_ka.py",
+   "sha256": "48d5b90446563aec38283e2912c0932aeca46672a1661a9afc10cc922d6ec08f"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/diag/out/row188-followup/result.json",
+   "sha256": "6775509eb8f6ea687c345cf0beaa5d62257e9ac66e479722a9ed4569c6686448"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/diag/out/row188-ks-edge/result.json",
+   "sha256": "d4ce28a6d9c48e978d4f0f3a682afa2c1fdbe3f79c7785eecfb49a8a03ed076f"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/diag/out/row204/report.json",
+   "sha256": "154d07032a91d4a0149bf895623a517dd30388ed0f5890ee50546f60af430386"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/diag/out/row403b/report.json",
+   "sha256": "ab043855a3f9e6917b8e0bb5c2d3acfc332f99df4ffebee024c4704094244471"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/diag/row188_followup.py",
+   "sha256": "afef33badc9f0cace412d211e6ffc6312af220c5ee56d538b232402370e8d1c2"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/diag/row188_ks_edge.py",
+   "sha256": "8a772284120975baeb786dd74d3b46973f788cbff87e3843e1159dec9a3ddaa8"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/diag/row204_goal_gaming.py",
+   "sha256": "c30cf928f648a1fa112e0f64a606e2085ca116ffbf38468912827c9bdee57687"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/diag/row262_fam_half.py",
+   "sha256": "4872305981131ae73fcb51241f75c6329c30effedae21af3c377a68065e48b71"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/diag/row403b_open_cells.py",
+   "sha256": "403b560a9786b1073d054b70669de7dd19590085dff9b48f1661d8ef2694a0ac"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/diag/v1_release_base_reread.py",
+   "sha256": "7cd4443c3b46b14844e91d1d4202d121691bca20ccaa8b509789e229ff49ac1a"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/judgement_screen.py",
+   "sha256": "fab4e8255c5ab5c6285e7278947d9d83012f9a8e3d0f8b7d1b9ca0785b0c1077"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/out/judgement-screen/screen.json",
+   "sha256": "378fe1e96d0b7028042fc26cdf0dfdf673c98126be6f4ca932d83d47e53051d3"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/out/release-next/d0072-rows.json",
+   "sha256": "432fe60122fd4d86f03435e7d2870f708d20c12638b66e52d9792c31aad4b541"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/out/release-next/d0072_rows.py",
+   "sha256": "ef437d0a2b0851a5d6c750963cc7f4810f26529fd7321d3d69372318767d1079"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/out/release-next/rescore_3b3c.py",
+   "sha256": "6e87f0e859ecd95009ce9b02226c7373333318638478c8e3fcc569e375a7990b"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/out/row262-fam-half/result.json",
+   "sha256": "14666e731504c7aa93c830bf524e9d00ddeeff2ad03e7f747634743fe898041b"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/out/v1-release-base-reread/result.json",
+   "sha256": "4da01489904a3049cd7c1d70e0eef0a77290c6c93bafeb59f44ecb63a84cc9cd"
+  },
+  {
+   "path": "notebooks/rq1-components.ipynb",
+   "sha256": "65d07066324e56136e3c9ad02ec4268bc113823712ef3b84c9ab52b569b437b7"
+  },
+  {
+   "path": "notebooks/rq2-calibration.ipynb",
+   "sha256": "cde1d868eafb3fb9563de541d4d49ec09f5ef2ef6d3e350964aa0af98ea62676"
+  },
+  {
+   "path": "notebooks/rq3-advice.ipynb",
+   "sha256": "f5b24f0c805ab954827f8bfc1c4b2ba2ca86d38098d78f634b752a544edda585"
+  },
+  {
+   "path": "notebooks/rq4-flights.ipynb",
+   "sha256": "db86e64b03c2dcfb7b06c396a1588c83a28e37f0b9dfe0565939985f304b6693"
+  },
+  {
+   "path": "protocol/learnersim-simulation-and-public-corpora/1.0.0.yaml",
+   "sha256": "7742e8677079eca72522d5f81a1b2df46f16e08b96d47cb6fe0daf642ac61775"
+  },
+  {
+   "path": "readiness/readiness.yaml",
+   "sha256": "7d0bce05bf3b6731a78792e4aef6b7466ca7cf9a0687ed3f446a2ca54000dc2f"
+  },
+  {
+   "path": "readiness/reproduction-8.md",
+   "sha256": "6c13376ad5cfd3774ce7c09c460c408e09324edb9d9489963238c02b928eef6d"
+  },
+  {
+   "path": "readiness/scope-audit-16.md",
+   "sha256": "b7478f2d2dcd576c60376931fefbf020fb0226a56fdaa34608d5fb1b45d1534d"
+  },
+  {
+   "path": "report/index.html",
+   "sha256": "6c94d9d812518b7fdfb0a7884c2cb805e7d4fca2ce95f5d8b9a8554b44911ade"
+  },
+  {
+   "path": "report/rq1-components.ipynb",
+   "sha256": "65d07066324e56136e3c9ad02ec4268bc113823712ef3b84c9ab52b569b437b7"
+  },
+  {
+   "path": "report/rq2-calibration.ipynb",
+   "sha256": "cde1d868eafb3fb9563de541d4d49ec09f5ef2ef6d3e350964aa0af98ea62676"
+  },
+  {
+   "path": "report/rq3-advice.ipynb",
+   "sha256": "f5b24f0c805ab954827f8bfc1c4b2ba2ca86d38098d78f634b752a544edda585"
+  },
+  {
+   "path": "report/rq4-flights.ipynb",
+   "sha256": "db86e64b03c2dcfb7b06c396a1588c83a28e37f0b9dfe0565939985f304b6693"
+  },
+  {
+   "path": "reproduce.py",
+   "sha256": "e18866cabc6da605371e3b603a871029002816ffa6392a78d8e45f38131256e5"
+  }
+ ],
+ "wiki": []
+}

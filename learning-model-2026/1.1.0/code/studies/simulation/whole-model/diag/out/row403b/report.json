@@ -1,0 +1,2973 @@
+{
+ "label": "DEVELOPMENT EVIDENCE ON SPENT SEEDS (R0155); a reading on the current release base, not a fit",
+ "commit": "e43c3a082966cb80181474f3c9072d21457f4c4a",
+ "base": {
+  "E6": {
+   "g": -0.021514655553153714,
+   "se": 0.002933291632924506,
+   "se_g": 0.002933291632924506,
+   "I3": [
+    -0.03031453045192723,
+    -0.012714780654380196
+   ],
+   "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+   "settled": true,
+   "sign_k3": "-",
+   "sensitivity": {
+    "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+   },
+   "d": -0.005375000000000004,
+   "se_d": 0.0007234956119684736
+  },
+  "E7": {
+   "g": -0.05900321529078315,
+   "se": 0.008506439613917602,
+   "se_g": 0.008506439613917602,
+   "I3": [
+    -0.08452253413253596,
+    -0.03348389644903035
+   ],
+   "label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+   "settled": false,
+   "sign_k3": "-",
+   "sensitivity": {
+    "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+   },
+   "d": -0.009883579917535775,
+   "se_d": 0.0014115391491793016
+  },
+  "E9": {
+   "g": -0.002391625140204576,
+   "se": 0.006445964913889418,
+   "se_g": 0.006445964913889418,
+   "I3": [
+    -0.02172951988187283,
+    0.01694626960146368
+   ],
+   "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+   "settled": true,
+   "sign_k3": "0",
+   "sensitivity": {
+    "0.02": "OPEN: SIGN NOT SETTLED",
+    "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+   },
+   "d": -0.0002459677419354765,
+   "se_d": 0.0008810034805612354
+  }
+ },
+ "margin": 0.05,
+ "margins_beside": [
+  0.02,
+  0.1
+ ],
+ "k": 3.0,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31
+ ],
+ "floor": {
+  "FL0_narrowing": {
+   "bc_equals_full": {
+    "0": true,
+    "1": true
+   },
+   "e10_equals_full": {
+    "0": true,
+    "1": true
+   },
+   "pass": true
+  },
+  "FL1_reproduces_row403_a1": {
+   "seeds": {
+    "0": {
+     "digest": true,
+     "E": true,
+     "comp": true
+    },
+    "1": {
+     "digest": true,
+     "E": true,
+     "comp": true
+    }
+   },
+   "pass": true
+  },
+  "FL2_determinism": {
+   "RELX_equals_REL": {
+    "0": true,
+    "1": true
+   },
+   "pass": true
+  },
+  "FL3_base": {
+   "bad": [],
+   "R0_took": true,
+   "pass": true,
+   "R56_POT_reaches_beside": {
+    "E6": false,
+    "E7": false,
+    "E9": false,
+    "E1": false,
+    "E2": false,
+    "E3": false,
+    "E10": false
+   }
+  },
+  "FL4_plants": {
+   "a_sign": {
+    "E6": {
+     "planted": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "negated": "SETTLED FOR ADVICE: ARM AHEAD",
+     "line": "ROW 403b: E6 (planted) CHANGED (SETTLED FOR ADVICE: REFERENCE AHEAD -> SETTLED FOR ADVICE: ARM AHEAD) [RECOMMENDATION CHANGES]",
+     "pass": true
+    },
+    "E7": {
+     "planted": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "negated": "SETTLED FOR ADVICE: ARM AHEAD",
+     "line": "ROW 403b: E7 (planted) CHANGED (SETTLED FOR ADVICE: REFERENCE AHEAD -> SETTLED FOR ADVICE: ARM AHEAD) [RECOMMENDATION CHANGES]",
+     "pass": true
+    },
+    "E9": {
+     "planted": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "negated": "SETTLED FOR ADVICE: ARM AHEAD",
+     "line": "ROW 403b: E9 (planted) CHANGED (SETTLED FOR ADVICE: REFERENCE AHEAD -> SETTLED FOR ADVICE: ARM AHEAD) [RECOMMENDATION CHANGES]",
+     "pass": true
+    }
+   },
+   "b_direction": {
+    "E6": {
+     "applicable": true,
+     "+0.10": {
+      "label": "SETTLED FOR ADVICE: ARM AHEAD",
+      "pass": true
+     },
+     "-0.10": {
+      "label": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+      "pass": true
+     },
+     "pass": true
+    },
+    "E9": {
+     "applicable": true,
+     "+0.10": {
+      "label": "SETTLED FOR ADVICE: ARM AHEAD",
+      "pass": true
+     },
+     "-0.10": {
+      "label": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+      "pass": true
+     },
+     "pass": true
+    }
+   },
+   "c_machinery": {
+    "E6": {
+     "verdict": "ROW 403b E6: RECOMMENDATION CHANGES AT PLANT+ (SETTLED FOR ADVICE: ARM AHEAD)",
+     "changes": [
+      "PLANT+"
+     ],
+     "pass": true
+    },
+    "E7": {
+     "verdict": "ROW 403b E7: BASE OPEN (OPEN: SIGN CLEAR, SIZE NOT SETTLED); NO END REVERSES ITS SIGN; OPEN AT PLANT+, SAME",
+     "changes": [],
+     "pass": true
+    },
+    "E9": {
+     "verdict": "ROW 403b E9: RECOMMENDATION CHANGES AT PLANT+ (SETTLED FOR ADVICE: ARM AHEAD)",
+     "changes": [
+      "PLANT+"
+     ],
+     "pass": true
+    }
+   },
+   "pass": true
+  },
+  "FL5_inert": {
+   "bc_bit_identical": {
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true,
+    "7": true
+   },
+   "e10_took": true,
+   "pass": true
+  },
+  "FL6_deranged_beside": {
+   "E6": {
+    "shift": 0.0,
+    "se_shift": 0.00438567949412665,
+    "moves": false
+   },
+   "E7": {
+    "shift": -1.119176436114069e-18,
+    "se_shift": 0.013440925379985608,
+    "moves": false
+   },
+   "E9": {
+    "shift": -8.953411488912552e-19,
+    "se_shift": 0.009578901817561785,
+    "moves": false
+   }
+  },
+  "checks": {
+   "FL0": true,
+   "FL1": true,
+   "FL2": true,
+   "FL3": true,
+   "FL4": true,
+   "FL5": true
+  }
+ },
+ "E10_reproduction": {
+  "g": -0.013615339089530724,
+  "se": 0.00027801437401641944,
+  "row403_a1_g": -0.013615339089530724,
+  "differing_seeds": [],
+  "line": "ROW 403b E10 REPRODUCTION: EQUALS ROW 403 A1 ON ALL 31 SEEDS (g -0.0136; HELD OUT OF THE ADVICE, R0822)"
+ },
+ "base_lines": [
+  "ROW 403b BASE E6: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b: E6 base UNCHANGED (SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE)",
+  "ROW 403b BASE E7: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+  "ROW 403b: E7 base UNCHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED)",
+  "ROW 403b BASE E9: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b: E9 base UNCHANGED (SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE)"
+ ],
+ "ends": {
+  "E6": {
+   "G_STAB_lo": {
+    "g": -0.022139279683576877,
+    "se": 0.0028705472675102455,
+    "I3": [
+     -0.030750921486107613,
+     -0.013527637881046141
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.005604838709677433,
+    "se_d": 0.0007178034738630346,
+    "shift": -0.0006246241304231636,
+    "se_shift": 0.0038681698774779556,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E6 AT G_STAB_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at G_STAB_lo CHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "G_STAB_hi": {
+    "g": -0.02962338923524986,
+    "se": 0.0026606992745958043,
+    "I3": [
+     -0.037605487059037275,
+     -0.021641291411462447
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.007457661290322584,
+    "se_d": 0.0006825542234504539,
+    "shift": -0.008108733682096142,
+    "se_shift": 0.0042694665343803,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E6 AT G_STAB_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at G_STAB_hi CHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "S0_lo": {
+    "g": -0.023997402821976356,
+    "se": 0.003003237407442266,
+    "I3": [
+     -0.033007115044303155,
+     -0.014987690599649559
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.006072580645161282,
+    "se_d": 0.0007650983446157442,
+    "shift": -0.0024827472688226447,
+    "se_shift": 0.004113817695734726,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E6 AT S0_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at S0_lo CHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "S0_hi": {
+    "g": -0.02203268012607113,
+    "se": 0.0029056872682169037,
+    "I3": [
+     -0.030749741930721844,
+     -0.013315618321420421
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.005504032258064515,
+    "se_d": 0.0007110278573613066,
+    "shift": -0.000518024572917414,
+    "se_shift": 0.003770519176747143,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "line": "ROW 403b E6 AT S0_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at S0_hi UNCHANGED (SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) (old at 8 seeds)"
+   },
+   "NOTICE_K_lo": {
+    "g": -0.02046272520906651,
+    "se": 0.002421537010823783,
+    "I3": [
+     -0.02772733624153786,
+     -0.013198114176595162
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.005000000000000014,
+    "se_d": 0.0005743670546269666,
+    "shift": 0.0010519303440872057,
+    "se_shift": 0.003983761917234776,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E6 AT NOTICE_K_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at NOTICE_K_lo CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "NOTICE_K_hi": {
+    "g": -0.023614024740239468,
+    "se": 0.0036103493618021344,
+    "I3": [
+     -0.03444507282564587,
+     -0.012782976654833064
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.005977822580645166,
+    "se_d": 0.0009457457640903493,
+    "shift": -0.002099369187085755,
+    "se_shift": 0.004244434572837324,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E6 AT NOTICE_K_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at NOTICE_K_hi CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "REFUTE_lo": {
+    "g": -0.02377876874670786,
+    "se": 0.003097644449709442,
+    "I3": [
+     -0.03307170209583619,
+     -0.014485835397579534
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.005963709677419359,
+    "se_d": 0.0007565449981905914,
+    "shift": -0.0022641131935541487,
+    "se_shift": 0.004439218268020744,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E6 AT REFUTE_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at REFUTE_lo CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "REFUTE_hi": {
+    "g": -0.02295366409337733,
+    "se": 0.0036709331232468536,
+    "I3": [
+     -0.033966463463117894,
+     -0.011940864723636768
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.0057459677419354725,
+    "se_d": 0.0008872696556858011,
+    "shift": -0.0014390085402236177,
+    "se_shift": 0.004656961125871615,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E6 AT REFUTE_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at REFUTE_hi CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "SKIP_PAV_lo": {
+    "g": -0.02292668186420279,
+    "se": 0.0036780370785991392,
+    "I3": [
+     -0.033960793100000206,
+     -0.011892570628405373
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.005719758064516117,
+    "se_d": 0.0009224776300201647,
+    "shift": -0.0014120263110490759,
+    "se_shift": 0.004754873890698268,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E6 AT SKIP_PAV_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at SKIP_PAV_lo CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "SKIP_PAV_hi": {
+    "g": -0.023653304835651746,
+    "se": 0.0028750028638154803,
+    "I3": [
+     -0.032278313427098186,
+     -0.015028296244205305
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.005929435483870955,
+    "se_d": 0.0007328387296156605,
+    "shift": -0.002138649282498028,
+    "se_shift": 0.0038365388245316,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E6 AT SKIP_PAV_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at SKIP_PAV_hi CHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "MIS_K_lo": {
+    "g": -0.020921159011633012,
+    "se": 0.0034986555322506197,
+    "I3": [
+     -0.031417125608384874,
+     -0.010425192414881154
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.005258064516129025,
+    "se_d": 0.0008572985884472984,
+    "shift": 0.0005934965415207052,
+    "se_shift": 0.00448988313796762,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E6 AT MIS_K_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at MIS_K_lo CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "MIS_K_hi": {
+    "g": -0.02603425720220733,
+    "se": 0.003426031226465472,
+    "I3": [
+     -0.03631235088160374,
+     -0.015756163522810913
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.006574596774193537,
+    "se_d": 0.0008554970266406853,
+    "shift": -0.004519601649053615,
+    "se_shift": 0.004169361887282995,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E6 AT MIS_K_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at MIS_K_hi CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "PK0_lo": {
+    "g": -0.027004883038352065,
+    "se": 0.002942478576164376,
+    "I3": [
+     -0.03583231876684519,
+     -0.018177447309858936
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.006790322580645163,
+    "se_d": 0.0007228773407412875,
+    "shift": -0.0054902274851983505,
+    "se_shift": 0.003619256961754381,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E6 AT PK0_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at PK0_lo CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "PK0_hi": {
+    "g": -0.03245691259191888,
+    "se": 0.004097559909507828,
+    "I3": [
+     -0.044749592320442365,
+     -0.020164232863395394
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.00818951612903225,
+    "se_d": 0.0010113829788117041,
+    "shift": -0.01094225703876516,
+    "se_shift": 0.004012923914156345,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E6 AT PK0_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at PK0_hi CHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "SC_MAX_lo": {
+    "g": -0.021308687550154463,
+    "se": 0.0032193069045027044,
+    "I3": [
+     -0.030966608263662578,
+     -0.01165076683664635
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.00539516129032257,
+    "se_d": 0.000829781006019088,
+    "shift": 0.00020596800299925154,
+    "se_shift": 0.0040309900791872955,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E6 AT SC_MAX_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at SC_MAX_lo CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "SC_MAX_hi": {
+    "g": -0.026038856639845596,
+    "se": 0.0034958663245775803,
+    "I3": [
+     -0.03652645561357834,
+     -0.015551257666112855
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.006481854838709674,
+    "se_d": 0.0008881367620859808,
+    "shift": -0.004524201086691877,
+    "se_shift": 0.004581780505688343,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E6 AT SC_MAX_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at SC_MAX_hi CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "ANSWER_AI_P_lo": {
+    "g": -0.028773435798151063,
+    "se": 0.002356087204671358,
+    "I3": [
+     -0.03584169741216514,
+     -0.021705174184136988
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.007175403225806434,
+    "se_d": 0.0005725830115050317,
+    "shift": -0.007258780244997347,
+    "se_shift": 0.003905563171741558,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E6 AT ANSWER_AI_P_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at ANSWER_AI_P_lo CHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "ANSWER_AI_P_hi": {
+    "g": -0.024798799049545416,
+    "se": 0.0033647495108740672,
+    "I3": [
+     -0.034893047582167616,
+     -0.014704550516923215
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.006249999999999998,
+    "se_d": 0.0008437836014814649,
+    "shift": -0.003284143496391703,
+    "se_shift": 0.0040842954195177755,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E6 AT ANSWER_AI_P_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at ANSWER_AI_P_hi CHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "G_UNANCHORED_lo": {
+    "g": -0.02741651197264472,
+    "se": 0.003008373634877471,
+    "I3": [
+     -0.03644163287727713,
+     -0.018391391068012308
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.006875000000000008,
+    "se_d": 0.0007676189883596714,
+    "shift": -0.005901856419491006,
+    "se_shift": 0.0037375110050874567,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E6 AT G_UNANCHORED_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at G_UNANCHORED_lo CHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "G_UNANCHORED_hi": {
+    "g": -0.022978330434744225,
+    "se": 0.0029484430034962972,
+    "I3": [
+     -0.03182365944523312,
+     -0.014133001424255333
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.005804435483870952,
+    "se_d": 0.0007347505584853892,
+    "shift": -0.0014636748815905142,
+    "se_shift": 0.0036481270874077617,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E6 AT G_UNANCHORED_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at G_UNANCHORED_hi CHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "G_LESSON_lo": {
+    "g": -0.027302417809577834,
+    "se": 0.003368011061405207,
+    "I3": [
+     -0.03740645099379346,
+     -0.017198384625362214
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.0064979838709677395,
+    "se_d": 0.0008216629922546046,
+    "shift": -0.0057877622564241156,
+    "se_shift": 0.0036613685013774395,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E6 AT G_LESSON_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at G_LESSON_lo CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "G_LESSON_hi": {
+    "g": -0.01963264546176127,
+    "se": 0.0031133315148096897,
+    "I3": [
+     -0.028972640006190337,
+     -0.0102926509173322
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.005302419354838697,
+    "se_d": 0.000846805234966112,
+    "shift": 0.0018820100913924432,
+    "se_shift": 0.003872075055891745,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "line": "ROW 403b E6 AT G_LESSON_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at G_LESSON_hi UNCHANGED (SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) (old at 8 seeds)"
+   },
+   "PROF_RATE_lo": {
+    "g": -0.026906762947909644,
+    "se": 0.0029509694698724147,
+    "I3": [
+     -0.03575967135752689,
+     -0.018053854538292398
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.006719758064516122,
+    "se_d": 0.0007110629192971934,
+    "shift": -0.005392107394755926,
+    "se_shift": 0.004237678017572418,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E6 AT PROF_RATE_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at PROF_RATE_lo CHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "PROF_RATE_hi": {
+    "g": -0.021606993279956594,
+    "se": 0.003289477106333569,
+    "I3": [
+     -0.0314754245989573,
+     -0.011738561960955888
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.005429435483870968,
+    "se_d": 0.0008377875345736928,
+    "shift": -9.233772680287898e-05,
+    "se_shift": 0.004746812702459782,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E6 AT PROF_RATE_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at PROF_RATE_hi CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "SLOT_TAU_lo": {
+    "g": -0.024987894781131944,
+    "se": 0.0030225412266148837,
+    "I3": [
+     -0.0340555184609766,
+     -0.01592027110128729
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.006300403225806456,
+    "se_d": 0.0007670301011250554,
+    "shift": -0.0034732392279782265,
+    "se_shift": 0.0038439814634298884,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E6 AT SLOT_TAU_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at SLOT_TAU_lo CHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "SLOT_TAU_hi": {
+    "g": -0.027091526965432995,
+    "se": 0.003136575750040276,
+    "I3": [
+     -0.03650125421555382,
+     -0.01768179971531217
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.006840725806451611,
+    "se_d": 0.00079067481041656,
+    "shift": -0.005576871412279279,
+    "se_shift": 0.003882233549642424,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E6 AT SLOT_TAU_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at SLOT_TAU_hi CHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "phase.order_interleaved": {
+    "g": -0.021689391081444413,
+    "se": 0.0027501293543606845,
+    "I3": [
+     -0.029939779144526467,
+     -0.013439003018362358
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.005967741935483887,
+    "se_d": 0.000757350133821504,
+    "shift": -0.00017473552829070074,
+    "se_shift": 0.004165348757215818,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "line": "ROW 403b E6 AT phase.order_interleaved: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at phase.order_interleaved UNCHANGED (SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) (old at 8 seeds)"
+   },
+   "phase.hints_off": {
+    "g": -0.025204164824102128,
+    "se": 0.003261431794080429,
+    "I3": [
+     -0.034988460206343414,
+     -0.01541986944186084
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.006381048387096764,
+    "se_d": 0.0008147526405262737,
+    "shift": -0.0036895092709484135,
+    "se_shift": 0.004391081802828796,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E6 AT phase.hints_off: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at phase.hints_off CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "pop.prior_attainment_novice": {
+    "g": -0.021514655553153714,
+    "se": 0.002933291632924506,
+    "I3": [
+     -0.03031453045192723,
+     -0.012714780654380196
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.005375000000000004,
+    "se_d": 0.0007234956119684736,
+    "shift": 0.0,
+    "se_shift": 0.0,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": false,
+    "old_8_seeds": null,
+    "line": "ROW 403b E6 AT pop.prior_attainment_novice: DOES NOT REACH"
+   },
+   "pop.prior_attainment_advanced": {
+    "g": -0.021514655553153714,
+    "se": 0.002933291632924506,
+    "I3": [
+     -0.03031453045192723,
+     -0.012714780654380196
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.005375000000000004,
+    "se_d": 0.0007234956119684736,
+    "shift": 0.0,
+    "se_shift": 0.0,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": false,
+    "old_8_seeds": null,
+    "line": "ROW 403b E6 AT pop.prior_attainment_advanced: DOES NOT REACH"
+   },
+   "CHOOSE_NEWEST_lo": {
+    "g": -0.02158868399965565,
+    "se": 0.0026793440301507068,
+    "I3": [
+     -0.029626716090107773,
+     -0.01355065190920353
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.0054637096774193495,
+    "se_d": 0.0006835835059127899,
+    "shift": -7.402844650193149e-05,
+    "se_shift": 0.004168002749304769,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E6 AT CHOOSE_NEWEST_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at CHOOSE_NEWEST_lo CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "CHOOSE_NEWEST_hi": {
+    "g": -0.027608039049888913,
+    "se": 0.003235228924790929,
+    "I3": [
+     -0.0373137258242617,
+     -0.017902352275516127
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.006929435483870962,
+    "se_d": 0.0008167575688081139,
+    "shift": -0.006093383496735201,
+    "se_shift": 0.00441725692865566,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E6 AT CHOOSE_NEWEST_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at CHOOSE_NEWEST_hi CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "CHOOSE_COMPOSITE_lo": {
+    "g": -0.023002710732381488,
+    "se": 0.003597686965923081,
+    "I3": [
+     -0.03379577163015073,
+     -0.012209649834612243
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.005764112903225813,
+    "se_d": 0.0008919617028851648,
+    "shift": -0.0014880551792277696,
+    "se_shift": 0.004067305273282617,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E6 AT CHOOSE_COMPOSITE_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at CHOOSE_COMPOSITE_lo CHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "CHOOSE_COMPOSITE_hi": {
+    "g": -0.02461229536589357,
+    "se": 0.003024842923028885,
+    "I3": [
+     -0.033686824134980226,
+     -0.015537766596806918
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.006310483870967752,
+    "se_d": 0.0007356917180610292,
+    "shift": -0.0030976398127398543,
+    "se_shift": 0.004374700289698633,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E6 AT CHOOSE_COMPOSITE_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E6 at CHOOSE_COMPOSITE_hi CHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   }
+  },
+  "E7": {
+   "G_STAB_lo": {
+    "g": -0.07381427715621566,
+    "se": 0.008913248726775692,
+    "I3": [
+     -0.10055402333654273,
+     -0.04707453097588859
+    ],
+    "label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "settled": false,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "OPEN: SIGN CLEAR, SIZE NOT SETTLED"
+    },
+    "d": -0.012442396313364093,
+    "se_d": 0.0015066726206264505,
+    "shift": -0.0148110618654325,
+    "se_shift": 0.010535092841773367,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E7 AT G_STAB_lo: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "vs_old": "ROW 403b: E7 at G_STAB_lo UNCHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED) (old at 8 seeds)"
+   },
+   "G_STAB_hi": {
+    "g": -0.08925494860894624,
+    "se": 0.009605394124207503,
+    "I3": [
+     -0.11807113098156875,
+     -0.06043876623632373
+    ],
+    "label": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "OPEN: SIGN CLEAR, SIZE NOT SETTLED"
+    },
+    "d": -0.014879941789958783,
+    "se_d": 0.0016151705229662558,
+    "shift": -0.030251733318163082,
+    "se_shift": 0.01361264573813413,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E7 AT G_STAB_hi: SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "vs_old": "ROW 403b: E7 at G_STAB_hi CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: REFERENCE AHEAD) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "S0_lo": {
+    "g": -0.07407789966424552,
+    "se": 0.008670300901418649,
+    "I3": [
+     -0.10008880236850147,
+     -0.048066996959989575
+    ],
+    "label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "settled": false,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "OPEN: SIGN CLEAR, SIZE NOT SETTLED"
+    },
+    "d": -0.012581857870482672,
+    "se_d": 0.0014827421915998976,
+    "shift": -0.01507468437346237,
+    "se_shift": 0.010916855284291743,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E7 AT S0_lo: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "vs_old": "ROW 403b: E7 at S0_lo UNCHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED) (old at 8 seeds)"
+   },
+   "S0_hi": {
+    "g": -0.08067940286668619,
+    "se": 0.007941116624793139,
+    "I3": [
+     -0.1045027527410656,
+     -0.056856052992306776
+    ],
+    "label": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "OPEN: SIGN CLEAR, SIZE NOT SETTLED"
+    },
+    "d": -0.013267038564152315,
+    "se_d": 0.0012931237401750237,
+    "shift": -0.021676187575903033,
+    "se_shift": 0.01140623511887936,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E7 AT S0_hi: SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "vs_old": "ROW 403b: E7 at S0_hi CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: REFERENCE AHEAD) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "NOTICE_K_lo": {
+    "g": -0.06647837362620959,
+    "se": 0.007636276004435251,
+    "I3": [
+     -0.08938720163951534,
+     -0.04356954561290384
+    ],
+    "label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "settled": false,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.011059907834101369,
+    "se_d": 0.0012944252883091785,
+    "shift": -0.007475158335426443,
+    "se_shift": 0.011513572050250895,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E7 AT NOTICE_K_lo: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "vs_old": "ROW 403b: E7 at NOTICE_K_lo CHANGED (OPEN: SIGN NOT SETTLED -> OPEN: SIGN CLEAR, SIZE NOT SETTLED) [OPEN, OTHER KIND] (old at 8 seeds)"
+   },
+   "NOTICE_K_hi": {
+    "g": -0.08081014893031799,
+    "se": 0.010212162701522082,
+    "I3": [
+     -0.11144663703488424,
+     -0.05017366082575174
+    ],
+    "label": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "OPEN: SIGN CLEAR, SIZE NOT SETTLED"
+    },
+    "d": -0.013824884792626712,
+    "se_d": 0.0017492063749813644,
+    "shift": -0.02180693363953486,
+    "se_shift": 0.012050408452603387,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E7 AT NOTICE_K_hi: SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "vs_old": "ROW 403b: E7 at NOTICE_K_hi CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: REFERENCE AHEAD) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "REFUTE_lo": {
+    "g": -0.08923515380718211,
+    "se": 0.010975925246717724,
+    "I3": [
+     -0.12216292954733528,
+     -0.05630737806702894
+    ],
+    "label": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "OPEN: SIGN CLEAR, SIZE NOT SETTLED"
+    },
+    "d": -0.01464346349745331,
+    "se_d": 0.001768635641503497,
+    "shift": -0.030231938516398948,
+    "se_shift": 0.014148294756203562,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E7 AT REFUTE_lo: SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "vs_old": "ROW 403b: E7 at REFUTE_lo CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: REFERENCE AHEAD) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "REFUTE_hi": {
+    "g": -0.08109532672438663,
+    "se": 0.010829874134876044,
+    "I3": [
+     -0.11358494912901476,
+     -0.0486057043197585
+    ],
+    "label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "settled": false,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "OPEN: SIGN CLEAR, SIZE NOT SETTLED"
+    },
+    "d": -0.013715740965316518,
+    "se_d": 0.0018617153255146921,
+    "shift": -0.022092111433603498,
+    "se_shift": 0.012038568065758797,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E7 AT REFUTE_hi: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "vs_old": "ROW 403b: E7 at REFUTE_hi UNCHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED) (old at 8 seeds)"
+   },
+   "SKIP_PAV_lo": {
+    "g": -0.06351364590483043,
+    "se": 0.008708458628209187,
+    "I3": [
+     -0.08963902178945798,
+     -0.03738827002020287
+    ],
+    "label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "settled": false,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.010647586708707243,
+    "se_d": 0.0014898384559319973,
+    "shift": -0.0045104306140472585,
+    "se_shift": 0.01196147181648583,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E7 AT SKIP_PAV_lo: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "vs_old": "ROW 403b: E7 at SKIP_PAV_lo CHANGED (OPEN: SIGN NOT SETTLED -> OPEN: SIGN CLEAR, SIZE NOT SETTLED) [OPEN, OTHER KIND] (old at 8 seeds)"
+   },
+   "SKIP_PAV_hi": {
+    "g": -0.07292037859022288,
+    "se": 0.009039345097292008,
+    "I3": [
+     -0.1000384138820989,
+     -0.045802343298346856
+    ],
+    "label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "settled": false,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "OPEN: SIGN CLEAR, SIZE NOT SETTLED"
+    },
+    "d": -0.011914867814698032,
+    "se_d": 0.0014398634350353211,
+    "shift": -0.013917163299439723,
+    "se_shift": 0.011115256962220335,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E7 AT SKIP_PAV_hi: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "vs_old": "ROW 403b: E7 at SKIP_PAV_hi UNCHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED) (old at 8 seeds)"
+   },
+   "MIS_K_lo": {
+    "g": -0.07747021183715462,
+    "se": 0.01083872105610312,
+    "I3": [
+     -0.10998637500546399,
+     -0.04495404866884526
+    ],
+    "label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "settled": false,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "OPEN: SIGN CLEAR, SIZE NOT SETTLED"
+    },
+    "d": -0.012885035168566584,
+    "se_d": 0.0018398194702408343,
+    "shift": -0.018466996546371482,
+    "se_shift": 0.012375764299012248,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E7 AT MIS_K_lo: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "vs_old": "ROW 403b: E7 at MIS_K_lo UNCHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED) (old at 8 seeds)"
+   },
+   "MIS_K_hi": {
+    "g": -0.09162110681139207,
+    "se": 0.01116935001605079,
+    "I3": [
+     -0.12512915685954445,
+     -0.058113056763239704
+    ],
+    "label": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "OPEN: SIGN CLEAR, SIZE NOT SETTLED"
+    },
+    "d": -0.015298326461314576,
+    "se_d": 0.0018516518008407977,
+    "shift": -0.03261789152060891,
+    "se_shift": 0.013411275676404944,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E7 AT MIS_K_hi: SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "vs_old": "ROW 403b: E7 at MIS_K_hi CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: REFERENCE AHEAD) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "PK0_lo": {
+    "g": -0.0784906044140591,
+    "se": 0.00913320900367727,
+    "I3": [
+     -0.10589023142509091,
+     -0.05109097740302729
+    ],
+    "label": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "OPEN: SIGN CLEAR, SIZE NOT SETTLED"
+    },
+    "d": -0.013436817851079284,
+    "se_d": 0.001524581739653914,
+    "shift": -0.019487389123275935,
+    "se_shift": 0.009199733540882566,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E7 AT PK0_lo: SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "vs_old": "ROW 403b: E7 at PK0_lo CHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED -> SETTLED FOR ADVICE: REFERENCE AHEAD) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "PK0_hi": {
+    "g": -0.07919080388069052,
+    "se": 0.011090885462556191,
+    "I3": [
+     -0.1124634602683591,
+     -0.04591814749302195
+    ],
+    "label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "settled": false,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "OPEN: SIGN CLEAR, SIZE NOT SETTLED"
+    },
+    "d": -0.013412563667232627,
+    "se_d": 0.0018732517036415418,
+    "shift": -0.020187588589907355,
+    "se_shift": 0.012995092845104424,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E7 AT PK0_hi: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "vs_old": "ROW 403b: E7 at PK0_hi UNCHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED) (old at 8 seeds)"
+   },
+   "SC_MAX_lo": {
+    "g": -0.06344603168932382,
+    "se": 0.009812224306723455,
+    "I3": [
+     -0.09288270460949419,
+     -0.03400935876915345
+    ],
+    "label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "settled": false,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.010683967984477342,
+    "se_d": 0.0016448415769800017,
+    "shift": -0.0044428163985406645,
+    "se_shift": 0.012272273405195905,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E7 AT SC_MAX_lo: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "vs_old": "ROW 403b: E7 at SC_MAX_lo UNCHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED) (old at 8 seeds)"
+   },
+   "SC_MAX_hi": {
+    "g": -0.08124591022686986,
+    "se": 0.011424762003095739,
+    "I3": [
+     -0.11552019623615709,
+     -0.04697162421758264
+    ],
+    "label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "settled": false,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "OPEN: SIGN CLEAR, SIZE NOT SETTLED"
+    },
+    "d": -0.013364055299539174,
+    "se_d": 0.0018753963775146104,
+    "shift": -0.0222426949360867,
+    "se_shift": 0.016167769590967544,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E7 AT SC_MAX_hi: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "vs_old": "ROW 403b: E7 at SC_MAX_hi CHANGED (OPEN: SIGN NOT SETTLED -> OPEN: SIGN CLEAR, SIZE NOT SETTLED) [OPEN, OTHER KIND] (old at 8 seeds)"
+   },
+   "ANSWER_AI_P_lo": {
+    "g": -0.10550281601329992,
+    "se": 0.008301022746196677,
+    "I3": [
+     -0.13040588425188995,
+     -0.08059974777470988
+    ],
+    "label": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "OPEN: SIGN CLEAR, SIZE NOT SETTLED"
+    },
+    "d": -0.017760126121756002,
+    "se_d": 0.001458742644730757,
+    "shift": -0.046499600722516764,
+    "se_shift": 0.012372761530330845,
+    "moves": true,
+    "paired_label": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E7 AT ANSWER_AI_P_lo: SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "vs_old": "ROW 403b: E7 at ANSWER_AI_P_lo CHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED -> SETTLED FOR ADVICE: REFERENCE AHEAD) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "ANSWER_AI_P_hi": {
+    "g": -0.08534387979450489,
+    "se": 0.012242694306070485,
+    "I3": [
+     -0.12207196271271634,
+     -0.048615796876293436
+    ],
+    "label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "settled": false,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "OPEN: SIGN CLEAR, SIZE NOT SETTLED"
+    },
+    "d": -0.014358476837254417,
+    "se_d": 0.0020839158675250687,
+    "shift": -0.026340664503721713,
+    "se_shift": 0.014854911887200565,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E7 AT ANSWER_AI_P_hi: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "vs_old": "ROW 403b: E7 at ANSWER_AI_P_hi UNCHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED) (old at 8 seeds)"
+   },
+   "G_UNANCHORED_lo": {
+    "g": -0.0886819986098378,
+    "se": 0.010832157295332765,
+    "I3": [
+     -0.1211784704958361,
+     -0.05618552672383951
+    ],
+    "label": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "OPEN: SIGN CLEAR, SIZE NOT SETTLED"
+    },
+    "d": -0.014788988600533595,
+    "se_d": 0.0017174584075816397,
+    "shift": -0.02967878331905465,
+    "se_shift": 0.013989899934550994,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E7 AT G_UNANCHORED_lo: SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "vs_old": "ROW 403b: E7 at G_UNANCHORED_lo CHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED -> SETTLED FOR ADVICE: REFERENCE AHEAD) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "G_UNANCHORED_hi": {
+    "g": -0.08263777346902536,
+    "se": 0.010731797817445838,
+    "I3": [
+     -0.11483316692136288,
+     -0.05044238001668784
+    ],
+    "label": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "OPEN: SIGN CLEAR, SIZE NOT SETTLED"
+    },
+    "d": -0.013242784380305595,
+    "se_d": 0.0017678940434887223,
+    "shift": -0.023634558178242195,
+    "se_shift": 0.011856932330257072,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E7 AT G_UNANCHORED_hi: SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "vs_old": "ROW 403b: E7 at G_UNANCHORED_hi CHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED -> SETTLED FOR ADVICE: REFERENCE AHEAD) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "G_LESSON_lo": {
+    "g": -0.09563835837588082,
+    "se": 0.009154486567855837,
+    "I3": [
+     -0.12310181807944834,
+     -0.0681748986723133
+    ],
+    "label": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "OPEN: SIGN CLEAR, SIZE NOT SETTLED"
+    },
+    "d": -0.016371574096531664,
+    "se_d": 0.0015680084436903914,
+    "shift": -0.036635143085097674,
+    "se_shift": 0.013097175785010837,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E7 AT G_LESSON_lo: SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "vs_old": "ROW 403b: E7 at G_LESSON_lo CHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED -> SETTLED FOR ADVICE: REFERENCE AHEAD) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "G_LESSON_hi": {
+    "g": -0.07002632670429988,
+    "se": 0.00985510997462249,
+    "I3": [
+     -0.09959165662816735,
+     -0.04046099678043241
+    ],
+    "label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "settled": false,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.011181178753334962,
+    "se_d": 0.0015333779435804519,
+    "shift": -0.011023111413516721,
+    "se_shift": 0.011265627103565915,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E7 AT G_LESSON_hi: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "vs_old": "ROW 403b: E7 at G_LESSON_hi UNCHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED) (old at 8 seeds)"
+   },
+   "PROF_RATE_lo": {
+    "g": -0.08301819320669916,
+    "se": 0.008099450368044516,
+    "I3": [
+     -0.1073165443108327,
+     -0.05871984210256562
+    ],
+    "label": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "OPEN: SIGN CLEAR, SIZE NOT SETTLED"
+    },
+    "d": -0.013927965073975243,
+    "se_d": 0.0013865717966113564,
+    "shift": -0.024014977915916003,
+    "se_shift": 0.013422227783792675,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E7 AT PROF_RATE_lo: SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "vs_old": "ROW 403b: E7 at PROF_RATE_lo CHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED -> SETTLED FOR ADVICE: REFERENCE AHEAD) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "PROF_RATE_hi": {
+    "g": -0.07274575707181793,
+    "se": 0.010547975811066621,
+    "I3": [
+     -0.1043896845050178,
+     -0.04110182963861807
+    ],
+    "label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "settled": false,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "OPEN: SIGN CLEAR, SIZE NOT SETTLED"
+    },
+    "d": -0.01219379092893524,
+    "se_d": 0.0018172532558768846,
+    "shift": -0.013742541781034776,
+    "se_shift": 0.01377789055272955,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E7 AT PROF_RATE_hi: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "vs_old": "ROW 403b: E7 at PROF_RATE_hi CHANGED (OPEN: SIGN NOT SETTLED -> OPEN: SIGN CLEAR, SIZE NOT SETTLED) [OPEN, OTHER KIND] (old at 8 seeds)"
+   },
+   "SLOT_TAU_lo": {
+    "g": -0.07797763354030904,
+    "se": 0.00992631778314491,
+    "I3": [
+     -0.10775658688974377,
+     -0.04819868019087431
+    ],
+    "label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "settled": false,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "OPEN: SIGN CLEAR, SIZE NOT SETTLED"
+    },
+    "d": -0.01298205190395342,
+    "se_d": 0.001664606267986125,
+    "shift": -0.018974418249525882,
+    "se_shift": 0.013850573200516041,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E7 AT SLOT_TAU_lo: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "vs_old": "ROW 403b: E7 at SLOT_TAU_lo UNCHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED) (old at 8 seeds)"
+   },
+   "SLOT_TAU_hi": {
+    "g": -0.08225914086743481,
+    "se": 0.012084372012305417,
+    "I3": [
+     -0.11851225690435106,
+     -0.04600602483051856
+    ],
+    "label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "settled": false,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "OPEN: SIGN CLEAR, SIZE NOT SETTLED"
+    },
+    "d": -0.01403710890128547,
+    "se_d": 0.0020515172405079444,
+    "shift": -0.02325592557665165,
+    "se_shift": 0.013666216875199706,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E7 AT SLOT_TAU_hi: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "vs_old": "ROW 403b: E7 at SLOT_TAU_hi CHANGED (OPEN: SIGN NOT SETTLED -> OPEN: SIGN CLEAR, SIZE NOT SETTLED) [OPEN, OTHER KIND] (old at 8 seeds)"
+   },
+   "phase.order_interleaved": {
+    "g": -0.07508957209335793,
+    "se": 0.008765803745251299,
+    "I3": [
+     -0.10138698332911182,
+     -0.04879216085760403
+    ],
+    "label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "settled": false,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "OPEN: SIGN CLEAR, SIZE NOT SETTLED"
+    },
+    "d": -0.01327310211011398,
+    "se_d": 0.0015417989014420753,
+    "shift": -0.01608635680257479,
+    "se_shift": 0.01266929488269453,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E7 AT phase.order_interleaved: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "vs_old": "ROW 403b: E7 at phase.order_interleaved CHANGED (OPEN: SIGN NOT SETTLED -> OPEN: SIGN CLEAR, SIZE NOT SETTLED) [OPEN, OTHER KIND] (old at 8 seeds)"
+   },
+   "phase.hints_off": {
+    "g": -0.104604886465937,
+    "se": 0.009760839792232677,
+    "I3": [
+     -0.13388740584263503,
+     -0.07532236708923898
+    ],
+    "label": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "OPEN: SIGN CLEAR, SIZE NOT SETTLED"
+    },
+    "d": -0.016747513946155753,
+    "se_d": 0.0016200617761170633,
+    "shift": -0.04560167117515386,
+    "se_shift": 0.01260526518465668,
+    "moves": true,
+    "paired_label": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E7 AT phase.hints_off: SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "vs_old": "ROW 403b: E7 at phase.hints_off CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: REFERENCE AHEAD) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "pop.prior_attainment_novice": {
+    "g": -0.05900321529078315,
+    "se": 0.008506439613917602,
+    "I3": [
+     -0.08452253413253596,
+     -0.03348389644903035
+    ],
+    "label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "settled": false,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.009883579917535775,
+    "se_d": 0.0014115391491793016,
+    "shift": 0.0,
+    "se_shift": 0.0,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": false,
+    "old_8_seeds": null,
+    "line": "ROW 403b E7 AT pop.prior_attainment_novice: DOES NOT REACH"
+   },
+   "pop.prior_attainment_advanced": {
+    "g": -0.05900321529078315,
+    "se": 0.008506439613917602,
+    "I3": [
+     -0.08452253413253596,
+     -0.03348389644903035
+    ],
+    "label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "settled": false,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.009883579917535775,
+    "se_d": 0.0014115391491793016,
+    "shift": 0.0,
+    "se_shift": 0.0,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": false,
+    "old_8_seeds": null,
+    "line": "ROW 403b E7 AT pop.prior_attainment_advanced: DOES NOT REACH"
+   },
+   "CHOOSE_NEWEST_lo": {
+    "g": -0.08549198877506688,
+    "se": 0.008385024475351886,
+    "I3": [
+     -0.11064706220112253,
+     -0.06033691534901122
+    ],
+    "label": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "OPEN: SIGN CLEAR, SIZE NOT SETTLED"
+    },
+    "d": -0.014431239388794525,
+    "se_d": 0.0015051409915020839,
+    "shift": -0.026488773484283728,
+    "se_shift": 0.009857100792006726,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "line": "ROW 403b E7 AT CHOOSE_NEWEST_lo: SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "vs_old": "ROW 403b: E7 at CHOOSE_NEWEST_lo UNCHANGED (SETTLED FOR ADVICE: REFERENCE AHEAD) (old at 8 seeds)"
+   },
+   "CHOOSE_NEWEST_hi": {
+    "g": -0.09345902407322072,
+    "se": 0.011276027745845494,
+    "I3": [
+     -0.1272871073107572,
+     -0.05963094083568424
+    ],
+    "label": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "OPEN: SIGN CLEAR, SIZE NOT SETTLED"
+    },
+    "d": -0.015486296386126606,
+    "se_d": 0.00185871702256226,
+    "shift": -0.03445580878243756,
+    "se_shift": 0.012594327332091962,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E7 AT CHOOSE_NEWEST_hi: SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "vs_old": "ROW 403b: E7 at CHOOSE_NEWEST_hi CHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED -> SETTLED FOR ADVICE: REFERENCE AHEAD) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "CHOOSE_COMPOSITE_lo": {
+    "g": -0.09089448388591327,
+    "se": 0.011815313430169845,
+    "I3": [
+     -0.1263404241764228,
+     -0.055448543595403736
+    ],
+    "label": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "OPEN: SIGN CLEAR, SIZE NOT SETTLED"
+    },
+    "d": -0.01514067426631093,
+    "se_d": 0.002011863473152074,
+    "shift": -0.03189126859513013,
+    "se_shift": 0.01487111918294543,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "line": "ROW 403b E7 AT CHOOSE_COMPOSITE_lo: SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "vs_old": "ROW 403b: E7 at CHOOSE_COMPOSITE_lo CHANGED (OPEN: SIGN CLEAR, SIZE NOT SETTLED -> SETTLED FOR ADVICE: REFERENCE AHEAD) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "CHOOSE_COMPOSITE_hi": {
+    "g": -0.08859509856335918,
+    "se": 0.010322911557424022,
+    "I3": [
+     -0.11956383323563124,
+     -0.05762636389108711
+    ],
+    "label": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: REFERENCE AHEAD",
+     "0.1": "OPEN: SIGN CLEAR, SIZE NOT SETTLED"
+    },
+    "d": -0.014528256124181448,
+    "se_d": 0.0016616881920975832,
+    "shift": -0.02959188327257602,
+    "se_shift": 0.013194157455588275,
+    "moves": false,
+    "paired_label": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E7 AT CHOOSE_COMPOSITE_hi: SETTLED FOR ADVICE: REFERENCE AHEAD",
+    "vs_old": "ROW 403b: E7 at CHOOSE_COMPOSITE_hi CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: REFERENCE AHEAD) [NOW SETTLED] (old at 8 seeds)"
+   }
+  },
+  "E9": {
+   "G_STAB_lo": {
+    "g": -0.003554780933351567,
+    "se": 0.005897712749668535,
+    "I3": [
+     -0.02124791918235717,
+     0.014138357315654038
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.00047580645161289737,
+    "se_d": 0.0008075306960700535,
+    "shift": -0.0011631557931469916,
+    "se_shift": 0.007105700462681984,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E9 AT G_STAB_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at G_STAB_lo CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "G_STAB_hi": {
+    "g": -0.005944229137792222,
+    "se": 0.006501104955466272,
+    "I3": [
+     -0.025447544004191035,
+     0.013559085728606594
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.0007399193548386756,
+    "se_d": 0.000863334764217098,
+    "shift": -0.0035526039975876467,
+    "se_shift": 0.007978590530677171,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E9 AT G_STAB_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at G_STAB_hi CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "S0_lo": {
+    "g": -0.007792082584546077,
+    "se": 0.00554165928429328,
+    "I3": [
+     -0.024417060437425916,
+     0.008832895268333762
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.0010645161290322627,
+    "se_d": 0.0007712899178369462,
+    "shift": -0.0054004574443414985,
+    "se_shift": 0.006221765427786846,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "line": "ROW 403b E9 AT S0_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at S0_lo UNCHANGED (SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) (old at 8 seeds)"
+   },
+   "S0_hi": {
+    "g": -0.0020935823285106042,
+    "se": 0.005614108329898969,
+    "I3": [
+     -0.01893590731820751,
+     0.014748742661186302
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.00026612903225808177,
+    "se_d": 0.0007937294560774606,
+    "shift": 0.00029804281169397315,
+    "se_shift": 0.009166375530931201,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E9 AT S0_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at S0_hi CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "NOTICE_K_lo": {
+    "g": -0.0030834756764145893,
+    "se": 0.007476410116031016,
+    "I3": [
+     -0.02551270602450764,
+     0.01934575467167846
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.00053830645161292,
+    "se_d": 0.0010107772639142284,
+    "shift": -0.0006918505362100128,
+    "se_shift": 0.010445561053350982,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E9 AT NOTICE_K_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at NOTICE_K_lo CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "NOTICE_K_hi": {
+    "g": -0.0002446925749461919,
+    "se": 0.004396988513969514,
+    "I3": [
+     -0.013435658116854734,
+     0.012946272966962349
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -4.435483870967074e-05,
+    "se_d": 0.0006121062039734353,
+    "shift": 0.002146932565258386,
+    "se_shift": 0.0074421092608741475,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E9 AT NOTICE_K_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at NOTICE_K_hi CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "REFUTE_lo": {
+    "g": -0.012089792849256733,
+    "se": 0.0063476339234992026,
+    "I3": [
+     -0.03113269461975434,
+     0.006953108921240875
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.001508064516129031,
+    "se_d": 0.0008619209815034527,
+    "shift": -0.00969816770905216,
+    "se_shift": 0.00689549767438007,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E9 AT REFUTE_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at REFUTE_lo CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "REFUTE_hi": {
+    "g": -0.009805057898959878,
+    "se": 0.006721548952941911,
+    "I3": [
+     -0.029969704757785612,
+     0.010359588959865856
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.0011774193548387232,
+    "se_d": 0.0009113563350341479,
+    "shift": -0.0074134327587553,
+    "se_shift": 0.006738039523902288,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E9 AT REFUTE_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at REFUTE_hi CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "SKIP_PAV_lo": {
+    "g": -0.010377325207254191,
+    "se": 0.005650858255094704,
+    "I3": [
+     -0.027329899972538305,
+     0.006575249558029921
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.0013608870967741734,
+    "se_d": 0.0007835608816296638,
+    "shift": -0.007985700067049616,
+    "se_shift": 0.008161435640094607,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E9 AT SKIP_PAV_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at SKIP_PAV_lo CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "SKIP_PAV_hi": {
+    "g": 0.004633486141497034,
+    "se": 0.006979667842520793,
+    "I3": [
+     -0.016305517386065345,
+     0.025572489669059416
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": 0.0005887096774193653,
+    "se_d": 0.0009643980647522851,
+    "shift": 0.00702511128170161,
+    "se_shift": 0.010118052684609115,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E9 AT SKIP_PAV_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at SKIP_PAV_hi CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "MIS_K_lo": {
+    "g": -0.01000568341379257,
+    "se": 0.006588208766492093,
+    "I3": [
+     -0.02977030971326885,
+     0.009758942885683708
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.0012197580645161336,
+    "se_d": 0.0008880832125447182,
+    "shift": -0.007614058273587997,
+    "se_shift": 0.006564349900729769,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E9 AT MIS_K_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at MIS_K_lo CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "MIS_K_hi": {
+    "g": -0.005007411797549857,
+    "se": 0.007610898325665629,
+    "I3": [
+     -0.027840106774546743,
+     0.01782528317944703
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.0005342741935483918,
+    "se_d": 0.0010418084797674853,
+    "shift": -0.0026157866573452812,
+    "se_shift": 0.006595885839113159,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E9 AT MIS_K_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at MIS_K_hi CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "PK0_lo": {
+    "g": -0.0008537344005168049,
+    "se": 0.00649433363169341,
+    "I3": [
+     -0.020336735295597035,
+     0.018629266494563423
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -7.459677419354285e-05,
+    "se_d": 0.0008890831865416466,
+    "shift": 0.001537890739687772,
+    "se_shift": 0.0024776370488826123,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "line": "ROW 403b E9 AT PK0_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at PK0_lo UNCHANGED (SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) (old at 8 seeds)"
+   },
+   "PK0_hi": {
+    "g": -0.0014722456155467172,
+    "se": 0.006233007113490831,
+    "I3": [
+     -0.020171266956019212,
+     0.017226775724925775
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.00014516129032256825,
+    "se_d": 0.0008560416761369639,
+    "shift": 0.0009193795246578593,
+    "se_shift": 0.0018362202118463048,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "line": "ROW 403b E9 AT PK0_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at PK0_hi UNCHANGED (SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) (old at 8 seeds)"
+   },
+   "SC_MAX_lo": {
+    "g": -0.0017672739360519998,
+    "se": 0.007312185350756403,
+    "I3": [
+     -0.02370382998832121,
+     0.02016928211621721
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.00015322580645160677,
+    "se_d": 0.0009938437802747004,
+    "shift": 0.0006243512041525758,
+    "se_shift": 0.008208894463151388,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E9 AT SC_MAX_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at SC_MAX_lo CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "SC_MAX_hi": {
+    "g": -0.014771361673194918,
+    "se": 0.006353109997008471,
+    "I3": [
+     -0.03383069166422033,
+     0.0042879683178304925
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.0018951612903225796,
+    "se_d": 0.000860817214055672,
+    "shift": -0.01237973653299034,
+    "se_shift": 0.007106033504771339,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E9 AT SC_MAX_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at SC_MAX_hi CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "ANSWER_AI_P_lo": {
+    "g": -0.006317773919896237,
+    "se": 0.00570269269384411,
+    "I3": [
+     -0.02342585200142857,
+     0.010790304161636094
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.0008729838709677452,
+    "se_d": 0.0007737854897393212,
+    "shift": -0.00392614877969166,
+    "se_shift": 0.00798854583787771,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E9 AT ANSWER_AI_P_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at ANSWER_AI_P_lo CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "ANSWER_AI_P_hi": {
+    "g": 0.006175034511627669,
+    "se": 0.006275855279046526,
+    "I3": [
+     -0.012652531325511907,
+     0.025002600348767248
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": 0.0008790322580645339,
+    "se_d": 0.000882451639582515,
+    "shift": 0.008566659651832243,
+    "se_shift": 0.008030591664825799,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E9 AT ANSWER_AI_P_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at ANSWER_AI_P_hi CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "G_UNANCHORED_lo": {
+    "g": 0.008016377773307591,
+    "se": 0.006943032464421772,
+    "I3": [
+     -0.012812719619957723,
+     0.028845475166572904
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": 0.0010282258064516089,
+    "se_d": 0.0009596480523201663,
+    "shift": 0.010408002913512166,
+    "se_shift": 0.010000338098924857,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "line": "ROW 403b E9 AT G_UNANCHORED_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at G_UNANCHORED_lo UNCHANGED (SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) (old at 8 seeds)"
+   },
+   "G_UNANCHORED_hi": {
+    "g": 0.00944799607871005,
+    "se": 0.0066872116514714265,
+    "I3": [
+     -0.010613638875704228,
+     0.02950963103312433
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": 0.0012600806451612974,
+    "se_d": 0.0009123328797020133,
+    "shift": 0.011839621218914628,
+    "se_shift": 0.008329791097253614,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E9 AT G_UNANCHORED_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at G_UNANCHORED_hi CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "G_LESSON_lo": {
+    "g": 0.0033305890499220935,
+    "se": 0.0065479197839393285,
+    "I3": [
+     -0.016313170301895892,
+     0.022974348401740077
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": 0.00046572580645160906,
+    "se_d": 0.000907220877374078,
+    "shift": 0.005722214190126669,
+    "se_shift": 0.010059576838797482,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E9 AT G_LESSON_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at G_LESSON_lo CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "G_LESSON_hi": {
+    "g": 0.0032276013355486397,
+    "se": 0.006169176149564347,
+    "I3": [
+     -0.015279927113144404,
+     0.021735129784241684
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": 0.00044556451612903244,
+    "se_d": 0.0008690888173494658,
+    "shift": 0.005619226475753215,
+    "se_shift": 0.009273991524634657,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E9 AT G_LESSON_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at G_LESSON_hi CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "PROF_RATE_lo": {
+    "g": -0.002391625140204576,
+    "se": 0.006445964913889418,
+    "I3": [
+     -0.02172951988187283,
+     0.01694626960146368
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.0002459677419354765,
+    "se_d": 0.0008810034805612354,
+    "shift": 0.0,
+    "se_shift": 0.0,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": false,
+    "old_8_seeds": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "line": "ROW 403b E9 AT PROF_RATE_lo: DOES NOT REACH",
+    "vs_old": "ROW 403b: E9 at PROF_RATE_lo UNCHANGED (SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) (old at 8 seeds)"
+   },
+   "PROF_RATE_hi": {
+    "g": -0.002391625140204576,
+    "se": 0.006445964913889418,
+    "I3": [
+     -0.02172951988187283,
+     0.01694626960146368
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.0002459677419354765,
+    "se_d": 0.0008810034805612354,
+    "shift": 0.0,
+    "se_shift": 0.0,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": false,
+    "old_8_seeds": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "line": "ROW 403b E9 AT PROF_RATE_hi: DOES NOT REACH",
+    "vs_old": "ROW 403b: E9 at PROF_RATE_hi UNCHANGED (SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) (old at 8 seeds)"
+   },
+   "SLOT_TAU_lo": {
+    "g": -0.01436314917634118,
+    "se": 0.0075714696905757484,
+    "I3": [
+     -0.037077558248068423,
+     0.008351259895386067
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.0018044354838709668,
+    "se_d": 0.0010459926647448181,
+    "shift": -0.011971524036136605,
+    "se_shift": 0.004612803227542505,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E9 AT SLOT_TAU_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at SLOT_TAU_lo CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "SLOT_TAU_hi": {
+    "g": -0.013591514272051193,
+    "se": 0.006102799424222517,
+    "I3": [
+     -0.031899912544718745,
+     0.004716884000616359
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.001782258064516126,
+    "se_d": 0.0008509061374613176,
+    "shift": -0.011199889131846618,
+    "se_shift": 0.007349622963701865,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E9 AT SLOT_TAU_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at SLOT_TAU_hi CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "phase.order_interleaved": {
+    "g": -0.006120824859469391,
+    "se": 0.006066186719712064,
+    "I3": [
+     -0.024319385018605585,
+     0.012077735299666801
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.0009072580645160954,
+    "se_d": 0.0009554063718724657,
+    "shift": -0.0037291997192648147,
+    "se_shift": 0.006966597950500584,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E9 AT phase.order_interleaved: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at phase.order_interleaved CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "phase.hints_off": {
+    "g": -0.019753468576716365,
+    "se": 0.005900006568873861,
+    "I3": [
+     -0.03745348828333795,
+     -0.0020534488700947803
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "-",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.0026048387096773975,
+    "se_d": 0.0008089063782062415,
+    "shift": -0.01736184343651179,
+    "se_shift": 0.006484710489260685,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E9 AT phase.hints_off: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at phase.hints_off CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "pop.prior_attainment_novice": {
+    "g": 0.0015374719662282488,
+    "se": 0.01539586800920543,
+    "I3": [
+     -0.04465013206138804,
+     0.04772507599384454
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": 0.0003069330765527447,
+    "se_d": 0.00168387996676826,
+    "shift": 0.003929097106432825,
+    "se_shift": 0.012821445776211625,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E9 AT pop.prior_attainment_novice: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at pop.prior_attainment_novice CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "pop.prior_attainment_advanced": {
+    "g": -0.012998185813035747,
+    "se": 0.01422009175098267,
+    "I3": [
+     -0.05565846106598376,
+     0.02966208943991227
+    ],
+    "label": "OPEN: SIGN NOT SETTLED",
+    "settled": false,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.0014128062090710627,
+    "se_d": 0.0016169754019403802,
+    "shift": -0.01060656067283117,
+    "se_shift": 0.01230142763694906,
+    "moves": false,
+    "paired_label": "OPEN: SIGN NOT SETTLED",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E9 AT pop.prior_attainment_advanced: OPEN: SIGN NOT SETTLED",
+    "vs_old": "ROW 403b: E9 at pop.prior_attainment_advanced UNCHANGED (OPEN: SIGN NOT SETTLED) (old at 8 seeds)"
+   },
+   "CHOOSE_NEWEST_lo": {
+    "g": -0.011207212053691872,
+    "se": 0.006754982650226473,
+    "I3": [
+     -0.031472160004371294,
+     0.009057735896987548
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.001360887096774195,
+    "se_d": 0.0009218620018102225,
+    "shift": -0.008815586913487298,
+    "se_shift": 0.006533371722670021,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E9 AT CHOOSE_NEWEST_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at CHOOSE_NEWEST_lo CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "CHOOSE_NEWEST_hi": {
+    "g": -0.010255965314638033,
+    "se": 0.006745463043327073,
+    "I3": [
+     -0.030492354444619254,
+     0.009980423815343187
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": -0.0011834677419354763,
+    "se_d": 0.0009160399348996193,
+    "shift": -0.007864340174433458,
+    "se_shift": 0.007588548898332926,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E9 AT CHOOSE_NEWEST_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at CHOOSE_NEWEST_hi CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "CHOOSE_COMPOSITE_lo": {
+    "g": 0.006351872171032704,
+    "se": 0.0059874014179286394,
+    "I3": [
+     -0.011610332082753215,
+     0.02431407642481862
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": 0.0007923387096774243,
+    "se_d": 0.000819768907046861,
+    "shift": 0.008743497311237282,
+    "se_shift": 0.010600885541365727,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E9 AT CHOOSE_COMPOSITE_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at CHOOSE_COMPOSITE_lo CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   },
+   "CHOOSE_COMPOSITE_hi": {
+    "g": 0.013330536853025399,
+    "se": 0.006469160510790514,
+    "I3": [
+     -0.006076944679346141,
+     0.03273801838539694
+    ],
+    "label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "settled": true,
+    "sign_k3": "0",
+    "sensitivity": {
+     "0.02": "OPEN: SIGN NOT SETTLED",
+     "0.1": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+    },
+    "d": 0.0017822580645161404,
+    "se_d": 0.0008820704683986129,
+    "shift": 0.01572216199322998,
+    "se_shift": 0.009706156391242534,
+    "moves": false,
+    "paired_label": "SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "reaches": true,
+    "old_8_seeds": "OPEN: SIGN NOT SETTLED",
+    "line": "ROW 403b E9 AT CHOOSE_COMPOSITE_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+    "vs_old": "ROW 403b: E9 at CHOOSE_COMPOSITE_hi CHANGED (OPEN: SIGN NOT SETTLED -> SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE) [NOW SETTLED] (old at 8 seeds)"
+   }
+  }
+ },
+ "end_lines": [
+  "ROW 403b E6 AT G_STAB_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT G_STAB_lo: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+  "ROW 403b E9 AT G_STAB_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT G_STAB_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT G_STAB_hi: SETTLED FOR ADVICE: REFERENCE AHEAD",
+  "ROW 403b E9 AT G_STAB_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT S0_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT S0_lo: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+  "ROW 403b E9 AT S0_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT S0_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT S0_hi: SETTLED FOR ADVICE: REFERENCE AHEAD",
+  "ROW 403b E9 AT S0_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT NOTICE_K_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT NOTICE_K_lo: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+  "ROW 403b E9 AT NOTICE_K_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT NOTICE_K_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT NOTICE_K_hi: SETTLED FOR ADVICE: REFERENCE AHEAD",
+  "ROW 403b E9 AT NOTICE_K_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT REFUTE_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT REFUTE_lo: SETTLED FOR ADVICE: REFERENCE AHEAD",
+  "ROW 403b E9 AT REFUTE_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT REFUTE_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT REFUTE_hi: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+  "ROW 403b E9 AT REFUTE_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT SKIP_PAV_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT SKIP_PAV_lo: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+  "ROW 403b E9 AT SKIP_PAV_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT SKIP_PAV_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT SKIP_PAV_hi: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+  "ROW 403b E9 AT SKIP_PAV_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT MIS_K_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT MIS_K_lo: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+  "ROW 403b E9 AT MIS_K_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT MIS_K_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT MIS_K_hi: SETTLED FOR ADVICE: REFERENCE AHEAD",
+  "ROW 403b E9 AT MIS_K_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT PK0_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT PK0_lo: SETTLED FOR ADVICE: REFERENCE AHEAD",
+  "ROW 403b E9 AT PK0_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT PK0_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT PK0_hi: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+  "ROW 403b E9 AT PK0_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT SC_MAX_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT SC_MAX_lo: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+  "ROW 403b E9 AT SC_MAX_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT SC_MAX_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT SC_MAX_hi: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+  "ROW 403b E9 AT SC_MAX_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT ANSWER_AI_P_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT ANSWER_AI_P_lo: SETTLED FOR ADVICE: REFERENCE AHEAD",
+  "ROW 403b E9 AT ANSWER_AI_P_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT ANSWER_AI_P_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT ANSWER_AI_P_hi: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+  "ROW 403b E9 AT ANSWER_AI_P_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT G_UNANCHORED_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT G_UNANCHORED_lo: SETTLED FOR ADVICE: REFERENCE AHEAD",
+  "ROW 403b E9 AT G_UNANCHORED_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT G_UNANCHORED_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT G_UNANCHORED_hi: SETTLED FOR ADVICE: REFERENCE AHEAD",
+  "ROW 403b E9 AT G_UNANCHORED_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT G_LESSON_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT G_LESSON_lo: SETTLED FOR ADVICE: REFERENCE AHEAD",
+  "ROW 403b E9 AT G_LESSON_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT G_LESSON_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT G_LESSON_hi: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+  "ROW 403b E9 AT G_LESSON_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT PROF_RATE_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT PROF_RATE_lo: SETTLED FOR ADVICE: REFERENCE AHEAD",
+  "ROW 403b E9 AT PROF_RATE_lo: DOES NOT REACH",
+  "ROW 403b E6 AT PROF_RATE_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT PROF_RATE_hi: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+  "ROW 403b E9 AT PROF_RATE_hi: DOES NOT REACH",
+  "ROW 403b E6 AT SLOT_TAU_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT SLOT_TAU_lo: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+  "ROW 403b E9 AT SLOT_TAU_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT SLOT_TAU_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT SLOT_TAU_hi: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+  "ROW 403b E9 AT SLOT_TAU_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT phase.order_interleaved: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT phase.order_interleaved: OPEN: SIGN CLEAR, SIZE NOT SETTLED",
+  "ROW 403b E9 AT phase.order_interleaved: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT phase.hints_off: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT phase.hints_off: SETTLED FOR ADVICE: REFERENCE AHEAD",
+  "ROW 403b E9 AT phase.hints_off: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT pop.prior_attainment_novice: DOES NOT REACH",
+  "ROW 403b E7 AT pop.prior_attainment_novice: DOES NOT REACH",
+  "ROW 403b E9 AT pop.prior_attainment_novice: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT pop.prior_attainment_advanced: DOES NOT REACH",
+  "ROW 403b E7 AT pop.prior_attainment_advanced: DOES NOT REACH",
+  "ROW 403b E9 AT pop.prior_attainment_advanced: OPEN: SIGN NOT SETTLED",
+  "ROW 403b E6 AT CHOOSE_NEWEST_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT CHOOSE_NEWEST_lo: SETTLED FOR ADVICE: REFERENCE AHEAD",
+  "ROW 403b E9 AT CHOOSE_NEWEST_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT CHOOSE_NEWEST_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT CHOOSE_NEWEST_hi: SETTLED FOR ADVICE: REFERENCE AHEAD",
+  "ROW 403b E9 AT CHOOSE_NEWEST_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT CHOOSE_COMPOSITE_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT CHOOSE_COMPOSITE_lo: SETTLED FOR ADVICE: REFERENCE AHEAD",
+  "ROW 403b E9 AT CHOOSE_COMPOSITE_lo: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E6 AT CHOOSE_COMPOSITE_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE",
+  "ROW 403b E7 AT CHOOSE_COMPOSITE_hi: SETTLED FOR ADVICE: REFERENCE AHEAD",
+  "ROW 403b E9 AT CHOOSE_COMPOSITE_hi: SETTLED FOR ADVICE: NO MATERIAL DIFFERENCE"
+ ],
+ "verdicts": {
+  "E6": "ROW 403b E6: SETTLED FOR ADVICE AT EVERY END (NO MATERIAL DIFFERENCE; 32 ends, 31 seeds)",
+  "E7": "ROW 403b E7: BASE OPEN (OPEN: SIGN CLEAR, SIZE NOT SETTLED); NO END REVERSES ITS SIGN; SETTLED REFERENCE AHEAD AT G_STAB_hi, S0_hi, NOTICE_K_hi, REFUTE_lo, MIS_K_hi, PK0_lo, ANSWER_AI_P_lo, G_UNANCHORED_lo, G_UNANCHORED_hi, G_LESSON_lo, PROF_RATE_lo, phase.hints_off, CHOOSE_NEWEST_lo, CHOOSE_NEWEST_hi, CHOOSE_COMPOSITE_lo, CHOOSE_COMPOSITE_hi; OPEN AT G_STAB_lo, S0_lo, NOTICE_K_lo, REFUTE_hi, SKIP_PAV_lo, SKIP_PAV_hi, MIS_K_lo, PK0_hi, SC_MAX_lo, SC_MAX_hi, ANSWER_AI_P_hi, G_LESSON_hi, PROF_RATE_hi, SLOT_TAU_lo, SLOT_TAU_hi, phase.order_interleaved",
+  "E9": "ROW 403b E9: NOT RESOLVED AT 31 SEEDS AT pop.prior_attainment_advanced (NO END SETTLES IN ANOTHER CLASS)"
+ },
+ "advice_line": "ROW 403b ADVICE: NO ADVICE LABEL CHANGES",
+ "not_reaching": {
+  "E6": [
+   "pop.prior_attainment_novice",
+   "pop.prior_attainment_advanced"
+  ],
+  "E7": [
+   "pop.prior_attainment_novice",
+   "pop.prior_attainment_advanced"
+  ],
+  "E9": [
+   "PROF_RATE_lo",
+   "PROF_RATE_hi"
+  ]
+ },
+ "largest": {
+  "E6": [
+   "PK0_hi",
+   0.022981028781234196
+  ],
+  "E7": [
+   "ANSWER_AI_P_lo",
+   0.0836178853135093
+  ],
+  "E9": [
+   "pop.prior_attainment_advanced",
+   0.04751084358367835
+  ]
+ },
+ "moved_3se": {
+  "E6": [],
+  "E7": [
+   "ANSWER_AI_P_lo",
+   "phase.hints_off"
+  ],
+  "E9": []
+ },
+ "verdict": "ROW 403b: FLOOR PASS; ROW 403b E6: SETTLED FOR ADVICE AT EVERY END (NO MATERIAL DIFFERENCE; 32 ends, 31 seeds) | ROW 403b E7: BASE OPEN (OPEN: SIGN CLEAR, SIZE NOT SETTLED); NO END REVERSES ITS SIGN; SETTLED REFERENCE AHEAD AT G_STAB_hi, S0_hi, NOTICE_K_hi, REFUTE_lo, MIS_K_hi, PK0_lo, ANSWER_AI_P_lo, G_UNANCHORED_lo, G_UNANCHORED_hi, G_LESSON_lo, PROF_RATE_lo, phase.hints_off, CHOOSE_NEWEST_lo, CHOOSE_NEWEST_hi, CHOOSE_COMPOSITE_lo, CHOOSE_COMPOSITE_hi; OPEN AT G_STAB_lo, S0_lo, NOTICE_K_lo, REFUTE_hi, SKIP_PAV_lo, SKIP_PAV_hi, MIS_K_lo, PK0_hi, SC_MAX_lo, SC_MAX_hi, ANSWER_AI_P_hi, G_LESSON_hi, PROF_RATE_hi, SLOT_TAU_lo, SLOT_TAU_hi, phase.order_interleaved | ROW 403b E9: NOT RESOLVED AT 31 SEEDS AT pop.prior_attainment_advanced (NO END SETTLES IN ANOTHER CLASS)"
+}

@@ -1,0 +1,382 @@
+{
+ "floor": {
+  "ustar": [
+   0.5875668266232669,
+   0.7780496606787028,
+   0.6929799831716354,
+   0.3076450329934143,
+   0.3601163994378578,
+   0.7614874117773833
+  ],
+  "recovery_error": {
+   "START_RHO": 0.007079338517566147,
+   "GAME_BASE": 0.07499727759022601,
+   "GOAL_SCALE": 0.0003994468359463932,
+   "V8E2_PHI": 0.009782500140941397,
+   "V8E2_A": 0.003628527725823172,
+   "V8F_CA": 0.0601181973613677
+  },
+  "plant_nroy_share": 0.990265
+ },
+ "floor_fails": [],
+ "u_hat": [
+  0.0,
+  0.09741553489874909,
+  0.43040959551191105,
+  0.8551654223427456,
+  1.0,
+  0.4588268734735529
+ ],
+ "theta_hat": {
+  "START_RHO": 0.0,
+  "GAME_BASE": -6.35,
+  "GOAL_SCALE": 0.43,
+  "V8E2_PHI": 0.52,
+  "V8E2_A": 0.6,
+  "V8F_CA": 0.23
+ },
+ "nroy_share": 0.83875,
+ "intervals": {
+  "START_RHO": {
+   "nroy95": [
+    0.0068636349611936555,
+    0.2729258544121344
+   ],
+   "nroy_range": [
+    5.312056514483743e-07,
+    0.2799977193898132
+   ],
+   "profile": [
+    0.0,
+    0.2730000000000001
+   ]
+  },
+  "GAME_BASE": {
+   "nroy95": [
+    -6.46091093880451,
+    -5.035464778541973
+   ],
+   "nroy_range": [
+    -6.499989532965086,
+    -5.00000199778611
+   ],
+   "profile": [
+    -6.5,
+    -5.0
+   ]
+  },
+  "GOAL_SCALE": {
+   "nroy95": [
+    0.1661925033149802,
+    0.7837032352744507
+   ],
+   "nroy_range": [
+    0.15000433547658348,
+    0.7999972444220412
+   ],
+   "profile": [
+    0.15,
+    0.8
+   ]
+  },
+  "V8E2_PHI": {
+   "nroy95": [
+    0.06349809237741207,
+    0.5862942695324685
+   ],
+   "nroy_range": [
+    0.05000058621439183,
+    0.5999999826779703
+   ],
+   "profile": [
+    0.20124999999999998,
+    0.6
+   ]
+  },
+  "V8E2_A": {
+   "nroy95": [
+    0.06349881443082778,
+    0.5861047031706763
+   ],
+   "nroy_range": [
+    0.05000428230391523,
+    0.5999991564325191
+   ],
+   "profile": [
+    0.05,
+    0.6
+   ]
+  },
+  "V8F_CA": {
+   "nroy95": [
+    0.010559947026614763,
+    0.41356526829856893
+   ],
+   "nroy_range": [
+    4.1463107736117166e-07,
+    0.4826654464096128
+   ],
+   "profile": [
+    0.0625,
+    0.3875
+   ]
+  }
+ },
+ "out_of_reach": [],
+ "emulators": {
+  "BF1_context": {
+   "status": "UNTRUSTED",
+   "loo_r2": 0.008557738966935236,
+   "cov2": 0.953125,
+   "n": 64,
+   "nugget_share": 9.162897189545969e-07
+  },
+  "BF2_ratio": {
+   "status": "UNTRUSTED",
+   "loo_r2": -0.07766908374273007,
+   "cov2": 0.9375,
+   "n": 64,
+   "nugget_share": 0.7329978119341102
+  },
+  "DC2_far": {
+   "status": "TOO FEW",
+   "n": 0
+  },
+  "DC2_gap": {
+   "status": "TOO FEW",
+   "n": 0
+  },
+  "DC3_far_ratio": {
+   "status": "TOO FEW",
+   "n": 0
+  },
+  "DC3_near_ratio": {
+   "status": "TOO FEW",
+   "n": 0
+  },
+  "DC4_near_minus_far": {
+   "status": "UNTRUSTED",
+   "loo_r2": 0.5591578272989155,
+   "cov2": 0.96875,
+   "n": 64,
+   "nugget_share": 2.0362115615232004e-06
+  },
+  "DV1_r_maths_verbal": {
+   "status": "TRUSTED",
+   "loo_r2": 0.9471959618625367,
+   "cov2": 0.953125,
+   "n": 64,
+   "nugget_share": 1.1360077137600135e-05
+  },
+  "G1R_map": {
+   "status": "TRUSTED",
+   "loo_r2": 0.7483648029141603,
+   "cov2": 0.953125,
+   "n": 64,
+   "nugget_share": 0.010387253106175989
+  },
+  "G1R_pap": {
+   "status": "TRIVIAL",
+   "loo_r2": 0.07912651079274124,
+   "cov2": 0.953125,
+   "n": 64,
+   "nugget_share": 0.31001507461352174
+  },
+  "G1R_pav": {
+   "status": "TRIVIAL",
+   "loo_r2": 0.34687511271102256,
+   "cov2": 0.953125,
+   "n": 64,
+   "nugget_share": 0.2194354885655061
+  },
+  "G2_share": {
+   "status": "TRUSTED",
+   "loo_r2": 0.9868816111066316,
+   "cov2": 0.9375,
+   "n": 64,
+   "nugget_share": 0.0004908566045969124
+  },
+  "H1_bottom": {
+   "status": "TRUSTED",
+   "loo_r2": 0.9512318431156372,
+   "cov2": 0.9375,
+   "n": 64,
+   "nugget_share": 0.06356930358398118
+  },
+  "H1_top": {
+   "status": "UNTRUSTED",
+   "loo_r2": 0.4870379176808032,
+   "cov2": 0.9375,
+   "n": 64,
+   "nugget_share": 0.12186429458519081
+  },
+  "P13_summer_loss": {
+   "status": "UNTRUSTED",
+   "loo_r2": 0.09827010476481346,
+   "cov2": 0.96875,
+   "n": 64,
+   "nugget_share": 0.09446849248195688
+  },
+  "P2-SC": {
+   "status": "UNTRUSTED",
+   "loo_r2": 0.9695570590806112,
+   "cov2": 1.0,
+   "n": 64,
+   "nugget_share": 1.5480753841600658e-05
+  },
+  "P2_self_concept": {
+   "status": "TRUSTED",
+   "loo_r2": 0.9692575246619778,
+   "cov2": 0.953125,
+   "n": 64,
+   "nugget_share": 1.967452119132737e-05
+  },
+  "RE1": {
+   "status": "UNTRUSTED",
+   "loo_r2": 0.31944126417262886,
+   "cov2": 0.9375,
+   "n": 64,
+   "nugget_share": 0.2317194837901969
+  },
+  "RE2": {
+   "status": "UNTRUSTED",
+   "loo_r2": -0.00654546200552697,
+   "cov2": 0.9375,
+   "n": 64,
+   "nugget_share": 0.00010380653097634282
+  },
+  "RE4_r": {
+   "status": "UNTRUSTED",
+   "loo_r2": 0.2728595634709674,
+   "cov2": 0.96875,
+   "n": 64,
+   "nugget_share": 0.32891922205573837
+  },
+  "S1_harvesters": {
+   "status": "TRUSTED",
+   "loo_r2": 0.7519197998211431,
+   "cov2": 0.96875,
+   "n": 64,
+   "nugget_share": 0.09202155713233141
+  },
+  "V8E4_PF2_value_direct": {
+   "status": "UNTRUSTED",
+   "loo_r2": 0.5418817632516679,
+   "cov2": 0.96875,
+   "n": 64,
+   "nugget_share": 0.49695569930385536
+  },
+  "V8E5_effort_on_value_given_sc": {
+   "status": "UNTRUSTED",
+   "loo_r2": 0.658032169241781,
+   "cov2": 0.96875,
+   "n": 64,
+   "nugget_share": 0.41883901144627744
+  },
+  "V8E_C2_class_support": {
+   "status": "TRIVIAL",
+   "loo_r2": 0.21917225374907467,
+   "cov2": 0.9375,
+   "n": 64,
+   "nugget_share": 0.36149192765353355
+  },
+  "V8E_ach_to_value": {
+   "status": "TRIVIAL",
+   "loo_r2": 0.16942490817316336,
+   "cov2": 0.96875,
+   "n": 64,
+   "nugget_share": 0.03401187326090354
+  },
+  "V8E_r_P_value_within_a70": {
+   "status": "UNTRUSTED",
+   "loo_r2": 0.23111882362588043,
+   "cov2": 0.953125,
+   "n": 64,
+   "nugget_share": 1.012547793907692e-06
+  },
+  "V8E_r_effort_pre": {
+   "status": "UNTRUSTED",
+   "loo_r2": 0.660075469952441,
+   "cov2": 0.96875,
+   "n": 64,
+   "nugget_share": 0.014372857076947939
+  },
+  "V8E_r_value_beta": {
+   "status": "UNTRUSTED",
+   "loo_r2": 0.9507284909532919,
+   "cov2": 0.984375,
+   "n": 64,
+   "nugget_share": 0.0829100019849867
+  },
+  "V8E_r_value_pre": {
+   "status": "TRUSTED",
+   "loo_r2": 0.9387946404127092,
+   "cov2": 0.96875,
+   "n": 64,
+   "nugget_share": 0.00264086862383043
+  },
+  "V8E_stab_value": {
+   "status": "TRUSTED",
+   "loo_r2": 0.9539680095858231,
+   "cov2": 0.96875,
+   "n": 64,
+   "nugget_share": 0.0019231522497363434
+  },
+  "V8F_EY4_within_r": {
+   "status": "TRUSTED",
+   "loo_r2": 0.9452555577208207,
+   "cov2": 0.9375,
+   "n": 64,
+   "nugget_share": 0.0023374393997119018
+  },
+  "SIMON": {
+   "status": "TRUSTED",
+   "loo_r2": 0.70893819008673,
+   "cov2": 0.96875,
+   "n": 64,
+   "nugget_share": 0.012721323011672626
+  }
+ },
+ "rule_rows": [
+  "DV1_r_maths_verbal",
+  "G1R_map",
+  "G2_share",
+  "H1_bottom",
+  "P2_self_concept",
+  "S1_harvesters",
+  "V8E_r_value_pre",
+  "V8E_stab_value",
+  "V8F_EY4_within_r",
+  "SIMON"
+ ],
+ "rows": [
+  "BF1_context",
+  "BF2_ratio",
+  "DC4_near_minus_far",
+  "DV1_r_maths_verbal",
+  "G1R_map",
+  "G1R_pap",
+  "G1R_pav",
+  "G2_share",
+  "H1_bottom",
+  "H1_top",
+  "P13_summer_loss",
+  "P2-SC",
+  "P2_self_concept",
+  "RE1",
+  "RE2",
+  "RE4_r",
+  "S1_harvesters",
+  "V8E4_PF2_value_direct",
+  "V8E5_effort_on_value_given_sc",
+  "V8E_C2_class_support",
+  "V8E_ach_to_value",
+  "V8E_r_P_value_within_a70",
+  "V8E_r_effort_pre",
+  "V8E_r_value_beta",
+  "V8E_r_value_pre",
+  "V8E_stab_value",
+  "V8F_EY4_within_r",
+  "SIMON"
+ ]
+}

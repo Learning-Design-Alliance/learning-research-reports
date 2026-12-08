@@ -1,0 +1,86 @@
+{
+ "decision": "decisions/D0072-gap-and-day-carry-rows.md",
+ "learnersim_commit": "650ff54dfa67c250977b18bcda8c8f59339015c1",
+ "source": {
+  "ES_day_carry_r": {
+   "band": [
+    0.17,
+    0.4
+   ],
+   "ci95": [
+    0.2439,
+    0.2768
+   ],
+   "estimate": 0.2605
+  },
+  "MF_longgap_drop": {
+   "band": [
+    -0.17,
+    -0.072
+   ],
+   "ci95": [
+    -0.1166,
+    -0.1007
+   ],
+   "estimate": -0.1089
+  },
+  "MF_longgap_vs_short": {
+   "band": [
+    -0.12,
+    -0.049
+   ],
+   "ci95": [
+    -0.0817,
+    -0.0652
+   ],
+   "estimate": -0.0736
+  }
+ },
+ "spent_seeds": {
+  "ES_day_carry_r": {
+   "band": [
+    0.17,
+    0.4
+   ],
+   "mean": 0.19,
+   "outside_on_every_seed": false,
+   "per_seed": [
+    0.168,
+    0.2,
+    0.168,
+    0.226
+   ],
+   "seed_sd": 0.028
+  },
+  "MF_longgap_drop": {
+   "band": [
+    -0.17,
+    -0.072
+   ],
+   "mean": -0.051,
+   "outside_on_every_seed": true,
+   "per_seed": [
+    -0.066,
+    -0.035,
+    -0.064,
+    -0.04
+   ],
+   "seed_sd": 0.016
+  },
+  "MF_longgap_vs_short": {
+   "band": [
+    -0.12,
+    -0.049
+   ],
+   "mean": -0.056,
+   "outside_on_every_seed": false,
+   "per_seed": [
+    -0.071,
+    -0.04,
+    -0.068,
+    -0.045
+   ],
+   "seed_sd": 0.016
+  }
+ }
+}

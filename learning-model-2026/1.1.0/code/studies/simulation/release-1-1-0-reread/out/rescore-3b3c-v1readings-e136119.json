@@ -1,0 +1,1560 @@
+{
+ "old_ref": "90fe484c492ef5228feb9fe6c229b5a47f91d97b 90fe484c492ef5228feb9fe6c229b5a47f91d97b",
+ "new_ref": "e136119901ab2b0780ded1c8fc1901f5fc07f480 e136119901ab2b0780ded1c8fc1901f5fc07f480",
+ "readings": "studies/simulation/learnersim-v1/model/diag/out/final-calibration/stage-c.json",
+ "sealed_tuned_skipped": {
+  "old": [],
+  "new": []
+ },
+ "table3b": {
+  "old": {
+   "ON": {
+    "tuned": 19,
+    "not_scored": 4,
+    "scored": 15,
+    "inside": 11,
+    "outside": 4,
+    "non_implausible": 15,
+    "with_I": 15,
+    "zero_not_ruled_out": 7
+   },
+   "PART": {
+    "tuned": 7,
+    "not_scored": 0,
+    "scored": 7,
+    "inside": 4,
+    "outside": 3,
+    "non_implausible": 7,
+    "with_I": 7,
+    "zero_not_ruled_out": 7
+   },
+   "OFF": {
+    "tuned": 12,
+    "not_scored": 7,
+    "scored": 5,
+    "inside": 5,
+    "outside": 0,
+    "non_implausible": 5,
+    "with_I": 5,
+    "zero_not_ruled_out": 5
+   },
+   "unspecified": {
+    "tuned": 0,
+    "not_scored": 0,
+    "scored": 0,
+    "inside": 0,
+    "outside": 0,
+    "non_implausible": 0,
+    "with_I": 0,
+    "zero_not_ruled_out": 0
+   },
+   "total": {
+    "tuned": 38,
+    "not_scored": 11,
+    "scored": 27,
+    "inside": 20,
+    "outside": 7,
+    "non_implausible": 27,
+    "with_I": 27,
+    "zero_not_ruled_out": 19
+   }
+  },
+  "new": {
+   "ON": {
+    "tuned": 19,
+    "not_scored": 4,
+    "scored": 15,
+    "inside": 11,
+    "outside": 4,
+    "non_implausible": 15,
+    "with_I": 15,
+    "zero_not_ruled_out": 7
+   },
+   "PART": {
+    "tuned": 7,
+    "not_scored": 0,
+    "scored": 7,
+    "inside": 4,
+    "outside": 3,
+    "non_implausible": 7,
+    "with_I": 7,
+    "zero_not_ruled_out": 7
+   },
+   "OFF": {
+    "tuned": 12,
+    "not_scored": 7,
+    "scored": 5,
+    "inside": 5,
+    "outside": 0,
+    "non_implausible": 5,
+    "with_I": 5,
+    "zero_not_ruled_out": 5
+   },
+   "unspecified": {
+    "tuned": 0,
+    "not_scored": 0,
+    "scored": 0,
+    "inside": 0,
+    "outside": 0,
+    "non_implausible": 0,
+    "with_I": 0,
+    "zero_not_ruled_out": 0
+   },
+   "total": {
+    "tuned": 38,
+    "not_scored": 11,
+    "scored": 27,
+    "inside": 20,
+    "outside": 7,
+    "non_implausible": 27,
+    "with_I": 27,
+    "zero_not_ruled_out": 19
+   }
+  }
+ },
+ "rows": {
+  "old": {
+   "BF1_context": {
+    "age": "ON",
+    "band": [
+     -0.3,
+     -0.12
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": -0.1829809215156101,
+    "se": 0.03105058287078942,
+    "inside": true,
+    "I": 0.36194052280708394,
+    "I_zero": 2.813105185411875
+   },
+   "BF2_ratio": {
+    "age": "ON",
+    "band": [
+     -0.9,
+     -0.45
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "soft",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": -0.43947438727154714,
+    "se": 0.07191887588716891,
+    "inside": false,
+    "miss": [
+     "above",
+     0.010525612728452871
+    ],
+    "I": 1.2315174280874788,
+    "I_zero": 3.529443164712019
+   },
+   "DC1_near": {
+    "age": "OFF",
+    "band": [
+     -0.06,
+     0.12
+    ],
+    "form": "contested",
+    "grades": {
+     "dir": "contested",
+     "size": "hazy",
+     "no-effect": "hazy"
+    },
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   },
+   "DC2_far": {
+    "age": "OFF",
+    "band": [
+     -0.15,
+     0.1
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   },
+   "DC2_gap": {
+    "age": "OFF",
+    "band": [
+     0.04,
+     0.22
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   },
+   "DC3_far_ratio": {
+    "age": "OFF",
+    "band": [
+     -0.25,
+     -0.05
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "soft",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   },
+   "DC3_near_ratio": {
+    "age": "OFF",
+    "band": [
+     -0.05,
+     0.15
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   },
+   "DC4_near_minus_far": {
+    "age": "OFF",
+    "band": [
+     -0.05,
+     0.3
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.026080302382115596,
+    "se": 0.007152890704822401,
+    "inside": true,
+    "I": -0.6019682584403765,
+    "I_zero": -0.7606779450106484
+   },
+   "DV1_r_maths_verbal": {
+    "age": "ON",
+    "band": [
+     0.15,
+     0.35
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "soft",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.2136497291590423,
+    "se": 0.01594749952730513,
+    "inside": true,
+    "I": -1.2504290436024625,
+    "I_zero": -2.9963392078609443
+   },
+   "G1R_map": {
+    "age": "PART",
+    "band": [
+     0.05,
+     0.21
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.22994509807060962,
+    "se": 0.007926438812938568,
+    "inside": false,
+    "miss": [
+     "above",
+     0.019945098070609624
+    ],
+    "I": 0.4308456584843133,
+    "I_zero": -1.1019770460757723
+   },
+   "G1R_pap": {
+    "age": "PART",
+    "band": [
+     0.02,
+     0.18
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.01434856821241141,
+    "se": 0.0074581034550653185,
+    "inside": false,
+    "miss": [
+     "below",
+     0.00565143178758859
+    ],
+    "I": -0.7659991482483722,
+    "I_zero": -0.8625576945946847
+   },
+   "G1R_pav": {
+    "age": "PART",
+    "band": [
+     -0.22,
+     -0.06
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": -0.30791142098229124,
+    "se": 0.01624285639633138,
+    "inside": false,
+    "miss": [
+     "below",
+     0.08791142098229124
+    ],
+    "I": -0.7761869013352777,
+    "I_zero": 1.2298280159428938
+   },
+   "G2_share": {
+    "age": "OFF",
+    "band": [
+     0.01,
+     0.06
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.0525850708676468,
+    "se": 0.0013628545382916018,
+    "inside": true,
+    "I": 0.322045875374805,
+    "I_zero": -0.6409758438253321
+   },
+   "H1_bottom": {
+    "age": "OFF",
+    "band": [
+     0.03,
+     0.45
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.2075839568478615,
+    "se": 0.0022105478912088127,
+    "inside": true,
+    "I": -0.09539396054544516,
+    "I_zero": -0.5815754230311281
+   },
+   "H1_top": {
+    "age": "OFF",
+    "band": [
+     0.03,
+     0.45
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy",
+     "ordering": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.28077020028817823,
+    "se": 0.003916854351161799,
+    "inside": true,
+    "I": 0.07601303516614226,
+    "I_zero": -0.5815587467189979
+   },
+   "P13_summer_loss": {
+    "age": "ON",
+    "band": [
+     0.05,
+     0.35
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.30210495483912797,
+    "se": 0.006312383943087375,
+    "inside": true,
+    "I": 1.1792426530126248,
+    "I_zero": -2.3098637179176795
+   },
+   "P2-SC": {
+    "age": "PART",
+    "band": [
+     0.15,
+     0.6
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.24276360937688402,
+    "se": 0.0174765690360077,
+    "inside": true,
+    "I": -1.2782231674466693,
+    "I_zero": -2.212214983143082
+   },
+   "P2_self_concept": {
+    "age": "PART",
+    "band": [
+     0.15,
+     0.6
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.235657538144882,
+    "se": 0.01971457902461193,
+    "inside": true,
+    "I": -1.3047590689218775,
+    "I_zero": -2.2108534856754605
+   },
+   "RE1": {
+    "age": "ON",
+    "band": [
+     0.12,
+     0.22
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.11798286824074498,
+    "se": 0.004794317774861341,
+    "inside": false,
+    "miss": [
+     "below",
+     0.0020171317592550114
+    ],
+    "I": -0.9233322368061558,
+    "I_zero": -3.017591992259717
+   },
+   "RE2": {
+    "age": "ON",
+    "band": [
+     0.03,
+     0.13
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft",
+     "ordering": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.08212533592210364,
+    "se": 0.005499753210732015,
+    "inside": true,
+    "I": 0.0376827770850104,
+    "I_zero": -1.4184215000784395
+   },
+   "RE4_coef": {
+    "age": "ON",
+    "band": [
+     0.35,
+     0.65
+    ],
+    "form": "contested",
+    "grades": {
+     "dir": "contested",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   },
+   "RE4_r": {
+    "age": "ON",
+    "band": [
+     0.47,
+     0.8
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.6095161637253045,
+    "se": 0.004579892874970533,
+    "inside": true,
+    "I": -0.2599832969451655,
+    "I_zero": -6.478200212112786
+   },
+   "S1_harvesters": {
+    "age": "OFF",
+    "band": [
+     0.01,
+     0.06
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.022166666666666668,
+    "se": 0.0017078251276599326,
+    "inside": true,
+    "I": -0.23498273810946138,
+    "I_zero": -0.6408620130258039
+   },
+   "SM_slope": {
+    "age": "ON",
+    "band": [
+     -0.025,
+     -0.001
+    ],
+    "form": "interval",
+    "grades": {},
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   },
+   "V8E2_r_sc_pre": {
+    "age": "ON",
+    "band": [
+     0.27,
+     0.44
+    ],
+    "form": "contested",
+    "grades": {
+     "dir": "contested",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   },
+   "V8E4_PF2_value_direct": {
+    "age": "PART",
+    "band": [
+     -0.07,
+     0.14
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "no-effect": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.03719435154661117,
+    "se": 0.0077918454761615515,
+    "inside": true,
+    "I": 0.01482442706756313,
+    "I_zero": -0.23645023887170716
+   },
+   "V8E5_effort_on_value_given_sc": {
+    "age": "PART",
+    "band": [
+     0.2,
+     0.47
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.2804240875183699,
+    "se": 0.008535519230751118,
+    "inside": true,
+    "I": -0.35378430671295247,
+    "I_zero": -2.1716126649963283
+   },
+   "V8E6_VS6_within_ar": {
+    "age": "ON",
+    "band": [
+     0.17,
+     0.76
+    ],
+    "form": "contested",
+    "grades": {
+     "dir": "contested",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   },
+   "V8E_C2_class_support": {
+    "age": "ON",
+    "band": [
+     0.16,
+     0.76
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.47814478803260985,
+    "se": 0.088152452996065,
+    "inside": true,
+    "I": 0.0988417592390309,
+    "I_zero": -2.5057999668136386
+   },
+   "V8E_ach_to_value": {
+    "age": "ON",
+    "band": [
+     -0.01,
+     0.15
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.09704067660973824,
+    "se": 0.011254604267294854,
+    "inside": true,
+    "I": 0.41271693888530664,
+    "I_zero": -1.0683972941552484
+   },
+   "V8E_r_P_value_within_a70": {
+    "age": "ON",
+    "band": [
+     0.18,
+     0.29
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.26636087880491005,
+    "se": 0.016178200990555405,
+    "inside": true,
+    "I": 0.5264089530526606,
+    "I_zero": -3.944599407973446
+   },
+   "V8E_r_effort_pre": {
+    "age": "ON",
+    "band": [
+     -0.02,
+     0.22
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.30182840522411875,
+    "se": 0.011538950505447957,
+    "inside": false,
+    "miss": [
+     "above",
+     0.08182840522411874
+    ],
+    "I": 1.9603805602563613,
+    "I_zero": -1.3500633994295022
+   },
+   "V8E_r_value_beta": {
+    "age": "ON",
+    "band": [
+     0.59,
+     0.85
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.6566821224016868,
+    "se": 0.006461317005185134,
+    "inside": true,
+    "I": -0.7599965265585653,
+    "I_zero": -8.642069505133641
+   },
+   "V8E_r_value_pre": {
+    "age": "ON",
+    "band": [
+     0.168,
+     0.271
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.3084022166937892,
+    "se": 0.01610009499086893,
+    "inside": false,
+    "miss": [
+     "above",
+     0.03740221669378918
+    ],
+    "I": 1.513650638181631,
+    "I_zero": -3.737210695490782
+   },
+   "V8E_stab_value": {
+    "age": "ON",
+    "band": [
+     0.43,
+     0.8
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.6336002760775833,
+    "se": 0.0058800610808263515,
+    "inside": true,
+    "I": 0.1738727011449856,
+    "I_zero": -5.748931400703144
+   },
+   "V8F_EY4_within_r": {
+    "age": "ON",
+    "band": [
+     0.33,
+     0.77
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.3856273113626522,
+    "se": 0.005323393787381289,
+    "inside": true,
+    "I": -1.336419925444156,
+    "I_zero": -4.471734112812196
+   },
+   "V8F_TE1_r_effort_score": {
+    "age": "OFF",
+    "band": [
+     0.05,
+     0.3
+    ],
+    "form": "contested",
+    "grades": {
+     "dir": "contested",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   },
+   "V8F_TE3_effort_given_sc": {
+    "age": "OFF",
+    "band": [
+     0.015,
+     0.21
+    ],
+    "form": "contested",
+    "grades": {
+     "dir": "contested",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   }
+  },
+  "new": {
+   "BF1_context": {
+    "age": "ON",
+    "band": [
+     -0.3,
+     -0.12
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": -0.1829809215156101,
+    "se": 0.03105058287078942,
+    "inside": true,
+    "I": 0.36194052280708394,
+    "I_zero": 2.813105185411875
+   },
+   "BF2_ratio": {
+    "age": "ON",
+    "band": [
+     -0.9,
+     -0.45
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "soft",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": -0.43947438727154714,
+    "se": 0.07191887588716891,
+    "inside": false,
+    "miss": [
+     "above",
+     0.010525612728452871
+    ],
+    "I": 1.2315174280874788,
+    "I_zero": 3.529443164712019
+   },
+   "DC1_near": {
+    "age": "OFF",
+    "band": [
+     -0.06,
+     0.12
+    ],
+    "form": "contested",
+    "grades": {
+     "dir": "contested",
+     "size": "hazy",
+     "no-effect": "hazy"
+    },
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   },
+   "DC2_far": {
+    "age": "OFF",
+    "band": [
+     -0.15,
+     0.1
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   },
+   "DC2_gap": {
+    "age": "OFF",
+    "band": [
+     0.04,
+     0.22
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   },
+   "DC3_far_ratio": {
+    "age": "OFF",
+    "band": [
+     -0.25,
+     -0.05
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "soft",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   },
+   "DC3_near_ratio": {
+    "age": "OFF",
+    "band": [
+     -0.05,
+     0.15
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   },
+   "DC4_near_minus_far": {
+    "age": "OFF",
+    "band": [
+     -0.05,
+     0.3
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.026080302382115596,
+    "se": 0.007152890704822401,
+    "inside": true,
+    "I": -0.6019682584403765,
+    "I_zero": -0.7606779450106484
+   },
+   "DV1_r_maths_verbal": {
+    "age": "ON",
+    "band": [
+     0.15,
+     0.35
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "soft",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.2136497291590423,
+    "se": 0.01594749952730513,
+    "inside": true,
+    "I": -1.2504290436024625,
+    "I_zero": -2.9963392078609443
+   },
+   "G1R_map": {
+    "age": "PART",
+    "band": [
+     0.05,
+     0.21
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.22994509807060962,
+    "se": 0.007926438812938568,
+    "inside": false,
+    "miss": [
+     "above",
+     0.019945098070609624
+    ],
+    "I": 0.4308456584843133,
+    "I_zero": -1.1019770460757723
+   },
+   "G1R_pap": {
+    "age": "PART",
+    "band": [
+     0.02,
+     0.18
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.01434856821241141,
+    "se": 0.0074581034550653185,
+    "inside": false,
+    "miss": [
+     "below",
+     0.00565143178758859
+    ],
+    "I": -0.7659991482483722,
+    "I_zero": -0.8625576945946847
+   },
+   "G1R_pav": {
+    "age": "PART",
+    "band": [
+     -0.22,
+     -0.06
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": -0.30791142098229124,
+    "se": 0.01624285639633138,
+    "inside": false,
+    "miss": [
+     "below",
+     0.08791142098229124
+    ],
+    "I": -0.7761869013352777,
+    "I_zero": 1.2298280159428938
+   },
+   "G2_share": {
+    "age": "OFF",
+    "band": [
+     0.01,
+     0.06
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.0525850708676468,
+    "se": 0.0013628545382916018,
+    "inside": true,
+    "I": 0.322045875374805,
+    "I_zero": -0.6409758438253321
+   },
+   "H1_bottom": {
+    "age": "OFF",
+    "band": [
+     0.03,
+     0.45
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.2075839568478615,
+    "se": 0.0022105478912088127,
+    "inside": true,
+    "I": -0.09539396054544516,
+    "I_zero": -0.5815754230311281
+   },
+   "H1_top": {
+    "age": "OFF",
+    "band": [
+     0.03,
+     0.45
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy",
+     "ordering": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.28077020028817823,
+    "se": 0.003916854351161799,
+    "inside": true,
+    "I": 0.07601303516614226,
+    "I_zero": -0.5815587467189979
+   },
+   "P13_summer_loss": {
+    "age": "ON",
+    "band": [
+     0.05,
+     0.35
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.30210495483912797,
+    "se": 0.006312383943087375,
+    "inside": true,
+    "I": 1.1792426530126248,
+    "I_zero": -2.3098637179176795
+   },
+   "P2-SC": {
+    "age": "PART",
+    "band": [
+     0.15,
+     0.6
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.24276360937688402,
+    "se": 0.0174765690360077,
+    "inside": true,
+    "I": -1.2782231674466693,
+    "I_zero": -2.212214983143082
+   },
+   "P2_self_concept": {
+    "age": "PART",
+    "band": [
+     0.15,
+     0.6
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.235657538144882,
+    "se": 0.01971457902461193,
+    "inside": true,
+    "I": -1.3047590689218775,
+    "I_zero": -2.2108534856754605
+   },
+   "RE1": {
+    "age": "ON",
+    "band": [
+     0.12,
+     0.22
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.11798286824074498,
+    "se": 0.004794317774861341,
+    "inside": false,
+    "miss": [
+     "below",
+     0.0020171317592550114
+    ],
+    "I": -0.9233322368061558,
+    "I_zero": -3.017591992259717
+   },
+   "RE2": {
+    "age": "ON",
+    "band": [
+     0.03,
+     0.13
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft",
+     "ordering": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.08212533592210364,
+    "se": 0.005499753210732015,
+    "inside": true,
+    "I": 0.0376827770850104,
+    "I_zero": -1.4184215000784395
+   },
+   "RE4_coef": {
+    "age": "ON",
+    "band": [
+     0.35,
+     0.65
+    ],
+    "form": "contested",
+    "grades": {
+     "dir": "contested",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   },
+   "RE4_r": {
+    "age": "ON",
+    "band": [
+     0.47,
+     0.8
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.6095161637253045,
+    "se": 0.004579892874970533,
+    "inside": true,
+    "I": -0.2599832969451655,
+    "I_zero": -6.478200212112786
+   },
+   "S1_harvesters": {
+    "age": "OFF",
+    "band": [
+     0.01,
+     0.06
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.022166666666666668,
+    "se": 0.0017078251276599326,
+    "inside": true,
+    "I": -0.23498273810946138,
+    "I_zero": -0.6408620130258039
+   },
+   "SM_slope": {
+    "age": "ON",
+    "band": [
+     -0.025,
+     -0.001
+    ],
+    "form": "interval",
+    "grades": {},
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   },
+   "V8E2_r_sc_pre": {
+    "age": "ON",
+    "band": [
+     0.27,
+     0.44
+    ],
+    "form": "contested",
+    "grades": {
+     "dir": "contested",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   },
+   "V8E4_PF2_value_direct": {
+    "age": "PART",
+    "band": [
+     -0.07,
+     0.14
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "no-effect": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.03719435154661117,
+    "se": 0.0077918454761615515,
+    "inside": true,
+    "I": 0.01482442706756313,
+    "I_zero": -0.23645023887170716
+   },
+   "V8E5_effort_on_value_given_sc": {
+    "age": "PART",
+    "band": [
+     0.2,
+     0.47
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.2804240875183699,
+    "se": 0.008535519230751118,
+    "inside": true,
+    "I": -0.35378430671295247,
+    "I_zero": -2.1716126649963283
+   },
+   "V8E6_VS6_within_ar": {
+    "age": "ON",
+    "band": [
+     0.17,
+     0.76
+    ],
+    "form": "contested",
+    "grades": {
+     "dir": "contested",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   },
+   "V8E_C2_class_support": {
+    "age": "ON",
+    "band": [
+     0.16,
+     0.76
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.47814478803260985,
+    "se": 0.088152452996065,
+    "inside": true,
+    "I": 0.0988417592390309,
+    "I_zero": -2.5057999668136386
+   },
+   "V8E_ach_to_value": {
+    "age": "ON",
+    "band": [
+     -0.01,
+     0.15
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.09704067660973824,
+    "se": 0.011254604267294854,
+    "inside": true,
+    "I": 0.41271693888530664,
+    "I_zero": -1.0683972941552484
+   },
+   "V8E_r_P_value_within_a70": {
+    "age": "ON",
+    "band": [
+     0.18,
+     0.29
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.26636087880491005,
+    "se": 0.016178200990555405,
+    "inside": true,
+    "I": 0.5264089530526606,
+    "I_zero": -3.944599407973446
+   },
+   "V8E_r_effort_pre": {
+    "age": "ON",
+    "band": [
+     -0.02,
+     0.22
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.30182840522411875,
+    "se": 0.011538950505447957,
+    "inside": false,
+    "miss": [
+     "above",
+     0.08182840522411874
+    ],
+    "I": 1.9603805602563613,
+    "I_zero": -1.3500633994295022
+   },
+   "V8E_r_value_beta": {
+    "age": "ON",
+    "band": [
+     0.59,
+     0.85
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.6566821224016868,
+    "se": 0.006461317005185134,
+    "inside": true,
+    "I": -0.7599965265585653,
+    "I_zero": -8.642069505133641
+   },
+   "V8E_r_value_pre": {
+    "age": "ON",
+    "band": [
+     0.168,
+     0.271
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.3084022166937892,
+    "se": 0.01610009499086893,
+    "inside": false,
+    "miss": [
+     "above",
+     0.03740221669378918
+    ],
+    "I": 1.513650638181631,
+    "I_zero": -3.737210695490782
+   },
+   "V8E_stab_value": {
+    "age": "ON",
+    "band": [
+     0.43,
+     0.8
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.6336002760775833,
+    "se": 0.0058800610808263515,
+    "inside": true,
+    "I": 0.1738727011449856,
+    "I_zero": -5.748931400703144
+   },
+   "V8F_EY4_within_r": {
+    "age": "ON",
+    "band": [
+     0.33,
+     0.77
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.3856273113626522,
+    "se": 0.005323393787381289,
+    "inside": true,
+    "I": -1.336419925444156,
+    "I_zero": -4.471734112812196
+   },
+   "V8F_TE1_r_effort_score": {
+    "age": "OFF",
+    "band": [
+     0.05,
+     0.3
+    ],
+    "form": "contested",
+    "grades": {
+     "dir": "contested",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   },
+   "V8F_TE3_effort_given_sc": {
+    "age": "OFF",
+    "band": [
+     0.015,
+     0.21
+    ],
+    "form": "contested",
+    "grades": {
+     "dir": "contested",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   }
+  }
+ },
+ "registry": {
+  "old": {
+   "targets": 157,
+   "role": {
+    "diagnostic": 73,
+    "held-out": 46,
+    "tuned": 38
+   },
+   "age_status": {
+    "OFF": 43,
+    "ON": 33,
+    "PART": 45,
+    "unspecified": 36
+   },
+   "effective": {
+    "None": 143,
+    "draft": 10,
+    "next-registration": 4
+   },
+   "graded": 149,
+   "graded_in_force": 146,
+   "graded_in_force_not_held_out": 100,
+   "not_held_out": 111
+  },
+  "new": {
+   "targets": 157,
+   "role": {
+    "diagnostic": 73,
+    "held-out": 46,
+    "tuned": 38
+   },
+   "age_status": {
+    "OFF": 43,
+    "ON": 33,
+    "PART": 45,
+    "unspecified": 36
+   },
+   "effective": {
+    "None": 143,
+    "draft": 10,
+    "next-registration": 4
+   },
+   "graded": 149,
+   "graded_in_force": 146,
+   "graded_in_force_not_held_out": 100,
+   "not_held_out": 111
+  }
+ },
+ "changed": []
+}
