@@ -103,7 +103,10 @@
   "doi": "10.5281/zenodo.24987476",
   "registrar": "zenodo",
   "deposition": 24987476,
-  "state": "reserved",
-  "reserved_at": "2026-12-08"
+  "state": "published",
+  "reserved_at": "2026-12-08",
+  "published_at": "2026-12-08",
+  "published_by": "human:david",
+  "zip_sha256": "5366b2ba987667176c0579b967696ffe1f5a052fd3e30768a4dec72ee959f3c0"
  }
 }
