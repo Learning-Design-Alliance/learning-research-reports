@@ -24,7 +24,9 @@ with an index of every release. The site is built from `main` on every push by
 `.github/workflows/pages.yml` (`scripts/build_site.py`), after `scripts/check_releases.py` has passed.
 It adds an index and, to each report it serves, a breadcrumb bar back to the index and the current
 review form (`site/review/`) and the LDA brand, favicon and footer (`site/report/`), both kept in step
-with the report renderer; none of this is committed, and the files in the version folders here, which `LIFT.json` hashes, are unchanged.
+with the report renderer. The index, the study-card pages (`cards/`, `limitations/`, `needs/`, `glossary/`) and the
+errata pages share one top bar (`site/bar.html`, `site/bar.css`), and the card pages take the LDA brand from
+`site/cards/cards.css`. None of this is committed, and the files in the version folders here, which `LIFT.json` hashes, are unchanged.
 
 ## Layout
 

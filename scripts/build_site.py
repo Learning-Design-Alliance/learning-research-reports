@@ -3,7 +3,8 @@
     python3 scripts/build_site.py [--out _site]
 
 The site is <out>/index.html, the brand assets in site/ (served as assets/), the study-card folders at the root
-(check_releases.CARD_FOLDERS, when present), plus a copy of every <release>/<version>/ folder, unchanged, so each
+(check_releases.CARD_FOLDERS, when present; their HTML pages get the LDA brand, bar and footer in the served copy
+only, from site/bar.html, site/bar.css and site/cards/), plus a copy of every <release>/<version>/ folder, unchanged, so each
 release's HTML report is served at <release>/<version>/report/index.html, with a breadcrumb bar back to
 the index, the current review form (site/review/) and the LDA brand and footer (site/report/) in the
 served copy only (the repository's file, which LIFT.json hashes, is unchanged). Nothing here is committed:
@@ -53,9 +54,39 @@ def errata_for(release: str, version: str) -> list[dict]:
     return (json.loads(f.read_text(encoding="utf-8")).get("errata") or []) if f.is_file() else []
 
 
+FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
+         '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
+         '<link href="https://fonts.googleapis.com/css2?family=Baskervville:ital@0;1&family=DM+Mono'
+         '&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">')
+
+
+def site_head(root: str) -> str:
+    """The icons, fonts and bar stylesheet of every page that is not a report. root is the path to the site's root."""
+    return (f'<link rel="icon" type="image/png" sizes="32x32" href="{root}assets/lda-favicon.png">'
+            f'<link rel="icon" type="image/svg+xml" href="{root}assets/lda-favicon-reports.svg">'
+            f'{FONTS}<link rel="stylesheet" href="{root}assets/bar.css">')
+
+
+def lda_mark() -> str:
+    """The LDA monogram, inlined so it takes the page's colour (lapis, or lavender in dark mode)."""
+    mark = re.sub(r'fill="#[0-9A-Fa-f]{6}"', 'fill="currentColor"',
+                  (ROOT / "site" / "lda-monogram.svg").read_text(encoding="utf-8").strip())
+    return mark.replace("<svg ", '<svg aria-hidden="true" focusable="false" ', 1)
+
+
+def site_bar(home: str) -> str:
+    """The top bar those pages share (site/bar.html)."""
+    return (ROOT / "site" / "bar.html").read_text(encoding="utf-8").strip().format(home=home, mark=lda_mark())
+
+
+def lda_footer() -> str:
+    return (ROOT / "site" / "report" / "footer.html").read_text(encoding="utf-8").strip()
+
+
 ERRATA_PAGE = """<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Errata · {title} v{version}</title>
+{head}
 <style>
 :root{{--bg:#fffbf5;--fg:#0e1240;--accent:#122fb2;--rule:rgba(18,47,178,.25);--code:#f3efe6}}
 @media (prefers-color-scheme:dark){{:root:not([data-theme="light"]){{--bg:#0b0e33;--fg:#ece9ff;--accent:#c9c2ff;--rule:rgba(201,194,255,.3);--code:#161a4a}}}}
@@ -65,14 +96,14 @@ main{{max-width:860px;margin:0 auto;padding:32px max(16px,env(safe-area-inset-le
 h1{{font:400 28px/1.2 Baskervville,Georgia,serif;color:var(--accent)}} h2{{font-size:18px;margin-top:32px}}
 a{{color:var(--accent)}} .label{{font:12.5px "DM Mono",ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;opacity:.8}}
 .loc{{border-top:1px solid var(--rule);padding:12px 0}} pre{{background:var(--code);padding:8px 10px;white-space:pre-wrap;overflow-wrap:anywhere;margin:4px 0}}
-</style></head><body><main>
+</style></head><body>{bar}<main>
 <p class="label"><a href="report/index.html">{title} · v{version}</a></p>
 <h1>Errata</h1>
 <p>An erratum corrects wording in a published version without changing any finding, number, verdict, data or
 code. The files in this version, and the copy deposited under its DOI, stay exactly as published; read each
 location below as corrected. A correction that changes a finding is published as a new version.</p>
 {items}
-</main></body></html>
+</main>{footer}</body></html>
 """
 
 
@@ -88,7 +119,8 @@ def errata_page(e: dict) -> str:
         items.append(f'<h2>{int(x["id"])}. {esc(x["summary"])}</h2><p class="label">{esc(str(x["date"]))} · '
                      f'{esc(x["kind"])} · approved by {esc(str(x["approved_by"]).removeprefix("human:"))}</p>'
                      f'<p>{esc(x["note"])}</p>{locs}')
-    return ERRATA_PAGE.format(title=esc(e["title"]), version=esc(e["version"]), items="".join(items))
+    return ERRATA_PAGE.format(title=esc(e["title"]), version=esc(e["version"]), items="".join(items),
+                              head=site_head("../../"), bar=site_bar("../../index.html"), footer=lda_footer())
 
 
 def releases() -> list[dict]:
@@ -164,30 +196,29 @@ def card(rel: dict) -> str:
 # The bar the site adds above each report it serves. Only the served copy carries it: the repository's
 # file, which LIFT.json hashes and the DOI deposit holds, is not changed.
 NAV = """<div class="lda-crumbs" role="navigation" aria-label="Breadcrumb"><style>
-.lda-crumbs{{background:#fffbf5;color:#122fb2;border-bottom:1px solid #122fb2;font:400 12.5px/1.4 "DM Mono",ui-monospace,Menlo,monospace;letter-spacing:.06em;text-transform:uppercase}}
+.lda-crumbs{{background:#fffbf5;color:#122fb2;border-bottom:1px solid #122fb2;font:400 12.5px/1.4 "DM Mono",ui-monospace,Menlo,monospace;letter-spacing:.07em;text-transform:uppercase}}
 .lda-crumbs .in{{display:flex;align-items:center;gap:12px;padding:10px 16px;min-width:0}}
-.lda-crumbs a{{color:#122fb2;text-decoration:none}}
+.lda-crumbs a{{color:#122fb2;text-decoration:none;flex:none}}
 .lda-crumbs a:hover{{text-decoration:underline;text-underline-offset:3px}}
-.lda-crumbs img{{height:16px;width:auto;display:block}}
-.lda-crumbs .home{{display:flex;align-items:center;gap:10px;white-space:nowrap;flex:none}}
+.lda-crumbs svg{{height:16px;width:auto;display:block}}
+.lda-crumbs .home{{white-space:nowrap;flex:none}}
 .lda-crumbs .sep{{opacity:.5;flex:none}}
 .lda-crumbs .here{{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;flex:1;opacity:.8}}
-.lda-crumbs .doi,.lda-crumbs .more{{flex:none;white-space:nowrap}}
+.lda-crumbs .doi,.lda-crumbs .more,.lda-crumbs .out{{flex:none;white-space:nowrap}}
+.lda-crumbs .out{{display:flex;gap:18px;padding-left:18px;border-left:1px solid currentColor}}
+@media (max-width:1100px){{.lda-crumbs .in{{flex-wrap:wrap}}.lda-crumbs .out{{flex-basis:100%;padding-left:0;border-left:0}}}}
 @media (max-width:560px){{.lda-crumbs .doi{{display:none}}}}
-.lda-crumbs .dark{{display:none}}
 @media (prefers-color-scheme:dark){{:root:not([data-theme="light"]) .lda-crumbs{{background:#0b0e33;color:#c9c2ff;border-bottom-color:rgba(201,194,255,.6)}}
-  :root:not([data-theme="light"]) .lda-crumbs a{{color:#c9c2ff}}
-  :root:not([data-theme="light"]) .lda-crumbs .light{{display:none}}:root:not([data-theme="light"]) .lda-crumbs .dark{{display:block}}}}
+  :root:not([data-theme="light"]) .lda-crumbs a{{color:#c9c2ff}}}}
 :root[data-theme="dark"] .lda-crumbs{{background:#0b0e33;color:#c9c2ff;border-bottom-color:rgba(201,194,255,.6)}}
 :root[data-theme="dark"] .lda-crumbs a{{color:#c9c2ff}}
-:root[data-theme="dark"] .lda-crumbs .light{{display:none}}:root[data-theme="dark"] .lda-crumbs .dark{{display:block}}
 @media print{{.lda-crumbs{{display:none}}}}
 /* Published reports carry the stylesheet they were rendered with. This keeps their Review button reachable:
    a paragraph's hover area runs down its right margin, so a diagonal move to the button stays on it. */
 p.para::before{{content:"";position:absolute;top:0;bottom:0;left:100%;width:74px}}
 /* Below 1160px the margin is too narrow for the button, which overflowed the page by up to 39px: put it inline. */
 @media (max-width:1160px){{p.para::before,.rv-btn::before{{display:none}}.rv-btn{{position:static;opacity:1;margin-left:6px;padding:0 6px}}}}
-</style><div class="in"><a class="home" href="../../../index.html"><img class="light" src="../../../assets/lda-monogram.svg" alt="Learning Design Alliance"><img class="dark" src="../../../assets/lda-monogram-dawn.svg" alt="">Research reports</a><span class="sep" aria-hidden="true">/</span><span class="here" aria-current="page">{here}{title} · v{version}</span>{more}{doi}</div></div>"""
+</style><div class="in"><a href="https://www.learningdesignalliance.org" aria-label="Learning Design Alliance">{mark}</a><a class="home" href="../../../index.html">Research reports</a><span class="sep" aria-hidden="true">/</span><span class="here" aria-current="page">{here}{title} · v{version}</span>{more}{doi}<span class="out"><a href="https://sim.learningdesignalliance.org">Simulator <span aria-hidden="true">↗</span></a><a href="https://wiki.learningdesignalliance.org">Wiki <span aria-hidden="true">↗</span></a><a href="https://github.com/Learning-Design-Alliance/learning-research-reports">GitHub <span aria-hidden="true">↗</span></a></span></div></div>"""
 
 
 REVIEW_DIALOG = re.compile(r'<dialog id="review-dialog".*?</dialog>', re.S)
@@ -209,19 +240,43 @@ def update_review_form(report: Path) -> None:
     report.write_text(s, encoding="utf-8")
 
 
+LDA_FOOT = re.compile(r'<footer class="lda-foot">.*?</footer>', re.S)
+SKIP_LINK = re.compile(r'\s*<a class="skip"[^>]*>.*?</a>', re.S)
+
+
+def brand_card_page(page: Path, out: Path) -> None:
+    """Give a served study-card page the LDA brand: site/cards/cards.css after its own stylesheet, the site bar
+    (after the skip link, which stays first in the tab order) and the footer. The lifted file is unchanged."""
+    s = page.read_text(encoding="utf-8")
+    body = re.search(r"<body[^>]*>", s)
+    if not body or s.count("</head>") != 1 or s.count("</body>") != 1:
+        sys.exit(f"{page}: expected one </head>, <body> and </body> to put the LDA brand around")
+    root = "../" * (len(page.relative_to(out).parts) - 1)
+    skip = SKIP_LINK.match(s, body.end())
+    at = skip.end() if skip else body.end()
+    s = s[:at] + site_bar(root + "index.html") + s[at:]
+    s = s.replace("</head>", f'{site_head(root)}<link rel="stylesheet" href="{root}assets/cards/cards.css"></head>', 1)
+    page.write_text(s.replace("</body>", lda_footer() + "</body>", 1), encoding="utf-8")
+
+
 def add_brand(report: Path) -> None:
     """Give a served report the LDA brand: the stylesheet, favicon and fonts in site/report/ (kept in step
     with the report renderer's board/report/), and the LDA footer. Reports rendered before 2026-10-19
-    have none of these; a report that already has them is left alone."""
+    have none of these; one that already has them keeps its own stylesheet, and its footer is replaced with the
+    current one, so every page of the site links the same places in the same order."""
     s = report.read_text(encoding="utf-8")
     if 'class="lda-foot"' in s:
+        s, n = LDA_FOOT.subn(lambda m: lda_footer(), s)
+        if n != 1:
+            sys.exit(f"{report}: {n} LDA footers found, expected one; update LDA_FOOT")
+        report.write_text(s, encoding="utf-8")
         return
     d = ROOT / "site" / "report"
     head = (d / "head.html").read_text(encoding="utf-8") + "<style>" + (d / "brand.css").read_text(encoding="utf-8") + "</style>"
     if s.count("</head>") < 1 or s.count("</article></main>") != 1:
         sys.exit(f"{report}: no </head> or </article></main> to put the LDA brand around")
     s = s.replace("</head>", head + "</head>", 1)
-    s = s.replace("</article></main>", "</article>" + (d / "footer.html").read_text(encoding="utf-8") + "</main>", 1)
+    s = s.replace("</article></main>", "</article>" + lda_footer() + "</main>", 1)
     report.write_text(s, encoding="utf-8")
 
 
@@ -235,7 +290,7 @@ def add_nav(report: Path, e: dict, brief: bool = False) -> None:
             '<a class="more" href="../brief/index.html">Brief</a>' if not brief and e["has_brief"] else "")
     if e["errata"]:
         more += '<a class="more" href="../errata.html">Errata</a>'
-    nav = NAV.format(title=html.escape(e["title"]), version=html.escape(e["version"]), doi=doi, more=more,
+    nav = NAV.format(title=html.escape(e["title"]), version=html.escape(e["version"]), doi=doi, more=more, mark=lda_mark(),
                      here="Brief · " if brief else "")
     m = re.search(r"<body[^>]*>", s)
     if not m:
@@ -250,11 +305,7 @@ PAGE = """<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Research Reports · Learning Design Alliance</title>
 <meta name="description" content="Published research releases of the Learning Design Alliance's learning-engineering programme.">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/lda-favicon.png">
-<link rel="icon" type="image/svg+xml" href="assets/lda-favicon-reports.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baskervville:ital@0;1&family=DM+Mono&family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap" rel="stylesheet">
+{head}
 <style>
 /* After learningdesignalliance.org and the LDA templates' palette: cream ground, lapis type, Baskervville display, DM Mono labels,
    DM Sans text, pill buttons, hairline lapis rules, a lavender-to-peach glow. */
@@ -276,12 +327,7 @@ body::before {{ content:""; position:fixed; inset:0; z-index:-1; pointer-events:
     radial-gradient(30vw 30vh at 0% 100%, color-mix(in srgb, var(--orange) 35%, transparent), transparent 70%),
     var(--bg); }}
 a {{ color:var(--fg); text-underline-offset:3px; }}
-.label, nav.top {{ font:400 12.5px/1.5 "DM Mono",ui-monospace,Menlo,monospace; letter-spacing:.07em; text-transform:uppercase; color:var(--fg); }}
-nav.top {{ display:grid; grid-template-columns:1fr auto 1fr; align-items:center; gap:16px; padding:22px 24px; border-bottom:1px solid var(--rule); }}
-nav.top a {{ text-decoration:none; }}
-nav.top a:hover {{ text-decoration:underline; }}
-nav.top .r {{ justify-self:end; display:flex; gap:28px; }}
-nav.top .mark svg {{ height:28px; width:auto; display:block; color:var(--fg); }}
+.label {{ font:400 12.5px/1.5 "DM Mono",ui-monospace,Menlo,monospace; letter-spacing:.07em; text-transform:uppercase; color:var(--fg); }}
 main {{ max-width:920px; margin:0 auto; padding:0 20px 72px; }}
 .hero {{ padding:72px 0 40px; }}
 h1 {{ font:400 clamp(3rem,9vw,5.6rem)/1 "Baskervville",Georgia,serif; letter-spacing:-.02em; color:var(--fg); margin:14px 0 26px; }}
@@ -302,24 +348,11 @@ h1 em {{ font-style:italic; }}
 .older {{ margin-top:14px; }}
 footer {{ border-top:1px solid var(--rule); padding-top:18px; margin-top:8px; color:var(--fg); }}
 footer p {{ margin:0 0 8px; max-width:80ch; }}
-/* The same floating LDA footer as the reports (site/report/footer.html). */
-body {{ padding-bottom:40px; }}
-footer.lda-foot {{ position:fixed; left:0; right:0; bottom:0; z-index:40; padding:7px 16px; border-top:1px solid var(--rule);
-  background:color-mix(in srgb, var(--bg) 88%, transparent); -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px);
-  font:11.5px/1.4 "DM Mono",ui-monospace,Menlo,monospace; letter-spacing:.07em; text-transform:uppercase; }}
-footer.lda-foot nav {{ display:flex; flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; align-items:center; gap:6px 22px; max-width:1240px; margin:0 auto; white-space:nowrap; }}
-footer.lda-foot a {{ color:var(--fg); text-decoration:none; }} footer.lda-foot a:hover {{ text-decoration:underline; text-underline-offset:3px; }}
-footer.lda-foot .mark svg {{ height:15px; width:auto; display:block; color:var(--fg); }}
-@media (max-width:560px) {{ footer.lda-foot nav {{ gap:6px 16px; }} footer.lda-foot nav a:nth-child(2) {{ display:none; }} }}
-@media (max-width:600px) {{ nav.top {{ grid-template-columns:1fr auto; }} nav.top .l {{ display:none; }} nav.top .r {{ gap:16px; }} .hero {{ padding-top:44px; }} }}
+@media (max-width:640px) {{ .hero {{ padding-top:44px; }} }}
 </style>
 </head>
 <body>
-<nav class="top" aria-label="Site">
-  <span class="l"><a href="./">Research reports</a></span>
-  <a class="mark" href="https://www.learningdesignalliance.org" aria-label="Learning Design Alliance">{mark}</a>
-  <span class="r"><a href="https://wiki.learningdesignalliance.org">Wiki <span aria-hidden="true">↗</span></a><a href="https://www.learningdesignalliance.org">LDA <span aria-hidden="true">↗</span></a></span>
-</nav>
+{bar}
 <main>
 <section class="hero">
   <p class="label">Learning Design Alliance · published research</p>
@@ -398,15 +431,13 @@ def main() -> int:
     for d in check_releases.CARD_FOLDERS:
         if (ROOT / d).is_dir():
             shutil.copytree(ROOT / d, out / d)
-    # The mark is inlined so it takes the page's colour (lapis, or lavender in dark mode).
-    mark = re.sub(r'fill="#[0-9A-Fa-f]{6}"', 'fill="currentColor"',
-                  (ROOT / "site" / "lda-monogram.svg").read_text(encoding="utf-8").strip())
-    mark = mark.replace("<svg ", '<svg aria-hidden="true" focusable="false" ', 1)
-    (out / "index.html").write_text(PAGE.format(cards="".join(card(r) for r in rels), n=len(rels), repo=REPO_URL, mark=mark,
+            for page in (out / d).rglob("*.html"):
+                brand_card_page(page, out)
+    (out / "index.html").write_text(PAGE.format(cards="".join(card(r) for r in rels), n=len(rels), repo=REPO_URL,
                                                 repo_short=REPO_URL.removeprefix("https://github.com/"),
-                                                lda_footer=(ROOT / "site" / "report" / "footer.html").read_text(encoding="utf-8").strip()),
+                                                head=site_head(""), bar=site_bar("./"), lda_footer=lda_footer()),
                                     encoding="utf-8")
-    shutil.copytree(ROOT / "site", out / "assets", ignore=shutil.ignore_patterns("review", "report"))   # the LDA logos
+    shutil.copytree(ROOT / "site", out / "assets", ignore=shutil.ignore_patterns("review", "report", "bar.html"))   # logos, stylesheets
     shutil.copyfile(ROOT / "site" / "lda-favicon.png", out / "favicon.ico")   # browsers that ask for /favicon.ico take a PNG
     add_social(out)
     (out / ".nojekyll").write_text("", encoding="utf-8")   # serve folders as they are, underscores included
