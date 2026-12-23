@@ -44,7 +44,13 @@ with the report renderer; none of this is committed, and the files in the versio
 briefs/<release>/<version>/
   brief.md, brief.html  the version's plain-language brief, lifted on its own after the version
   LIFT.json             who lifted it, from which brief, the DOI's state at export, and each file's SHA-256
+cards/ glossary/ limitations/ methods/ needs/
+                        study cards and their registers, for releases that carry them
 ```
+
+The study-card folders sit at the root because their pages are living: each release that carries cards
+replaces them and lists them, with their SHA-256, under `cards` in its `LIFT.json`. A numbered method
+version, `methods/<id>/<n>.md`, never changes once published.
 
 A brief is re-exported, never edited, only to bring its DOI's state up to date; CI refuses a
 replacement from a different lift.
@@ -58,7 +64,8 @@ A correction is a new version folder, and its release file names the version it 
 - edits, adds to or deletes from a published version folder;
 - adds a folder without a `LIFT.json` signed by a person;
 - adds a file that `LIFT.json` does not list, or whose hash differs from the recorded one;
-- adds any file that still carries the programme's embargo marker.
+- adds any file that still carries the programme's embargo marker;
+- leaves a study-card file that the latest lift listing it does not match, or that no `LIFT.json` lists.
 
 The check proves that a folder is complete and unaltered. It cannot prove that the lift happened,
 since anyone can write a `LIFT.json`, so pull requests are merged only by the maintainer.
