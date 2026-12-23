@@ -1,0 +1,71 @@
+# study.yaml (schema study-card/1, shared/study_yaml.py). Registration values copied from fade.py's docstring and
+# out/feasibility.json (prediction block from shared/feasibility.py --prediction).
+schema: study-card/1
+id: measurement/unit-fade
+title: "Does the weight of a learner's own-unit state on first attempts at new items fall with the time since the unit was last practised?"
+question: >-
+  On XES3G5M TRAIN (spent, a development reading), does the predictive weight of a learner's own-unit state, read
+  before a gap of >= 24 h, on their first attempts at new items of that unit after it, fall with the time since the
+  unit was last practised (a delayed probe on new items; observability map Y2, separable at short half-lives only,
+  and O1)? QUEUE 12f'(4d), rescoped by the coordinator's order of 18 Dec 2026.
+registration: {commit: 6468a7a43, date: 2026-12-18}
+prediction:
+- verdict: FADE
+  pass: 'FADE: THE WEIGHT OF A LEARNER''S OWN-UNIT STATE ON FIRST ATTEMPTS AT NEW ITEMS FALLS WITH THE TIME SINCE THE UNIT
+    WAS LAST PRACTISED (A DELAYED PROBE: SEPARABLE AT SHORT HALF-LIVES ONLY; THE FLOOR DETECTS h <= {H} DAYS)'
+  fail: 'FADE NOT DETECTED: NO FALL IN THE OWN-UNIT WEIGHT WITH THE TIME SINCE PRACTICE; A HALF-LIFE ABOVE {H} DAYS IS NOT
+    EXCLUDED (THE FLOOR DETECTS h <= {H} DAYS AT THIS n)'
+  threshold:
+    statistic: beta_lo
+    op: ge
+    value: 1.0e-12
+  sign: +
+  when:
+  - beta_lo ge 1e-12
+  - delta_lo ge 1e-12
+observed:
+  verdict: "FADE: THE WEIGHT OF A LEARNER'S OWN-UNIT STATE ON FIRST ATTEMPTS AT NEW ITEMS FALLS WITH THE TIME SINCE THE UNIT WAS LAST PRACTISED (A DELAYED PROBE: SEPARABLE AT SHORT HALF-LIVES ONLY; THE FLOOR DETECTS h <= 60 DAYS)"
+  source: "out/result.json#/delta"
+  estimate: {statistic: "delta: weight of X0L x 2^(-age/30 d), within learner (fade when > 0)", value: 0.739, lo: 0.451, hi: 1.027, interval: "learner-clustered sandwich 95%"}
+  also:
+    - verdict: "beta (weight of X0L at the mean fade term) .393 [.298, .488]"
+      source: "out/result.json#/beta"
+    - verdict: "reported: h_hat 21 days (profiled exponential), learner bootstrap 2.5-97.5% 15 to 45 days (B 200)"
+      source: "out/result.json#/profile_boot"
+    - verdict: "floor recovery of the half-life: h 7 -> 7, 15 -> 15, 30 -> 45, 60 -> 60 (nearest-rank medians of 10 worlds)"
+      source: "out/floor.json#/arms"
+    - verdict: "reported: weight by age band 1-3 d .54, 3-7 d .57, 7-14 d .65, 14-30 d .42, 30-90 d -.03, >= 90 d .05"
+      source: "out/result.json#/binned"
+    - verdict: "reported: decision count at h 21 d: weakest-unit review choice changes in 104,671 of 160,154 return episodes (65%); 1,117,008 of 5,508,353 review flags flip (20%)"
+      source: "out/result.json#/decisions"
+    - verdict: "floor: H* = 60 days (DECAY-120 7 of 10, precommitted rerun 4 of 10); NULL-G 0, NODECAY 1, HET 0 of 10"
+      source: "out/floor.json#/rule"
+verdict_class: answered
+decision:
+  action: "The half-life of unit-specific evidence (how long a unit's deviation from the learner's level stays informative after practice on it stops) is about 21 days, band 15-45 days, on XES3G5M TRAIN (development reading); a drift in the learner's general level can produce a fall of this size with no fading, so this reading is not evidence of fading by itself. The 21 days are not to be used to set E3's decay of unit-specific evidence toward the learner's level; no default is changed here (a forecast change would go through an adoption study, 12f'(4f)). Not a statement about the absolute level after absence (forgetting-timescales: none on XES3G5M) or about store architecture."
+  ledger: "item:framework-agnostic-knowledge-model"
+  d_record: none
+  rival_taken: "none (no adoption was at stake)"
+confidence:
+  coded_constructs:
+    - {construct: "unit of an item", coder: "the provider's KC routes (route[:3], cid2route.json, our reconstruction)", reference: "the provider's codes (objective)"}
+    - {construct: "answer correctness", coder: "the provider's responses field", reference: "the provider's own scoring"}
+  note: "XES3G5M spent: development reading, read once. Age is clock time. Units left for more than a month may differ in state spread (a unit-level alternative the floor does not hold; 12f'(4e)). The fade term's own predictive gain is small (+.000029 nats per target)."
+bearing:
+- {claim: CLM-unit-evidence-half-life, bearing: supports}
+methods: [M-positivity@1, M-feasibility@2, M-floor-plant@1, M-formal-screen@1, M-direction-check@1]
+data: [xes3g5m]
+deviations:
+- method: M-floor-plant@1
+  what: "DEVELOPMENT CHANGE 1 (spent seeds 9700-9703): X0L centres each residual on the learner's running level (50 rows) instead of transfer-future's X0 (residual mean minus overall g)."
+  why: "Learner growth lets an old unit's X0 drift from its state, lowering old units' weight with no fade."
+- method: M-floor-plant@1
+  what: "DEVELOPMENT CHANGE 2 (spent seeds 9700-9703): a fade-shaped term X0L x 2^(-age/30 d) replaces a linear or log-age slope."
+  why: "A straight line in age or log age missed planted fading worlds across ages of 2-250 days."
+terms: [mechanism:memory-forgetting, target:unit-deviation-weight]
+literature: []
+next:
+  - {type: method-update, what: "QUEUE 12f'(4e): a unit-level check (a HET-UNIT floor world with no fade and unit-state spread that differs by how long units are typically left, plus X0L x the unit's mean age)", why: "the drop beyond 30 days could partly be unit differences, which this floor does not hold"}
+  - {type: method-update, what: "QUEUE 12f'(4f): the shape (exponential, plateau-then-drop, power) as registered rivals, and E3's decay of unit evidence set from it under the 11 Dec adoption rule", why: "the age bands are flat to 14 days and near zero after 30; E3 needs the curve, not only the half-life"}
+  - {type: data, what: "QUEUE 12f'(4b): Junyi 2015 as a second corpus, with this instrument beside family (4)'s (read 22 Dec 2026 as development data: the direction replicates, the 21-day half-life is not confirmed)", why: "XES3G5M is spent, and so are both parts of Junyi 2015; a confirmation needs learners no study has read"}
+publication: {release: null, wiki: reference-only}

@@ -1,0 +1,87 @@
+{
+ "alpha": 0.05,
+ "ate_bounds": {
+  "encouragement_iv_balke_pearl": {
+   "max": "8/25",
+   "min": "-43/100"
+  },
+  "manski_plus_mtr": {
+   "max": "71/200",
+   "min": "0"
+  },
+  "manski_worst_case": {
+   "max": "71/200",
+   "min": "-129/200"
+  }
+ },
+ "ate_true": "3/20",
+ "cells": [
+  {
+   "channel": "CHOICE-OUTCOME",
+   "design": "SELF",
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "TRUE",
+    "TWIN"
+   ]
+  },
+  {
+   "channel": "CHOICE-OUTCOME",
+   "design": "ASSIGNED",
+   "label": "EXACT-FINITE",
+   "n_alpha": 76,
+   "tv_exact": "11/50",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "TRUE",
+    "TWIN"
+   ]
+  },
+  {
+   "channel": "PRETEST",
+   "design": "SELF",
+   "label": "EXACT-FINITE",
+   "n_alpha": 15,
+   "tv_exact": "2/5",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "TRUE",
+    "TWIN"
+   ]
+  },
+  {
+   "channel": "PRETEST",
+   "design": "ASSIGNED",
+   "label": "EXACT-FINITE",
+   "n_alpha": 28,
+   "tv_exact": "11/40",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "TRUE",
+    "TWIN"
+   ]
+  }
+ ],
+ "labels": {
+  "bounds": "SOLVER-PROVED-BOUNDED (exact LP over the finite type simplex; sharp for binary D, Y, Z)",
+  "cells": "EXACT-FINITE"
+ },
+ "literature": "manski-2003 (worst-case and monotone bounds), horowitz-1995, balke-1997 (instrument bounds), heckman-1979, rosenbaum-1983; LITERATURE.md 3.2",
+ "n": 1000,
+ "naive_logged_difference": "-29/100",
+ "observed_choice_outcome_law": {
+  "00": "33/400",
+  "01": "167/400",
+  "10": "91/400",
+  "11": "109/400"
+ },
+ "row": "R4 self-selected help",
+ "standardized_under_pretest": "3/20"
+}

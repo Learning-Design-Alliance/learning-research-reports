@@ -1,0 +1,394 @@
+{
+ "values": {
+  "c2_n_eps_0.05": {
+   "label": "EXACT-FINITE",
+   "printed": "80",
+   "source": "out/c2_noise_sparsity.json#/eps/0.05/n_upper_bound",
+   "value": 79.02922491586486
+  },
+  "c2_n_eps_0.10": {
+   "label": "EXACT-FINITE",
+   "printed": "131",
+   "source": "out/c2_noise_sparsity.json#/eps/0.10/n_upper_bound",
+   "value": 130.81004227718708
+  },
+  "c3_gap_lo": {
+   "label": "EXACT-FINITE",
+   "printed": "0.095",
+   "source": "out/c3_paired_worlds.json#/c_half_grid/<tie>/target_gap",
+   "value": 0.09454639931967579
+  },
+  "c3_margin": {
+   "label": "EXACT-FINITE",
+   "printed": "0.08",
+   "source": "out/c3_paired_worlds.json#/margin",
+   "value": 0.08
+  },
+  "c3_n": {
+   "label": "EXACT-FINITE",
+   "printed": "1,500",
+   "source": "out/c3_paired_worlds.json#/n",
+   "value": 1500
+  },
+  "c3_tie_hi": {
+   "label": "EXACT-FINITE",
+   "printed": "0.6",
+   "source": "out/c3_paired_worlds.json#/verdict/tie_set_c_half/1",
+   "value": "0.6"
+  },
+  "c3_tie_lo": {
+   "label": "EXACT-FINITE",
+   "printed": "0.5",
+   "source": "out/c3_paired_worlds.json#/verdict/tie_set_c_half/0",
+   "value": "0.5"
+  },
+  "d1_aware_claim_ec2": {
+   "label": "EXACT-FINITE",
+   "printed": "0.16",
+   "source": "dx/out/dx_grid.json#/regret/CLAIM_NOW/<probes act>/EC2-aware/max",
+   "value": 0.155079365079
+  },
+  "d1_aware_claim_evsi": {
+   "label": "EXACT-FINITE",
+   "printed": "0.11",
+   "source": "dx/out/dx_grid.json#/regret/CLAIM_NOW/<probes act>/EVSI-aware/max",
+   "value": 0.110316285714
+  },
+  "d1_static_claim": {
+   "label": "EXACT-FINITE",
+   "printed": "0.46",
+   "source": "dx/out/dx_grid.json#/regret/CLAIM_NOW/<probes act>/{EVSI,EC2}-static/max (larger)",
+   "value": 0.45576431746
+  },
+  "d1_static_route": {
+   "label": "EXACT-FINITE",
+   "printed": "0.53",
+   "source": "dx/out/dx_grid.json#/regret/ROUTE/<probes act>/{EVSI,EC2}-static/max (larger)",
+   "value": 0.533333333333
+  },
+  "g_avg_cells": {
+   "label": "EXACT-FINITE",
+   "printed": "27",
+   "source": "fiber/out/fiber_lab.json#/models/*comp=off*/menus/*/grains (count)",
+   "value": 27
+  },
+  "g_avg_combos": {
+   "label": "EXACT-FINITE",
+   "printed": "21",
+   "source": "fiber/out/fiber_lab.json#/models/*comp=off*/menus/* (variant and menu pairs with an average)",
+   "value": 21
+  },
+  "g_avg_lumpable": {
+   "label": "EXACT-FINITE",
+   "printed": "0",
+   "source": "fiber/out/fiber_lab.json#/models/*comp=off*/menus/*/grains (count)",
+   "value": 0
+  },
+  "g_kc_cells": {
+   "label": "EXACT-FINITE",
+   "printed": "22",
+   "source": "fiber/out/fiber_lab.json#/models/*comp=off*/menus/*/grains (count)",
+   "value": 22
+  },
+  "g_kc_lumpable": {
+   "label": "EXACT-FINITE",
+   "printed": "22",
+   "source": "fiber/out/fiber_lab.json#/models/*comp=off*/menus/*/grains (count)",
+   "value": 22
+  },
+  "osse_called": {
+   "label": "SIMULATION",
+   "printed": "27",
+   "source": "osse/out/reading.json#/right+wrong (length)",
+   "value": 27
+  },
+  "osse_dur_log": {
+   "label": "SIMULATION",
+   "printed": "569",
+   "source": "osse/out/reading.json#/cells/DUR/LOG/nstar",
+   "value": 568.9423600088397
+  },
+  "osse_dur_log_hi": {
+   "label": "SIMULATION",
+   "printed": "779",
+   "source": "osse/out/reading.json#/cells/DUR/LOG/nstar_90/1",
+   "value": 779.3710351046188
+  },
+  "osse_dur_log_lo": {
+   "label": "SIMULATION",
+   "printed": "427",
+   "source": "osse/out/reading.json#/cells/DUR/LOG/nstar_90/0",
+   "value": 426.8782693382184
+  },
+  "osse_dur_novel": {
+   "label": "SIMULATION",
+   "printed": "228",
+   "source": "osse/out/reading.json#/cells/DUR/NOVEL/nstar",
+   "value": 228.47655747686653
+  },
+  "osse_dur_novel_hi": {
+   "label": "SIMULATION",
+   "printed": "259",
+   "source": "osse/out/reading.json#/cells/DUR/NOVEL/nstar_90/1",
+   "value": 259.4874750912226
+  },
+  "osse_dur_novel_lo": {
+   "label": "SIMULATION",
+   "printed": "196",
+   "source": "osse/out/reading.json#/cells/DUR/NOVEL/nstar_90/0",
+   "value": 195.88125569697564
+  },
+  "osse_dur_paired": {
+   "label": "SIMULATION",
+   "printed": "269",
+   "source": "osse/out/reading.json#/cells/DUR/PAIRED/nstar",
+   "value": 269.3239051412713
+  },
+  "osse_dur_paired_hi": {
+   "label": "SIMULATION",
+   "printed": "311",
+   "source": "osse/out/reading.json#/cells/DUR/PAIRED/nstar_90/1",
+   "value": 310.75383479605443
+  },
+  "osse_dur_paired_lo": {
+   "label": "SIMULATION",
+   "printed": "217",
+   "source": "osse/out/reading.json#/cells/DUR/PAIRED/nstar_90/0",
+   "value": 217.11350280041802
+  },
+  "osse_predir_order": {
+   "label": "SIMULATION",
+   "printed": "21,523",
+   "source": "osse/out/reading.json#/cells/PRE-DIR/ORDER/nstar",
+   "value": 21522.940200780486
+  },
+  "osse_predir_order_hi": {
+   "label": "SIMULATION",
+   "printed": "64,232",
+   "source": "osse/out/reading.json#/cells/PRE-DIR/ORDER/nstar_90/1",
+   "value": 64232.19556492829
+  },
+  "osse_predir_order_lo": {
+   "label": "SIMULATION",
+   "printed": "5,092",
+   "source": "osse/out/reading.json#/cells/PRE-DIR/ORDER/nstar_90/0",
+   "value": 5091.620920605776
+  },
+  "osse_predir_prepost": {
+   "label": "SIMULATION",
+   "printed": "4,195",
+   "source": "osse/out/reading.json#/cells/PRE-DIR/PREPOST/nstar",
+   "value": 4195.139043669246
+  },
+  "osse_predir_prepost_hi": {
+   "label": "SIMULATION",
+   "printed": "6,542",
+   "source": "osse/out/reading.json#/cells/PRE-DIR/PREPOST/nstar_90/1",
+   "value": 6542.2922245815
+  },
+  "osse_predir_prepost_lo": {
+   "label": "SIMULATION",
+   "printed": "2,362",
+   "source": "osse/out/reading.json#/cells/PRE-DIR/PREPOST/nstar_90/0",
+   "value": 2362.2532368515463
+  },
+  "osse_r0_right": {
+   "label": "SIMULATION",
+   "printed": "10",
+   "source": "osse/out/reading-superseded-r0.json#/right (length)",
+   "value": 10
+  },
+  "osse_right": {
+   "label": "SIMULATION",
+   "printed": "23",
+   "source": "osse/out/reading.json#/right (length)",
+   "value": 23
+  },
+  "osse_route_prepost": {
+   "label": "SIMULATION",
+   "printed": "94",
+   "source": "osse/out/reading.json#/cells/ROUTE/PREPOST/nstar",
+   "value": 93.53881917727661
+  },
+  "osse_route_prepost_hi": {
+   "label": "SIMULATION",
+   "printed": "105",
+   "source": "osse/out/reading.json#/cells/ROUTE/PREPOST/nstar_90/1",
+   "value": 105.35722008115681
+  },
+  "osse_route_prepost_lo": {
+   "label": "SIMULATION",
+   "printed": "79",
+   "source": "osse/out/reading.json#/cells/ROUTE/PREPOST/nstar_90/0",
+   "value": 79.13345881159793
+  },
+  "osse_xfer_prepost": {
+   "label": "SIMULATION",
+   "printed": "41",
+   "source": "osse/out/reading.json#/cells/XFER/PREPOST/nstar",
+   "value": 41.026193225096556
+  },
+  "osse_xfer_prepost_hi": {
+   "label": "SIMULATION",
+   "printed": "45",
+   "source": "osse/out/reading.json#/cells/XFER/PREPOST/nstar_90/1",
+   "value": 45.49896563359133
+  },
+  "osse_xfer_prepost_lo": {
+   "label": "SIMULATION",
+   "printed": "37",
+   "source": "osse/out/reading.json#/cells/XFER/PREPOST/nstar_90/0",
+   "value": 37.015946079827124
+  },
+  "r1d_add": {
+   "label": "SOLVER-PROVED-BOUNDED",
+   "printed": "487/10368",
+   "source": "out/map/r1_arity.json#/z3_pairwise_support/ADD/max_mass_on_c_alone_matching_all_pairs",
+   "value": "487/10368"
+  },
+  "r1d_and": {
+   "label": "SOLVER-PROVED-BOUNDED",
+   "printed": "0",
+   "source": "out/map/r1_arity.json#/z3_pairwise_support/AND/max_mass_on_c_alone_matching_all_pairs",
+   "value": "0"
+  },
+  "r1d_or": {
+   "label": "SOLVER-PROVED-BOUNDED",
+   "printed": "113/1296",
+   "source": "out/map/r1_arity.json#/z3_pairwise_support/OR/max_mass_on_c_alone_matching_all_pairs",
+   "value": "113/1296"
+  },
+  "r4_naive": {
+   "label": "EXACT-FINITE",
+   "printed": "\u22120.29",
+   "source": "out/map/r4_selfselect.json#/naive_logged_difference",
+   "value": "-29/100"
+  },
+  "r4_true_ate": {
+   "label": "EXACT-FINITE",
+   "printed": "+0.15",
+   "source": "out/map/r4_selfselect.json#/ate_true",
+   "value": "3/20"
+  },
+  "r4b_hi": {
+   "label": "SOLVER-PROVED-BOUNDED",
+   "printed": "+0.355",
+   "source": "out/map/r4_selfselect.json#/ate_bounds/manski_worst_case/max",
+   "value": "71/200"
+  },
+  "r4b_lo": {
+   "label": "SOLVER-PROVED-BOUNDED",
+   "printed": "\u22120.645",
+   "source": "out/map/r4_selfselect.json#/ate_bounds/manski_worst_case/min",
+   "value": "-129/200"
+  },
+  "r4c_assigned": {
+   "label": "EXACT-FINITE",
+   "printed": "76",
+   "source": "out/map/r4_selfselect.json#/cells/1/n_alpha",
+   "value": 76
+  },
+  "r4c_pretest": {
+   "label": "EXACT-FINITE",
+   "printed": "15",
+   "source": "out/map/r4_selfselect.json#/cells/2/n_alpha",
+   "value": 15
+  },
+  "r5b_spill": {
+   "label": "SYMBOLIC",
+   "printed": "4/11",
+   "source": "out/map/r5_susceptibility.json#/worlds/VAR-TWIN/spillover_1_to_2",
+   "value": "4/11"
+  },
+  "r7_marg_hi": {
+   "label": "SOLVER-PROVED-BOUNDED",
+   "printed": "0.90",
+   "source": "out/claim/entail_selftest.json#/fixtures/marginals/interval/1",
+   "value": "9/10"
+  },
+  "r7_marg_lo": {
+   "label": "SOLVER-PROVED-BOUNDED",
+   "printed": "0.60",
+   "source": "out/claim/entail_selftest.json#/fixtures/marginals/interval/0",
+   "value": "3/5"
+  },
+  "r7_pairs_hi": {
+   "label": "SOLVER-PROVED-BOUNDED",
+   "printed": "0.66",
+   "source": "out/claim/entail_selftest.json#/fixtures/all_pairs/interval/1",
+   "value": "33/50"
+  },
+  "r7_pairs_lo": {
+   "label": "SOLVER-PROVED-BOUNDED",
+   "printed": "0.63",
+   "source": "out/claim/entail_selftest.json#/fixtures/all_pairs/interval/0",
+   "value": "63/100"
+  },
+  "r7_within_hi": {
+   "label": "SOLVER-PROVED-BOUNDED",
+   "printed": "0.81",
+   "source": "out/claim/entail_selftest.json#/fixtures/within_context_pairs/interval/1",
+   "value": "81/100"
+  },
+  "r7_within_lo": {
+   "label": "SOLVER-PROVED-BOUNDED",
+   "printed": "0.62",
+   "source": "out/claim/entail_selftest.json#/fixtures/within_context_pairs/interval/0",
+   "value": "31/50"
+  },
+  "r8_ate_hi": {
+   "label": "SOLVER-PROVED-BOUNDED",
+   "printed": "+0.52",
+   "source": "out/claim/e3_transfer_check.json#/claims/T2/grid/*/ate_interval/1 (max)",
+   "value": "9671825/18462246"
+  },
+  "r8_ate_lo": {
+   "label": "SOLVER-PROVED-BOUNDED",
+   "printed": "\u22120.49",
+   "source": "out/claim/e3_transfer_check.json#/claims/T2/grid/*/ate_interval/0 (min)",
+   "value": "-9252963/18826330"
+  },
+  "r8_gain_gk16": {
+   "label": "SOLVER-PROVED-BOUNDED",
+   "printed": "+0.00040",
+   "source": "out/claim/e3_transfer_check.json#/claims/T2/grid/4/gain_nats",
+   "value": 0.0004027221382449931
+  },
+  "r8_gain_near": {
+   "label": "SOLVER-PROVED-BOUNDED",
+   "printed": "+0.00119",
+   "source": "out/claim/e3_transfer_check.json#/claims/T2/grid/0/gain_nats",
+   "value": 0.0011876280067162218
+  },
+  "r8_n_gains": {
+   "label": "SOLVER-PROVED-BOUNDED",
+   "printed": "2",
+   "source": "out/claim/e3_transfer_check.json#/claims/T2/grid/*/gain_source (distinct)",
+   "value": 2
+  },
+  "r8_n_grid": {
+   "label": "SOLVER-PROVED-BOUNDED",
+   "printed": "8",
+   "source": "out/claim/e3_transfer_check.json#/claims/T2/grid (length)",
+   "value": 8
+  },
+  "r8_n_rates": {
+   "label": "SOLVER-PROVED-BOUNDED",
+   "printed": "4",
+   "source": "out/claim/e3_transfer_check.json#/claims/T2/grid/*/base_rate (distinct)",
+   "value": 4
+  },
+  "r8_rate_hi": {
+   "label": "SOLVER-PROVED-BOUNDED",
+   "printed": ".9",
+   "source": "out/claim/e3_transfer_check.json#/claims/T2/grid/*/base_rate (max)",
+   "value": "9/10"
+  },
+  "r8_rate_lo": {
+   "label": "SOLVER-PROVED-BOUNDED",
+   "printed": ".6",
+   "source": "out/claim/e3_transfer_check.json#/claims/T2/grid/*/base_rate (min)",
+   "value": "3/5"
+  }
+ }
+}

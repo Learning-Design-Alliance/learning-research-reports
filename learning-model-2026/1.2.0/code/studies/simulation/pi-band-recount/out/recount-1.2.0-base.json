@@ -1,0 +1,1832 @@
+{
+ "refs": {
+  "1.2.0-base": {
+   "rows": {
+    "BF1_context": {
+     "class": "POOLED",
+     "basis": "printed Q (DerSimonian-Laird, equal variances)",
+     "scale": "raw",
+     "registered_band": [
+      -0.3,
+      -0.12
+     ],
+     "mean": -0.13904908978723873,
+     "seed_se": 0.017278698309332326,
+     "age": "ON",
+     "settings": {
+      "zero": {
+       "tau2": 0.0,
+       "band": [
+        -0.3,
+        -0.12
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.4461336646248546
+      },
+      "estimated": {
+       "tau2": 0.023274122951206302,
+       "band": [
+        -0.522260444028428,
+        0.10226044402842802
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.44274115053187396,
+       "change": 0
+      },
+      "twice": {
+       "tau2": 0.046548245902412605,
+       "band": [
+        -0.6423345577323909,
+        0.22233455773239094
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.32066959860095917,
+       "change": 0
+      }
+     }
+    },
+    "BF2_ratio": {
+     "class": "SINGLE",
+     "basis": "one study, a span of studies, or a derived quantity",
+     "scale": "raw",
+     "registered_band": [
+      -0.9,
+      -0.45
+     ],
+     "mean": -0.419733005960403,
+     "seed_se": 0.05318695282519214,
+     "age": "ON",
+     "settings": {
+      "zero": {
+       "tau2": 0.0,
+       "band": [
+        -0.9,
+        -0.45000000000000007
+       ],
+       "inside": false,
+       "miss": [
+        "above",
+        0.03026699403959704
+       ],
+       "I": 2.0175937997801645
+      },
+      "estimated": {
+       "tau2": 0.0,
+       "band": [
+        -0.9,
+        -0.45000000000000007
+       ],
+       "inside": false,
+       "miss": [
+        "above",
+        0.03026699403959704
+       ],
+       "I": 2.0175937997801645,
+       "change": 0
+      },
+      "twice": {
+       "tau2": 0.0,
+       "band": [
+        -0.9,
+        -0.45000000000000007
+       ],
+       "inside": false,
+       "miss": [
+        "above",
+        0.03026699403959704
+       ],
+       "I": 2.0175937997801645,
+       "change": 0
+      }
+     },
+     "s2": {
+      "default": {
+       "family": "ratio",
+       "tau2": 0.0,
+       "band": [
+        -0.9,
+        -0.45000000000000007
+       ],
+       "inside": false
+      },
+      "twice": {
+       "family": "ratio",
+       "tau2": 0.0,
+       "band": [
+        -0.9,
+        -0.45000000000000007
+       ],
+       "inside": false
+      }
+     }
+    },
+    "DC4_near_minus_far": {
+     "class": "SINGLE",
+     "basis": "one study, a span of studies, or a derived quantity",
+     "scale": "raw",
+     "registered_band": [
+      -0.05,
+      0.3
+     ],
+     "mean": 0.0335213465268178,
+     "seed_se": 0.006105943960969056,
+     "age": "OFF",
+     "settings": {
+      "zero": {
+       "tau2": 0.0,
+       "band": [
+        -0.04999999999999999,
+        0.3
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.022154800433863
+      },
+      "estimated": {
+       "tau2": 0.0,
+       "band": [
+        -0.04999999999999999,
+        0.3
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.022154800433863,
+       "change": 0
+      },
+      "twice": {
+       "tau2": 0.0,
+       "band": [
+        -0.04999999999999999,
+        0.3
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.022154800433863,
+       "change": 0
+      }
+     },
+     "s2": {
+      "default": {
+       "family": "r",
+       "tau2": 0.01,
+       "band": [
+        -0.13775385478987978,
+        0.3877538547898798
+       ],
+       "inside": true
+      },
+      "twice": {
+       "family": "r",
+       "tau2": 0.02,
+       "band": [
+        -0.20280203845290912,
+        0.4528020384529091
+       ],
+       "inside": true
+      }
+     }
+    },
+    "DV1_r_maths_verbal": {
+     "class": "POOLED",
+     "basis": "no Q printed: r-type field default",
+     "scale": "z",
+     "registered_band": [
+      0.15,
+      0.35
+     ],
+     "mean": 0.1660895933996875,
+     "seed_se": 0.015015310999001264,
+     "age": "ON",
+     "settings": {
+      "zero": {
+       "tau2": 0.0,
+       "band": [
+        0.15,
+        0.35
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.595687925255764
+      },
+      "estimated": {
+       "tau2": 0.01,
+       "band": [
+        0.03490363682310557,
+        0.4475771567780822
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.7881888307479054,
+       "change": 0
+      },
+      "twice": {
+       "tau2": 0.02,
+       "band": [
+        -0.03885941342222425,
+        0.5046035474531958
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.5947935774271013,
+       "change": 0
+      }
+     }
+    },
+    "G1R_map": {
+     "class": "POOLED",
+     "basis": "printed Q (DerSimonian-Laird, equal variances)",
+     "scale": "z",
+     "registered_band": [
+      0.05,
+      0.21
+     ],
+     "mean": 0.2821087621869798,
+     "seed_se": 0.002442234003759943,
+     "age": "PART",
+     "settings": {
+      "zero": {
+       "tau2": 0.0,
+       "band": [
+        0.05000000000000002,
+        0.21
+       ],
+       "inside": false,
+       "miss": [
+        "above",
+        0.07210876218697979
+       ],
+       "I": 3.797728554439815
+      },
+      "estimated": {
+       "tau2": 0.00827540722125101,
+       "band": [
+        -0.06437180053886324,
+        0.3164292266095277
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.5825209217312144,
+       "change": 1
+      },
+      "twice": {
+       "tau2": 0.01655081444250202,
+       "band": [
+        -0.13262100227419232,
+        0.3770531226220258
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.170998473256483,
+       "change": 1
+      }
+     },
+     "tau2_needed": 0.004796798922992395
+    },
+    "G1R_pap": {
+     "class": "POOLED",
+     "basis": "printed Q (DerSimonian-Laird, equal variances)",
+     "scale": "z",
+     "registered_band": [
+      0.02,
+      0.18
+     ],
+     "mean": 0.02452462447920354,
+     "seed_se": 0.009241704806376372,
+     "age": "PART",
+     "settings": {
+      "zero": {
+       "tau2": 0.0,
+       "band": [
+        0.019999999999999997,
+        0.18
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.8057500817276235
+      },
+      "estimated": {
+       "tau2": 0.013606188467280919,
+       "band": [
+        -0.14061222033747361,
+        0.33063003164480226
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.6161730229378072,
+       "change": 0
+      },
+      "twice": {
+       "tau2": 0.027212376934561838,
+       "band": [
+        -0.22822478073397873,
+        0.4089096520608815
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.44896509311278837,
+       "change": 0
+      }
+     }
+    },
+    "G1R_pav": {
+     "class": "POOLED",
+     "basis": "printed Q (DerSimonian-Laird, equal variances)",
+     "scale": "z",
+     "registered_band": [
+      -0.22,
+      -0.06
+     ],
+     "mean": -0.29103879340383654,
+     "seed_se": 0.010018749469700059,
+     "age": "PART",
+     "settings": {
+      "zero": {
+       "tau2": 0.0,
+       "band": [
+        -0.22,
+        -0.05999999999999999
+       ],
+       "inside": false,
+       "miss": [
+        "below",
+        0.07103879340383654
+       ],
+       "I": 3.658452632688087
+      },
+      "estimated": {
+       "tau2": 0.00734559255787783,
+       "band": [
+        -0.31735237197576,
+        0.04494164836605951
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.6449433197784016,
+       "change": 1
+      },
+      "twice": {
+       "tau2": 0.01469118511575566,
+       "band": [
+        -0.3740399841027153,
+        0.10894959893824677
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.2268065344705568,
+       "change": 1
+      }
+     },
+     "tau2_needed": 0.004743638236209149
+    },
+    "G2_share": {
+     "class": "SINGLE",
+     "basis": "one study, a span of studies, or a derived quantity",
+     "scale": "raw",
+     "registered_band": [
+      0.01,
+      0.06
+     ],
+     "mean": 0.046459256738818455,
+     "seed_se": 0.0012720057878119761,
+     "age": "OFF",
+     "settings": {
+      "zero": {
+       "tau2": 0.0,
+       "band": [
+        0.009999999999999998,
+        0.06
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.8939551316671933
+      },
+      "estimated": {
+       "tau2": 0.0,
+       "band": [
+        0.009999999999999998,
+        0.06
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.8939551316671933,
+       "change": 0
+      },
+      "twice": {
+       "tau2": 0.0,
+       "band": [
+        0.009999999999999998,
+        0.06
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.8939551316671933,
+       "change": 0
+      }
+     },
+     "s2": {
+      "default": {
+       "family": "share",
+       "tau2": 0.0,
+       "band": [
+        0.009999999999999998,
+        0.06
+       ],
+       "inside": true
+      },
+      "twice": {
+       "family": "share",
+       "tau2": 0.0,
+       "band": [
+        0.009999999999999998,
+        0.06
+       ],
+       "inside": true
+      }
+     }
+    },
+    "H1_bottom": {
+     "class": "SINGLE",
+     "basis": "one study, a span of studies, or a derived quantity",
+     "scale": "raw",
+     "registered_band": [
+      0.03,
+      0.45
+     ],
+     "mean": 0.3330526617140894,
+     "seed_se": 0.0032197120118071876,
+     "age": "OFF",
+     "settings": {
+      "zero": {
+       "tau2": 0.0,
+       "band": [
+        0.02999999999999997,
+        0.45
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.8680836957318837
+      },
+      "estimated": {
+       "tau2": 0.0,
+       "band": [
+        0.02999999999999997,
+        0.45
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.8680836957318837,
+       "change": 0
+      },
+      "twice": {
+       "tau2": 0.0,
+       "band": [
+        0.02999999999999997,
+        0.45
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.8680836957318837,
+       "change": 0
+      }
+     },
+     "s2": {
+      "default": {
+       "family": "share",
+       "tau2": 0.0,
+       "band": [
+        0.02999999999999997,
+        0.45
+       ],
+       "inside": true
+      },
+      "twice": {
+       "family": "share",
+       "tau2": 0.0,
+       "band": [
+        0.02999999999999997,
+        0.45
+       ],
+       "inside": true
+      }
+     }
+    },
+    "H1_top": {
+     "class": "SINGLE",
+     "basis": "one study, a span of studies, or a derived quantity",
+     "scale": "raw",
+     "registered_band": [
+      0.03,
+      0.45
+     ],
+     "mean": 0.39778666379955324,
+     "seed_se": 0.02147830887902662,
+     "age": "OFF",
+     "settings": {
+      "zero": {
+       "tau2": 0.0,
+       "band": [
+        0.02999999999999997,
+        0.45
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.4439226087729442
+      },
+      "estimated": {
+       "tau2": 0.0,
+       "band": [
+        0.02999999999999997,
+        0.45
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.4439226087729442,
+       "change": 0
+      },
+      "twice": {
+       "tau2": 0.0,
+       "band": [
+        0.02999999999999997,
+        0.45
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.4439226087729442,
+       "change": 0
+      }
+     },
+     "s2": {
+      "default": {
+       "family": "share",
+       "tau2": 0.0,
+       "band": [
+        0.02999999999999997,
+        0.45
+       ],
+       "inside": true
+      },
+      "twice": {
+       "family": "share",
+       "tau2": 0.0,
+       "band": [
+        0.02999999999999997,
+        0.45
+       ],
+       "inside": true
+      }
+     }
+    },
+    "P13_summer_loss": {
+     "class": "SINGLE",
+     "basis": "one study, a span of studies, or a derived quantity",
+     "scale": "raw",
+     "registered_band": [
+      0.05,
+      0.35
+     ],
+     "mean": 0.32873805735770856,
+     "seed_se": 0.016190772762361753,
+     "age": "ON",
+     "settings": {
+      "zero": {
+       "tau2": 0.0,
+       "band": [
+        0.04999999999999999,
+        0.35
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.6457217117998968
+      },
+      "estimated": {
+       "tau2": 0.0,
+       "band": [
+        0.04999999999999999,
+        0.35
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.6457217117998968,
+       "change": 0
+      },
+      "twice": {
+       "tau2": 0.0,
+       "band": [
+        0.04999999999999999,
+        0.35
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.6457217117998968,
+       "change": 0
+      }
+     },
+     "s2": {
+      "default": {
+       "family": "d",
+       "tau2": 0.04,
+       "band": [
+        -0.21971222620715383,
+        0.6197122262071538
+       ],
+       "inside": true
+      },
+      "twice": {
+       "family": "d",
+       "tau2": 0.08,
+       "band": [
+        -0.37429670524523306,
+        0.774296705245233
+       ],
+       "inside": true
+      }
+     }
+    },
+    "P2-SC": {
+     "class": "ALREADY-PI",
+     "basis": "registered band is a DL prediction interval",
+     "scale": "z",
+     "registered_band": [
+      0.15,
+      0.6
+     ],
+     "mean": 0.20719258191720297,
+     "seed_se": 0.02097816852133178,
+     "age": "PART",
+     "settings": {
+      "zero": {
+       "tau2": 0.0,
+       "band": [
+        0.14999999999999994,
+        0.6
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.5136673366699447
+      },
+      "estimated": {
+       "tau2": 0.0,
+       "band": [
+        0.14999999999999994,
+        0.6
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.5136673366699447,
+       "change": 0
+      },
+      "twice": {
+       "tau2": 0.0,
+       "band": [
+        0.14999999999999994,
+        0.6
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.5136673366699447,
+       "change": 0
+      }
+     }
+    },
+    "P2_self_concept": {
+     "class": "ALREADY-PI",
+     "basis": "registered band is a DL prediction interval",
+     "scale": "z",
+     "registered_band": [
+      0.15,
+      0.6
+     ],
+     "mean": 0.21175033953190897,
+     "seed_se": 0.017128324063116766,
+     "age": "PART",
+     "settings": {
+      "zero": {
+       "tau2": 0.0,
+       "band": [
+        0.14999999999999994,
+        0.6
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.4856508266644293
+      },
+      "estimated": {
+       "tau2": 0.0,
+       "band": [
+        0.14999999999999994,
+        0.6
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.4856508266644293,
+       "change": 0
+      },
+      "twice": {
+       "tau2": 0.0,
+       "band": [
+        0.14999999999999994,
+        0.6
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.4856508266644293,
+       "change": 0
+      }
+     }
+    },
+    "RE1": {
+     "class": "POOLED",
+     "basis": "printed Q (DerSimonian-Laird, equal variances)",
+     "scale": "raw",
+     "registered_band": [
+      0.12,
+      0.22
+     ],
+     "mean": 0.1176171472262669,
+     "seed_se": 0.004962810365614923,
+     "age": "ON",
+     "settings": {
+      "zero": {
+       "tau2": 0.0,
+       "band": [
+        0.11999999999999998,
+        0.21999999999999997
+       ],
+       "inside": false,
+       "miss": [
+        "below",
+        0.0023828527737330824
+       ],
+       "I": 2.015584125668669
+      },
+      "estimated": {
+       "tau2": 0.013311214358749879,
+       "band": [
+        -0.06159119545563477,
+        0.4015911954556347
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.4429273263267932,
+       "change": 1
+      },
+      "twice": {
+       "tau2": 0.026622428717499758,
+       "band": [
+        -0.15368034173415607,
+        0.49368034173415604
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.31704791682593425,
+       "change": 1
+      }
+     },
+     "tau2_needed": 6.350797342935272e-05
+    },
+    "RE2": {
+     "class": "POOLED",
+     "basis": "printed Q (DerSimonian-Laird, equal variances)",
+     "scale": "raw",
+     "registered_band": [
+      0.03,
+      0.13
+     ],
+     "mean": 0.09852905363605015,
+     "seed_se": 0.004415666285296822,
+     "age": "ON",
+     "settings": {
+      "zero": {
+       "tau2": 0.0,
+       "band": [
+        0.03,
+        0.13
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.7156835683583769
+      },
+      "estimated": {
+       "tau2": 0.005398704486269651,
+       "band": [
+        -0.07244310731909624,
+        0.23244310731909623
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.23784541081514413,
+       "change": 0
+      },
+      "twice": {
+       "tau2": 0.010797408972539302,
+       "band": [
+        -0.12970885040503893,
+        0.2897088504050389
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.17302746630730148,
+       "change": 0
+      }
+     }
+    },
+    "RE4_r": {
+     "class": "SINGLE",
+     "basis": "one study, a span of studies, or a derived quantity",
+     "scale": "z",
+     "registered_band": [
+      0.47,
+      0.8
+     ],
+     "mean": 0.594418280179184,
+     "seed_se": 0.0052386344349826955,
+     "age": "ON",
+     "settings": {
+      "zero": {
+       "tau2": 0.0,
+       "band": [
+        0.47000000000000003,
+        0.8
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.7972257544752049
+      },
+      "estimated": {
+       "tau2": 0.0,
+       "band": [
+        0.47000000000000003,
+        0.8
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.7972257544752049,
+       "change": 0
+      },
+      "twice": {
+       "tau2": 0.0,
+       "band": [
+        0.47000000000000003,
+        0.8
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.7972257544752049,
+       "change": 0
+      }
+     },
+     "s2": {
+      "default": {
+       "family": "r",
+       "tau2": 0.01,
+       "band": [
+        0.42253485100188215,
+        0.8203572143614424
+       ],
+       "inside": true
+      },
+      "twice": {
+       "family": "r",
+       "tau2": 0.02,
+       "band": [
+        0.380020189247336,
+        0.8362588555635695
+       ],
+       "inside": true
+      }
+     }
+    },
+    "S1_harvesters": {
+     "class": "SINGLE",
+     "basis": "one study, a span of studies, or a derived quantity",
+     "scale": "raw",
+     "registered_band": [
+      0.01,
+      0.06
+     ],
+     "mean": 0.023333333333333334,
+     "seed_se": 0.0005443310539518176,
+     "age": "OFF",
+     "settings": {
+      "zero": {
+       "tau2": 0.0,
+       "band": [
+        0.009999999999999998,
+        0.06
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.9138181443709602
+      },
+      "estimated": {
+       "tau2": 0.0,
+       "band": [
+        0.009999999999999998,
+        0.06
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.9138181443709602,
+       "change": 0
+      },
+      "twice": {
+       "tau2": 0.0,
+       "band": [
+        0.009999999999999998,
+        0.06
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.9138181443709602,
+       "change": 0
+      }
+     },
+     "s2": {
+      "default": {
+       "family": "share",
+       "tau2": 0.0,
+       "band": [
+        0.009999999999999998,
+        0.06
+       ],
+       "inside": true
+      },
+      "twice": {
+       "family": "share",
+       "tau2": 0.0,
+       "band": [
+        0.009999999999999998,
+        0.06
+       ],
+       "inside": true
+      }
+     }
+    },
+    "SM_slope": {
+     "class": "SINGLE",
+     "basis": "one study, a span of studies, or a derived quantity",
+     "scale": "raw",
+     "registered_band": [
+      -0.025,
+      -0.001
+     ],
+     "mean": -0.012061601000625392,
+     "seed_se": 0.0009442707854817969,
+     "age": "ON",
+     "settings": {
+      "zero": {
+       "tau2": 0.0,
+       "band": [
+        -0.025,
+        -0.0010000000000000009
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.1514780568088013
+      },
+      "estimated": {
+       "tau2": 0.0,
+       "band": [
+        -0.025,
+        -0.0010000000000000009
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.1514780568088013,
+       "change": 0
+      },
+      "twice": {
+       "tau2": 0.0,
+       "band": [
+        -0.025,
+        -0.0010000000000000009
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.1514780568088013,
+       "change": 0
+      }
+     },
+     "s2": {
+      "default": {
+       "family": "share",
+       "tau2": 0.0,
+       "band": [
+        -0.025,
+        -0.0010000000000000009
+       ],
+       "inside": true
+      },
+      "twice": {
+       "family": "share",
+       "tau2": 0.0,
+       "band": [
+        -0.025,
+        -0.0010000000000000009
+       ],
+       "inside": true
+      }
+     }
+    },
+    "V8E4_PF2_value_direct": {
+     "class": "SINGLE",
+     "basis": "one study, a span of studies, or a derived quantity",
+     "scale": "raw",
+     "registered_band": [
+      -0.07,
+      0.14
+     ],
+     "mean": 0.053497417472982846,
+     "seed_se": 0.010872147372339888,
+     "age": "PART",
+     "settings": {
+      "zero": {
+       "tau2": 0.0,
+       "band": [
+        -0.07,
+        0.14
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.33838083478325487
+      },
+      "estimated": {
+       "tau2": 0.0,
+       "band": [
+        -0.07,
+        0.14
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.33838083478325487,
+       "change": 0
+      },
+      "twice": {
+       "tau2": 0.0,
+       "band": [
+        -0.07,
+        0.14
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.33838083478325487,
+       "change": 0
+      }
+     },
+     "s2": {
+      "default": {
+       "family": "r",
+       "tau2": 0.01,
+       "band": [
+        -0.18735014775560924,
+        0.25735014775560927
+       ],
+       "inside": true
+      },
+      "twice": {
+       "family": "r",
+       "tau2": 0.02,
+       "band": [
+        -0.2614020519731307,
+        0.3314020519731308
+       ],
+       "inside": true
+      }
+     }
+    },
+    "V8E5_effort_on_value_given_sc": {
+     "class": "SINGLE",
+     "basis": "one study, a span of studies, or a derived quantity",
+     "scale": "raw",
+     "registered_band": [
+      0.2,
+      0.47
+     ],
+     "mean": 0.27920202323781934,
+     "seed_se": 0.010836861322908273,
+     "age": "PART",
+     "settings": {
+      "zero": {
+       "tau2": 0.0,
+       "band": [
+        0.19999999999999998,
+        0.47
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.8002452046469912
+      },
+      "estimated": {
+       "tau2": 0.0,
+       "band": [
+        0.19999999999999998,
+        0.47
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.8002452046469912,
+       "change": 0
+      },
+      "twice": {
+       "tau2": 0.0,
+       "band": [
+        0.19999999999999998,
+        0.47
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.8002452046469912,
+       "change": 0
+      }
+     },
+     "s2": {
+      "default": {
+       "family": "r",
+       "tau2": 0.01,
+       "band": [
+        0.09700926865329132,
+        0.5729907313467086
+       ],
+       "inside": true
+      },
+      "twice": {
+       "family": "r",
+       "tau2": 0.02,
+       "band": [
+        0.026691426629289916,
+        0.64330857337071
+       ],
+       "inside": true
+      }
+     }
+    },
+    "V8E_C2_class_support": {
+     "class": "SINGLE",
+     "basis": "one study, a span of studies, or a derived quantity",
+     "scale": "raw",
+     "registered_band": [
+      0.16,
+      0.76
+     ],
+     "mean": 0.49697846758806385,
+     "seed_se": 0.08044042225091468,
+     "age": "ON",
+     "settings": {
+      "zero": {
+       "tau2": 0.0,
+       "band": [
+        0.16000000000000003,
+        0.76
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.21385464255350733
+      },
+      "estimated": {
+       "tau2": 0.0,
+       "band": [
+        0.16000000000000003,
+        0.76
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.21385464255350733,
+       "change": 0
+      },
+      "twice": {
+       "tau2": 0.0,
+       "band": [
+        0.16000000000000003,
+        0.76
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.21385464255350733,
+       "change": 0
+      }
+     },
+     "s2": {
+      "default": {
+       "family": "r",
+       "tau2": 0.01,
+       "band": [
+        0.10165018737699716,
+        0.8183498126230029
+       ],
+       "inside": true
+      },
+      "twice": {
+       "family": "r",
+       "tau2": 0.02,
+       "band": [
+        0.05155272505024283,
+        0.8684472749497572
+       ],
+       "inside": true
+      }
+     }
+    },
+    "V8E_ach_to_value": {
+     "class": "SINGLE",
+     "basis": "one study, a span of studies, or a derived quantity",
+     "scale": "raw",
+     "registered_band": [
+      -0.01,
+      0.15
+     ],
+     "mean": 0.09313814732755525,
+     "seed_se": 0.008097828883207838,
+     "age": "ON",
+     "settings": {
+      "zero": {
+       "tau2": 0.0,
+       "band": [
+        -0.010000000000000009,
+        0.15
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.5560370347216584
+      },
+      "estimated": {
+       "tau2": 0.0,
+       "band": [
+        -0.010000000000000009,
+        0.15
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.5560370347216584,
+       "change": 0
+      },
+      "twice": {
+       "tau2": 0.0,
+       "band": [
+        -0.010000000000000009,
+        0.15
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.5560370347216584,
+       "change": 0
+      }
+     },
+     "s2": {
+      "default": {
+       "family": "r",
+       "tau2": 0.01,
+       "band": [
+        -0.14169456347989018,
+        0.2816945634798902
+       ],
+       "inside": true
+      },
+      "twice": {
+       "family": "r",
+       "tau2": 0.02,
+       "band": [
+        -0.21849467311179682,
+        0.35849467311179684
+       ],
+       "inside": true
+      }
+     }
+    },
+    "V8E_r_P_value_within_a70": {
+     "class": "SINGLE",
+     "basis": "one study, a span of studies, or a derived quantity",
+     "scale": "z",
+     "registered_band": [
+      0.18,
+      0.29
+     ],
+     "mean": 0.27203148866546156,
+     "seed_se": 0.01747029746722787,
+     "age": "ON",
+     "settings": {
+      "zero": {
+       "tau2": 0.0,
+       "band": [
+        0.17999999999999994,
+        0.29
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.1011161516682477
+      },
+      "estimated": {
+       "tau2": 0.0,
+       "band": [
+        0.17999999999999994,
+        0.29
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.1011161516682477,
+       "change": 0
+      },
+      "twice": {
+       "tau2": 0.0,
+       "band": [
+        0.17999999999999994,
+        0.29
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.1011161516682477,
+       "change": 0
+      }
+     },
+     "s2": {
+      "default": {
+       "family": "r",
+       "tau2": 0.01,
+       "band": [
+        0.035778097128133145,
+        0.4175785634002661
+       ],
+       "inside": true
+      },
+      "twice": {
+       "family": "r",
+       "tau2": 0.02,
+       "band": [
+        -0.04294300110765288,
+        0.48041093958881725
+       ],
+       "inside": true
+      }
+     }
+    },
+    "V8E_r_effort_pre": {
+     "class": "SINGLE",
+     "basis": "one study, a span of studies, or a derived quantity",
+     "scale": "z",
+     "registered_band": [
+      -0.02,
+      0.22
+     ],
+     "mean": 0.3264183877468048,
+     "seed_se": 0.008809729302236368,
+     "age": "ON",
+     "settings": {
+      "zero": {
+       "tau2": 0.0,
+       "band": [
+        -0.019999999999999997,
+        0.22
+       ],
+       "inside": false,
+       "miss": [
+        "above",
+        0.10641838774680482
+       ],
+       "I": 3.7655193214241613
+      },
+      "estimated": {
+       "tau2": 0.0,
+       "band": [
+        -0.019999999999999997,
+        0.22
+       ],
+       "inside": false,
+       "miss": [
+        "above",
+        0.10641838774680482
+       ],
+       "I": 3.7655193214241613,
+       "change": 0
+      },
+      "twice": {
+       "tau2": 0.0,
+       "band": [
+        -0.019999999999999997,
+        0.22
+       ],
+       "inside": false,
+       "miss": [
+        "above",
+        0.10641838774680482
+       ],
+       "I": 3.7655193214241613,
+       "change": 0
+      }
+     },
+     "s2": {
+      "default": {
+       "family": "r",
+       "tau2": 0.01,
+       "band": [
+        -0.12823805829514512,
+        0.3208563790972656
+       ],
+       "inside": false
+      },
+      "twice": {
+       "family": "r",
+       "tau2": 0.02,
+       "band": [
+        -0.19828470261756462,
+        0.3838778899903654
+       ],
+       "inside": true
+      }
+     }
+    },
+    "V8E_r_value_beta": {
+     "class": "SINGLE",
+     "basis": "one study, a span of studies, or a derived quantity",
+     "scale": "z",
+     "registered_band": [
+      0.59,
+      0.85
+     ],
+     "mean": 0.6578773149163877,
+     "seed_se": 0.007402800095653688,
+     "age": "ON",
+     "settings": {
+      "zero": {
+       "tau2": 0.0,
+       "band": [
+        0.5899999999999999,
+        0.85
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.2004402549801758
+      },
+      "estimated": {
+       "tau2": 0.0,
+       "band": [
+        0.5899999999999999,
+        0.85
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.2004402549801758,
+       "change": 0
+      },
+      "twice": {
+       "tau2": 0.0,
+       "band": [
+        0.5899999999999999,
+        0.85
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.2004402549801758,
+       "change": 0
+      }
+     },
+     "s2": {
+      "default": {
+       "family": "r",
+       "tau2": 0.01,
+       "band": [
+        0.5493956163391633,
+        0.8658617502281003
+       ],
+       "inside": true
+      },
+      "twice": {
+       "family": "r",
+       "tau2": 0.02,
+       "band": [
+        0.5126340581223897,
+        0.878126363442302
+       ],
+       "inside": true
+      }
+     }
+    },
+    "V8E_r_value_pre": {
+     "class": "SINGLE",
+     "basis": "one study, a span of studies, or a derived quantity",
+     "scale": "z",
+     "registered_band": [
+      0.168,
+      0.271
+     ],
+     "mean": 0.2781722828151614,
+     "seed_se": 0.019103219891867154,
+     "age": "ON",
+     "settings": {
+      "zero": {
+       "tau2": 0.0,
+       "band": [
+        0.16799999999999998,
+        0.2710000000000001
+       ],
+       "inside": false,
+       "miss": [
+        "above",
+        0.007172282815161302
+       ],
+       "I": 1.7932118620606257
+      },
+      "estimated": {
+       "tau2": 0.0,
+       "band": [
+        0.16799999999999998,
+        0.2710000000000001
+       ],
+       "inside": false,
+       "miss": [
+        "above",
+        0.007172282815161302
+       ],
+       "I": 1.7932118620606257,
+       "change": 0
+      },
+      "twice": {
+       "tau2": 0.0,
+       "band": [
+        0.16799999999999998,
+        0.2710000000000001
+       ],
+       "inside": false,
+       "miss": [
+        "above",
+        0.007172282815161302
+       ],
+       "I": 1.7932118620606257,
+       "change": 0
+      }
+     },
+     "s2": {
+      "default": {
+       "family": "r",
+       "tau2": 0.01,
+       "band": [
+        0.02042867215548252,
+        0.40291090398403034
+       ],
+       "inside": true
+      },
+      "twice": {
+       "family": "r",
+       "tau2": 0.02,
+       "band": [
+        -0.05858148659498872,
+        0.46697856905864615
+       ],
+       "inside": true
+      }
+     }
+    },
+    "V8E_stab_value": {
+     "class": "SINGLE",
+     "basis": "one study, a span of studies, or a derived quantity",
+     "scale": "z",
+     "registered_band": [
+      0.43,
+      0.8
+     ],
+     "mean": 0.6398970296725115,
+     "seed_se": 0.004702082415383095,
+     "age": "ON",
+     "settings": {
+      "zero": {
+       "tau2": 0.0,
+       "band": [
+        0.43000000000000005,
+        0.8
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.13029158379538608
+      },
+      "estimated": {
+       "tau2": 0.0,
+       "band": [
+        0.43000000000000005,
+        0.8
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.13029158379538608,
+       "change": 0
+      },
+      "twice": {
+       "tau2": 0.0,
+       "band": [
+        0.43000000000000005,
+        0.8
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 0.13029158379538608,
+       "change": 0
+      }
+     },
+     "s2": {
+      "default": {
+       "family": "r",
+       "tau2": 0.01,
+       "band": [
+        0.38383475428207775,
+        0.8190615984604437
+       ],
+       "inside": true
+      },
+      "twice": {
+       "family": "r",
+       "tau2": 0.02,
+       "band": [
+        0.3420258976605188,
+        0.834301307730922
+       ],
+       "inside": true
+      }
+     }
+    },
+    "V8F_EY4_within_r": {
+     "class": "SINGLE",
+     "basis": "one study, a span of studies, or a derived quantity",
+     "scale": "z",
+     "registered_band": [
+      0.33,
+      0.77
+     ],
+     "mean": 0.3853136593546234,
+     "seed_se": 0.0044808191559865835,
+     "age": "ON",
+     "settings": {
+      "zero": {
+       "tau2": 0.0,
+       "band": [
+        0.33,
+        0.77
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.5920741869959933
+      },
+      "estimated": {
+       "tau2": 0.0,
+       "band": [
+        0.33,
+        0.77
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.5920741869959933,
+       "change": 0
+      },
+      "twice": {
+       "tau2": 0.0,
+       "band": [
+        0.33,
+        0.77
+       ],
+       "inside": true,
+       "miss": null,
+       "I": 1.5920741869959933,
+       "change": 0
+      }
+     },
+     "s2": {
+      "default": {
+       "family": "r",
+       "tau2": 0.01,
+       "band": [
+        0.2823315345371422,
+        0.7905671499973934
+       ],
+       "inside": true
+      },
+      "twice": {
+       "family": "r",
+       "tau2": 0.02,
+       "band": [
+        0.2391561025089901,
+        0.8073173512247385
+       ],
+       "inside": true
+      }
+     }
+    }
+   },
+   "counts": {
+    "zero": 22,
+    "estimated": 25,
+    "twice": 25
+   },
+   "implausible_lt3": {
+    "zero": 25,
+    "estimated": 27,
+    "twice": 27
+   },
+   "s2_counts": {
+    "default": 26,
+    "twice": 27
+   },
+   "scored": 28,
+   "ref_sha": "e136119901ab2b0780ded1c8fc1901f5fc07f480",
+   "verdicts": {
+    "V1": "PI RECOUNT 1.2.0-base: THE COUNT RISES UNDER PREDICTION-INTERVAL BANDS",
+    "V2": "VAN YPEREN: ALL THREE GOAL CORRELATIONS INSIDE THEIR PREDICTION-INTERVAL BANDS",
+    "V3": "ROBUST 1.2.0-base: THE SAME COUNT AT THE ESTIMATED TAU^2 AND AT TWICE IT"
+   },
+   "statistics": {
+    "gain_est": 3,
+    "g1r_inside_est": 3,
+    "twice_minus_est": 0
+   },
+   "s1_known_cases": {
+    "G1R_map": {
+     "estimate": 0.13,
+     "ci": [
+      0.1,
+      0.15
+     ],
+     "mean": 0.2821087621869798,
+     "estimated": {
+      "tau2": 0.00827540722125101,
+      "band": [
+       -0.04931709752560489,
+       0.3011982091604919
+      ],
+      "inside": true,
+      "miss": null
+     },
+     "twice": {
+      "tau2": 0.01655081444250202,
+      "band": [
+       -0.12207393849452323,
+       0.36631949221454946
+      ],
+      "inside": true,
+      "miss": null
+     }
+    },
+    "G1R_pap": {
+     "estimate": 0.1,
+     "ci": [
+      0.08,
+      0.13
+     ],
+     "mean": 0.02452462447920354,
+     "estimated": {
+      "tau2": 0.013606188467280919,
+      "band": [
+       -0.12895758999915646,
+       0.3188355573106767
+      ],
+      "inside": true,
+      "miss": null
+     },
+     "twice": {
+      "tau2": 0.027212376934561838,
+      "band": [
+       -0.2202995006307586,
+       0.4008334778569038
+      ],
+      "inside": true,
+      "miss": null
+     }
+    },
+    "G1R_pav": {
+     "estimate": -0.14,
+     "ci": [
+      -0.17,
+      -0.11
+     ],
+     "mean": -0.29103879340383654,
+     "estimated": {
+      "tau2": 0.00734559255787783,
+      "band": [
+       -0.3019585161069756,
+       0.02981322374173151
+      ],
+      "inside": true,
+      "miss": null
+     },
+     "twice": {
+      "tau2": 0.01469118511575566,
+      "band": [
+       -0.3630992858394634,
+       0.0982818032152719
+      ],
+      "inside": true,
+      "miss": null
+     }
+    }
+   }
+  }
+ },
+ "floor": {
+  "F1_pass": true,
+  "F2": {
+   "true_rule": true,
+   "ignores_tau": false,
+   "moves_centre": false,
+   "raw_everywhere": false,
+   "flipped_transform": false
+  }
+ },
+ "stage_c": "studies/simulation/release-1-1-0-reread/out/stage-c-b1-1.2.0.json"
+}

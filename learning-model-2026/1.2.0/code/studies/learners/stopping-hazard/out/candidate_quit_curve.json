@@ -1,0 +1,282 @@
+{
+ "what": "Candidate replacement for the position dependence of the simulator's quit rule (research only; not a default anywhere). Multiply the odds of world.quit_chance by PLANT(t) = (max(t,6)/6)**gamma_cal at sitting slot t (1-based), in the evaluator's own adapter. world.py is unchanged.",
+ "provenance": {
+  "script": "studies/learners/stopping-hazard/stopping_hazard.py",
+  "commit_at_run": "0225625f88663ff969a9da40c57402675285b045",
+  "sitting_gap_min": 30,
+  "estimator": "within-learner Mantel-Haenszel OR among failed attempts, strata learner x err_run bucket, 1,000 learner bootstraps",
+  "licences": {
+   "assist2012": "ASSISTments terms: analysis only, no redistribution",
+   "ednet-kt1": "CC BY-NC 4.0, project rule no model training"
+  },
+  "product_use": "needs publication of these results first; research use in the simulator only"
+ },
+ "corpora": {
+  "assist2012": {
+   "gamma": {
+    "est": 0.27501452866493137,
+    "ci": [
+     0.2651478033196558,
+     0.28572278622989683
+    ],
+    "form": "log OR(t) = gamma * log2(max(t,6)/6), fitted on bin midpoints, inverse-variance weights"
+   },
+   "gamma_cal": 0.43276883994139886,
+   "gamma_cal_ci": [
+    0.4172423464778563,
+    0.44961958679714026
+   ],
+   "floor_rising_gamma_read": 0.3812860399591214,
+   "or_bins_vs_1_6": [
+    {
+     "bin": [
+      7,
+      8
+     ],
+     "or": 1.2576525905164375,
+     "ci": [
+      1.2294891400423356,
+      1.2882336399606256
+     ],
+     "stops": 11978,
+     "informative_learners": 14293
+    },
+    {
+     "bin": [
+      9,
+      12
+     ],
+     "or": 1.7088659128044423,
+     "ci": [
+      1.6703730466598192,
+      1.7444632092673813
+     ],
+     "stops": 23145,
+     "informative_learners": 16593
+    },
+    {
+     "bin": [
+      13,
+      16
+     ],
+     "or": 1.5207126510577236,
+     "ci": [
+      1.4863333942638994,
+      1.5601994106911212
+     ],
+     "stops": 13977,
+     "informative_learners": 13992
+    },
+    {
+     "bin": [
+      17,
+      24
+     ],
+     "or": 1.7033205461995122,
+     "ci": [
+      1.662942565733552,
+      1.7436769183847476
+     ],
+     "stops": 18030,
+     "informative_learners": 13977
+    },
+    {
+     "bin": [
+      25,
+      32
+     ],
+     "or": 2.1712779681211645,
+     "ci": [
+      2.1058574675620148,
+      2.2441593952277215
+     ],
+     "stops": 10825,
+     "informative_learners": 10623
+    },
+    {
+     "bin": [
+      33,
+      48
+     ],
+     "or": 1.4170927833057618,
+     "ci": [
+      1.3605559749424374,
+      1.478732146915909
+     ],
+     "stops": 5804,
+     "informative_learners": 6984
+    },
+    {
+     "bin": [
+      49,
+      96
+     ],
+     "or": 1.6778629122451343,
+     "ci": [
+      1.5928479861766258,
+      1.7727106353930788
+     ],
+     "stops": 3816,
+     "informative_learners": 4072
+    }
+   ],
+   "primary_or_9_96_vs_1_6": 1.7240210785552847,
+   "primary_ci": [
+    1.6937223448345506,
+    1.752686157871369
+   ],
+   "verdict": "UNDER-PREDICTS LONG-SESSION STOPPING",
+   "or_k2_vs_k1": 1.1986107172172622,
+   "level_O_over_E_1_6": 0.6746270378902103,
+   "level_ci": [
+    0.6636301082830101,
+    0.6875735221296477
+   ],
+   "after_correct_hazard_by_bin": {
+    "1-6": 0.06951582627970232,
+    "7-8": 0.07212699407382597,
+    "9-12": 0.08920020971481224,
+    "13-16": 0.08190247551449995,
+    "17-24": 0.08108259693642267,
+    "25-32": 0.08723231205245593,
+    "33-48": 0.059820548515917935,
+    "49-96": 0.051960900708377854
+   },
+   "gap_min": 30,
+   "md5": "049675fdba1f887fa7917c051e0e6c46"
+  },
+  "ednet-kt1": {
+   "gamma": {
+    "est": 0.11662800168699158,
+    "ci": [
+     0.1094032473935298,
+     0.1231436428073777
+    ],
+    "form": "log OR(t) = gamma * log2(max(t,6)/6), fitted on bin midpoints, inverse-variance weights"
+   },
+   "gamma_cal": 0.18821376015441277,
+   "gamma_cal_ci": [
+    0.17655448320466594,
+    0.19872867336004105
+   ],
+   "floor_rising_gamma_read": 0.3717942883388821,
+   "or_bins_vs_1_6": [
+    {
+     "bin": [
+      7,
+      8
+     ],
+     "or": 1.3626501703115397,
+     "ci": [
+      1.3414547207234413,
+      1.3835735743737554
+     ],
+     "stops": 55309,
+     "informative_learners": 46957
+    },
+    {
+     "bin": [
+      9,
+      12
+     ],
+     "or": 2.1256438880624353,
+     "ci": [
+      2.085978941355036,
+      2.1646271874281946
+     ],
+     "stops": 112985,
+     "informative_learners": 47552
+    },
+    {
+     "bin": [
+      13,
+      16
+     ],
+     "or": 1.1642742467449683,
+     "ci": [
+      1.1423742714803513,
+      1.1847368739976922
+     ],
+     "stops": 43358,
+     "informative_learners": 30362
+    },
+    {
+     "bin": [
+      17,
+      24
+     ],
+     "or": 1.3524660946855935,
+     "ci": [
+      1.3286631507191913,
+      1.3770007025149857
+     ],
+     "stops": 67479,
+     "informative_learners": 36016
+    },
+    {
+     "bin": [
+      25,
+      32
+     ],
+     "or": 1.5425151009585727,
+     "ci": [
+      1.5121760536738773,
+      1.572193402254738
+     ],
+     "stops": 52883,
+     "informative_learners": 36774
+    },
+    {
+     "bin": [
+      33,
+      48
+     ],
+     "or": 1.1171086002391883,
+     "ci": [
+      1.0909770871760345,
+      1.1419111942910698
+     ],
+     "stops": 32577,
+     "informative_learners": 21098
+    },
+    {
+     "bin": [
+      49,
+      96
+     ],
+     "or": 0.9784956360518379,
+     "ci": [
+      0.9528538604446687,
+      1.003903854263586
+     ],
+     "stops": 24728,
+     "informative_learners": 13758
+    }
+   ],
+   "primary_or_9_96_vs_1_6": 1.6068630350397952,
+   "primary_ci": [
+    1.5803385164723638,
+    1.6321499138917346
+   ],
+   "verdict": "UNDER-PREDICTS LONG-SESSION STOPPING",
+   "or_k2_vs_k1": 1.1466816806259874,
+   "level_O_over_E_1_6": 0.7974852404246663,
+   "level_ci": [
+    0.7868034704569814,
+    0.8082976192902358
+   ],
+   "after_correct_hazard_by_bin": {
+    "1-6": 0.04529201404320487,
+    "7-8": 0.04632929671916573,
+    "9-12": 0.08870404722406404,
+    "13-16": 0.04283994055880526,
+    "17-24": 0.056632000205277866,
+    "25-32": 0.052457379379738,
+    "33-48": 0.038226357701314335,
+    "49-96": 0.03202795359569233
+   },
+   "gap_min": 30,
+   "md5": "6ffe7ec06bd793a6e0a6ec80b1e0e1b2"
+  }
+ }
+}

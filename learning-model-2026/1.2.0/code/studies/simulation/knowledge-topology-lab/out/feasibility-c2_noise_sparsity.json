@@ -1,0 +1,106 @@
+{
+ "schema": 1,
+ "script": "c2_noise_sparsity.py",
+ "script_sha256": "76dcc9b7edd8270885bc603be2deb542eca81580b01b7f2cf9479ad27120d8be",
+ "registration_sha256": "a45ba1d62e08fed7505614455c4f9520b4cb0f6cae9d02c831b0880e82caec41",
+ "written_at": "2026-12-18T10:09:51+00:00",
+ "verdicts": [
+  {
+   "name": "C2",
+   "pass": "NOT SEPARABLE",
+   "fail": "SEPARABLE",
+   "conditions": [
+    {
+     "statistic": "ZERO_CELLS",
+     "op": "le",
+     "threshold": 0.0
+    }
+   ],
+   "arms": [
+    {
+     "arm": "eps .05, unidentified",
+     "range": {
+      "ZERO_CELLS": [
+       0.0,
+       0.0
+      ]
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "P_A^eps = M_eps pi_A; every entry of M_eps >= eps^8 > 0, so no pattern has probability 0 and the noise-free power-set world with state law P_A^eps ties exactly",
+      "inputs": {
+       "eps": 0.05
+      }
+     },
+     "expected": null,
+     "reachable": "true"
+    }
+   ],
+   "floor_worlds": [
+    {
+     "kind": "pass",
+     "world": "eps .05",
+     "values": {
+      "ZERO_CELLS": 0.0
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "exact enumeration, out/c2_noise_sparsity.json eps 0.05",
+      "inputs": {
+       "eps": 0.05
+      }
+     },
+     "returns": "NOT SEPARABLE",
+     "ok": true
+    },
+    {
+     "kind": "null",
+     "world": "eps 0 (noise-free learning space)",
+     "values": {
+      "ZERO_CELLS": 210.0
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "exact enumeration: 46 of 256 patterns possible, so a full-support world is told apart by any excluded pattern",
+      "inputs": {
+       "eps": 0.0
+      }
+     },
+     "returns": "SEPARABLE",
+     "ok": true
+    }
+   ],
+   "reachable": "true",
+   "status": "PRODUCIBLE"
+  }
+ ],
+ "floor_checks": [
+  {
+   "name": "ZERO-CELLS",
+   "what": "the tie needs a full-support observed law; fails at eps 0",
+   "mutations": [
+    {
+     "input": "eps 0.00: 210 zero cells",
+     "returned": false
+    },
+    {
+     "input": "eps 0.02: 0 zero cells",
+     "returned": true
+    },
+    {
+     "input": "eps 0.05: 0 zero cells",
+     "returned": true
+    },
+    {
+     "input": "eps 0.10: 0 zero cells",
+     "returned": true
+    }
+   ],
+   "can_fail": true
+  }
+ ],
+ "formal_screen": {
+  "status": "run",
+  "file": "studies/simulation/knowledge-topology-lab/out/c2_noise_sparsity.json"
+ }
+}

@@ -1,0 +1,1576 @@
+{
+ "limitations": {
+  "LIM-0001": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0002": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0003": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0004": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0005": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0006": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0007": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0008": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0009": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0010": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0011": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0012": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0013": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0014": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0015": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0016": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0017": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0018": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0019": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0020": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0021": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0022": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0023": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0024": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0025": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0026": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0027": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0028": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0029": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0030": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0031": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0032": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0033": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0034": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0035": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0036": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0037": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0038": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0039": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0040": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0041": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0042": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0043": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0044": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0045": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0046": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0047": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0048": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0049": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0050": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0051": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0052": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0053": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0054": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0055": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0056": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0057": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0058": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0059": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0060": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0061": {
+   "status": "open",
+   "severity": "unassessed"
+  },
+  "LIM-0062": {
+   "status": "fixed",
+   "severity": "unassessed"
+  },
+  "LIM-0063": {
+   "status": "open",
+   "severity": "unassessed"
+  }
+ },
+ "label": "learning-model-2026-1.2.0",
+ "taken": "2026-12-15T03:16:44+00:00",
+ "commit": "43ac33b4fc",
+ "cards": {
+  "measurement/flight1-bridge06": {
+   "digest": "0d68a063d98039b1",
+   "verdict_class": "answered",
+   "commit": "3f1a275c7a",
+   "decision": "flight 1 flown once as registered: FAILED; flight 2 may not start; misses go down the ladder, harness first"
+  },
+  "models/state-estimator-benchmark": {
+   "digest": "7b86a17c6ad5faf2",
+   "verdict_class": "answered",
+   "commit": "356cd3e6e8",
+   "decision": "version 1's default E3 is scored on EDM Cup 2023 under the benchmark protocol, so the V1 abstract can say how the released form scores"
+  },
+  "models/e3-benchmark-protocol": {
+   "digest": "5c71658127166db2",
+   "verdict_class": "answered",
+   "commit": "f4636d8f59",
+   "decision": "Tables 7 and 8 print E3-A12's rows from out/e3a12-benchmark.json, built with the benchmark's own collector and checked against its per-rival table"
+  },
+  "simulation/inert-settings": {
+   "digest": "a7c322f51d28c576",
+   "verdict_class": "answered",
+   "commit": "5e4543c933",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/lesson-acquisition": {
+   "digest": "d63d23c4b12581e6",
+   "verdict_class": "unclassified",
+   "commit": "5e4543c933",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/model-graph": {
+   "digest": "d63d23c4b12581e6",
+   "verdict_class": "unclassified",
+   "commit": "5e4543c933",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/spacing-candidates": {
+   "digest": "d63d23c4b12581e6",
+   "verdict_class": "unclassified",
+   "commit": "ffdc3fd8c0",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/spacing-e4": {
+   "digest": "e7c98ca4064ddf34",
+   "verdict_class": "answered",
+   "commit": "a1cd97a441",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/spacing-e5": {
+   "digest": "f1e7412f28f298ad",
+   "verdict_class": "floor failed",
+   "commit": "e3ef4b7072",
+   "decision": "unanswerable"
+  },
+  "simulation/spacing-practice": {
+   "digest": "bf88fc789f58f1ff",
+   "verdict_class": "answered",
+   "commit": "3cba761858",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/spacing-reach": {
+   "digest": "9463e76b3fba5fc7",
+   "verdict_class": "answered",
+   "commit": "babba2383f",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/target-coverage": {
+   "digest": "aac78e1a10ee6e6d",
+   "verdict_class": "answered",
+   "commit": "b51c4c2c36",
+   "decision": "no decision recorded on this card"
+  },
+  "learners/guess-carry": {
+   "digest": "d63d23c4b12581e6",
+   "verdict_class": "unclassified",
+   "commit": "73f8f4348b",
+   "decision": "no decision recorded on this card"
+  },
+  "learners/guess-drift": {
+   "digest": "e54f3987fa191b6d",
+   "verdict_class": "answered",
+   "commit": "c97ee57679",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/carry-prereq": {
+   "digest": "8e0c14de4ec1fcfd",
+   "verdict_class": "not adopted",
+   "commit": "173564d6df",
+   "decision": "reject"
+  },
+  "simulation/carry-prereq-r3": {
+   "digest": "e644e9c6544cc402",
+   "verdict_class": "not adopted",
+   "commit": "a15412283e",
+   "decision": "reject"
+  },
+  "simulation/guess-forms": {
+   "digest": "3b729e4cd651fda9",
+   "verdict_class": "floor failed",
+   "commit": "54d98b7f88",
+   "decision": "unanswerable"
+  },
+  "simulation/lesson-encoding": {
+   "digest": "f397102da2c25583",
+   "verdict_class": "unanswerable",
+   "commit": "7798ef7142",
+   "decision": "unanswerable"
+  },
+  "simulation/spacing-adult-b2": {
+   "digest": "f1e7412f28f298ad",
+   "verdict_class": "floor failed",
+   "commit": "ce82d5bb6a",
+   "decision": "unanswerable"
+  },
+  "simulation/spacing-b2-source": {
+   "digest": "c5f0cfe7c7c2f1b0",
+   "verdict_class": "answered",
+   "commit": "9193344d51",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/spacing-children": {
+   "digest": "e54f3987fa191b6d",
+   "verdict_class": "answered",
+   "commit": "e7d69bb6c8",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/spacing-e6": {
+   "digest": "9d540809a6a07a63",
+   "verdict_class": "not adopted",
+   "commit": "00b6133c01",
+   "decision": "reject"
+  },
+  "learners/ps-shares": {
+   "digest": "70d1f102b8052cb9",
+   "verdict_class": "answered",
+   "commit": "9870e688b0",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/answer-step": {
+   "digest": "c3e13d2c32e7eafe",
+   "verdict_class": "adopt",
+   "commit": "e3ef4b7072",
+   "decision": "adopt"
+  },
+  "simulation/carry-prereq-r4": {
+   "digest": "20a1d88503d06266",
+   "verdict_class": "not adopted",
+   "commit": "65a287cc7f",
+   "decision": "reject"
+  },
+  "simulation/ei-class": {
+   "digest": "f7ae3cf03cde0a91",
+   "verdict_class": "answered",
+   "commit": "e08fe4692c",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/expertise-reversal": {
+   "digest": "9f5a90b2348c204d",
+   "verdict_class": "answered",
+   "commit": "84dd783fe7",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/la1-binding": {
+   "digest": "c0e773d629a4d96e",
+   "verdict_class": "diagnostic",
+   "commit": "e2f61a0d5e",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/lesson-encoding-r2": {
+   "digest": "c394868a2276d89e",
+   "verdict_class": "adopt",
+   "commit": "e3ef4b7072",
+   "decision": "adopt"
+  },
+  "simulation/lesson-encoding-r3": {
+   "digest": "0d253934fcc25d4a",
+   "verdict_class": "adopt",
+   "commit": "e3ef4b7072",
+   "decision": "adopt"
+  },
+  "simulation/lesson-room": {
+   "digest": "8df295b475d5fd2a",
+   "verdict_class": "adopt",
+   "commit": "e2f61a0d5e",
+   "decision": "adopt"
+  },
+  "simulation/readout-screen-w4": {
+   "digest": "a32a03cf3bfb5a1b",
+   "verdict_class": "answered",
+   "commit": "6a8523d3e8",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/response-ceiling": {
+   "digest": "3f08cc3d11499fd9",
+   "verdict_class": "unclassified",
+   "commit": "bf03b786e6",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/rival-targets": {
+   "digest": "d63d23c4b12581e6",
+   "verdict_class": "unclassified",
+   "commit": "5e4543c933",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/taught-as-unit": {
+   "digest": "48240ab0db810ac1",
+   "verdict_class": "answered",
+   "commit": "e3ef4b7072",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/taught-retention": {
+   "digest": "d63d23c4b12581e6",
+   "verdict_class": "unclassified",
+   "commit": "e2f61a0d5e",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/worked-example-observer": {
+   "digest": "c0e773d629a4d96e",
+   "verdict_class": "diagnostic",
+   "commit": "e3ef4b7072",
+   "decision": "no decision recorded on this card"
+  },
+  "learners/belonging-g4g5": {
+   "digest": "dcd1c1987ce4c1d3",
+   "verdict_class": "registered, not read",
+   "commit": "450a6f63b4",
+   "decision": "no decision recorded on this card"
+  },
+  "learners/effort-sitting": {
+   "digest": "56b1492b9ec2ce60",
+   "verdict_class": "answered",
+   "commit": "35644c306f",
+   "decision": "a per-sitting effort state exists in quop-l2 (replicated on part A: out/replication-A.json); LearnerSim's sitting_rapid_acc_coupling is read against the part-B interval at stage 5"
+  },
+  "learners/ps-rel-edmcup": {
+   "digest": "2b3710a06c5d3bc8",
+   "verdict_class": "answered",
+   "commit": "b1b56eb4d0",
+   "decision": "no decision recorded on this card"
+  },
+  "measurement/flight3-persistence-floor": {
+   "digest": "0e6a38793544f3e1",
+   "verdict_class": "answered",
+   "commit": "9eb55a20a6",
+   "decision": "no decision recorded on this card"
+  },
+  "measurement/mastery-claim-evaluator": {
+   "digest": "c7a7f76811ef4bdc",
+   "verdict_class": "answered",
+   "commit": "3acd0fc20d",
+   "decision": "no decision recorded on this card"
+  },
+  "measurement/persistence-readability": {
+   "digest": "6581d43341096a05",
+   "verdict_class": "answered",
+   "commit": "d5ad2b8a7e",
+   "decision": "no decision recorded on this card"
+  },
+  "measurement/time-aware-kt-floors": {
+   "digest": "b34169950a6ce12d",
+   "verdict_class": "floor failed",
+   "commit": "f01210fb44",
+   "decision": "unanswerable"
+  },
+  "measurement/untaught-base-rate": {
+   "digest": "f8ce761693e6d46c",
+   "verdict_class": "answered",
+   "commit": "eb2d6512b3",
+   "decision": "no decision recorded on this card"
+  },
+  "models/best-lr-plus-rework": {
+   "digest": "fa4771a65a6cbb09",
+   "verdict_class": "answered",
+   "commit": "f396c259d9",
+   "decision": "no decision recorded on this card"
+  },
+  "models/e3-recovery-1-1-0": {
+   "digest": "645b856100b38286",
+   "verdict_class": "answered",
+   "commit": "306ea91b1d",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/combined-base": {
+   "digest": "421e5076b79fc3bd",
+   "verdict_class": "answered",
+   "commit": "fcd8ba0b43",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/design-contrast": {
+   "digest": "c04f8b61a5787a40",
+   "verdict_class": "answered",
+   "commit": "caebb2b733",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/ei-delay": {
+   "digest": "864b6ef6ab4a63a9",
+   "verdict_class": "answered",
+   "commit": "307328f46a",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/generation-effect": {
+   "digest": "f2dfe4c7d6a7f323",
+   "verdict_class": "unanswerable",
+   "commit": "b37caa6749",
+   "decision": "unanswerable"
+  },
+  "simulation/interleaving-form": {
+   "digest": "509eef08a96efa6e",
+   "verdict_class": "adopt",
+   "commit": "5034125f2b",
+   "decision": "adopt"
+  },
+  "simulation/lesson-revision": {
+   "digest": "0878e8fcda54df5d",
+   "verdict_class": "registered, not read",
+   "commit": "35c1cc7478",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/lesson-schedule": {
+   "digest": "a2f886d801885dec",
+   "verdict_class": "unclassified",
+   "commit": "4d18de4fba",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/memory-form": {
+   "digest": "537a8ef2c97fa14f",
+   "verdict_class": "adopt",
+   "commit": "942aefc6ca",
+   "decision": "adopt"
+  },
+  "simulation/pi-band-recount": {
+   "digest": "c5b562c99368aa01",
+   "verdict_class": "answered",
+   "commit": "6b408a4344",
+   "decision": "the recount under prediction-interval bands is reported with the 1.1.0 headline (R1111); the registry later re-derived those bands as prediction intervals (LearnerSim D0067)"
+  },
+  "simulation/practice-accuracy": {
+   "digest": "a61c2c543a755eae",
+   "verdict_class": "unclassified",
+   "commit": "6b797ad588",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/spacing-interleaving-fix": {
+   "digest": "d6b7003c61408a0e",
+   "verdict_class": "unanswerable",
+   "commit": "04b5644de4",
+   "decision": "unanswerable"
+  },
+  "measurement/flight3-prediction": {
+   "digest": "55a4b9f0c3ce4452",
+   "verdict_class": "registered, not read",
+   "commit": "0cd7cdd84c",
+   "decision": "no decision recorded on this card"
+  },
+  "measurement/mastery-claim-cut": {
+   "digest": "fb407ef9bc90f9f9",
+   "verdict_class": "adopt",
+   "commit": "a843e2c399",
+   "decision": "adopt"
+  },
+  "measurement/mastery-claim-qualifiers": {
+   "digest": "ede0ab60a02e249e",
+   "verdict_class": "answered",
+   "commit": "21ab8c130f",
+   "decision": "Option A is built: one claim type, and every claim is printed with its record (claim_record.py). R1146 is unchanged; no flag and no second claim type is adopted (options B-D are David's call). In simulation V3 carries information, V2 is reversed (explained by evidence span), V1 and V6c are not read (their floors' null worlds are not centred at 254685d; at 2131b4a V1 carried information and V6c read reversed), and every V_disc band is censored by the base miscalibration. Simulation read at LearnerSim 254685d, the 1.2.0 release base (V8E_PHI_U .976), rerun for D0076; the 2131b4a reading is superseded (out/pre-d0076/)."
+  },
+  "measurement/mastery-claim-tail": {
+   "digest": "ac1cadeccb0ae525",
+   "verdict_class": "not adopted",
+   "commit": "21ab8c130f",
+   "decision": "No V_post fix adopted: all three candidates pass in simulation, none reaches z 3 on EDM Cup's held split; E3-A14 is not created. The left-out variance (V 1.136 on the next answer, 1.157 on the domain score, at 254685d; 1.159 and 1.179 at 2131b4a) stays open under e3-claim-tail-calibration; rivals F-add (simple, keeps most claims) and F-aff (closes EDM's gap, keeps few)."
+  },
+  "models/e3-forgetting-actr": {
+   "digest": "386bd851e71dda1c",
+   "verdict_class": "not adopted",
+   "commit": "bd874526ac",
+   "decision": "reject"
+  },
+  "models/e3-forgetting-m1": {
+   "digest": "72d0e3f2525dbb76",
+   "verdict_class": "unclassified",
+   "commit": "f391ea253c",
+   "decision": "no decision recorded on this card"
+  },
+  "models/e3-gap-spacing": {
+   "digest": "4fd07b0c52d59d04",
+   "verdict_class": "answered",
+   "commit": "9c149a398a",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/release-1-1-0-reread": {
+   "digest": "7321192dd8d66523",
+   "verdict_class": "answered",
+   "commit": "a66789398b3",
+   "decision": "no decision recorded on this card"
+  },
+  "measurement/claim-tail-vsource": {
+   "digest": "aa6855890cb1cee4",
+   "verdict_class": "answered",
+   "commit": "21ab8c130f",
+   "decision": "Nothing fitted or adopted in E3 (E3-A12 unchanged). The named parts together carry part of V (.27 [.24, .30]; rerun at 254685d, was .29). On the exact curve they remove .13 [.09, .16] (was .15), and its registered verdict now reads that the left-out variance is not in the named mixture parts. Procedure confusion is the source of the claims' miss: with it off the domain claims hold (gap +.011 on 44,073 claims against -.104) and V falls by .38 (exact .14). The V_post fix is sent to a learner x component confusion lapse on uncued items, and the claim's target to the task condition (whether the task announces its component)."
+  },
+  "measurement/edmcup-uor-correctness": {
+   "digest": "69381caebf7257a5",
+   "verdict_class": "unclassified",
+   "commit": "e094ee65e6",
+   "decision": "no decision recorded on this card"
+  },
+  "measurement/exact-match-scorer": {
+   "digest": "cefb41539098077f",
+   "verdict_class": "answered",
+   "commit": "17db86e5cf",
+   "decision": "no decision recorded on this card"
+  },
+  "measurement/mastery-claim-heldout": {
+   "digest": "9785f6c1c0a373c8",
+   "verdict_class": "answered",
+   "commit": "21ab8c130f",
+   "decision": "Nothing adopted or changed in E3. The domain claim over-promises by .103 (as the next-answer claim does), holds at 30 days on the 159 claims E3 makes there, and does not license transfer (.549 realised; LearnerSim 254685d); recorded against premises P4 and P5 in docs/specs/claim-premises.md, with e3-claim-tail-calibration kept open for the fix."
+  },
+  "measurement/valign-v1": {
+   "digest": "0496ebbabe5e262b",
+   "verdict_class": "answered",
+   "commit": "623928dc87",
+   "decision": "no decision recorded on this card"
+  },
+  "measurement/vstate-occasion": {
+   "digest": "6054831a32551a9f",
+   "verdict_class": "answered",
+   "commit": "f7584b8b77",
+   "decision": "rerun at 254685d with the profile grid widened to 0..5 (the CC-PROFILE failure fixed): every code check passes, so the registered verdicts stand as read: removing the transient state RAISES V (the knock-out mixes the state with E3's recalibration, so the estimate side is not isolated); next a fixed-calibration knock-out, then Parts B and C (README, What follows). The INVALID read of 7 Dec is superseded (out/pre-d0076/)"
+  },
+  "models/context-forgetting": {
+   "digest": "d9d85756fd5dc39c",
+   "verdict_class": "floor failed",
+   "commit": "6b11a27b07",
+   "decision": "unanswerable"
+  },
+  "models/e3-confusion-lapse": {
+   "digest": "41e1fb46c1f9e496",
+   "verdict_class": "answered",
+   "commit": "fd005f3f8d",
+   "decision": "no decision recorded on this card"
+  },
+  "models/e3-domain-v": {
+   "digest": "212fd5911e477e9f",
+   "verdict_class": "not adopted",
+   "commit": "fd005f3f8d",
+   "decision": "reject"
+  },
+  "models/e3-gap-decomposition": {
+   "digest": "1628214d8bcf2b36",
+   "verdict_class": "unclassified",
+   "commit": "e57e307acd",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/battery-level": {
+   "digest": "3542fb982efd4b26",
+   "verdict_class": "floor failed",
+   "commit": "8cf9657b6b",
+   "decision": "unanswerable"
+  },
+  "simulation/cf1-claim-first": {
+   "digest": "ab80cc4780a2c5d5",
+   "verdict_class": "unanswerable",
+   "commit": "c611adf056",
+   "decision": "unanswerable"
+  },
+  "simulation/first-success-stability": {
+   "digest": "f20212beb98514f0",
+   "verdict_class": "answered",
+   "commit": "7a2bb7b08d",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/rival-pair-screen": {
+   "digest": "07cae6ed58e5bd47",
+   "verdict_class": "unclassified",
+   "commit": "42fd33a377",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/rival-rows-refit": {
+   "digest": "6b33592fdcba68a4",
+   "verdict_class": "unclassified",
+   "commit": "b60ae97865",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/two-trace-memory": {
+   "digest": "9ace5740294ce31f",
+   "verdict_class": "adopt",
+   "commit": "5f93116285",
+   "decision": "adopt"
+  },
+  "simulation/vs1-structure-override": {
+   "digest": "b0b042bd0893dca5",
+   "verdict_class": "unanswerable",
+   "commit": "1c015724cf",
+   "decision": "unanswerable"
+  },
+  "identifiability/paired-worlds": {
+   "digest": "d63d23c4b12581e6",
+   "verdict_class": "unclassified",
+   "commit": "090bbf4353e",
+   "decision": "no decision recorded on this card"
+  },
+  "measurement/claim-tail-calibration": {
+   "digest": "bb4e9f0252e65a97",
+   "verdict_class": "answered",
+   "commit": "65864af005",
+   "decision": "P4 stays 'fails' in docs/specs/claim-premises.md, now measured at issuance (eps about .07); NEED-0032 stays open for the fix"
+  },
+  "measurement/mastery-claim-grid-fix": {
+   "digest": "f2f2fae3188375ff",
+   "verdict_class": "adopt",
+   "commit": "6a6a62e51b",
+   "decision": "adopt"
+  },
+  "models/e3-filter-re": {
+   "digest": "2cfe7e90c96138bb",
+   "verdict_class": "adopt",
+   "commit": "c15fb1b9a1",
+   "decision": "adopt"
+  },
+  "simulation/bridge-halfA-targets": {
+   "digest": "fd0ddc1ef27bcdb1",
+   "verdict_class": "answered",
+   "commit": "f198c1bf8d",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/consolidation": {
+   "digest": "865dc81d15af5b36",
+   "verdict_class": "adopt",
+   "commit": "a8438ab922",
+   "decision": "adopt"
+  },
+  "simulation/consolidation-formal": {
+   "digest": "f55e68ba2ced6044",
+   "verdict_class": "unanswerable",
+   "commit": "253faaf238",
+   "decision": "unanswerable"
+  },
+  "simulation/formal-screen": {
+   "digest": "d63d23c4b12581e6",
+   "verdict_class": "unclassified",
+   "commit": "d270644220",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/gapdrop-adopt": {
+   "digest": "4d7511eb611d3f04",
+   "verdict_class": "not adopted",
+   "commit": "a07c49d36b",
+   "decision": "GAP_DROP=1 is not adopted into the release base as a drop-in constant (G1R_pav -.024, SE .0047; V8E_r_value_pre +.023, SE .0043; tuned rows in band 28 against 30). MF_longgap_drop comes in (-.064, SE .0029) and P13 stays in band. Carried to wave 7 as a base column retuned with GOAL_SCALE and V8F_CA; nothing applied."
+  },
+  "simulation/gapdrop-longgap": {
+   "digest": "30663878b2602cc9",
+   "verdict_class": "answered",
+   "commit": "b64d5be0ca",
+   "decision": "GAP_DROP=1 at its defaults is a route that puts MF_longgap_drop and MF_longgap_vs_short in band with P13_summer_loss and ES_day_carry_r unchanged (C04 avoided); proposed for the next fitting wave's base, not applied (no LearnerSim or release file changed). GD2 (doubled) takes VS out of band and raises P13: not taken."
+  },
+  "simulation/mismatch-fixes": {
+   "digest": "13b4d0552c6bc8bc",
+   "verdict_class": "unclassified",
+   "commit": "287437fb8e",
+   "decision": "no decision recorded on this card"
+  },
+  "simulation/untrusted-redefinitions": {
+   "digest": "fc2d47d01d765e2e",
+   "verdict_class": "adopt",
+   "commit": "a165d27534",
+   "decision": "adopt"
+  },
+  "simulation/w6-memory-screen": {
+   "digest": "dc4350a2b21725b6",
+   "verdict_class": "unclassified",
+   "commit": "bd618772fd",
+   "decision": "no decision recorded on this card"
+  },
+  "identifiability/llm-graph-prior": {
+   "digest": "ee99edd5bfa3856f",
+   "verdict_class": "not adopted",
+   "commit": "ab1fd5a2e7",
+   "decision": "no model graph is adopted as a structural prior for learners; option 2 not recommended on this subtree (README, For David); the model-side objects stay in build/ and out/internals.json"
+  },
+  "identifiability/parent-claims": {
+   "digest": "5c15d55b54241522",
+   "verdict_class": "answered",
+   "commit": "cc76fc8830",
+   "decision": "Recommend the derived parent to the product team for parents whose meaning is conjunctive, with two conditions: model dependence between components before adopting it (it loses under the general-level rival), and add whole-task items to measure the integration component. The summing rule stays defensible only for a parent that means the pooled rate on its children's items. The product rule is the product team's; nothing is changed here."
+  },
+  "measurement/claim-condition": {
+   "digest": "3ab07aeb36ea7a8f",
+   "verdict_class": "not adopted",
+   "commit": "28e088fd5a",
+   "decision": "No arm adopted for unannounced claims (R1198): E3-A12's claim holds P4 as an announced claim (FC -0.010, FIX120 -0.015) and is issued as such; NEED-0032 stays open; the next model needs recency of uncueing and a learner term, or unannounced evidence"
+  },
+  "measurement/claim-day-miss": {
+   "digest": "ed58706d29814283",
+   "verdict_class": "answered",
+   "commit": "6b95a947e0",
+   "decision": "NEED-0039 answered: the claim-day miss is the cue change at the curriculum switch, not state loss (MEM share +0.001 [-0.002, +0.006]); NEED-0032's fix needs the task condition, not a forgetting term between evidence and claim"
+  },
+  "measurement/claim-lapse-recency": {
+   "digest": "97790a20e40b279a",
+   "verdict_class": "adopt",
+   "commit": "21ab8c130f",
+   "decision": "LAPSE-RLC (N = 45 after the deviation's refit; David, 11 Dec) issues E3's unannounced mastery claim (R1198's model route); E3-A12's claim stays available as an announced claim; LAPSE-R, LAPSE-RL and LAPSE-B UNANSWERABLE on the taught-neighbour sets"
+  },
+  "measurement/claim-mixed-practice": {
+   "digest": "a8c4d3b3e6ee6a60",
+   "verdict_class": "not adopted",
+   "commit": "d885b580f1",
+   "decision": "No design recommended at the corrected base: S30's LAPSE-RLC reader does not converge on its training worlds (coefficients at the bound) and its claims are no more than the status quo's; T30 raises NBCOV but fails P4 on FC. R1201's recommendation of S30 rested on the 2131b4a read; under the broken-reading rule (CLAUDE.md, 17 Dec 2026) the registered repair, a penalized fit, did not converge either (measurement/claim-mixed-practice-repair), so the recommendation is withdrawn; no LearnerSim or release-base change"
+  },
+  "measurement/claim-mixed-practice-repair": {
+   "digest": "0498a0707d2a4ab8",
+   "verdict_class": "not adopted",
+   "commit": "ce6809ba32",
+   "decision": "The penalized reader is not adopted; under CLAUDE.md's broken-reading rule R1201's recommendation of S30 is withdrawn at LearnerSim 254685d (release 1.2.0): claim-mixed-practice's registered read, NO DESIGN RECOMMENDED, stands; the read worlds were not re-read. A new reader for S30 goes to the queue as its own study."
+  },
+  "identifiability/layered-knowledge-model": {
+   "digest": "9652a41bfe6ca570",
+   "verdict_class": "floor failed",
+   "commit": "7709fa6949",
+   "decision": "No layered sparse model is adopted for E3 or the knowledge map; the gain over E3's one-node form came from free item loadings (K16), in worlds with and without superposition. Stage 2 (the LearnerSim switch) does not run. Overlap against gating stays unanswerable until component order varies."
+  },
+  "learners/consolidation-gates": {
+   "digest": "141d4c665e426580",
+   "verdict_class": "answered",
+   "commit": "161bfe7fdd",
+   "decision": "Do not build a schema-fit consolidation gate into LearnerSim: on XES3G5M and Eedi a skill met after more practice on its taxonomy siblings keeps the same log advantage over delay as encoding strength predicts (a gate of the floor size, .05, excluded on both). Prediction-error gate: no finding; Eedi's reading is voided by selection (who returns when after an error differs in recent accuracy elsewhere), XES3G5M's floor failed. Keep both as named rivals in the consolidation item. 11 Dec: on Duolingo HLR (corrected errors, within-block return) the prediction-error gate reads ENCODING ONLY: a corrected error leaves a constant 2-point deficit from 10 min to 14 d; a gate of the floor size and a fade of the DOWN size are both excluded. Do not build a prediction-error gate; check whether G9 M1's corrected-error increment predicts a widening this reading excludes. 11 Dec: it does (g9_vs_hlr.py): M1 at release defaults gives G_a -.0217 on the block design, e .0081, below the data's lower bound; do not change a default on this alone, see next."
+  },
+  "learners/forest-and-trees": {
+   "digest": "5815d5f26d551d7e",
+   "verdict_class": "answered",
+   "commit": "badc6586a",
+   "decision": "Record for the knowledge-model item: the latent-conditional k = 3 term (against K16's parametric bootstrap) detects LearnerSim's partial-conjunction composites (.5 min + .5 mean) beyond K16's compensatory form at N 20000 (4-5 of 5 worlds in W0, W1s, W1w, W2; 3 in W1R), not at 6000, with the right sign and without firing in latent-class or s + g = 1 worlds. So a model of LearnerSim-shaped data that is meant to carry its hyperedges needs a conjunctive term beyond K16, and the ladder's higher-order test (b) can see such a term at about 20000 learners, not at 6000. Instrument check on the simulator's own generator, not a finding about learners; the next step is the same term on a real corpus at that size, with the floor re-run in worlds shaped like it."
+  },
+  "learners/misconception-stability": {
+   "digest": "91cdc00895122dac",
+   "verdict_class": "answered",
+   "commit": "924971da0e",
+   "decision": "Do not add an entrenchment term (MIS_CORRECT / (1 + kappa n_fired)) to LearnerSim's misconception block: on Eedi the chance of leaving the modal-distractor state rises with dwell beyond the exchangeable null (+.135 [.131, .138]), the opposite of entrenchment, though the size is not separable from the last-answer filter and practice. Spontaneous recovery (SUP vs competitor decay) and flickering stay deferred as named rivals: (i)'s floor failed and (iii)'s pass is not reachable on Eedi's runs."
+  },
+  "learners/refractory-spacing": {
+   "digest": "d05c57e570cb79a5",
+   "verdict_class": "answered",
+   "commit": "1d72bf92ce",
+   "decision": "Keep the day model's same-day rule (R401_SD); do not build S3's refractory step into LearnerSim. No step up at any delta0 in the grid on either corpus; at 60 min a step above +0.014 (XES3G5M) or +0.026 (Eedi) is excluded. XES3G5M's step down at 30 min is read as session structure (placebo fires at the same boundary), not as a finding about consolidation."
+  },
+  "models/e3-decay-read": {
+   "digest": "445b04333e0d1f36",
+   "verdict_class": "not adopted",
+   "commit": "3f1a275c7a",
+   "decision": "Keep the library default decay_read=False; rival (decay first, used by flown E3, better on bridge06, worse on assist17) disclosed; Lean lemmas and the Hypothesis test to LearnerSim PR #467 with no default change"
+  },
+  "identifiability/claims-and-structure": {
+   "digest": "70923858df904c8e",
+   "verdict_class": "diagnostic",
+   "commit": "2ef9a73fbc",
+   "decision": "part 1 done; part 2 (LearnerSim value of information per claim type) sketched in METHODS-REVIEW.md section 7, not registered; grain-size round 2 to be rebuilt per section 10; junyi-control direction and junyi-llm G1 flagged for re-read with the amended residual"
+  },
+  "identifiability/prereq-by-grain": {
+   "digest": "8f4402ff00250b5a",
+   "verdict_class": "floor failed",
+   "commit": "b9772789f2",
+   "decision": "Nothing is concluded about prerequisites at any grain. Next round: amend scorer L's residual (joint Rasch with a leave-unit-out level and a practice-position term), select direction without regard to sign, add Rasch and practice-only worlds to the floor, re-run the floor, then register and read."
+  },
+  "learners/agency-first-checks": {
+   "digest": "6018cf3eccb57698",
+   "verdict_class": "diagnostic",
+   "commit": "74608073a5",
+   "decision": "record: EdNet KT2 carries the exposure half with positivity (no value measure); HSLS:09 the exposure half at course level with value before the choice; PISA 2012 a value -> intention check only. No design registered; no verdict on learners."
+  },
+  "learners/forest-and-trees/pruning-rules": {
+   "digest": "9466725d3ad6fb72",
+   "verdict_class": "floor failed",
+   "commit": "21ab8c130f",
+   "decision": "Record for the forest-and-trees queue item: at N 1500 and 8 v 8 worlds, the anchor-free kernel test cannot see a rule-sized change in LearnerSim snapshots (the SIG floor fails at e78b272 and at 254685d), so no SIG verdict is readable; at e78b272 the relabelling-invariant functionals also sat at their detection edge, so no FOREST verdict was readable either; a rerun needs more worlds per arm or larger worlds (done for SIG and FOREST by version 2, pruning-rules/v2; G-SPEED was not rerun). At LearnerSim 254685d (the 1.2.0 base, rerun for D0076) the G-SPEED floor fails (the GSP plant reads rho +.524, p .099), so whether g's share predicts early learning speed is unanswerable here; descriptively the within-rule association still runs the other way (-0.307 [-0.427, -0.188]), as at e78b272 where the floor passed and the verdict read G SHARE DOES NOT PREDICT EARLY LEARNING SPEED. The FOREST floor passes at 254685d: R1 and R3 leave distinct forest functionals from ONE; the four consolidation rules do not, at 8 v 8 worlds. Simulator-only; no claim about learners."
+  },
+  "learners/sel-constructs": {
+   "digest": "51528fbaadf90384",
+   "verdict_class": "answered",
+   "commit": "8d98c9b273",
+   "decision": "step 3 instrument USABLE at sel-code v2 (alpha .870 [.839, .904]; SMOKE 24/24 and 24/24; RELATED passes), read at lowered confidence: two model coders, no human reference, and v2's rules were set from v1's disagreements on these same terms, so not a held-out estimate. v1 (NOT USABLE, alpha .680 [.639, .718]; out/agreement.json) is kept as the first version. Agreed codes enter step 4; the 72 agreed partly modelled terms (out/groups-v2.json) feed the QUEUE item to fill in partly modelled constructs. The rival group is empty on real terms again (0 by either coder). Adjudication (11 Dec, openai/gpt-6-sol, sel-adjudicate v1; model-coded, no human reference): ADJUDICATOR SMOKE PASSES (24/24), ADJUDICATION ORDER-STABLE (.821); of 67 disagreements A upheld 30, B 23, neither 2, unresolved 12; the 55 resolved codes are a separate tier below agreed codes (out/adjudication-v2.json). Step 4 first pass: a decision-relevance screen ranks emotion states and regulation first, then curiosity, executive function (out/step4-screen.json; model-coded mapping); candidate mechanisms, rival first, in out/candidate-mechanisms.json; the reading is planned in STEP4-PLAN.md."
+  },
+  "planning/design-experiment": {
+   "digest": "7e5706655a813d8b",
+   "verdict_class": "unclassified",
+   "commit": "69b960561c",
+   "decision": "no decision recorded on this card"
+  },
+  "planning/order-bounds": {
+   "digest": "0ec73d1b07637ec8",
+   "verdict_class": "answered",
+   "commit": "1b0642d6db",
+   "decision": "Neither form is adopted as a fitted setting: P1r and P2 stay default-off; the tested links bound neither (the whole box is admissible), both forms are signed and within the 0.6 SD ceiling, and the forms predict a delayed order effect of at most 0.06 SD."
+  },
+  "planning/order-bounds-practised": {
+   "digest": "06b92866832d3ca9",
+   "verdict_class": "answered",
+   "commit": "7c7e33b1cd",
+   "decision": "Neither form is adopted: P1r and P2 stay default-off. On link-matched practised designs every setting of both forms, and the release, is ruled out only by the sign check on TL05 (two prerequisites, B's practice accuracy), which is negative at the release too; the pooled predictions sit inside the band (I at most 0.33) and no setting reaches TL03's +0.32. What the gate adds over the release is +0.02 SD pooled, signed at every setting. The order effects the tested links found are not produced by these forms in LearnerSim; next is the calendar and interference effect that makes the release negative on ACQ designs."
+  },
+  "planning/order-fade": {
+   "digest": "3067b844d2170495",
+   "verdict_class": "answered",
+   "commit": "0acf89bb82",
+   "decision": "No LearnerSim change: the gate is not what erases the order effect. Under the release memory (M1) a lesson-only gain sits in a trace of stability about 2 days, so any effect on its size is gone by day 3; with every gain durable (G9_TT 2, RHO 1) the gate's effect keeps 99.5% at day 3, and with B practised after its lessons it keeps 77% of the latent effect at a week. Orders must be scored on practised courses at stated delays."
+  },
+  "planning/source-calibration": {
+   "digest": "a3f48506b8f161c1",
+   "verdict_class": "diagnostic",
+   "commit": "1acfa15d4b",
+   "decision": "literature priors recorded (default outputs unchanged); rater study designed around tested links, decision open"
+  },
+  "simulation/flight2-retention": {
+   "digest": "f0644bce1bd380d7",
+   "verdict_class": "answered",
+   "commit": "3b0236373b",
+   "decision": "flight.yaml reads flight 2 flown-passed; half B is spent by flight 2 (R0510); the committed result is not edited (R0514)"
+  },
+  "simulation/no-age-input": {
+   "digest": "ad1526672e97ca87",
+   "verdict_class": "answered",
+   "commit": "152ff10a78",
+   "decision": "The rival's own registered discriminating prediction goes against it on confidence: its self-concept does not fall from grade 4 to 8 (RIVAL +.009 [-.009, +.028]), while TIMSS 2019's falls in all 35 countries and the form's falls (-.106 [-.124, -.087]). Liking does not separate them (V: BOTH FALL, FORM -.413, RIVAL -.271). Whether to prune #342 on this, or keep it for a sealed reading on the twelve age-run targets as R1207 asked, is not yet decided. LearnerSim #342 stays open until then."
+  },
+  "models/e3-beta-engine": {
+   "digest": "366d5b7b24f12eb7",
+   "verdict_class": "answered",
+   "commit": "a766192e99",
+   "decision": "Keep E3-A12 and the engine as they are. The Beta parametrisation is not the cause of the E5 gap (E5-map is worse than E5) and E3-indep is within .001 to .004 of E3-A12 on log loss, so the gap is not the per-competency structure either; look elsewhere. REC not run."
+  },
+  "models/e3-decay-kappa": {
+   "digest": "a506dce58bdbb15c",
+   "verdict_class": "not adopted",
+   "commit": "582c1b2eaf",
+   "decision": "Keep the library defaults (decay_read=False, ACT-R at kappa 1, no gap term). Rival disclosed: KH (the flown read with the gap term and a decay rate per domain shrunk toward the corpus rate) beats the flown read on both corpora with no stratum harmed and beats the lazy read overall on both; it fails only D_G4 against LAZY on assist17 (interval spans 0). It is the candidate to replace the flown read (E3-A12's decay_read with ACT-R) if a flight wants a better flown setting; that is a flight decision, not a library default"
+  },
+  "models/e3-decay-rivals": {
+   "digest": "472c2dbaae59deca",
+   "verdict_class": "not adopted",
+   "commit": "1200bcf284",
+   "decision": "Keep the library defaults (decay_read=False, ACT-R at kappa 1, no gap term, spare_general off). Rivals disclosed: slower decay (KAPPA, TWO) wins on assist17 and loses on bridge06; the gap term wins on bridge06 and on assist17's calibration but harms assist17's long gaps against LAZY; sparing the general factor loses on bridge06. spare_general stays in LearnerSim behind its off switch (PR #505)"
+  },
+  "models/e3-llm-cov-prior": {
+   "digest": "cb3c23a90b3de7c1",
+   "verdict_class": "adopt",
+   "commit": "640818e3a8",
+   "decision": "Take the LLM graph prior (rank-32 band-limited Laplacian kernel on the qwen3-1.7b layer-14 KC graph, w .75) as E3's cross-skill prior on XES3G5M. Rivals disclosed: LEX also passes the adoption rule (+0.00158 [+0.00148, +0.00169] overall) but the LLM prior beats it on new skills by +0.00040 [+0.00030, +0.00050]; DER gains only +0.00014, so the gain rests on which skills the graph links. Limit: each answer was forecast from every earlier row, including answers that share its timestamp, so if those were handed in together, part of the gain rests on answers a forecast could not have had; this reading does not show how large a part. Scoped to XES3G5M (the one corpus with question text); not a library default for corpora without text"
+  },
+  "planning/order-baseline": {
+   "digest": "2ba92184a21e17c2",
+   "verdict_class": "answered",
+   "commit": "13017b4280",
+   "decision": "LearnerSim PR #504 to dev: HELP_DAY, default off and byte-identical off, clears helplessness at the end of the school day it arises in (the source's within-session scope). The release's wrong-sign order effect on practice accuracy is all interference (no calendar part) and all learned helplessness carried across days, an unsourced time course; with HELP_DAY on it is +0.002 SD. No default, band or target changes."
+  },
+  "planning/order-bounds-helpday": {
+   "digest": "26223d541ec61158",
+   "verdict_class": "answered",
+   "commit": "19bc3aefcb",
+   "decision": "No default moves. With HELP_DAY 1 the training links are signed (TL05 -0.13 -> -0.01, TL04 -0.03 -> +0.02 at the P1r default) and both forms' pooled predictions sit in the band (I <= 0.26), but every setting of P1r, P2 and the release is still ruled out by the sign rule, now on TL03 alone (-0.12 at the default). Part (b) traces TL03's wrong sign to the coded 3/3/4 session split acting with M1 forgetting, not to a LearnerSim term, and finds LearnerSim's order effect lives only in lesson encoding (about 0.01 SD on TL03 without forgetting). HELP_DAY 1 is supported as the fix for the training links' wrong sign; adopting it needs a refit and band review. No LearnerSim PR."
+  },
+  "planning/order-bounds-tl03split": {
+   "digest": "656b9e21388acad7",
+   "verdict_class": "answered",
+   "commit": "592f831b77",
+   "decision": "No default moves. With TL03's unstated session split coded as a design term and the DES sign rule, no setting of P1r, P2 or the release is ruled out: every point is signed, inside the ceiling and inside the band (I <= 0.28), so the band bounds nothing (UNBOUNDED, default inside) and neither form is preferred over the release. TL03 is covered only because the split's design term widens its interval (at the P1r default, covered with the split term, not with 3/3/4 alone): TL03's coded design is too unstated to test the order mechanism. The split moves TL03 by +0.11 SD. On these fresh seeds TL03's 3/3/4 variants read -0.01 to -0.07, so even the old any-variant rule rules out only 1 P1r and 4 P2 points and no release point (helpday's -0.12 on 2315-2318 was partly seed noise)."
+  },
+  "planning/prereq-practice": {
+   "digest": "5d6bf1c8107d8cfe",
+   "verdict_class": "answered",
+   "commit": "a123047080",
+   "decision": "No LearnerSim change and nothing adopted. Read (i): learners who start B with A weak do worse on B's first problem by about 4 points beyond their own weak recent unrelated exercise, consistent with PP_LEVEL, with the encoding gates P1r/P2 and with a shared topic factor alike (the review's success side; de la Torre's band). Read (ii): no A-specific slope difference resolved, D -0.0017 [-0.0059, +0.0029] per problem; the floor's GAIN and LOAD sizes (-0.013 to -0.015 and -0.009 to -0.012) lie outside the interval, so a PP_RATE gain effect of those sizes is not supported on Junyi; smaller ones are not excluded. PP_LEVEL and PP_LOAD stay test first, PP_RATE stays test first bounded to small kappa (METHODS-REVIEW.md, 12 Dec update). A mechanism needs a randomised manipulation of A (issue #49, parked)."
+  },
+  "planning/unequal-mastery": {
+   "digest": "94511c8e69656a32",
+   "verdict_class": "unanswerable",
+   "commit": "1f1ee09c05",
+   "decision": "The P1r-vs-P2 contrast cannot ride on Junyi 2015: too few learners reach a two-prerequisite exercise with unequal (or matched-medium) mastery of its parents. It needs a randomised review before B; one line posted on issue #49 (comment 7626508486). No Junyi read of J is registered."
+  },
+  "simulation/b2-se-mastered": {
+   "digest": "93eb91d47b5464ce",
+   "verdict_class": "answered",
+   "commit": "005737a6d7b",
+   "decision": "B2 read on the one simulated adult population that meets a precondition (SE's mastered adults, precondition met under round 2's test and spacing-b2-source's): B2 +0.005 [-0.021, +0.031], B2w4 +0.006 [-0.021, +0.033], DOES NOT MEET B2's band [.4, 1.5] (re-read at LearnerSim 1.2.0, 3ee7025, D0079; ba917a6: B2 +0.017 [-0.009, +0.043], B2w4 +0.049 [+0.024, +0.074]; v1.1.1: B2 +0.025 [+0.007, +0.043], B2w4 +0.064 [+0.047, +0.081]). The model does not reproduce B2 on adults even where a precondition is met; which of the remaining differences keeps it (the adults' low K, the ages outside calibration, the memory form) is not shown (corrections-1.2.0-cards-10 F1). CLM-spacing-b2-adults gains this card (supports) and its decision says so; CLM-lesson-encoding-form gains it (supports: SE meets PRE on fresh seeds). B2 stays a stated limitation of 1.2.0 (LIM-0018, R1209)"
+  },
+  "simulation/helpday-release-base": {
+   "digest": "50bc3b19b2b34ff7",
+   "verdict_class": "answered",
+   "commit": "e45f26b565",
+   "decision": "No refit (step 2 not needed). HELP_DAY 1 goes to LearnerSim dev as a release-base candidate, default 0, with a D-record draft awaiting the monthly validation. Moved (|t| >= 3.5) G1_pav (out at both, toward its band, d +0.0199) and P5_item_repeat (in band at both, d -0.0030). NEAR at HELP_DAY 1, to be confirmed at full size before adoption (D0023): ES_day_carry_r and PS2_quit (both shifts |t| < 2). NWc_gap_sd reads IN -> OUT with t -1.0: the statistic is unreadable in the fast world (NaN on 4 and 5 seeds of 16, single seeds at +19 and -311), not a HELP_DAY effect; it needs full-size reading."
+  },
+  "simulation/m1-error-gap": {
+   "digest": "64ec32abe72ca94c",
+   "verdict_class": "answered",
+   "commit": "014ffea0f1",
+   "decision": "No default changes (the memory repair is owned by the release session, after wave 7). Recorded for that repair: M1's failure rule cannot give HLR's constant gap at the release base, and in wave 7's box only on a first encounter at a corner far from the base (T1 >= 4.67, S1 <= 10.5) or in the no-forgetting cap of the half-life; on seen items no setting does. HLR's pattern needs an error that lowers the starting level and leaves the rate: a level effect."
+  },
+  "simulation/reread-b2-adults": {
+   "digest": "2b09a476688b7426",
+   "verdict_class": "answered",
+   "commit": "a66789398b3",
+   "decision": "CLM-spacing-b2-adults re-read on the shipping base: no adult cell reaches B2's band at one week and four weeks; no adult population this reading builds (school-built or coursed, release lesson or E5's changes) meets spacing-b2-source's precondition (FIRST in [.789, .939] and FIRST_EFF >= .875), so B2 is not the source's test there. B2 and B8 stay stated limitations of 1.2.0 (R1209); the claim's bearing and certainty are updated in research/claims/register.yaml"
+  },
+  "simulation/reread-lesson-form": {
+   "digest": "0386029867c1ab4e",
+   "verdict_class": "answered",
+   "commit": "82bd88be56",
+   "decision": "CLM-lesson-encoding-form re-read on the shipping base: GATE met (.937); SE now meets the precondition (FIRST .918, FIRST_C .946) and raises FIRST over the release lesson by +0.097 [+0.042, +0.153], not +0.236 with SE below the range; the release lesson misses on FIRST_C (.876); no fitted pairing balances the worked example under the registered novice band and one-lesson TAUGHT (under R1072's prediction-interval band MCT and EIT meet all three conditions). The claim's statement is contradicted on SE's precondition and GAIN and needs rewriting; its card bearings and certainty are updated in research/claims/register.yaml. B2 on SE's mastered adults was not registered here; it was registered and read later on 11 Dec (b2-se-mastered). The statement was rewritten to this reading on 11 Dec (82900ab33f), so this card now supports the rewritten statement; the sentence above records the reading before the rewrite (corrections-1.2.0-cards-6 F2, corrections-1.2.0-cards-8 VN1)"
+  },
+  "models/e3-llm-cov-prior-junyi": {
+   "digest": "4ff0c3e2b17324f8",
+   "verdict_class": "adopt",
+   "commit": "f3302c47bc",
+   "decision": "The graph-prior direction replicates on Junyi 2015 (gain about a sixth of XES3G5M's) but the LLM-over-text margin does not (LEX -> LLM NEW -0.00015 [-0.00036, +0.00008]); take the text-surface (LEX) prior on Junyi, scoped to Junyi 2015. The XES3G5M adoption of the LLM prior stands for that corpus and is not extended to corpora with one short name per skill"
+  },
+  "models/forgetting-timescales": {
+   "digest": "eaaba3fa09be1e33",
+   "verdict_class": "answered",
+   "commit": "03df55fb0a",
+   "decision": "Make no LearnerSim change and add no slow learner-state carrier of forgetting (WD_SHORT stays off). The queued fast-slow model puts the slow part of forgetting on a learner state that declines with absence. Where the instrument can see that state (XES3G5M, bridge06), absence lowers accuracy by less than one point between a week and two months, and on XES3G5M the sign is reversed. With the learner's state cancelled (session fixed effects), the item trace still loses about one point between a week and two months on Duolingo and XES3G5M. One exponential is rejected on Duolingo and narrowly not on XES3G5M. Two timescales and a scale-free law are not separated on either. For wave 7 and the G9 repair: keep the slow component on the item and component trace, and let it keep falling over months. On Duolingo the logit curve is still falling at 110 days (-.25 at 12 days, -.30 at 38, -.36 at 109), where an 8-day exponential would have flattened within a month; it is flat from 109 to 270 days. LearnerSim's own release law reads sharper than the data on Duolingo's design (FORM2T passes at dQ2 31 against the data's 5.3)."
+  },
+  "models/forgetting-uneven": {
+   "digest": "498e7bd5032259ac",
+   "verdict_class": "not adopted",
+   "commit": "80daaba192",
+   "decision": "Make no LearnerSim change: the adoption rule adopts no rate term (prior practice's rate has opposite signs on bridge06 and XES3G5M; effort moves level only; difficulty, item type and part of speech tie with a learner rate; Duolingo's fit did not converge). For wave 7 and the G9 memory repair: do not score a band that ties forgetting rate to practice count alone."
+  },
+  "planning/order-bounds-band11": {
+   "digest": "89cd9ef2db91c63d",
+   "verdict_class": "answered",
+   "commit": "69b960561c",
+   "decision": "Of the four registered readings, three keep every verdict under the 11-link band (order-bounds 15/15, practised 15/15, tl03split 14/14); order-bounds-helpday's CONS, DEF verdicts moved (5 of 15) on fresh seeds, and the same fresh grid bound against the OLD band gives the same five, so the cause is the seed block (TL03 at the P1r default -0.12 on seeds 2315-2318, -0.01 on 2403-2406), not the band. No simulator change; P1r and P2 stay default-off; the old readings' verdicts stand as registered."
+  },
+  "simulation/mnemonic-calibration": {
+   "digest": "8afc9e5c47746aa6",
+   "verdict_class": "answered",
+   "commit": "d0dcafb27e",
+   "decision": "Revision 2 supersedes revision 1 (audit NOT YET: test trials had learned from failures, A&R gave no feedback). Record MN_A 1.0 (fixed), MN_C 3.38 (seed 2.73-4.0) and MN_HALF 14.5 d (seed 9.3-23.4; level-fit rival 27.2 d) in LearnerSim dev (PR #515), switch off. The control matches A&R at the delayed test (.24 vs .28) but not its Day-4 recency (.04 vs .30): MN_HALF is conditional on that control. Re-audit pending; ledger item stays BUILT."
+  },
+  "learners/agency-exposure": {
+   "digest": "2d8ecebc5361cf97",
+   "verdict_class": "answered",
+   "commit": "e69d67a28b",
+   "decision": "No LearnerSim change in this session; the adoption rule's ADOPT is held until the carrier is chosen. For wave 7 and the G9 repair: within a learner, exposure in a part the learner chose reads higher at 1-3 minutes (+.36 logit, confounded level) and most of that advantage is gone by 200 s to 0.7 d (divergence -.24 to -.29, flat to 7-69 d; about +.1 remains, confounded); do not score a band that gives chosen practice a durable memory advantage, and treat a chosen-exposure boost, if modelled, as short-lived (fast trace), not as slower forgetting."
+  },
+  "learners/agency-scheduling": {
+   "digest": "66a973cc5daf4586",
+   "verdict_class": "not adopted",
+   "commit": "28135e6ca5",
+   "decision": "Decision (d), carrier not separated: no LearnerSim change; the held rate-term adoption from agency-exposure is withdrawn. Scheduling on the pooled profile is excluded (a selection world is flat across the bins, Q 48), the rate world is excluded (Q 47), and the fast trace (tau about 10 min, amplitude .21) comes closest but misses its critical value (Q 13.3 against 12.59) and is not shown no worse than rate in the lowest learner tercile (Delta Q 3.0 [-3.9, 11.0] against margin 2). Descriptively the divergence sits on system-served re-attempts (CURSYS=1 R -0.57 [-0.65, -0.49]) and not on learner-started ones (CURSYS=0 R +0.12 [+0.08, +0.16]), the pattern of selection on served re-attempts. For wave 7: score no band that gives chosen practice a durable memory advantage or faster forgetting."
+  },
+  "models/forgetting-duolingo": {
+   "digest": "dd5fa955675306e0",
+   "verdict_class": "answered",
+   "commit": "0b28e32f85",
+   "decision": "No LearnerSim change, no PR. Answerable verdicts: LEVEL-PRAC, LEVEL-LEXLEN and LEVEL-POSV pass (a rate change of .15 logit excluded); RATE-LEXLEN and RATE-INFL fail (no rate shown); LEVEL-LEMREF fails (a .15 rate change not excluded), so verbatim against gist is NOT SEPARATED. RATE-LEMREF was declared unanswerable on identifiability (ties with scheduling selection); RATE-DIFF and RATE-POSV tie with a learner rate; RATE-PRAC and LEVEL-INFL failed their floors. Estimate, not a verdict: forms whose word was met again in another form forget SLOWER, R_LEMREF +0.247 [+0.132, +0.358], the gist direction, but a scheduler returning to the words that stick gives the same. No rate term adopted."
+  },
+  "models/misremembering": {
+   "digest": "d4f1c0d115058671",
+   "verdict_class": "answered",
+   "commit": "8cd809a449",
+   "decision": "No LearnerSim change. B: a misconception shown on a leaf carries specifically to the next error there at 7-60 days (SC3 +0.159 [+0.129, +0.189]) and does not fade from hours to weeks (D_B +0.019 [-0.055, +0.079], a fade of .15 excluded), consistent with LearnerSim's stable, non-decaying fragments; beyond 60 days the carry is smaller (SC4 +0.059 [+0.002, +0.106]; secondary D_B4 -0.081 [-0.172, -0.010]), a possible slow decline not in the model, queued. A: the raw fall in specificity with delay (R_A -0.056 [-0.085, -0.030]) is matched by the lead placebo (P_A -0.092), so R_A* +0.036 [-0.014, +0.080]: no delay term on the kind of error is supported or excluded; the rise arm (misremembering) and MECH are unanswerable on the floor (the lead placebo removed about 82% of planted selection). No rival arm, so the adoption rule did not apply."
+  },
+  "models/practice-spacing": {
+   "digest": "a941b648dffb8b8d",
+   "verdict_class": "unanswerable",
+   "commit": "9bcb7c7be5",
+   "decision": "No LearnerSim change, no PR. The question asked (count against spacing, and whether the sign disagreement goes) is not answered: three rate verdicts were declared unanswerable on identifiability, RATE-MASSED-bridge06 failed its floor, and xes3g5m's real fit reached the IRLS cap of 25 (a projection-tolerance artefact: no separation, converges at 36 with R unchanged; diagnostic only). The two answerable verdicts are fails: on bridge06 neither count nor spacing is shown to leave the rate alone. Estimates, not verdicts: on bridge06 less practised and massed components both forget faster (R_PRAC -0.184 [-0.248, -0.124], R_MASSED -0.124 [-0.190, -0.059]); on xes3g5m massed components forget faster (-0.121 [-0.198, -0.044], same sign as bridge06) while less practised forget slower (+0.269 [+0.172, +0.373]); the practice disagreement widens, not shrinks, once spacing is entered (Delta +0.453 [+0.323, +0.587] against +0.293 PRAC-only). No rival adopted (a corpus unanswerable)."
+  },
+  "identifiability/osse": {
+   "digest": "58194f4edc909817",
+   "verdict_class": "answered",
+   "commit": "43ac33b4fc",
+   "decision": "Data requests ranked (out/reading.json#/ranking): (1) Riiid's offer log, the scheduler's exact prediction at serving per re-attempt, about 1.3M re-attempt rows [0.75M, 4.2M], the only source that answers the agency question KT2 ties; (2) long retention intervals on a multi-component tutor (bridge06's shape), 319k rows [242k, 470k] for the forgetting law and about 1.6M for the item-property rate and the cascade cells; vocabulary review logs (MaiMemo, Anki; duolingo's shape) settle no tied cell; (3) E-TRIALS assigned items only as a second step (two cascade cells near the threshold). Balanced designed studies settle nothing at 1.92M. Requests are for David to make; no LearnerSim change."
+  },
+  "identifiability/screen-v2": {
+   "digest": "e761fe34e43a723c",
+   "verdict_class": "adopt",
+   "commit": "51a68ad843",
+   "decision": "Version 2 of the identifiability screen is adopted and is the default (DEFAULT_SCREEN_VERSION = 2) for registrations from 15 Dec 2026; version 1 is kept, records without a version field are judged by it, and past verdicts are not re-read. FE+SCR2 .279 against FE+SCR .158 (+.121 [+.107, +.135]), duolingo +.333, bridge06 .000, edmcup +.030; tied-claim rate .009 pooled (upper .016), the same instances as FE+SCR and FE+REF in every shape; it closes .38 of the gap to the reference screen (duolingo 1.0, bridge06 0, edmcup .08). Secondary: rate claims on SEL .044 (FE+SCR 0, FE+REF .267, FE .344)."
+  },
+  "learners/kt-organism": {
+   "digest": "63b85140784cfb55",
+   "verdict_class": "registered, not read",
+   "commit": "cadf46c359",
+   "decision": "no decision recorded on this card"
+  },
+  "learners/rosetta": {
+   "digest": "95b722b90e24dfea",
+   "verdict_class": "answered",
+   "commit": "752e8f1b09",
+   "decision": "No Rosetta map adopted as a structure prior (joint map explains LEARN at R2 .009). K16 with the LLM prior stays adopted on its own predictive evidence. Transfer predictions between units lean on co-variation and the tree, not LLM similarity; 12f tests this on held-out claims."
+  },
+  "learners/scheme-order": {
+   "digest": "3f87e80f1bc7b268",
+   "verdict_class": "answered",
+   "commit": "752e8f1b09",
+   "decision": "No causal order evidence for Eedi L3 pairs: the ledger's causal column carries the per-pair contrast with causal_identified = no; no order prior and nothing in LearnerSim changes. The taught-second deficit is queued for diagnosis (QUEUE 12g2) before any reading as a learner finding; randomised order is the route to ORDER-CAUSAL (backlog)."
+  },
+  "measurement/transfer-battery": {
+   "digest": "360b047482bd28b5",
+   "verdict_class": "answered",
+   "commit": "a37f7bbc4ab",
+   "decision": "The COVAR map (5-nearest-neighbour graph of learner co-variation net of g) is kept as the battery's family-(1) map: its hop-1 neighbours predict cold units beyond g, and it beats module membership in both strata. Only hop 1 carries signal (hops 2 and 3 are at 0), so a neighbourhood prior, not a distance kernel. Module membership adds nothing beyond g. The LLM map's gain is about 6% of COVAR's and only just clears the artefact ceiling, so it is not used for cold-unit prediction. Limit: each first attempt was forecast from every earlier row, including answers that share its timestamp, so if those were handed in together, part of the gain rests on answers a forecast could not have had; this reading does not show how large a part. Predictive only: co-variation, transfer and structured allocation are not separated (QUEUE 12g')."
+  },
+  "models/difficulty-rate": {
+   "digest": "cab0deeea5231da2",
+   "verdict_class": "unanswerable",
+   "commit": "c9d0b2e829",
+   "decision": "No difficulty rate term in LearnerSim (difficulty stays level-only); wave 7 scores no difficulty-by-gap target from these corpora. Separating data: items assigned at random within a component, dense learner x component x band cells, or a bias-corrected CB read with its own floor."
+  },
+  "models/e3-assimilation": {
+   "digest": "8171e19fb0aeacce",
+   "verdict_class": "adopt",
+   "commit": "a38a6b0101",
+   "decision": "Adopt INFL (an additive variance on the forecast of a learner's weeks-out accuracy, tau2 estimated from E3's own innovations on the other folds of the same corpus) as the interval layer for E3's weeks-out accuracy forecasts; E3's state update is unchanged. Rival disclosed: CONF (Mondrian split conformal) beats RAW on assist17 (+0.0368 [+0.0254, +0.0499]) but is not shown better on bridge06 (+0.0033 [-0.0023, +0.0098]), where INFL beats it (IS(INFL) - IS(CONF) -0.0034 [-0.0066, -0.0002]). Not ported to LearnerSim in this session: a port targets dev under the release rule"
+  },
+  "models/e3-k16-port": {
+   "digest": "697c97160e12dd0c",
+   "verdict_class": "adopt",
+   "commit": "e98d5c4501",
+   "decision": "Take K16's free item loadings into E3 with the adopted LLM prior on XES3G5M at TAU .25 (chosen on SELECT; improves on .5 by +0.00057 [+0.00052, +0.00062]); against the prior alone at TAU .25 D_ALL +0.00077 [+0.00068, +0.00086], NEW +0.00047, REP +0.00095. The LearnerSim option (run_filter(loadings=...), PR #520 on dev) stays off by default: E3's own calibration does not fit loadings, and the graph prior itself is not yet in LearnerSim (both queued). Rivals: the prior alone, K16 at TAU .5 and 1. Limit: each answer was forecast from every earlier row, including answers that share its timestamp, so if those were handed in together, part of the gain rests on answers a forecast could not have had; this reading does not show how large a part. Development reading (XES3G5M spent); TAU sat at the grid's lower edge"
+  },
+  "models/k16-nesting-free": {
+   "digest": "8df111053c3c1fd7",
+   "verdict_class": "unclassified",
+   "commit": "2209ef0ad4",
+   "decision": "no decision recorded on this card"
+  },
+  "models/multistep-permastore": {
+   "digest": "83e57b4eb7f271bc",
+   "verdict_class": "answered",
+   "commit": "6bd5fbe515",
+   "decision": "Multi-step parts and single-step problems forget at the same logit rate within .15 (EDM Cup): no multi-step rate term in LearnerSim, which has no multi-step carrier; a multi-step item may share the single-step memory law. Summer loss by level and permastore are not answered: no LearnerSim summer or durable-floor term from this study, wave 7 scores no band on either."
+  },
+  "simulation/mechanism-recovery": {
+   "digest": "1d192b7af0e069be",
+   "verdict_class": "floor failed",
+   "commit": "06412427ad",
+   "decision": "No entrant runs against REPRO on duolingo or xes3g5m until REPRO is re-registered with P5 corrected on fresh seeds. Cause found: P5 expected a non-cascade read on a cascade plant that this study's own identifiability screen separated at size R (lambda 46.0 and 16.9, crit 7.85); every other pattern check met 10 of 12. The score (PROPER) is adopted for the benchmark on all four shapes; FE+SCR, FE+REF and SIMPLE are the baselines part (c) entrants are scored against. The instrument-channel screen over-abstains (FE+SCR .141 against FE+REF .460). REPRO2 (repro2.py, seeds 31-36, rerun 37-42 for xes3g5m): passes duolingo (min share .833), fails xes3g5m on the strong-cascade check alone (4 of 12; every other check >= 10 of 12), so part (c) entrants run on duolingo, bridge06 and edmcup."
+  },
+  "simulation/mechanism-recovery-key-v2": {
+   "digest": "718baa8ac8a54fdb",
+   "verdict_class": "adopt",
+   "commit": "51a68ad843",
+   "decision": "Key 2 (version 2 on the reference channel pooled over eight screen designs; mechanism-recovery/out/screen-ref-v2.json) is the benchmark's default answer key for entrants from 15 Dec 2026 (bench.DEFAULT_KEY = 2); key 1 (screen.json) stays the record for every verdict already read, and every past read pins key=1. Key diff: 9 of 144 pair cells change, all on the form questions (5 tied to separated, 4 separated to tied). Rescore (declared secondary, out/rescore.json): 53 registered verdicts reproduce under key 1; under key 2, 7 would change (benchmark FE and SIMPLE on xes3g5m to pass and on edmcup to fail; SR VS-FEREF to pass; PySR H2H-NI to fail in both sets); no adoption verdict changes. The registered verdicts stand as read."
+  },
+  "simulation/mechanism-recovery-pysr": {
+   "digest": "24a1448019e3765f",
+   "verdict_class": "not adopted",
+   "commit": "51a68ad843",
+   "decision": "PySR is not adopted for the forgetting-form questions and does not beat the exhaustive search: above FE+SCR (+.255 [+.200, +.314]), FE+SCR2 (+.109 [+.064, +.159]) and SIMPLE (+.532), not shown above FE+REF (+.023 [-.023, +.077]); the rival rule against FE+SCR2 fails on strata (edmcup S -.24 [-.36, -.12]); head-to-head with the exhaustive search +.005 [-.036, +.036], no worse within m. Its recovered expressions are rational or log forms rather than the planted families, so a free search adds nothing to the fixed grammar's decision. Real curves: TIED on two exponentials against a cascade on both corpora, as forgetting-timescales found, and on Q_FORM1 it agrees with forgetting-timescales on both (xes3g5m not rejected as one timescale) where the exhaustive search claims MULTI under the same covariance."
+  },
+  "simulation/mechanism-recovery-residual": {
+   "digest": "702710fda73a1c90",
+   "verdict_class": "not adopted",
+   "commit": "51a68ad843",
+   "decision": "RESID is not adopted: above the programme's instrument on Q_Z (+.383 [+.333, +.433]) but below FE with the reference screen (-.222) and the simple logit (-.200), and it still reports a rate under scheduling selection on 7 of 90 SEL instances (.078 against the registered .05; bridge06 .133 against .10). Scoped finding, reported beside the registered verdicts: the residual cuts FE's false rate claims on SEL from .378 to .078 and reads SEL as LEVEL-ONLY at size L on 15 of 30 (FE 4 of 30), at the cost of abstaining more on RATE and BASE."
+  },
+  "simulation/mechanism-recovery-scorecard": {
+   "digest": "2d4ee63e76aa8676",
+   "verdict_class": "not adopted",
+   "commit": "918f6cebfb",
+   "decision": "Neither weather-forecasting entrant is adopted on key 2: ENS+SCR2 +.015 [-.001, +.032] over FE+SCR2 (lo_shape_min -.016, worst stratum duolingo L -.048, just inside m), HYB+SCR2 at the tuned kappa 1 -.004 [-.013, 0] (lo_stratum_min -.12, duolingo L), so both stay named rivals. The scorecard (SC-FLOOR passes; an unsigned mutation makes 10 errors) and the matched-information audit (INFO passes: 0 matched answers change, FE+REF 474 of 990 and LEAK 990 of 990 caught) are adopted as the benchmark's reporting convention. CRPS-FLOOR failed as registered (crps_over_lo -.0020); the investigation (out/crps-floor-investigation.json) finds the plant underpowered, not the score (expected OVER minus CAL +.0087 [+.0083, +.0091], positive on all 108 instances; the one-draw design detects it with probability .45), so the CRPS secondary S2 is reported as resting on a failed floor and its use waits for a floor that passes. S4: no close key cell changes its call on 32 designs (7.94 to 8.51 SEP, 6.98 to 6.28 TIED, 8.83 to 9.07 SEP), so no key 3; key 2 stays the default."
+  },
+  "simulation/mechanism-recovery-sr": {
+   "digest": "b28612649daf912b",
+   "verdict_class": "not adopted",
+   "commit": "51a68ad843",
+   "decision": "SR is not adopted for the forgetting-form questions: above the programme's instrument (+.244 [+.196, +.293]) and the simple logit (+.516), not shown above FE with the reference screen (+.018 [-.027, +.062]), and below FE+SCR on edmcup at size S (-.36 [-.56, -.16]) and on bridge06 at M (lower end -.12), so the rival rule fails. Its gain over FE+SCR is abstention placed where the reference screen places it, plus MULTI claims on separable two-term curves. On the real curves SR lands where forgetting-timescales landed on two exponentials against a cascade (TIED on both), but claims more than one timescale on xes3g5m (dQ1 20.4) where forgetting-timescales did not reject one (dQ1 9.6)."
+  },
+  "learners/forest-and-trees/k3-corpus": {
+   "digest": "18eab988e31b9ea4",
+   "verdict_class": "answered",
+   "commit": "ce2c337753",
+   "decision": "Record for the knowledge-model item: on XES3G5M TRAIN at module grain, two-module questions answer compensatorily; no conjunctive (AND) or disjunctive (OR) term beyond a compensatory latent model, and a pooled conjunctive excess as large as half a half-strength gate is excluded. No AND-prerequisite constraint type is supported from these data; leaf-KC and within-module conjunctions remain untested (positivity)."
+  },
+  "simulation/knowledge-topology-lab": {
+   "digest": "a01e3bc83b1d64a9",
+   "verdict_class": "answered",
+   "commit": "07a12aaa9a7",
+   "decision": "Adopt the separable-cell rule. Under it the lab built the observability map's rows from exact laws, which carry no registered verdict and are recorded, row by row with label, script and output, in OBSERVABILITY-MAP.md (C1-C3, D1-D6, G1-G4) and OBSERVABILITY-MAP-ROWS.md (R1a-R8): outputs in out/map/ (R1-R5), out/prov/bounds.json (R6a-R6e), out/claim/ (R7, R8), out/c2_noise_sparsity.json and out/c3_paired_worlds.json (C2, C3), dx/out/ (D1-D6) and fiber/out/ (G1-G4). The rows labelled LEAN-PROVED there (among them R1a, R1d, R4a, R5b, R6a, R7 and G2) are proved in LearnerSim's formal/supports/LearnerSimSupports/ (ObservationTies, MultipleClaims, RouteProvenance and Lumpability) at cd94c79. These rows are what claims CLM-ktl-outcome-ties, CLM-ktl-claim-scope and CLM-ktl-separating-designs rest on; the simulated designs are the osse card's."
+  },
+  "simulation/knowledge-topology-lab/osse": {
+   "digest": "d22754abcb23614d",
+   "verdict_class": "answered",
+   "commit": "0c649d145d7",
+   "decision": "Adopt as the map's OSSE rows (O1-O5) and SCREEN.md design bearings. Cheapest designs: NOVEL or PAIRED for the durable level, PREPOST for routed success and for spillover; none for prerequisite direction or gate form at 1,500 learners. The map's C3 LOG tie is qualified for full LearnerSim (separates weakly from n about 550); its ORDER row is qualified (in LearnerSim's lesson-anchor gate, the weakest design)."
+  },
+  "identifiability/structure-composition-bridge": {
+   "digest": "90193862ac26104d",
+   "verdict_class": "answered",
+   "commit": "ecf7d037bb3",
+   "decision": "COMPOSES on development evidence (half A spent); nothing in LearnerSim or E3 is set from it. Recorded as a separate scoped finding: unseen sets do not follow the product of their parts. S2A +0.49 is not itself the departure (the product world W2 reads S2A +0.207 to +0.330 on this layout); the corpus's lower end +0.431 lies above W2's highest and its slope S1A +0.25 far below W2's 0.93 to 1.18, so the conjunctive product is not this corpus's composition law for first attempts; queued as a composition-law rival study. Seen-only arm UNANSWERABLE as declared (#61); 169 learners below m = 4 individually UNANSWERABLE. Confirmation waits for Bridge half B or KDD Algebra 2008-09 (declared secondary measure)."
+  },
+  "measurement/unit-fade": {
+   "digest": "c181c08fd38ed305",
+   "verdict_class": "answered",
+   "commit": "f85e7332e36",
+   "decision": "The half-life of unit-specific evidence (how long a unit's deviation from the learner's level stays informative after practice on it stops) is about 21 days, band 15-45 days, on XES3G5M TRAIN (development reading); a drift in the learner's general level can produce a fall of this size with no fading, so this reading is not evidence of fading by itself. The 21 days are not to be used to set E3's decay of unit-specific evidence toward the learner's level; no default is changed here (a forecast change would go through an adoption study, 12f'(4f)). Not a statement about the absolute level after absence (forgetting-timescales: none on XES3G5M) or about store architecture."
+  }
+ },
+ "claims": {
+  "CLM-spacing-b2-adults": {
+   "status": "open",
+   "estimate": {
+    "value": 0.024092,
+    "lo": -0.010894,
+    "hi": 0.059077,
+    "statistic": "B2, one-week g on B2SET, the best cell (school-built adults, INERT)",
+    "unit": "g",
+    "from": "studies/simulation/reread-b2-adults/out/reread_b2.json#/table/adult0/cells/INERT/B2SET/B2/point"
+   },
+   "certainty": "moderate",
+   "cards": [
+    "simulation/b2-se-mastered",
+    "simulation/reread-b2-adults",
+    "simulation/spacing-adult-b2",
+    "simulation/spacing-b2-source",
+    "simulation/spacing-e4",
+    "simulation/spacing-e5",
+    "simulation/spacing-e6"
+   ]
+  },
+  "CLM-lesson-encoding-form": {
+   "status": "open",
+   "estimate": {
+    "value": 0.092636,
+    "lo": 0.046308,
+    "hi": 0.138963,
+    "statistic": "GAIN, SE's FIRST minus the release lesson's on mastered adults",
+    "from": "studies/simulation/reread-lesson-form/out/reread_lesson.json#/read/GAIN"
+   },
+   "certainty": "moderate",
+   "cards": [
+    "simulation/answer-step",
+    "simulation/b2-se-mastered",
+    "simulation/lesson-encoding",
+    "simulation/lesson-encoding-r2",
+    "simulation/lesson-encoding-r3",
+    "simulation/reread-lesson-form"
+   ]
+  },
+  "CLM-scoped-mastery-claim": {
+   "status": "contradicted",
+   "estimate": {
+    "value": 0.0687,
+    "lo": 0.0644,
+    "hi": 0.0722,
+    "statistic": "eps at issuance under first-crossing reads",
+    "unit": "share",
+    "from": "measurement/claim-tail-calibration#observed.estimate"
+   },
+   "certainty": "low",
+   "premises": {
+    "P0": "holds",
+    "P1": "holds",
+    "P2": "holds",
+    "P3": "holds",
+    "P4": "fails",
+    "P5": "unsupported",
+    "P6": "untested"
+   },
+   "cards": [
+    "measurement/claim-condition",
+    "measurement/claim-day-miss",
+    "measurement/claim-lapse-recency",
+    "measurement/claim-mixed-practice",
+    "measurement/claim-tail-calibration",
+    "measurement/claim-tail-vsource",
+    "measurement/mastery-claim-grid-fix",
+    "measurement/mastery-claim-heldout",
+    "measurement/mastery-claim-qualifiers",
+    "measurement/mastery-claim-tail"
+   ]
+  },
+  "CLM-tuned-findings-1-1-0": {
+   "status": "open",
+   "estimate": {
+    "value": 26,
+    "statistic": "scored tuned targets inside their registered bands, of 32 scored (1.2.0 base, 650ff54's registry; 1.1.0: 27 of 28)",
+    "unit": "rows",
+    "from": "studies/simulation/release-1-1-0-reread/out/rescore-3b3c-1.2.0-650ff54.json#/table3b/new/total/inside"
+   },
+   "certainty": "low",
+   "cards": [
+    "simulation/pi-band-recount",
+    "simulation/release-1-1-0-reread"
+   ]
+  },
+  "CLM-known-answer-battery-1-1-0": {
+   "status": "open",
+   "estimate": {
+    "value": 0.036,
+    "lo": 0.018,
+    "hi": 0.054,
+    "statistic": "B2 g (spacing, equal dose), 1.2.0 base, 95% interval over seeds (t, 9 df; 1.1.0 base: +0.026 [-0.005, +0.058])",
+    "from": "studies/simulation/release-1-1-0-reread/out/stage-c-b1-1.2.0.json#/ka/B1/contrasts/B2/g"
+   },
+   "certainty": "low",
+   "cards": [
+    "simulation/release-1-1-0-reread"
+   ]
+  },
+  "CLM-e3-retention-after-break": {
+   "status": "open",
+   "estimate": {
+    "value": 0.0028,
+    "lo": -0.0028,
+    "hi": 0.0077,
+    "statistic": "T, E3, rows U",
+    "from": "studies/simulation/flight2-retention/out/flight2-RESULT.json#/retention/U/E3/T"
+   },
+   "certainty": "moderate",
+   "cards": [
+    "measurement/flight1-bridge06",
+    "simulation/flight2-retention"
+   ]
+  },
+  "CLM-e3-edmcup-ranking": {
+   "status": "open",
+   "estimate": {
+    "value": 0.8344,
+    "lo": 0.8317,
+    "hi": 0.8379,
+    "statistic": "mean AUC [lowest, highest fold], E3 version 1's default form, EDM Cup 2023",
+    "from": "studies/models/state-estimator-benchmark/out/e3v1-edmcup/summary.json#/main/auc_mean"
+   },
+   "certainty": "low",
+   "cards": [
+    "models/e3-benchmark-protocol",
+    "models/state-estimator-benchmark"
+   ]
+  },
+  "CLM-unannounced-claim-lapse-rlc": {
+   "status": "open",
+   "estimate": {
+    "value": -0.0535,
+    "lo": -0.0706,
+    "hi": -0.0426,
+    "statistic": "eps on FC-NB, LAPSE-RLC at N = 45, the registered rule's pick on the rerun at 254685d (first read at 2131b4a: N = 1, -0.0296 [-0.0454, -0.0138]; re-computed at N = 45, -0.0298 [-0.0459, -0.0086])",
+    "from": "measurement/claim-lapse-recency#observed.estimate"
+   },
+   "certainty": "moderate",
+   "cards": [
+    "measurement/claim-condition",
+    "measurement/claim-lapse-recency"
+   ]
+  },
+  "CLM-mastery-claim-policy": {
+   "status": "open",
+   "estimate": {
+    "value": 1.0304,
+    "lo": 1.0199,
+    "hi": 1.0388,
+    "statistic": "share_CUE, the part of the claim-day pattern removed by announcing the component",
+    "from": "measurement/claim-day-miss#observed.estimate"
+   },
+   "certainty": "low",
+   "cards": [
+    "measurement/claim-day-miss",
+    "measurement/mastery-claim-grid-fix",
+    "measurement/vstate-occasion"
+   ]
+  },
+  "CLM-mixed-practice-s30": {
+   "status": "contradicted",
+   "estimate": {
+    "value": -0.0013,
+    "lo": -0.0034,
+    "hi": 0.0005,
+    "statistic": "NBCOV of LAPSE-RLC under S30 less the status quo's, paired, on the read worlds; rerun at 254685d: S30 .027 [.025, .029] against .029 [.027, .031], so NO DESIGN RECOMMENDED (first read at 2131b4a: .0651 [.0616, .0687] against .027, RECOMMEND S30)",
+    "from": "measurement/claim-mixed-practice#observed.estimate"
+   },
+   "certainty": "very low",
+   "cards": [
+    "measurement/claim-mixed-practice",
+    "measurement/claim-mixed-practice-repair"
+   ]
+  },
+  "CLM-e3-pairwise-misses-and": {
+   "status": "open",
+   "estimate": {
+    "value": 0.0559,
+    "lo": 0.0148,
+    "hi": 0.097,
+    "statistic": "three-way excess over K16 on the (0,1) composite triples, W1s, N 20000, minus the matched null world's (+0.0857 [+0.0637, +0.1077] against 0, null +0.0298 [-0.0116, +0.0712]; Welch 95% interval)",
+    "from": "learners/forest-and-trees#observed.estimate"
+   },
+   "certainty": "moderate",
+   "cards": [
+    "identifiability/structure-composition-bridge",
+    "learners/forest-and-trees",
+    "learners/forest-and-trees/k3-corpus"
+   ]
+  },
+  "CLM-e3-lazy-read-long-gaps": {
+   "status": "open",
+   "estimate": {
+    "value": -0.0058,
+    "lo": -0.0076,
+    "hi": -0.0041,
+    "statistic": "D after gaps of 7 days or more, assist17 (bridge06 +0.0063 [+0.0037, +0.0088])",
+    "from": "models/e3-decay-read#observed.estimate"
+   },
+   "certainty": "moderate",
+   "cards": [
+    "models/e3-decay-read"
+   ]
+  },
+  "CLM-g-share-early-speed": {
+   "status": "open",
+   "estimate": {
+    "value": -0.307,
+    "lo": -0.427,
+    "hi": -0.188,
+    "statistic": "Spearman, g share against early learning speed (descriptive: the G-SPEED floor fails)",
+    "from": "learners/forest-and-trees/pruning-rules#observed.estimate"
+   },
+   "certainty": "very low",
+   "cards": [
+    "learners/forest-and-trees/pruning-rules"
+   ]
+  },
+  "CLM-ktl-outcome-ties": {
+   "status": "open",
+   "estimate": {
+    "value": -0.29,
+    "lo": -0.29,
+    "hi": -0.29,
+    "statistic": "R4: logged difference under self-selected help (the stated world's true average effect +0.15); exact, no sampling interval. The bound on the average effect from the log alone (R4b, Manski worst case) is [-0.645, +0.355], a separate quantity at out/map/r4_selfselect.json#/ate_bounds/manski_worst_case",
+    "unit": "difference",
+    "from": "studies/simulation/knowledge-topology-lab/out/map/r4_selfselect.json#/naive_logged_difference"
+   },
+   "certainty": "low",
+   "cards": [
+    "simulation/knowledge-topology-lab"
+   ]
+  },
+  "CLM-ktl-claim-scope": {
+   "status": "open",
+   "estimate": {
+    "value": 0,
+    "lo": 0,
+    "hi": 0,
+    "statistic": "G1-G3: skill or module averages strongly lumpable with coupling or forgetting on, of 27 cells (21 combinations of variant and menu); an exact count",
+    "unit": "cells",
+    "from": "studies/simulation/knowledge-topology-lab/out/paper-values.json#/values/g_avg_lumpable/value"
+   },
+   "certainty": "low",
+   "cards": [
+    "simulation/knowledge-topology-lab"
+   ]
+  },
+  "CLM-ktl-separating-designs": {
+   "status": "open",
+   "estimate": {
+    "value": 79.029225,
+    "lo": 79.029225,
+    "hi": 79.029225,
+    "statistic": "C2: bound on the learners needed to separate mastery patterns from no structure at a known error rate of .05, 80 when rounded up (130.81 at .10); exact",
+    "unit": "learners",
+    "from": "studies/simulation/knowledge-topology-lab/out/c2_noise_sparsity.json#/eps/0.05/n_upper_bound"
+   },
+   "certainty": "low",
+   "cards": [
+    "simulation/knowledge-topology-lab"
+   ]
+  },
+  "CLM-ktl-osse-designs": {
+   "status": "open",
+   "estimate": {
+    "value": 0.8519,
+    "lo": 0.8519,
+    "hi": 0.8519,
+    "statistic": "MAP_AGREE_SHARE, 23 of 27 called cells (an exact count)",
+    "from": "simulation/knowledge-topology-lab/osse#observed.estimate"
+   },
+   "certainty": "low",
+   "cards": [
+    "simulation/knowledge-topology-lab",
+    "simulation/knowledge-topology-lab/osse"
+   ]
+  },
+  "CLM-unit-evidence-half-life": {
+   "status": "open",
+   "estimate": {
+    "value": 0.7388908143444128,
+    "lo": 0.45082371081518785,
+    "hi": 1.0269579178736379,
+    "statistic": "delta, the fade term's weight (within learner; fade when positive)",
+    "unit": "logit weight",
+    "from": "studies/measurement/unit-fade/out/result.json#/delta"
+   },
+   "certainty": "very low",
+   "cards": [
+    "measurement/unit-fade"
+   ]
+  },
+  "CLM-unseen-skill-sets-compose": {
+   "status": "open",
+   "estimate": {
+    "value": 0.48793981612086296,
+    "lo": 0.4308342638487816,
+    "hi": 0.5450453683929444,
+    "statistic": "S2A, first attempts at unseen skill sets against the product of the component states",
+    "unit": "logits",
+    "from": "studies/identifiability/structure-composition-bridge/out/reading.json#/primary/S2A"
+   },
+   "certainty": "low",
+   "cards": [
+    "identifiability/structure-composition-bridge"
+   ]
+  }
+ }
+}

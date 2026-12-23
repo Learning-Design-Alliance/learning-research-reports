@@ -1,0 +1,43 @@
+{
+  "worlds": 672,
+  "delta_counts": {
+    "0": 1,
+    "1": 70,
+    "2": 601
+  },
+  "by_max_frontier": {
+    "1": {
+      "0": 1
+    },
+    "2": {
+      "1": 51,
+      "2": 88
+    },
+    "3": {
+      "1": 19,
+      "2": 450
+    },
+    "4": {
+      "2": 62
+    },
+    "5": {
+      "2": 1
+    }
+  },
+  "states_by_delta": {
+    "0": [
+      6,
+      6
+    ],
+    "1": [
+      7,
+      14
+    ],
+    "2": [
+      10,
+      32
+    ]
+  },
+  "diameter": 5,
+  "known_partial_cube_metric": "Hamming distance on feasible subsets"
+}

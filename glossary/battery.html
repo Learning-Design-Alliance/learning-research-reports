@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Glossary: Known-answer battery designs</title><style>
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#5a5852;--line:#d8d5cc;--card:#ffffff;--accent:#1f5f8b;--focus:#c2410c;
+--adopt:#1c6b3a;--reject:#8a3b12;--unans:#6b4f00;--neutral:#4b5563;--chipbg:#eef2f6}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#141413;--fg:#ecebe6;--muted:#b3b0a6;
+--line:#3a3935;--card:#1d1d1b;--accent:#8cc4ee;--focus:#fb923c;--adopt:#7fd39b;--reject:#f2a37c;--unans:#e8c662;
+--neutral:#c4c8cf;--chipbg:#25292e}}
+:root[data-theme="dark"]{--bg:#141413;--fg:#ecebe6;--muted:#b3b0a6;--line:#3a3935;--card:#1d1d1b;--accent:#8cc4ee;
+--focus:#fb923c;--adopt:#7fd39b;--reject:#f2a37c;--unans:#e8c662;--neutral:#c4c8cf;--chipbg:#25292e}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:72rem;margin:0 auto;padding:1rem 16px 4rem}
+a{color:var(--accent)}a:focus-visible,summary:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:8px;background:var(--card);padding:.5rem;z-index:9}
+h1{font-size:1.6rem;line-height:1.25;margin:.5rem 0}h2{font-size:1.25rem;margin:2rem 0 .5rem;border-bottom:1px solid var(--line);padding-bottom:.25rem}
+h3{font-size:1.05rem;margin:0 0 .25rem;overflow-wrap:anywhere}
+.lede{color:var(--muted);max-width:60rem}
+.gx{color:var(--muted);font-size:.9em}a.gl{text-decoration-style:dotted}dl.gloss dt{font-weight:600;margin-top:1rem}dl.gloss dd{margin-left:0;overflow-wrap:anywhere}.lede,.lede code,.meta code{overflow-wrap:anywhere}dl.gloss dt code{overflow-wrap:anywhere}
+.tbl{width:100%;overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{border-bottom:1px solid var(--line);padding:.45rem .5rem;text-align:left;vertical-align:top}
+th{font-weight:600}caption{text-align:left;color:var(--muted);padding:.25rem 0}
+.filters{display:flex;flex-wrap:wrap;gap:.75rem;align-items:end;margin:.5rem 0 1rem}
+.filters label{display:flex;flex-direction:column;font-size:.85rem;color:var(--muted)}
+select,button{font:inherit;padding:.35rem .5rem;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg);min-height:2.5rem}
+.cards{list-style:none;padding:0;margin:0;display:grid;gap:.75rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,22rem),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.85rem;min-width:0}
+.card dl{margin:.5rem 0 0;display:grid;grid-template-columns:7.5rem 1fr;gap:.2rem .6rem;font-size:.9rem}
+.card dt{color:var(--muted)}.card dd{margin:0;overflow-wrap:anywhere}
+.chip{display:inline-block;font-size:.78rem;font-weight:600;padding:.05rem .45rem;border-radius:999px;background:var(--chipbg);border:1px solid var(--line)}
+.c-adopt{color:var(--adopt)}.c-reject{color:var(--reject)}.c-unans{color:var(--unans)}.c-neutral{color:var(--neutral)}
+.todo{color:var(--muted);font-style:italic}
+details{margin-top:.6rem;border-top:1px dashed var(--line);padding-top:.4rem}summary{cursor:pointer;font-weight:600;font-size:.9rem;min-height:1.5rem}
+details ul{padding-left:1.1rem;margin:.3rem 0}details li{font-size:.86rem;overflow-wrap:anywhere}
+code{font-size:.85em;overflow-wrap:anywhere}.meta{color:var(--muted);font-size:.82rem}
+.banner{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:.6rem .8rem;font-size:.9rem}
+.ptr{font-size:.8rem;color:var(--muted)}
+[hidden]{display:none!important}
+.figdata summary{font-size:.82rem}.figdata table{font-size:.82rem}
+.claimfig{max-width:40rem}.claimdl{display:grid;grid-template-columns:7.5rem 1fr;gap:.2rem .6rem}.claimdl dd{margin:0}
+@media (max-width:40rem){.sof table,.sof tbody,.sof tr,.sof th,.sof td{display:block;width:100%}
+.sof caption{display:block;width:100%}.sof thead{position:absolute;left:-9999px}.sof tr{border-bottom:2px solid var(--line);padding:.4rem 0}
+.sof td,.sof th{border:0;padding:.2rem 0}.sof td::before{content:attr(data-label);display:block;font-size:.8rem;color:var(--muted)}}
+
+:root{--f-s1:#3554dc;--f-s2:#e8682a;--f-s3:#14a38a;--f-s4:#c99a00;--f-s1l:#a7b4f2;--f-ink:#0e1240;--f-ink2:#353a6e;--f-muted:#676b93;--f-grid:#e6e2ef;--f-axis:#bdbad6;--f-surf:#fffbf5;--f-wash:#f3efe6}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--f-s1:#8fa2ff;--f-s2:#f59a63;--f-s3:#4fd1b5;--f-s4:#e6c14d;--f-s1l:#3a4a8c;--f-ink:#ecebe6;--f-ink2:#d0cfe6;--f-muted:#a9abc8;--f-grid:#33364d;--f-axis:#5a5d7a;--f-surf:#1d1d1b;--f-wash:#26263a}}
+:root[data-theme="dark"]{--f-s1:#8fa2ff;--f-s2:#f59a63;--f-s3:#4fd1b5;--f-s4:#e6c14d;--f-s1l:#3a4a8c;--f-ink:#ecebe6;--f-ink2:#d0cfe6;--f-muted:#a9abc8;--f-grid:#33364d;--f-axis:#5a5d7a;--f-surf:#1d1d1b;--f-wash:#26263a}
+.fig svg{display:block;width:100%;height:auto;max-width:36rem}.fig text{font:12px system-ui,sans-serif;fill:var(--f-ink2)}.fig .lbl{fill:var(--f-ink)}.fig figcaption{font-size:.82rem;color:var(--f-muted)}.fig{margin:.5rem 0}</style></head><body>
+<a class="skip" href="#main">Skip to the entries</a><div class="wrap">
+<header role="banner"><p class="meta"><a href="../cards/index.html">All cards and claims</a> &middot; <a href="index.html">Glossary</a> &middot; Published with learning-model-2026 1.2.0.</p>
+<h1>Known-answer battery designs</h1><p class="lede">9 entries, generated by <code>board/card_glossary.py</code> from studies/simulation/whole-model/diag/known_answers.py. LearnerSim read at origin/main unavailable.</p></header><main id="main"><dl class="gloss">
+<dt id="g-B1"><code>B1</code>: testing effect</dt><dd>
+<p>A known-answer design: testing effect (R&amp;K 2006; Rowland 2014; Adesope 2017). Lesson; 12 retrieval vs 12 restudy per skill, one session, 2 skills; checks same day, 2 and 7 days. Contrast retrieval - restudy at 7 d: expected &quot;+&quot;, size band g in [.25, .8]. Same day: &quot;-&quot; or &quot;0&quot; (reported).</p>
+<p class="meta">Band: B1: retrieval - restudy at delayed_7, expected +, size band g in (0.25, 0.8); B1_0d: retrieval - restudy at immediate, expected - or 0</p>
+<details><summary>Source and cards</summary>
+<p>Source: testing effect (R&amp;K 2006; Rowland 2014; Adesope 2017). Lesson; 12 retrieval vs 12 restudy per skill, one session, 2 skills; checks same day, 2 and 7 days. Contrast retrieval - restudy at 7 d: expected &quot;+&quot;, size band g in [.25, .8]. Same day: &quot;-&quot; or &quot;0&quot; (reported).</p>
+<p class="meta">From studies/simulation/whole-model/diag/known_answers.py (docstring, PART 2; CONTRASTS).</p>
+<p>Cards: <a href="../cards/index.html#card-identifiability--grain-sheaf">identifiability/grain-sheaf</a> (mentioned), <a href="../cards/index.html#card-identifiability--grain-sheaf-junyi">identifiability/grain-sheaf-junyi</a> (mentioned), <a href="../cards/index.html#card-measurement--dry-flight-assist17">measurement/dry-flight-assist17</a> (mentioned), <a href="../cards/index.html#card-simulation--battery-level">simulation/battery-level</a> (mentioned), <a href="../cards/index.html#card-simulation--carry-prereq">simulation/carry-prereq</a> (mentioned), <a href="../cards/index.html#card-simulation--lesson-encoding">simulation/lesson-encoding</a> (mentioned), <a href="../cards/index.html#card-simulation--release-1-1-0-reread">simulation/release-1-1-0-reread</a> (mentioned)</p></details></dd>
+<dt id="g-B2"><code>B2</code>: spacing, equal dose</dt><dd>
+<p>A known-answer design: spacing, equal dose (Rohrer &amp; Taylor 2007, 10.1007/s11251-007-9015-8: 2 + 2 problems a week apart 74% vs 4 massed 49% one week later; Cepeda et al. 2006, 10.1037/0033-2909.132.3.354). Lesson day 0 in every arm; spaced: 2 per skill on day 0 and 2 on day 7; heavy massed: 4 per skill on day 7; checks at day 7 (end), 7 and 28 days after. Contrast spaced - heavy massed at delayed 7: expected &quot;+&quot;, band g in [.4, 1.5] (judgement: R&amp;T print percentages, not d).</p>
+<p class="meta">Band: B2: spaced - heavy_massed at delayed_7, expected +, size band g in (0.4, 1.5); B3: heavy_massed - light_massed at delayed_7, expected null</p>
+<details><summary>Source and cards</summary>
+<p>Source: spacing, equal dose (Rohrer &amp; Taylor 2007, 10.1007/s11251-007-9015-8: 2 + 2 problems a week apart 74% vs 4 massed 49% one week later; Cepeda et al. 2006, 10.1037/0033-2909.132.3.354). Lesson day 0 in every arm; spaced: 2 per skill on day 0 and 2 on day 7; heavy massed: 4 per skill on day 7; checks at day 7 (end), 7 and 28 days after. Contrast spaced - heavy massed at delayed 7: expected &quot;+&quot;, band g in [.4, 1.5] (judgement: R&amp;T print percentages, not d).
+<br>DOI: <a href="https://doi.org/10.1007/s11251-007-9015-8">10.1007/s11251-007-9015-8</a>, <a href="https://doi.org/10.1037/0033-2909.132.3.354">10.1037/0033-2909.132.3.354</a></p>
+<p class="meta">From studies/simulation/whole-model/diag/known_answers.py (docstring, PART 2; CONTRASTS).</p>
+<p>Cards: <a href="../cards/index.html#card-activity--response-contingency">activity/response-contingency</a> (mentioned), <a href="../cards/index.html#card-identifiability--grain-sheaf">identifiability/grain-sheaf</a> (mentioned), <a href="../cards/index.html#card-identifiability--grain-sheaf-junyi">identifiability/grain-sheaf-junyi</a> (mentioned), <a href="../cards/index.html#card-measurement--dry-flight-assist17">measurement/dry-flight-assist17</a> (mentioned), <a href="../cards/index.html#card-simulation--answer-step">simulation/answer-step</a> (mentioned), <a href="../cards/index.html#card-simulation--b2-se-mastered">simulation/b2-se-mastered</a> (declared), <a href="../cards/index.html#card-simulation--battery-level">simulation/battery-level</a> (mentioned), <a href="../cards/index.html#card-simulation--carry-prereq-r3">simulation/carry-prereq-r3</a> (mentioned), <a href="../cards/index.html#card-simulation--carry-prereq-r4">simulation/carry-prereq-r4</a> (mentioned), <a href="../cards/index.html#card-simulation--consolidation">simulation/consolidation</a> (mentioned), <a href="../cards/index.html#card-simulation--consolidation-formal">simulation/consolidation-formal</a> (mentioned), <a href="../cards/index.html#card-simulation--first-success-stability">simulation/first-success-stability</a> (mentioned), <a href="../cards/index.html#card-simulation--lesson-acquisition">simulation/lesson-acquisition</a> (mentioned), <a href="../cards/index.html#card-simulation--lesson-encoding">simulation/lesson-encoding</a> (mentioned), <a href="../cards/index.html#card-simulation--lesson-encoding-r2">simulation/lesson-encoding-r2</a> (mentioned), <a href="../cards/index.html#card-simulation--release-1-1-0-reread">simulation/release-1-1-0-reread</a> (mentioned), <a href="../cards/index.html#card-simulation--reread-b2-adults">simulation/reread-b2-adults</a> (declared), <a href="../cards/index.html#card-simulation--reread-lesson-form">simulation/reread-lesson-form</a> (declared), <a href="../cards/index.html#card-simulation--spacing-adult-b2">simulation/spacing-adult-b2</a> (mentioned), <a href="../cards/index.html#card-simulation--spacing-b2-source">simulation/spacing-b2-source</a> (mentioned), <a href="../cards/index.html#card-simulation--spacing-children">simulation/spacing-children</a> (mentioned), <a href="../cards/index.html#card-simulation--spacing-e4">simulation/spacing-e4</a> (mentioned), <a href="../cards/index.html#card-simulation--spacing-e5">simulation/spacing-e5</a> (mentioned), <a href="../cards/index.html#card-simulation--spacing-e6">simulation/spacing-e6</a> (mentioned), <a href="../cards/index.html#card-simulation--spacing-practice">simulation/spacing-practice</a> (mentioned), <a href="../cards/index.html#card-simulation--spacing-reach">simulation/spacing-reach</a> (mentioned), <a href="../cards/index.html#card-simulation--two-trace-memory">simulation/two-trace-memory</a> (mentioned)</p></details></dd>
+<dt id="g-B3"><code>B3</code>: extra massed practice, a known null</dt><dd>
+<p>A known-answer design: extra massed practice, a known null (same study and design as B2: 4 vs 2 massed problems, 49% vs 46%, p .8). Light massed: 2 per skill on day 7. Contrast heavy massed - light massed at delayed 7: expected null, |g| &lt;= .2 (band judgement: n 60, so the study rules out only large effects; .2 is &quot;small&quot; and the battery&#x27;s null rule).</p>
+<p class="meta">Band: see the design</p>
+<details><summary>Source and cards</summary>
+<p>Source: extra massed practice, a known null (same study and design as B2: 4 vs 2 massed problems, 49% vs 46%, p .8). Light massed: 2 per skill on day 7. Contrast heavy massed - light massed at delayed 7: expected null, |g| &lt;= .2 (band judgement: n 60, so the study rules out only large effects; .2 is &quot;small&quot; and the battery&#x27;s null rule).</p>
+<p class="meta">From studies/simulation/whole-model/diag/known_answers.py (docstring, PART 2; CONTRASTS).</p>
+<p>Cards: <a href="../cards/index.html#card-measurement--dry-flight-assist17">measurement/dry-flight-assist17</a> (mentioned), <a href="../cards/index.html#card-procedures--task-structure">procedures/task-structure</a> (mentioned), <a href="../cards/index.html#card-simulation--battery-level">simulation/battery-level</a> (mentioned), <a href="../cards/index.html#card-simulation--release-1-1-0-reread">simulation/release-1-1-0-reread</a> (mentioned)</p></details></dd>
+<dt id="g-B4"><code>B4</code>: expanding vs uniform retrieval schedule, a known null</dt><dd>
+<p>A known-answer design: expanding vs uniform retrieval schedule, a known null (Latimier et al. 2021, 10.1007/s10648-020-09572-8: g = .034). 3 retrieval per skill per session; expanding days [0, 1, 4, 14], uniform [0, 5, 9, 14]; checks day 14, 7 and 30 days after. Contrast expanding - uniform at delayed 30: expected null, |g| &lt;= .2.</p>
+<p class="meta">Band: B4: expanding - uniform at delayed_30, expected null</p>
+<details><summary>Source and cards</summary>
+<p>Source: expanding vs uniform retrieval schedule, a known null (Latimier et al. 2021, 10.1007/s10648-020-09572-8: g = .034). 3 retrieval per skill per session; expanding days [0, 1, 4, 14], uniform [0, 5, 9, 14]; checks day 14, 7 and 30 days after. Contrast expanding - uniform at delayed 30: expected null, |g| &lt;= .2.
+<br>DOI: <a href="https://doi.org/10.1007/s10648-020-09572-8">10.1007/s10648-020-09572-8</a></p>
+<p class="meta">From studies/simulation/whole-model/diag/known_answers.py (docstring, PART 2; CONTRASTS).</p>
+<p>Cards: <a href="../cards/index.html#card-simulation--release-1-1-0-reread">simulation/release-1-1-0-reread</a> (mentioned)</p></details></dd>
+<dt id="g-B5"><code>B5</code>: interleaving with spacing held equal, in the model&#x27;s own age band</dt><dd>
+<p>A known-answer design: interleaving with spacing held equal, in the model&#x27;s own age band (Taylor &amp; Rohrer 2010, 10.1002/acp.1598: fourth graders, 77% vs 38% next day, d 1.21). 3 skills, confusable; lesson day 0; 4 per skill on days 0 and 7, blocked vs interleaved; check on day 8 (the next day) and 7 days after. Contrast interleaved - blocked at the day-8 check: expected &quot;+&quot;, band g in [.4, 2.0].</p>
+<p class="meta">Band: B5: interleaved - blocked at immediate, expected +, size band g in (0.4, 2.0)</p>
+<details><summary>Source and cards</summary>
+<p>Source: interleaving with spacing held equal, in the model&#x27;s own age band (Taylor &amp; Rohrer 2010, 10.1002/acp.1598: fourth graders, 77% vs 38% next day, d 1.21). 3 skills, confusable; lesson day 0; 4 per skill on days 0 and 7, blocked vs interleaved; check on day 8 (the next day) and 7 days after. Contrast interleaved - blocked at the day-8 check: expected &quot;+&quot;, band g in [.4, 2.0].
+<br>DOI: <a href="https://doi.org/10.1002/acp.1598">10.1002/acp.1598</a></p>
+<p class="meta">From studies/simulation/whole-model/diag/known_answers.py (docstring, PART 2; CONTRASTS).</p>
+<p>Cards: <a href="../cards/index.html#card-simulation--battery-level">simulation/battery-level</a> (mentioned), <a href="../cards/index.html#card-simulation--lesson-encoding">simulation/lesson-encoding</a> (mentioned), <a href="../cards/index.html#card-simulation--lesson-room">simulation/lesson-room</a> (mentioned), <a href="../cards/index.html#card-simulation--release-1-1-0-reread">simulation/release-1-1-0-reread</a> (mentioned)</p></details></dd>
+<dt id="g-B6"><code>B6</code>: worked examples for novices, expertise reversal</dt><dd>
+<p>A known-answer design: worked examples for novices, expertise reversal (Sweller &amp; Cooper 1985, 10.1207/s1532690xci0201_3; Kalyuga et al. 2003, 10.1207/S15326985EP3801_4). Lesson day 0; 4 per skill on days 0-3, problem solving vs worked examples (assist share 1.0); checks day 3, 7 days after. Contrasts worked - problem at delayed 7: in the bottom prior tercile expected &quot;+&quot;; the top tercile&#x27;s difference minus the bottom&#x27;s expected &quot;-&quot; (the reversal: guidance helps novices more). Both must hold to pass.</p>
+<p class="meta">Band: B6_novice: worked - problem_solving at delayed_7, expected +; B6_reversal: worked - problem_solving at delayed_7, expected -</p>
+<details><summary>Source and cards</summary>
+<p>Source: worked examples for novices, expertise reversal (Sweller &amp; Cooper 1985, 10.1207/s1532690xci0201_3; Kalyuga et al. 2003, 10.1207/S15326985EP3801_4). Lesson day 0; 4 per skill on days 0-3, problem solving vs worked examples (assist share 1.0); checks day 3, 7 days after. Contrasts worked - problem at delayed 7: in the bottom prior tercile expected &quot;+&quot;; the top tercile&#x27;s difference minus the bottom&#x27;s expected &quot;-&quot; (the reversal: guidance helps novices more). Both must hold to pass.
+<br>DOI: <a href="https://doi.org/10.1207/S15326985EP3801_4">10.1207/S15326985EP3801_4</a>, <a href="https://doi.org/10.1207/s1532690xci0201_3">10.1207/s1532690xci0201_3</a></p>
+<p class="meta">From studies/simulation/whole-model/diag/known_answers.py (docstring, PART 2; CONTRASTS).</p>
+<p>Cards: <a href="../cards/index.html#card-simulation--generation-effect">simulation/generation-effect</a> (mentioned), <a href="../cards/index.html#card-simulation--lesson-room">simulation/lesson-room</a> (mentioned), <a href="../cards/index.html#card-simulation--release-1-1-0-reread">simulation/release-1-1-0-reread</a> (mentioned), <a href="../cards/index.html#card-simulation--rival-targets">simulation/rival-targets</a> (mentioned)</p></details></dd>
+<dt id="g-B7"><code>B7</code>: pretesting</dt><dd>
+<p>A known-answer design: pretesting (Richland, Kornell &amp; Kao 2009, 10.1037/a0016496: a pretest at floor before reading beats extra study time, i3 on the wiki page). Pretest arm: 3 retrieval per skill, then the lesson, day 0; extended-study arm: the lesson, then 3 restudy per skill, day 0; checks day 0 and 7 days after. Contrast pretest - extended study at delayed 7: expected &quot;+&quot;.</p>
+<p class="meta">Band: B7: pretest - extended_study at delayed_7, expected +</p>
+<details><summary>Source and cards</summary>
+<p>Source: pretesting (Richland, Kornell &amp; Kao 2009, 10.1037/a0016496: a pretest at floor before reading beats extra study time, i3 on the wiki page). Pretest arm: 3 retrieval per skill, then the lesson, day 0; extended-study arm: the lesson, then 3 restudy per skill, day 0; checks day 0 and 7 days after. Contrast pretest - extended study at delayed 7: expected &quot;+&quot;.
+<br>DOI: <a href="https://doi.org/10.1037/a0016496">10.1037/a0016496</a></p>
+<p class="meta">From studies/simulation/whole-model/diag/known_answers.py (docstring, PART 2; CONTRASTS).</p>
+<p>Cards: <a href="../cards/index.html#card-simulation--battery-level">simulation/battery-level</a> (mentioned), <a href="../cards/index.html#card-simulation--release-1-1-0-reread">simulation/release-1-1-0-reread</a> (mentioned)</p></details></dd>
+<dt id="g-B8"><code>B8</code>: productive failure reverses at ages 8-11, a known harm</dt><dd>
+<p>A known-answer design: productive failure reverses at ages 8-11, a known harm (Sinha &amp; Kapur 2021, 10.3102/00346543211019105: problem solving before instruction g .36 overall, reversed for second to fifth graders). PS-I: 3 retrieval per skill, the lesson, 3 more; I-PS: the lesson, 6 per skill; day 0; checks day 0 and 7 days after. Contrast PS-I - I-PS at delayed 7: expected &quot;-&quot; or &quot;0&quot; (a &quot;+&quot; fails).</p>
+<p class="meta">Band: B8: PS_I - I_PS at delayed_7, expected - or 0</p>
+<details><summary>Source and cards</summary>
+<p>Source: productive failure reverses at ages 8-11, a known harm (Sinha &amp; Kapur 2021, 10.3102/00346543211019105: problem solving before instruction g .36 overall, reversed for second to fifth graders). PS-I: 3 retrieval per skill, the lesson, 3 more; I-PS: the lesson, 6 per skill; day 0; checks day 0 and 7 days after. Contrast PS-I - I-PS at delayed 7: expected &quot;-&quot; or &quot;0&quot; (a &quot;+&quot; fails).
+<br>DOI: <a href="https://doi.org/10.3102/00346543211019105">10.3102/00346543211019105</a></p>
+<p class="meta">From studies/simulation/whole-model/diag/known_answers.py (docstring, PART 2; CONTRASTS).</p>
+<p>Cards: <a href="../cards/index.html#card-simulation--battery-level">simulation/battery-level</a> (mentioned), <a href="../cards/index.html#card-simulation--consolidation-formal">simulation/consolidation-formal</a> (mentioned), <a href="../cards/index.html#card-simulation--lesson-encoding">simulation/lesson-encoding</a> (mentioned), <a href="../cards/index.html#card-simulation--release-1-1-0-reread">simulation/release-1-1-0-reread</a> (mentioned), <a href="../cards/index.html#card-simulation--reread-b2-adults">simulation/reread-b2-adults</a> (mentioned), <a href="../cards/index.html#card-simulation--spacing-b2-source">simulation/spacing-b2-source</a> (mentioned), <a href="../cards/index.html#card-simulation--spacing-e6">simulation/spacing-e6</a> (mentioned)</p></details></dd>
+<dt id="g-B9"><code>B9</code>: interleaving for word lists, a known harm</dt><dd>
+<p>A known-answer design: interleaving for word lists, a known harm (Brunmair &amp; Richter 2019, 10.1037/bul0000209: words g -.39, blocking better). The fact engine (content_type word_lists), blocked vs interleaved, 3 sessions [0, 1, 2] of 3 rounds; checks day 2 and 7 days after. Contrast interleaved - blocked at delayed 7: expected &quot;-&quot;.</p>
+<p class="meta">Band: B9: interleaved - blocked at delayed_7, expected -</p>
+<details><summary>Source and cards</summary>
+<p>Source: interleaving for word lists, a known harm (Brunmair &amp; Richter 2019, 10.1037/bul0000209: words g -.39, blocking better). The fact engine (content_type word_lists), blocked vs interleaved, 3 sessions [0, 1, 2] of 3 rounds; checks day 2 and 7 days after. Contrast interleaved - blocked at delayed 7: expected &quot;-&quot;.
+<br>DOI: <a href="https://doi.org/10.1037/bul0000209">10.1037/bul0000209</a></p>
+<p class="meta">From studies/simulation/whole-model/diag/known_answers.py (docstring, PART 2; CONTRASTS).</p>
+<p>Cards: none yet</p></details></dd>
+</dl></main></div></body></html>

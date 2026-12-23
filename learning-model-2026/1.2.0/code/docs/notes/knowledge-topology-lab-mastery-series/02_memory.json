@@ -1,0 +1,255 @@
+{
+  "params": [
+    0.55,
+    1.1,
+    0.03
+  ],
+  "parallel_fast_weight": 0.6604938271604939,
+  "parallel_slow_weight": 0.3395061728395062,
+  "serial_parallel_maxdiff": 1.1102230246251565e-16,
+  "transfer_function": "(c + ls + z)/((ls + z)*(c + lf + z))",
+  "selective_disruption_formula": "-c*q*exp(-c*tau)*exp(-d*ls)*exp(-lf*tau)/(c + lf - ls)",
+  "local_design": {
+    "nominal": {
+      "massed": {
+        "logdet": -7.785947750941401,
+        "eigenvalues": [
+          1.8963013989186766e-06,
+          0.6604867765910735,
+          331.7678992108104
+        ],
+        "log_parameter_SE": [
+          28.683586275739692,
+          0.3542563413103192,
+          725.6176503075974
+        ],
+        "condition_number": 174955257.32354236
+      },
+      "spread": {
+        "logdet": 12.965146414405824,
+        "eigenvalues": [
+          12.651632428752423,
+          60.00732161004413,
+          562.7826969547023
+        ],
+        "log_parameter_SE": [
+          0.19927148155473579,
+          0.08337699173580701,
+          0.2254370316900655
+        ],
+        "condition_number": 44.48301040391499
+      },
+      "D_optimal_grid": {
+        "schedule": [
+          0.5,
+          1.0,
+          4.0,
+          30.0
+        ],
+        "logdet": 13.54004585774216,
+        "eigenvalues": [
+          17.917242148056967,
+          60.677180174272046,
+          698.3459965839484
+        ],
+        "log_parameter_SE": [
+          0.16522292674716574,
+          0.07199847676384738,
+          0.20308220001069735
+        ],
+        "condition_number": 38.97619906084042
+      }
+    },
+    "near_equal_decay": {
+      "params": [
+        0.55,
+        0.031,
+        0.03
+      ],
+      "D_optimal_grid": {
+        "schedule": [
+          2.0,
+          7.0,
+          30.0,
+          60.0
+        ],
+        "logdet": 0.2522729051796473,
+        "eigenvalues": [
+          0.0003755756967213443,
+          6.269676338791577,
+          546.5351863308554
+        ],
+        "log_parameter_SE": [
+          51.587384798304356,
+          1.2158299802075976,
+          0.06255572969432631
+        ],
+        "condition_number": 1455193.1637268672
+      }
+    },
+    "equal_decay": {
+      "params": [
+        0.55,
+        0.03,
+        0.03
+      ],
+      "spread": {
+        "logdet": null,
+        "eigenvalues": [
+          6.701641762240529e-30,
+          3.968537067782245,
+          339.10744042374256
+        ],
+        "log_parameter_SE": null,
+        "condition_number": null
+      }
+    }
+  },
+  "perturbations": [
+    {
+      "disruption_at": 0.1,
+      "observe_delta": 0.0,
+      "difference": -0.14393257322480052
+    },
+    {
+      "disruption_at": 0.1,
+      "observe_delta": 1.0,
+      "difference": -0.13967872281815122
+    },
+    {
+      "disruption_at": 0.1,
+      "observe_delta": 7.0,
+      "difference": -0.11666947633797364
+    },
+    {
+      "disruption_at": 0.1,
+      "observe_delta": 30.0,
+      "difference": -0.058518617321596016
+    },
+    {
+      "disruption_at": 0.5,
+      "observe_delta": 0.0,
+      "difference": -0.07439174254806236
+    },
+    {
+      "disruption_at": 0.5,
+      "observe_delta": 1.0,
+      "difference": -0.07219313428865762
+    },
+    {
+      "disruption_at": 0.5,
+      "observe_delta": 7.0,
+      "difference": -0.0603007745397294
+    },
+    {
+      "disruption_at": 0.5,
+      "observe_delta": 30.0,
+      "difference": -0.030245425455275966
+    },
+    {
+      "disruption_at": 1.0,
+      "observe_delta": 0.0,
+      "difference": -0.03260106473500454
+    },
+    {
+      "disruption_at": 1.0,
+      "observe_delta": 1.0,
+      "difference": -0.03163755766101094
+    },
+    {
+      "disruption_at": 1.0,
+      "observe_delta": 7.0,
+      "difference": -0.02642590947604892
+    },
+    {
+      "disruption_at": 1.0,
+      "observe_delta": 30.0,
+      "difference": -0.013254603796492046
+    },
+    {
+      "disruption_at": 2.0,
+      "observe_delta": 0.0,
+      "difference": -0.006261031503296911
+    },
+    {
+      "disruption_at": 2.0,
+      "observe_delta": 1.0,
+      "difference": -0.006075990057780989
+    },
+    {
+      "disruption_at": 2.0,
+      "observe_delta": 7.0,
+      "difference": -0.005075093500095515
+    },
+    {
+      "disruption_at": 2.0,
+      "observe_delta": 30.0,
+      "difference": -0.002545545447920598
+    },
+    {
+      "disruption_at": 4.0,
+      "observe_delta": 0.0,
+      "difference": -0.00023092667304053732
+    },
+    {
+      "disruption_at": 4.0,
+      "observe_delta": 1.0,
+      "difference": -0.00022410175842940607
+    },
+    {
+      "disruption_at": 4.0,
+      "observe_delta": 7.0,
+      "difference": -0.00018718552314096786
+    },
+    {
+      "disruption_at": 4.0,
+      "observe_delta": 30.0,
+      "difference": -9.388777888311987e-05
+    }
+  ],
+  "fit_early_only": {
+    "single_exponential": {
+      "params": [
+        0.8699728423958517
+      ],
+      "train_rmse": 0.023314452603529535,
+      "test": [
+        0.1755299343030264,
+        0.0022658396173017886,
+        5.134029171334317e-06,
+        4.626662861893956e-12,
+        2.1406009237628772e-23
+      ],
+      "test_rmse": 0.18701404356210327
+    },
+    "power_law": {
+      "params": [
+        1.0758761013258207,
+        1.0799057530382965
+      ],
+      "train_rmse": 0.0024502501564573503,
+      "test": [
+        0.28947479616762134,
+        0.09876441845943718,
+        0.04987033685445442,
+        0.022711083925667293,
+        0.01092079702458683
+      ],
+      "test_rmse": 0.12605980325416596
+    }
+  },
+  "test_days": [
+    2.0,
+    7.0,
+    14.0,
+    30.0,
+    60.0
+  ],
+  "true_delayed": [
+    0.344095976907817,
+    0.2752047196603235,
+    0.22307145123310762,
+    0.13803290917119107,
+    0.056119992914736176
+  ]
+}

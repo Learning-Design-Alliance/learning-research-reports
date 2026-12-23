@@ -1,0 +1,291 @@
+{
+  "worlds": 11415,
+  "oracle_lengths": {
+    "5": 130,
+    "4": 1076,
+    "3": 3436,
+    "2": 4080,
+    "1": 2693
+  },
+  "queries": 65,
+  "goal": {
+    "1": {
+      "cells": 2,
+      "decision_ready_worlds": 2693,
+      "singleton_worlds": 0,
+      "largest_cell": 8722
+    },
+    "2": {
+      "cells": 17,
+      "decision_ready_worlds": 6773,
+      "singleton_worlds": 2,
+      "largest_cell": 4642
+    },
+    "3": {
+      "cells": 406,
+      "decision_ready_worlds": 10209,
+      "singleton_worlds": 106,
+      "largest_cell": 2693
+    },
+    "4": {
+      "cells": 1824,
+      "decision_ready_worlds": 11415,
+      "singleton_worlds": 1009,
+      "largest_cell": 2693
+    },
+    "5": {
+      "cells": 2159,
+      "decision_ready_worlds": 11415,
+      "singleton_worlds": 1361,
+      "largest_cell": 2693
+    },
+    "essential_only": {
+      "cells": 1117,
+      "decision_ready_worlds": 11415,
+      "singleton_worlds": 561,
+      "largest_cell": 2693
+    },
+    "essential_queries": [
+      "G",
+      "AG",
+      "BG",
+      "CG",
+      "DG",
+      "ABG",
+      "ACG",
+      "ADG",
+      "BCG",
+      "BDG",
+      "CBG",
+      "CDG",
+      "DBG",
+      "DCG",
+      "ABCG",
+      "ABDG",
+      "ACDG",
+      "ADCG",
+      "BCDG",
+      "BDCG",
+      "CBDG",
+      "CDBG",
+      "DBCG",
+      "DCBG"
+    ],
+    "essential_count": 24,
+    "essential_offers": 76,
+    "omission_results": {
+      "G": {
+        "nonready_worlds": 2694
+      },
+      "AG": {
+        "nonready_worlds": 457
+      },
+      "BG": {
+        "nonready_worlds": 325
+      },
+      "CG": {
+        "nonready_worlds": 221
+      },
+      "DG": {
+        "nonready_worlds": 145
+      },
+      "ABG": {
+        "nonready_worlds": 90
+      },
+      "ACG": {
+        "nonready_worlds": 77
+      },
+      "ADG": {
+        "nonready_worlds": 65
+      },
+      "BCG": {
+        "nonready_worlds": 65
+      },
+      "BDG": {
+        "nonready_worlds": 56
+      },
+      "CBG": {
+        "nonready_worlds": 34
+      },
+      "CDG": {
+        "nonready_worlds": 44
+      },
+      "DBG": {
+        "nonready_worlds": 27
+      },
+      "DCG": {
+        "nonready_worlds": 36
+      },
+      "ABCG": {
+        "nonready_worlds": 21
+      },
+      "ABDG": {
+        "nonready_worlds": 20
+      },
+      "ACDG": {
+        "nonready_worlds": 19
+      },
+      "ADCG": {
+        "nonready_worlds": 12
+      },
+      "BCDG": {
+        "nonready_worlds": 18
+      },
+      "BDCG": {
+        "nonready_worlds": 12
+      },
+      "CBDG": {
+        "nonready_worlds": 10
+      },
+      "CDBG": {
+        "nonready_worlds": 6
+      },
+      "DBCG": {
+        "nonready_worlds": 6
+      },
+      "DCBG": {
+        "nonready_worlds": 4
+      }
+    }
+  },
+  "trace": {
+    "1": {
+      "cells": 2,
+      "decision_ready_worlds": 2693,
+      "singleton_worlds": 0,
+      "largest_cell": 8722
+    },
+    "2": {
+      "cells": 62,
+      "decision_ready_worlds": 6773,
+      "singleton_worlds": 6,
+      "largest_cell": 1230
+    },
+    "3": {
+      "cells": 1728,
+      "decision_ready_worlds": 10209,
+      "singleton_worlds": 584,
+      "largest_cell": 273
+    },
+    "4": {
+      "cells": 5329,
+      "decision_ready_worlds": 11415,
+      "singleton_worlds": 3684,
+      "largest_cell": 130
+    },
+    "5": {
+      "cells": 5329,
+      "decision_ready_worlds": 11415,
+      "singleton_worlds": 3684,
+      "largest_cell": 130
+    },
+    "essential_only": {
+      "cells": 5329,
+      "decision_ready_worlds": 11415,
+      "singleton_worlds": 3684,
+      "largest_cell": 130
+    },
+    "essential_queries": [
+      "G",
+      "AG",
+      "BG",
+      "CG",
+      "DG",
+      "ABG",
+      "ACG",
+      "ADG",
+      "BCG",
+      "BDG",
+      "CBG",
+      "CDG",
+      "DBG",
+      "DCG",
+      "ABCG",
+      "ABDG",
+      "ACDG",
+      "ADCG",
+      "BCDG",
+      "BDCG",
+      "CBDG",
+      "CDBG",
+      "DBCG",
+      "DCBG"
+    ],
+    "essential_count": 24,
+    "essential_offers": 76,
+    "omission_results": {
+      "G": {
+        "nonready_worlds": 2
+      },
+      "AG": {
+        "nonready_worlds": 18
+      },
+      "BG": {
+        "nonready_worlds": 18
+      },
+      "CG": {
+        "nonready_worlds": 18
+      },
+      "DG": {
+        "nonready_worlds": 18
+      },
+      "ABG": {
+        "nonready_worlds": 36
+      },
+      "ACG": {
+        "nonready_worlds": 36
+      },
+      "ADG": {
+        "nonready_worlds": 36
+      },
+      "BCG": {
+        "nonready_worlds": 36
+      },
+      "BDG": {
+        "nonready_worlds": 36
+      },
+      "CBG": {
+        "nonready_worlds": 16
+      },
+      "CDG": {
+        "nonready_worlds": 36
+      },
+      "DBG": {
+        "nonready_worlds": 16
+      },
+      "DCG": {
+        "nonready_worlds": 32
+      },
+      "ABCG": {
+        "nonready_worlds": 18
+      },
+      "ABDG": {
+        "nonready_worlds": 18
+      },
+      "ACDG": {
+        "nonready_worlds": 18
+      },
+      "ADCG": {
+        "nonready_worlds": 12
+      },
+      "BCDG": {
+        "nonready_worlds": 18
+      },
+      "BDCG": {
+        "nonready_worlds": 12
+      },
+      "CBDG": {
+        "nonready_worlds": 10
+      },
+      "CDBG": {
+        "nonready_worlds": 6
+      },
+      "DBCG": {
+        "nonready_worlds": 6
+      },
+      "DCBG": {
+        "nonready_worlds": 4
+      }
+    }
+  }
+}

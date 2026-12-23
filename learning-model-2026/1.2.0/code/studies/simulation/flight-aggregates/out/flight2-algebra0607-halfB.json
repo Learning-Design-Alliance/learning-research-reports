@@ -1,0 +1,3332 @@
+{
+ "about": "flight 2, Algebra I 2006-07 half B (primary)",
+ "source_sha256": "79cbc27dccb0d989f665725e914ea6f4628479c281f3a0615689bc683ef93b48",
+ "removed": [],
+ "result": {
+  "source": "flight 2 run (halfB)",
+  "mode": "real",
+  "n_rows": 957236,
+  "n_learners": 675,
+  "harness": {
+   "pooled_auc_all_rows": {
+    "IRT": 0.7264934399808769,
+    "Best-LR": 0.8006538146732988
+   },
+   "h3_dropped_correct_not01": 0,
+   "H0": true,
+   "H0_basis": "flight2-h0.json: H0: PASS at the current code",
+   "H2": true,
+   "H2_rule": "Best-LR - IRT >= 0.027 (half the smaller printed KDD gap, Gervet et al. 2020 Tables 3-4)",
+   "H3": true,
+   "H3_rule": "the correct-in-{0,1} filter drops at most 1% of the raw rows",
+   "best_lr_minus_irt": 0.07416037469242187,
+   "holds": true
+  },
+  "valid_e3_run": true,
+  "e3_integrity": {
+   "cur-f0": {
+    "clipped_share": 0.043902069279163194,
+    "all_finite": true,
+    "error": null,
+    "gap_converged": [
+     true,
+     true
+    ],
+    "valid": true
+   },
+   "cur-f1": {
+    "clipped_share": 0.042890719838830485,
+    "all_finite": true,
+    "error": null,
+    "gap_converged": [
+     true,
+     true
+    ],
+    "valid": true
+   },
+   "cur-f2": {
+    "clipped_share": 0.04227194679894252,
+    "all_finite": true,
+    "error": null,
+    "gap_converged": [
+     true,
+     true
+    ],
+    "valid": true
+   },
+   "cur-f3": {
+    "clipped_share": 0.04322008737328752,
+    "all_finite": true,
+    "error": null,
+    "gap_converged": [
+     true,
+     true
+    ],
+    "valid": true
+   },
+   "cur-f4": {
+    "clipped_share": 0.04153135245372641,
+    "all_finite": true,
+    "error": null,
+    "gap_converged": [
+     true,
+     true
+    ],
+    "valid": true
+   },
+   "none-f0": {
+    "clipped_share": 0.04509967406958235,
+    "all_finite": true,
+    "error": null,
+    "gap_converged": [
+     true,
+     true
+    ],
+    "valid": true
+   },
+   "none-f1": {
+    "clipped_share": 0.0444352609964615,
+    "all_finite": true,
+    "error": null,
+    "gap_converged": [
+     true,
+     true
+    ],
+    "valid": true
+   },
+   "none-f2": {
+    "clipped_share": 0.04327491755471369,
+    "all_finite": true,
+    "error": null,
+    "gap_converged": [
+     true,
+     true
+    ],
+    "valid": true
+   },
+   "none-f3": {
+    "clipped_share": 0.04382448996903762,
+    "all_finite": true,
+    "error": null,
+    "gap_converged": [
+     true,
+     true
+    ],
+    "valid": true
+   },
+   "none-f4": {
+    "clipped_share": 0.042687869478792884,
+    "all_finite": true,
+    "error": null,
+    "gap_converged": [
+     true,
+     true
+    ],
+    "valid": true
+   },
+   "fast-f0": {
+    "clipped_share": 0.04365951641021754,
+    "all_finite": true,
+    "error": null,
+    "gap_converged": [
+     true,
+     true
+    ],
+    "valid": true
+   },
+   "fast-f1": {
+    "clipped_share": 0.042539452953482965,
+    "all_finite": true,
+    "error": null,
+    "gap_converged": [
+     true,
+     true
+    ],
+    "valid": true
+   },
+   "fast-f2": {
+    "clipped_share": 0.04179226513313892,
+    "all_finite": true,
+    "error": null,
+    "gap_converged": [
+     true,
+     true
+    ],
+    "valid": true
+   },
+   "fast-f3": {
+    "clipped_share": 0.04323599270475463,
+    "all_finite": true,
+    "error": null,
+    "gap_converged": [
+     true,
+     true
+    ],
+    "valid": true
+   },
+   "fast-f4": {
+    "clipped_share": 0.04111831065905981,
+    "all_finite": true,
+    "error": null,
+    "gap_converged": [
+     true,
+     true
+    ],
+    "valid": true
+   }
+  },
+  "models": {
+   "all": {
+    "IRT": {
+     "auc": 0.7264934399808769,
+     "brier": 0.14755344223274255,
+     "logloss": 0.46176898339346195,
+     "ece": 0.0036982000463019536,
+     "cal_intercept": -0.0365401610947728,
+     "cal_slope": 1.0227043622311498,
+     "mean_pred": 0.7788322051528319,
+     "mean_obs": 0.7772837628338257
+    },
+    "Best-LR": {
+     "auc": 0.8006538146732988,
+     "brier": 0.13267944954220182,
+     "logloss": 0.41938365777297115,
+     "ece": 0.006389821599278934,
+     "cal_intercept": 0.041168667289914064,
+     "cal_slope": 0.9519693140214007,
+     "mean_pred": 0.7785281070916801,
+     "mean_obs": 0.7772837628338257
+    },
+    "E3": {
+     "auc": 0.802363749773717,
+     "brier": 0.13274692713477043,
+     "logloss": 0.419402098957819,
+     "ece": 0.007726157837743861,
+     "cal_intercept": 0.10548363085041372,
+     "cal_slope": 0.9369047076353695,
+     "mean_pred": 0.7714933983922455,
+     "mean_obs": 0.7772837628338257
+    },
+    "E0": {
+     "auc": 0.750233366808855,
+     "brier": 0.14571303457519363,
+     "logloss": 0.4561781650311236,
+     "ece": 0.02110891290783287,
+     "cal_intercept": 0.2180895434819883,
+     "cal_slope": 0.8899479530794185,
+     "mean_pred": 0.7611190772317011,
+     "mean_obs": 0.7772837628338257
+    },
+    "E1": {
+     "auc": 0.7492258425575873,
+     "brier": 0.14658801893004153,
+     "logloss": 0.45623525662329634,
+     "ece": 0.00703178095428824,
+     "cal_intercept": 0.05943925955241497,
+     "cal_slope": 0.9539231067654138,
+     "mean_pred": 0.7757252771943347,
+     "mean_obs": 0.7772837628338257
+    },
+    "E2": {
+     "auc": 0.7932668420842777,
+     "brier": 0.13494488875940905,
+     "logloss": 0.428081903124135,
+     "ece": 0.02107918805758953,
+     "cal_intercept": 0.14032476657464757,
+     "cal_slope": 0.8274146522289426,
+     "mean_pred": 0.7820947339148578,
+     "mean_obs": 0.7772837628338257
+    },
+    "E3@none": {
+     "auc": 0.7986640183629359,
+     "brier": 0.13377996753375992,
+     "logloss": 0.4225288755270935,
+     "ece": 0.00943894562030745,
+     "cal_intercept": 0.11469029544954155,
+     "cal_slope": 0.9163837466211487,
+     "mean_pred": 0.7729970238779087,
+     "mean_obs": 0.7772837628338257
+    },
+    "E3@fast": {
+     "auc": 0.8030991897070828,
+     "brier": 0.13255258336992823,
+     "logloss": 0.4187235546287935,
+     "ece": 0.007411277609516044,
+     "cal_intercept": 0.1020293171189924,
+     "cal_slope": 0.9431472117241009,
+     "mean_pred": 0.7711289201601783,
+     "mean_obs": 0.7772837628338257
+    }
+   },
+   "U": {
+    "IRT": {
+     "auc": 0.7293170322602808,
+     "brier": 0.1385873393177126,
+     "logloss": 0.4399875553319865,
+     "ece": 0.015173177500570265,
+     "cal_intercept": 0.06522885335846512,
+     "cal_slope": 1.0360475842526304,
+     "mean_pred": 0.7811144579757309,
+     "mean_obs": 0.7962876354759411
+    },
+    "Best-LR": {
+     "auc": 0.795011870899347,
+     "brier": 0.12770775076911237,
+     "logloss": 0.4067657134873696,
+     "ece": 0.011021463307719314,
+     "cal_intercept": 0.1576470702613066,
+     "cal_slope": 0.9331436475720185,
+     "mean_pred": 0.785266172168226,
+     "mean_obs": 0.7962876354759411
+    },
+    "E3": {
+     "auc": 0.7955632470905475,
+     "brier": 0.12830091403662497,
+     "logloss": 0.4080093729019426,
+     "ece": 0.01804745815608904,
+     "cal_intercept": 0.2275293775413634,
+     "cal_slope": 0.9120962260969289,
+     "mean_pred": 0.7782401773198475,
+     "mean_obs": 0.7962876354759411
+    },
+    "E0": {
+     "auc": 0.753353681979664,
+     "brier": 0.13799167784513944,
+     "logloss": 0.43663466041427473,
+     "ece": 0.03214064614032471,
+     "cal_intercept": 0.32119510068301904,
+     "cal_slope": 0.9030691970340736,
+     "mean_pred": 0.764146989335616,
+     "mean_obs": 0.7962876354759411
+    },
+    "E1": {
+     "auc": 0.7415508325566089,
+     "brier": 0.1411863773186226,
+     "logloss": 0.44232932946195286,
+     "ece": 0.01537754871910647,
+     "cal_intercept": 0.1951569247376435,
+     "cal_slope": 0.9194333424276486,
+     "mean_pred": 0.7809100867568132,
+     "mean_obs": 0.7962876354759411
+    },
+    "E2": {
+     "auc": 0.7865364718971374,
+     "brier": 0.13033826672134707,
+     "logloss": 0.4155894046076672,
+     "ece": 0.024091566049560788,
+     "cal_intercept": 0.26050272207542063,
+     "cal_slope": 0.8062949921976532,
+     "mean_pred": 0.7891407040434801,
+     "mean_obs": 0.7962876354759411
+    },
+    "E3@none": {
+     "auc": 0.7921390397681791,
+     "brier": 0.12913823225895607,
+     "logloss": 0.4105845704850347,
+     "ece": 0.018367624771317644,
+     "cal_intercept": 0.23667336636254527,
+     "cal_slope": 0.8930399245317902,
+     "mean_pred": 0.7795747559959256,
+     "mean_obs": 0.7962876354759411
+    },
+    "E3@fast": {
+     "auc": 0.7962893053394269,
+     "brier": 0.12813077567738104,
+     "logloss": 0.4073930543819334,
+     "ece": 0.0184046661007263,
+     "cal_intercept": 0.22409430699497027,
+     "cal_slope": 0.9181596529516872,
+     "mean_pred": 0.7778829693752111,
+     "mean_obs": 0.7962876354759411
+    }
+   },
+   "U-strict": {
+    "IRT": {
+     "auc": 0.6956704583872736,
+     "brier": 0.1215012436096024,
+     "logloss": 0.3992990909158832,
+     "ece": 0.054554676867625315,
+     "cal_intercept": 0.5481024575163571,
+     "cal_slope": 0.8898541845855608,
+     "mean_pred": 0.793871152978601,
+     "mean_obs": 0.8484258298459468
+    },
+    "Best-LR": {
+     "auc": 0.756997734788859,
+     "brier": 0.11647318388982143,
+     "logloss": 0.37894059298927024,
+     "ece": 0.043340760186350635,
+     "cal_intercept": 0.6066236096988681,
+     "cal_slope": 0.7911046878736346,
+     "mean_pred": 0.8050850696596004,
+     "mean_obs": 0.8484258298459468
+    },
+    "E3": {
+     "auc": 0.7552433998688218,
+     "brier": 0.11839240602771607,
+     "logloss": 0.38341712859332405,
+     "ece": 0.04991435629758932,
+     "cal_intercept": 0.6707460502251329,
+     "cal_slope": 0.7669578972751772,
+     "mean_pred": 0.7985114735483535,
+     "mean_obs": 0.8484258298459468
+    },
+    "E0": {
+     "auc": 0.7168553175137831,
+     "brier": 0.1248386499591242,
+     "logloss": 0.40483669713842607,
+     "ece": 0.0692696119711787,
+     "cal_intercept": 0.7773277625250061,
+     "cal_slope": 0.7626725122835685,
+     "mean_pred": 0.7791562178747669,
+     "mean_obs": 0.8484258298459468
+    },
+    "E1": {
+     "auc": 0.7034197672008662,
+     "brier": 0.12531900757945255,
+     "logloss": 0.4039531150626536,
+     "ece": 0.054928241801745194,
+     "cal_intercept": 0.7094801639095368,
+     "cal_slope": 0.7507865649146298,
+     "mean_pred": 0.7934975880441804,
+     "mean_obs": 0.8484258298459468
+    },
+    "E2": {
+     "auc": 0.7452312340388526,
+     "brier": 0.11986524705062122,
+     "logloss": 0.38881434948447763,
+     "ece": 0.04712121029922141,
+     "cal_intercept": 0.7054127560387738,
+     "cal_slope": 0.6755713310168943,
+     "mean_pred": 0.8099302485449684,
+     "mean_obs": 0.8484258298459468
+    },
+    "E3@none": {
+     "auc": 0.7517823686531915,
+     "brier": 0.11893721835383711,
+     "logloss": 0.3851949094687024,
+     "ece": 0.048829803022015145,
+     "cal_intercept": 0.6819151632659658,
+     "cal_slope": 0.7499240831440402,
+     "mean_pred": 0.799596026823938,
+     "mean_obs": 0.8484258298459468
+    },
+    "E3@fast": {
+     "auc": 0.755965945532269,
+     "brier": 0.11827404799505147,
+     "logloss": 0.3829452913917086,
+     "ece": 0.05025467289243847,
+     "cal_intercept": 0.666925829592895,
+     "cal_slope": 0.7724934460137118,
+     "mean_pred": 0.7981711569535054,
+     "mean_obs": 0.8484258298459468
+    }
+   }
+  },
+  "next_answers": {
+   "U": {
+    "E3-Best-LR": 0.0005513761912004922,
+    "E3-Best-LR_ci": [
+     -0.0003159707092947522,
+     0.0014052189721560668
+    ],
+    "E3-IRT": 0.06624621483026671,
+    "E3-IRT_ci": [
+     0.06318597875921882,
+     0.06917760522173312
+    ],
+    "N1": true,
+    "N2": true,
+    "N3": true,
+    "string": "FLIGHT 1 NEXT ANSWERS: PASS"
+   },
+   "U-strict": {
+    "E3-Best-LR": -0.0017543349200371816,
+    "E3-Best-LR_ci": [
+     -0.002737534643419079,
+     -0.0007461315679544414
+    ],
+    "E3-IRT": 0.059572941481548236,
+    "E3-IRT_ci": [
+     0.05662689966276088,
+     0.06219483140562961
+    ],
+    "N1": true,
+    "N2": true,
+    "N3": true,
+    "string": "FLIGHT 1 NEXT ANSWERS: PASS"
+   },
+   "all": {
+    "E3-Best-LR": 0.0017099351004182806,
+    "E3-Best-LR_ci": [
+     0.0006305444695195838,
+     0.0026134106685635873
+    ],
+    "E3-IRT": 0.07587030979284015,
+    "E3-IRT_ci": [
+     0.07173466113744578,
+     0.07981095243427903
+    ],
+    "N1": true,
+    "N2": true,
+    "N3": true,
+    "string": "FLIGHT 1 NEXT ANSWERS: PASS"
+   },
+   "N1_beside_best_lr_iter5000": {
+    "E3-Best-LR": -0.0012516867383012276,
+    "ci": [
+     -0.0021133177160878535,
+     -0.0003360474342227748
+    ],
+    "converged": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "judged": false,
+    "N1": true
+   },
+   "N1_wording": "a pass on N1 means E3 is within .02 AUC of Best-LR, the range of the published sequence models on bridge06 (SAKT -.019, DKT -.013); it is never reported as matching Best-LR or the state of the art"
+  },
+  "false_mastery": {
+   "definition": "claim before the answer: P(s^ > logit(.80)) >= .95 (E3); P(known) >= .95 (E1); false mastery = claimed and answered wrong; expected = the model's own mean 1 - P on those rows",
+   "split": "learning rate cross-fitted: slow/fast from skills of the other parity than the claim's skill",
+   "split_medians": {
+    "0": 0.07927279438907346,
+    "1": 0.07749837705731852
+   },
+   "E3": {
+    "all": {
+     "claims": 368808,
+     "learners": 654,
+     "false_mastery": 0.08837931932062215,
+     "expected": 0.08766930301845133,
+     "too_few": false,
+     "excess": 0.0007100163021708239,
+     "excess_ci": [
+      -0.0006206189682982593,
+      0.0018395712647541963
+     ]
+    },
+    "slow": {
+     "claims": 164082,
+     "learners": 457,
+     "false_mastery": 0.08763910727563051,
+     "expected": 0.0871049082259141,
+     "too_few": false,
+     "excess": 0.0005341990497164106,
+     "excess_ci": [
+      -0.0014263769162394812,
+      0.002319962836990819
+     ]
+    },
+    "fast": {
+     "claims": 204703,
+     "learners": 462,
+     "false_mastery": 0.08897768962838848,
+     "expected": 0.08812364803000317,
+     "too_few": false,
+     "excess": 0.0008540415983853133,
+     "excess_ci": [
+      -0.0008244603972085805,
+      0.0025412658348517286
+     ]
+    },
+    "slow_minus_fast": -0.0013385823527579666
+   },
+   "E1": {
+    "all": {
+     "claims": 591033,
+     "learners": 665,
+     "false_mastery": 0.13385208609333155,
+     "expected": 0.13142866610739135,
+     "too_few": false,
+     "excess": 0.0024234199859402006,
+     "excess_ci": [
+      -0.00034434924462495265,
+      0.005581366969834463
+     ]
+    },
+    "slow": {
+     "claims": 256086,
+     "learners": 470,
+     "false_mastery": 0.13126059214482633,
+     "expected": 0.13116971958504853,
+     "too_few": false,
+     "excess": 9.087255977779929e-05,
+     "excess_ci": [
+      -0.004415875428265244,
+      0.0038713128747555896
+     ]
+    },
+    "fast": {
+     "claims": 334919,
+     "learners": 470,
+     "false_mastery": 0.13583881475819526,
+     "expected": 0.13163194048106897,
+     "too_few": false,
+     "excess": 0.0042068742771262935,
+     "excess_ci": [
+      3.27261760213746e-05,
+      0.008522365070291854
+     ]
+    },
+    "slow_minus_fast": -0.004578222613368932
+   },
+   "F1": true,
+   "F2": true,
+   "string": "FALSE MASTERY WITHIN TOLERANCE"
+  },
+  "floor_in_flight": {
+   "all": {
+    "pooled": {
+     "k": 20,
+     "mean": 0.001037862705641937,
+     "sd": 0.002564852916944471,
+     "se": 0.0005735185474576459,
+     "ci": [
+      -0.00016252540983622914,
+      0.002238250821120103
+     ],
+     "inside": true
+    },
+    "sd_over_median_boot_se": 1.0206510436091014,
+    "ci_excluding_0": 3,
+    "families": {
+     "plain": {
+      "k": 10,
+      "mean_T": 0.002302072582869554,
+      "mean_systematic": 0.0009422331630963045,
+      "mean_noise": 0.001359839419773249,
+      "ci_excluding_0": 3,
+      "systematic_inside": true,
+      "point_T_inside": true
+     },
+     "slopes": {
+      "k": 5,
+      "mean_T": 0.0008575483628438983,
+      "mean_systematic": 0.0008342136724232282,
+      "mean_noise": 2.3334690420669536e-05,
+      "ci_excluding_0": 0,
+      "systematic_inside": true,
+      "point_T_inside": true
+     },
+     "itemfreq": {
+      "k": 5,
+      "mean_T": -0.0013102427060152572,
+      "mean_systematic": -0.0010857100597207218,
+      "mean_noise": -0.0002245326462945354,
+      "ci_excluding_0": 0,
+      "systematic_inside": true,
+      "point_T_inside": true
+     }
+    },
+    "rule": {
+     "N_centring": true,
+     "N_calibration": true,
+     "family_systematic": true,
+     "S": true,
+     "K": true
+    },
+    "pass": true
+   },
+   "U": {
+    "pooled": {
+     "k": 20,
+     "mean": 0.0006916293121946645,
+     "sd": 0.002639051109631305,
+     "se": 0.0005901097677231847,
+     "ci": [
+      -0.000543484626391261,
+      0.00192674325078059
+     ],
+     "inside": true
+    },
+    "sd_over_median_boot_se": 1.00236927457451,
+    "ci_excluding_0": 2,
+    "families": {
+     "plain": {
+      "k": 10,
+      "mean_T": 0.001968045747450413,
+      "mean_systematic": 0.0009417549894868218,
+      "mean_noise": 0.0010262907579635914,
+      "ci_excluding_0": 2,
+      "systematic_inside": true,
+      "point_T_inside": true
+     },
+     "slopes": {
+      "k": 5,
+      "mean_T": 0.00028878317675152,
+      "mean_systematic": 0.0007050793735382154,
+      "mean_noise": -0.00041629619678669477,
+      "ci_excluding_0": 0,
+      "systematic_inside": true,
+      "point_T_inside": true
+     },
+     "itemfreq": {
+      "k": 5,
+      "mean_T": -0.0014583574228736883,
+      "mean_systematic": -0.0012723346591364672,
+      "mean_noise": -0.00018602276373722035,
+      "ci_excluding_0": 0,
+      "systematic_inside": true,
+      "point_T_inside": true
+     }
+    },
+    "rule": {
+     "N_centring": true,
+     "N_calibration": true,
+     "family_systematic": true,
+     "S": true,
+     "K": true
+    },
+    "pass": true
+   }
+  },
+  "floor_of_record": {
+   "pass": true,
+   "basis": "out/flight2-floor.json Retention floor: PASS at 02cc337d",
+   "real_c_note": ""
+  },
+  "e3_null_rule": {
+   "version": 2,
+   "validity": {
+    "invalid_judged_worlds": 0,
+    "pass": true,
+    "invalid_judged": [],
+    "invalid": [
+     "itemfreq:s3003",
+     "itemfreq:s3005"
+    ]
+   },
+   "stress_family_disclosed": {
+    "line": "ITEM-FREQUENCY STRESS FAMILY (report only): systematic +0.0016, paired +0.0040 [+0.0013, +0.0067], 5 of 25 fits over the clip cap (0.066-0.105)",
+    "systematic_mean": 0.0015997963065804035,
+    "paired": {
+     "n": 5,
+     "mean": 0.0040064813407791715,
+     "se": 0.0009790540730385492,
+     "ci": [
+      0.0012881914519673287,
+      0.006724771229591014
+     ],
+     "pairs": [
+      "s3001",
+      "s3002",
+      "s3003",
+      "s3004",
+      "s3005"
+     ]
+    },
+    "paired_read": true,
+    "clipped_shares": [
+     0.08983046565097653,
+     0.08843660407572901,
+     0.08726390668011229,
+     0.09872439241633796,
+     0.0841882437979193,
+     0.07810707698526996,
+     0.08349303923341168,
+     0.07683083044888392,
+     0.07397039487636256,
+     0.09818519761468364,
+     0.10549533843704995,
+     0.09679985536069427,
+     0.09249134665176746,
+     0.1016721805149086,
+     0.09998192942148333,
+     0.06848075999898937,
+     0.06995893276855128,
+     0.06612520781663078,
+     0.0701584171014124,
+     0.07222552081988796,
+     0.10421182950554587,
+     0.10153162693390501,
+     0.0953476329345071,
+     0.09644993001654155,
+     0.10517076696698247
+    ],
+    "valid_worlds": [
+     "s3001",
+     "s3002",
+     "s3004"
+    ]
+   },
+   "verdict": "E3 NULL RULE V2: PASS",
+   "pass": true,
+   "limit_m5": "E3's null worlds keep the real help column: this rule cannot see an offset that comes from how E3 uses help (A1.10 m5)",
+   "sets": {
+    "all": {
+     "pooled": {
+      "k": 30,
+      "mean": -9.72898419395521e-05,
+      "sd": 0.003190076365924463,
+      "se": 0.000582425595260311,
+      "ci": [
+       -0.0012884839337027245,
+       0.0010939042498236203
+      ],
+      "t": 2.045229642132703
+     },
+     "N_centring": true,
+     "ci_excluding_0": 4,
+     "judged_valid_worlds": 30,
+     "N_calibration": true,
+     "sd_over_median_boot_se_report_only": 1.2414570563446548,
+     "plain_type_mean_ci": {
+      "n": 20,
+      "mean": -0.0011606602118211333,
+      "se": 0.00042303683086529123,
+      "ci": [
+       -0.002046086474722847,
+       -0.00027523394891941955
+      ]
+     },
+     "plain_type": true,
+     "slopes_paired_mean_ci": {
+      "n": 5,
+      "mean": -0.0015847592938094339,
+      "se": 0.00039611415394324556,
+      "ci": [
+       -0.0026845484976247233,
+       -0.00048497008999414445
+      ],
+      "pairs": [
+       "s2001",
+       "s2002",
+       "s2003",
+       "s2004",
+       "s2005"
+      ],
+      "dropped": [],
+      "per_pair": {
+       "s2001": -0.0012711748239437157,
+       "s2002": -0.0003498525008623142,
+       "s2003": -0.0015884732936222534,
+       "s2004": -0.001956139033799517,
+       "s2005": -0.0027581568168193685
+      }
+     },
+     "slopes_paired": true,
+     "itemfreq_real_paired_mean_ci": {
+      "n": 5,
+      "mean": 0.0024080609640791534,
+      "se": 0.0007018883644124308,
+      "ci": [
+       0.00045930645031097474,
+       0.004356815477847332
+      ],
+      "pairs": [
+       "s3001",
+       "s3002",
+       "s3003",
+       "s3004",
+       "s3005"
+      ],
+      "dropped": [],
+      "per_pair": {
+       "s3001": 0.001735732540742526,
+       "s3002": 0.004745204284401431,
+       "s3003": 0.0004472086735388531,
+       "s3004": 0.0027140675383808886,
+       "s3005": 0.0023980917833320695
+      }
+     },
+     "itemfreq_real_paired": true,
+     "family_mean_systematic_report_only": {
+      "plain": -0.001490644916313862,
+      "slopes_twin": 0.0007453340195419575,
+      "itemfreq_twin": -0.002406685034198767,
+      "itemfreq_real": 1.375929880386307e-06,
+      "slopes": -0.0008394252742674763,
+      "itemfreq": 0.0015997963065804035
+     },
+     "stress": {
+      "systematic_mean": 0.0015997963065804035,
+      "paired": {
+       "n": 5,
+       "mean": 0.0040064813407791715,
+       "se": 0.0009790540730385492,
+       "ci": [
+        0.0012881914519673287,
+        0.006724771229591014
+       ],
+       "pairs": [
+        "s3001",
+        "s3002",
+        "s3003",
+        "s3004",
+        "s3005"
+       ]
+      },
+      "paired_read": true
+     },
+     "registered20_pooled_report_only": null
+    },
+    "U": {
+     "pooled": {
+      "k": 30,
+      "mean": -0.0005132445804341151,
+      "sd": 0.003281457581364909,
+      "se": 0.0005991094462699683,
+      "ci": [
+       -0.001738560978827164,
+       0.0007120718179589339
+      ],
+      "t": 2.045229642132703
+     },
+     "N_centring": true,
+     "ci_excluding_0": 4,
+     "judged_valid_worlds": 30,
+     "N_calibration": true,
+     "sd_over_median_boot_se_report_only": 1.2234155563214562,
+     "plain_type_mean_ci": {
+      "n": 20,
+      "mean": -0.0011964027036765845,
+      "se": 0.00043494762724464265,
+      "ci": [
+       -0.00210675854990744,
+       -0.00028604685744572876
+      ]
+     },
+     "plain_type": true,
+     "slopes_paired_mean_ci": {
+      "n": 5,
+      "mean": -0.001610079644660226,
+      "se": 0.00038381285223402167,
+      "ci": [
+       -0.0026757149595573793,
+       -0.0005444443297630726
+      ],
+      "pairs": [
+       "s2001",
+       "s2002",
+       "s2003",
+       "s2004",
+       "s2005"
+      ],
+      "dropped": [],
+      "per_pair": {
+       "s2001": -0.0014174625835693022,
+       "s2002": -0.00038395313694738423,
+       "s2003": -0.0015390245547918238,
+       "s2004": -0.001973560753289692,
+       "s2005": -0.002736397194702927
+      }
+     },
+     "slopes_paired": true,
+     "itemfreq_real_paired_mean_ci": {
+      "n": 5,
+      "mean": 0.0024912805867486317,
+      "se": 0.000748602452174891,
+      "ci": [
+       0.00041282697266859045,
+       0.004569734200828673
+      ],
+      "pairs": [
+       "s3001",
+       "s3002",
+       "s3003",
+       "s3004",
+       "s3005"
+      ],
+      "dropped": [],
+      "per_pair": {
+       "s3001": 0.0018331480582408463,
+       "s3002": 0.004927986666372642,
+       "s3003": 0.0003392181794905954,
+       "s3004": 0.0029390979135702744,
+       "s3005": 0.0024169521160688004
+      }
+     },
+     "itemfreq_real_paired": true,
+     "family_mean_systematic_report_only": {
+      "plain": -0.0014606416102180167,
+      "slopes_twin": 0.000698972029023774,
+      "itemfreq_twin": -0.0025632996232940785,
+      "itemfreq_real": -7.201903654544682e-05,
+      "slopes": -0.0009111076156364517,
+      "itemfreq": 0.0017884629231107348
+     },
+     "stress": {
+      "systematic_mean": 0.0017884629231107348,
+      "paired": {
+       "n": 5,
+       "mean": 0.004351762546404812,
+       "se": 0.0010369424941932906,
+       "ci": [
+        0.0014727486340302596,
+        0.007230776458779365
+       ],
+       "pairs": [
+        "s3001",
+        "s3002",
+        "s3003",
+        "s3004",
+        "s3005"
+       ]
+      },
+      "paired_read": true
+     },
+     "registered20_pooled_report_only": null
+    }
+   }
+  },
+  "retention": {
+   "U": {
+    "E3": {
+     "T": 0.0028212197709291185,
+     "ci": [
+      -0.00280337877007366,
+      0.007724366029423949
+     ],
+     "learners": 645,
+     "gap_rows": 96441,
+     "same_rows": 641424,
+     "reading": "NO SHORT-GAP CONTRAST DETECTED"
+    },
+    "Best-LR": {
+     "T": -0.06285926089241066,
+     "ci": [
+      -0.06809958251988758,
+      -0.057600681181635284
+     ],
+     "learners": 645,
+     "gap_rows": 96441,
+     "same_rows": 641424,
+     "reading": "MISSES SHORT-GAP FORGETTING"
+    },
+    "IRT": {
+     "T": -0.07815430852951688,
+     "ci": [
+      -0.08386306124717623,
+      -0.07291410975324744
+     ],
+     "learners": 645,
+     "gap_rows": 96441,
+     "same_rows": 641424,
+     "reading": "MISSES SHORT-GAP FORGETTING"
+    },
+    "E2": {
+     "T": -0.07360847047278705,
+     "ci": [
+      -0.07935035843640383,
+      -0.06866421176678154
+     ],
+     "learners": 645,
+     "gap_rows": 96441,
+     "same_rows": 641424,
+     "reading": "MISSES SHORT-GAP FORGETTING"
+    },
+    "E3@none": {
+     "T": 0.0024655618411986687,
+     "ci": [
+      -0.0030891707261121665,
+      0.0076345063927268
+     ],
+     "learners": 645,
+     "gap_rows": 96441,
+     "same_rows": 641424,
+     "reading": "NO SHORT-GAP CONTRAST DETECTED"
+    },
+    "E3@fast": {
+     "T": 0.002754103410761754,
+     "ci": [
+      -0.0026687887006309288,
+      0.007466046197680917
+     ],
+     "learners": 645,
+     "gap_rows": 96441,
+     "same_rows": 641424,
+     "reading": "NO SHORT-GAP CONTRAST DETECTED"
+    },
+    "E3-Best-LR": {
+     "T": 0.06568048066333977,
+     "ci": [
+      0.0638118871533051,
+      0.06759608932538845
+     ]
+    }
+   },
+   "all": {
+    "E3": {
+     "T": -0.005249635052684794,
+     "ci": [
+      -0.010350726212923251,
+      0.00015272982346044943
+     ],
+     "learners": 645,
+     "gap_rows": 101132,
+     "same_rows": 655327,
+     "reading": "NO SHORT-GAP CONTRAST DETECTED"
+    },
+    "Best-LR": {
+     "T": -0.0711290323782745,
+     "ci": [
+      -0.07612812093502358,
+      -0.06584730359208674
+     ],
+     "learners": 645,
+     "gap_rows": 101132,
+     "same_rows": 655327,
+     "reading": "MISSES SHORT-GAP FORGETTING"
+    },
+    "IRT": {
+     "T": -0.08724760447931357,
+     "ci": [
+      -0.09261885408483522,
+      -0.08170444371957329
+     ],
+     "learners": 645,
+     "gap_rows": 101132,
+     "same_rows": 655327,
+     "reading": "MISSES SHORT-GAP FORGETTING"
+    },
+    "E2": {
+     "T": -0.08175753005915765,
+     "ci": [
+      -0.08670057366429697,
+      -0.07610984732931203
+     ],
+     "learners": 645,
+     "gap_rows": 101132,
+     "same_rows": 655327,
+     "reading": "MISSES SHORT-GAP FORGETTING"
+    },
+    "E3@none": {
+     "T": -0.005081295788385176,
+     "ci": [
+      -0.010210101972543014,
+      0.0007183613778913904
+     ],
+     "learners": 645,
+     "gap_rows": 101132,
+     "same_rows": 655327,
+     "reading": "NO SHORT-GAP CONTRAST DETECTED"
+    },
+    "E3@fast": {
+     "T": -0.0057411233702434426,
+     "ci": [
+      -0.010687746255188165,
+      -0.0006297890316573819
+     ],
+     "learners": 645,
+     "gap_rows": 101132,
+     "same_rows": 655327,
+     "reading": "MISSES SHORT-GAP FORGETTING"
+    },
+    "E3-Best-LR": {
+     "T": 0.06587939732558973,
+     "ci": [
+      0.06390608194460841,
+      0.06759724360228007
+     ]
+    }
+   },
+   "U-strict": {
+    "E3": {
+     "T": 0.02563547101324428,
+     "ci": [
+      0.021520882322222434,
+      0.03062408486653545
+     ],
+     "learners": 644,
+     "gap_rows": 86010,
+     "same_rows": 607769,
+     "reading": "OVER-PREDICTS FORGETTING"
+    },
+    "Best-LR": {
+     "T": -0.03857319763910436,
+     "ci": [
+      -0.043165412287391215,
+      -0.03386699793639545
+     ],
+     "learners": 644,
+     "gap_rows": 86010,
+     "same_rows": 607769,
+     "reading": "MISSES SHORT-GAP FORGETTING"
+    },
+    "IRT": {
+     "T": -0.050987134937589336,
+     "ci": [
+      -0.05514378305685868,
+      -0.046164927223911904
+     ],
+     "learners": 644,
+     "gap_rows": 86010,
+     "same_rows": 607769,
+     "reading": "MISSES SHORT-GAP FORGETTING"
+    },
+    "E2": {
+     "T": -0.0492191395400626,
+     "ci": [
+      -0.05341975372007522,
+      -0.044095518974892306
+     ],
+     "learners": 644,
+     "gap_rows": 86010,
+     "same_rows": 607769,
+     "reading": "MISSES SHORT-GAP FORGETTING"
+    },
+    "E3@none": {
+     "T": 0.025179416064875036,
+     "ci": [
+      0.020798062154618328,
+      0.03023324783910383
+     ],
+     "learners": 644,
+     "gap_rows": 86010,
+     "same_rows": 607769,
+     "reading": "OVER-PREDICTS FORGETTING"
+    },
+    "E3@fast": {
+     "T": 0.02575590120053425,
+     "ci": [
+      0.021706502346532982,
+      0.030789970264041434
+     ],
+     "learners": 644,
+     "gap_rows": 86010,
+     "same_rows": 607769,
+     "reading": "OVER-PREDICTS FORGETTING"
+    },
+    "E3-Best-LR": {
+     "T": 0.06420866865234864,
+     "ci": [
+      0.062299256403254843,
+      0.0660680559844675
+     ]
+    }
+   },
+   "string_flight1_wording": "FLIGHT 1 RETENTION: PASS",
+   "string": "FLIGHT 1 RETENTION: PASS (RIVALS NOT EXCLUDED AS THE WHOLE DROP: R1, R4, R7; UNTESTED: R2, R3, R6, R8, R9, R10, R11)",
+   "region": "(a) confirmed: E3's CI covers 0 within the band and separates from Best-LR on U and on all rows"
+  },
+  "bias_corrected": {
+   "U": {
+    "E3": {
+     "T": 0.0033344643513632337,
+     "ci": [
+      -0.002419519275502294,
+      0.008366995695720813
+     ],
+     "reading": "NO SHORT-GAP CONTRAST DETECTED",
+     "null_mean": -0.0005132445804341151,
+     "null_se": 0.0005991094462699683
+    },
+    "E3 (registered 20 worlds, report only)": {
+     "not_read": "an invalid fit among the registered 20"
+    },
+    "Best-LR": {
+     "T": -0.06355089020460532,
+     "ci": [
+      -0.06891712077144975,
+      -0.05816640155446245
+     ],
+     "reading": "MISSES SHORT-GAP FORGETTING",
+     "null_mean": 0.0006916293121946645,
+     "null_se": 0.0005901097677231847
+    }
+   },
+   "all": {
+    "E3": {
+     "T": -0.005152345210745242,
+     "ci": [
+      -0.010376072788945648,
+      0.0003726560833619509
+     ],
+     "reading": "NO SHORT-GAP CONTRAST DETECTED",
+     "null_mean": -9.72898419395521e-05,
+     "null_se": 0.000582425595260311
+    },
+    "E3 (registered 20 worlds, report only)": {
+     "not_read": "an invalid fit among the registered 20"
+    },
+    "Best-LR": {
+     "T": -0.07216689508391644,
+     "ci": [
+      -0.07728745618417847,
+      -0.06676369375421572
+     ],
+     "reading": "MISSES SHORT-GAP FORGETTING",
+     "null_mean": 0.001037862705641937,
+     "null_se": 0.0005735185474576459
+    }
+   }
+  },
+  "state_estimator_spread": {
+   "k1_max_abs_vs_E3": 3.3306690738754696e-16,
+   "rows_compared": 957236,
+   "status": "computed",
+   "T": {
+    "U": {
+     "k1": {
+      "T": 0.0028212197709291177,
+      "ci": [
+       -0.0028033787700736607,
+       0.007724366029423949
+      ],
+      "learners": 645,
+      "gap_rows": 96441,
+      "same_rows": 641424
+     },
+     "k1.5": {
+      "T": 0.002681659633336047,
+      "ci": [
+       -0.002957129290162345,
+       0.007560775078173155
+      ],
+      "learners": 645,
+      "gap_rows": 96441,
+      "same_rows": 641424
+     },
+     "k2": {
+      "T": 0.0023550963559883648,
+      "ci": [
+       -0.0032819421791203144,
+       0.007184515601382097
+      ],
+      "learners": 645,
+      "gap_rows": 96441,
+      "same_rows": 641424
+     }
+    },
+    "all": {
+     "k1": {
+      "T": -0.005249635052684792,
+      "ci": [
+       -0.010350726212923251,
+       0.00015272982346044907
+      ],
+      "learners": 645,
+      "gap_rows": 101132,
+      "same_rows": 655327
+     },
+     "k1.5": {
+      "T": -0.005448265458162554,
+      "ci": [
+       -0.010561979220699591,
+       -5.523312313666191e-05
+      ],
+      "learners": 645,
+      "gap_rows": 101132,
+      "same_rows": 655327
+     },
+     "k2": {
+      "T": -0.0058222967894646085,
+      "ci": [
+       -0.010930939574924215,
+       -0.0004308148576308717
+      ],
+      "learners": 645,
+      "gap_rows": 101132,
+      "same_rows": 655327
+     }
+    }
+   },
+   "dT": {
+    "U": {
+     "T": -0.0004661234149407533,
+     "ci": [
+      -0.0007096486805880743,
+      -0.00022592013000650334
+     ]
+    },
+    "all": {
+     "T": -0.0005726617367798156,
+     "ci": [
+      -0.0008088579680667896,
+      -0.0003523799533256753
+     ]
+    }
+   },
+   "dT_value": {
+    "U": -0.0004661234149407533,
+    "all": -0.0005726617367798156
+   }
+  },
+  "secondary": {
+   "S-H1": {
+    "D_top_minus_bottom": -0.03463609515473581,
+    "ci95": [
+     -0.04412899042778669,
+     -0.025091766496791897
+    ],
+    "top": 0.06083707739578455,
+    "bottom": 0.09547317255052036,
+    "learners_top": 333,
+    "learners_bottom": 335,
+    "errors_paired_top": 40569,
+    "errors_paired_bottom": 39059,
+    "errors_followed_by_hint": 6164,
+    "positivity": true,
+    "control_deranged_attainment": {
+     "mean": -0.0016287536934103091,
+     "sd": 0.0050399823617602105,
+     "n": 20
+    },
+    "predicted_sign": -1,
+    "bootstrap": {
+     "B": 2000,
+     "seed": 0
+    },
+    "tier": "secondary (never blocks)",
+    "floor_of_record": "half A (audit): +/-.04 found 20/20, null +.0007",
+    "string": "S-H1: PASS, D -0.035 [-0.044, -0.025]"
+   },
+   "prediction_basis": "flight2-sh1-model-sign.json sign -1; first added dc6648d2, a strict ancestor of 28ae28c2 (first commit of 2026-11-17-flight2-registration.md), unchanged since",
+   "comparators": {
+    "E3 WITHOUT GAP TERM": {
+     "U": {
+      "T": -0.06681238032069631,
+      "ci": [
+       -0.0722552080563819,
+       -0.06212792963289538
+      ],
+      "learners": 645,
+      "gap_rows": 96441,
+      "same_rows": 641424,
+      "reading": "MISSES SHORT-GAP FORGETTING"
+     },
+     "all": {
+      "T": -0.07532558952146164,
+      "ci": [
+       -0.07997271234822259,
+       -0.0697851103716231
+      ],
+      "learners": 645,
+      "gap_rows": 101132,
+      "same_rows": 655327,
+      "reading": "MISSES SHORT-GAP FORGETTING"
+     },
+     "string": "E3 WITHOUT GAP TERM: T U -0.067 [-0.072, -0.062], ALL ROWS -0.075 [-0.080, -0.070]",
+     "role": "SECONDARY, report only: never in the verdict or a suffix (Amendment 9)"
+    },
+    "BEST-LR WITH PER-KC TIME WINDOWS": {
+     "not_read": "floor",
+     "floor_basis": "flight2-blrplus-floor.json: BEST-LR+ FLOOR: FAIL",
+     "string": "BEST-LR WITH PER-KC TIME WINDOWS: NOT READ (floor)",
+     "role": "SECONDARY, report only: never in the verdict or a suffix (Amendment 9)"
+    }
+   },
+   "rivals": {
+    "readouts": {
+     "SETTLING IN": {
+      "F": {
+       "T": -0.039078676754236305,
+       "ci": [
+        -0.05689618161733772,
+        -0.020768999314605508
+       ],
+       "learners": 444,
+       "rows": 38335
+      },
+      "R": {
+       "T": -0.038287403325046876,
+       "ci": [
+        -0.05342149549381438,
+        -0.023945598669626176
+       ],
+       "learners": 449,
+       "rows": 11510
+      },
+      "word": "FORGETTING SIDE",
+      "prediction": "FORGETTING SIDE",
+      "string": "SETTLING IN: FORGETTING SIDE, F -0.039 [-0.057, -0.021], R -0.038 [-0.053, -0.024]"
+     },
+     "R1": {
+      "not_read": "floor",
+      "F": {
+       "T": -0.07247507259917496,
+       "ci": [
+        -0.07990843176168987,
+        -0.06492163364400225
+       ],
+       "learners": 640,
+       "rows": 45276
+      },
+      "R": {
+       "T": -0.07509152596571998,
+       "ci": [
+        -0.0830251000451343,
+        -0.06662209639029111
+       ],
+       "learners": 626,
+       "rows": 55607
+      },
+      "prediction": "FORGETTING SIDE",
+      "string": "R1: NOT READ (floor)"
+     },
+     "R4": {
+      "cap_T_halfA": -0.07250874186879318,
+      "cap_T_halfB": null,
+      "converged_halfA": true,
+      "converged_halfB": null,
+      "not_read": "size",
+      "prediction": "EXCLUDED BY SIZE",
+      "design_determination": true,
+      "string": "R4: NOT READ (size)"
+     },
+     "R5": {
+      "F": {
+       "T": -0.030396391753458898,
+       "ci": [
+        -0.044258932062933416,
+        -0.016150094545400822
+       ],
+       "learners": 437,
+       "rows": 14109
+      },
+      "R": {
+       "T": -0.04171781573792647,
+       "ci": [
+        -0.05532410104465617,
+        -0.028418228709494408
+       ],
+       "learners": 442,
+       "rows": 14148
+      },
+      "word": "FORGETTING SIDE",
+      "prediction": "FORGETTING SIDE",
+      "string": "R5: FORGETTING SIDE, F -0.030 [-0.044, -0.016], R -0.042 [-0.055, -0.028]"
+     },
+     "R7": {
+      "cap_T_halfA": -0.0033031305847411037,
+      "cap_T_halfB": null,
+      "converged_halfA": true,
+      "converged_halfB": null,
+      "not_read": "size",
+      "prediction": "EXCLUDED BY SIZE",
+      "design_determination": true,
+      "string": "R7: NOT READ (size)"
+     }
+    },
+    "not_excluded": [
+     "R1",
+     "R4",
+     "R7"
+    ],
+    "untested": [
+     "R2",
+     "R3",
+     "R6",
+     "R8",
+     "R9",
+     "R10",
+     "R11"
+    ],
+    "suffix": " (RIVALS NOT EXCLUDED AS THE WHOLE DROP: R1, R4, R7; UNTESTED: R2, R3, R6, R8, R9, R10, R11)",
+    "forgetting_wording_allowed": false,
+    "floor_basis": "flight2-rival-floors.json: RIVAL FLOORS V3: 2 OF 3 CONTRAST FLOORS PASS; 1 OF 2 SIZE RIVALS WITHIN THE LIMIT AND CONVERGED ON HALF A",
+    "fields": true,
+    "clock": {
+     "weekday_share": 0.9921513607929497,
+     "school_hours_share": 0.8391420715476643,
+     "pass": true
+    },
+    "cautions": [
+     "neither model sees anything that changes at a return except time (the sweep's fact 1)",
+     "half B has a median of 1 learner per item, so item difficulty at a return is not modelled (the sweep's fact 2)"
+    ]
+   },
+   "decomposition": {
+    "not_read": "floor",
+    "contributions": {
+     "settling in": {
+      "T": -0.008658663953907906,
+      "ci": [
+       -0.010198088670338102,
+       -0.007220719938811332
+      ]
+     },
+     "boost": {
+      "T": -0.028602360667110343,
+      "ci": [
+       -0.03468136663275457,
+       -0.02223505207837675
+      ]
+     },
+     "gap time": {
+      "T": -0.036812349598414125,
+      "ci": [
+       -0.04331701834495822,
+       -0.030404683622054743
+      ]
+     }
+    },
+    "shares": {
+     "settling in": {
+      "T": 0.11689306778786374,
+      "ci": [
+       0.09650685247968664,
+       0.13782538490422255
+      ]
+     },
+     "boost": {
+      "T": 0.38613551722889944,
+      "ci": [
+       0.3013832074248248,
+       0.46890847709532435
+      ]
+     },
+     "gap time": {
+      "T": 0.4969714149832369,
+      "ci": [
+       0.41786541136242245,
+       0.5759683441565934
+      ]
+     }
+    },
+    "drop_model": -0.07407337421943237,
+    "contribution_sum": -0.07407337421943237,
+    "own_plain_T": -0.0711290323782745,
+    "own_plain_T_ci": [
+     -0.07634983957029987,
+     -0.06589564683054983
+    ],
+    "learners": 675,
+    "rows": 894835,
+    "positivity": {
+     "session starts that are not returns": {
+      "learners": 675,
+      "rows": 126922
+     },
+     "returns that are not session starts": {
+      "learners": 614,
+      "rows": 35914
+     },
+     "rows last practised 1 h to 1 day ago (v2)": {
+      "learners": 463,
+      "rows": 16646
+     },
+     "positive": true
+    },
+    "prediction": "WITHDRAWN (Amendment 9, R0240 M5): world.py forgets by hyperbolic decay to a floor, not by a log dose, and its split under this model was not derived; the v1 prediction (boost and settling CIs cover 0, gap time covers 1) is not registered",
+    "leftover_label": "the log-dose part of the drop (not a bound on forgetting: forgetting of another shape loads on the step and settling terms); it includes R1 (curriculum position, its floor failed), R2-R4, R6 and R8-R11, and time is not separated from intervening practice (R8, collinear)",
+    "boost_label": "step at 1 h (a short-term boost, or the early part of any forgetting curve steeper than the log dose, multi-day exponential and power forgetting included: not separable; with no boost planted, exponential forgetting with a 1-day half-life read .644 here and power forgetting .385)",
+    "role": "SECONDARY, report only: never in the verdict or a suffix (R0230)",
+    "string": "DECOMPOSITION: NOT READ (floor)",
+    "floor_basis": "flight2-decomposition-floor.json: DECOMPOSITION FLOOR: FAIL"
+   },
+   "r7_share_of_best_lr_T": {
+    "not_read": "size"
+   }
+  },
+  "tertiary": {
+   "T-S4": {
+    "pairs": 728510,
+    "after_error": 108037,
+    "after_correct": 620473,
+    "hint_rate_after_error": 0.07838055480992623,
+    "hint_rate_after_correct": 0.03823212291268113,
+    "OR": 0.9235443821995736,
+    "ci95": [
+     0.8975117333405963,
+     0.9503321173503951
+    ],
+    "sink_line": 1.2,
+    "note": "exploratory: the form's own null under any log-feasible match reads 1.06-1.17 (audit), so this is not a test of the form",
+    "string": "T-S4: SINK LINE NOT CROSSED, OR 0.924 [0.898, 0.950]"
+   },
+   "T-G": {
+    "share_fast_bottom_out": 0.0011512312533168414,
+    "share_rapid_guess_and_check": 0.0019316030738501268,
+    "G2_share_analogue": 0.0027694319896034,
+    "flagged_rows": 2651,
+    "learners_with_any_flag": 409,
+    "G2_heavy_analogue (share of learners > 10%)": 0.0,
+    "S1_problems": 1579,
+    "S1_r": -0.38348111166329735,
+    "S1_control_deranged_within_learner": {
+     "mean": -0.06779221099585336,
+     "sd": 0.023951950609482228
+    },
+    "note": "descriptive: a rule-coded proxy with no reference coding on this tutor (CLAUDE.md, a construct a model coded); it is not the observer-coded construct of G2_share",
+    "string": "T-G: DESCRIPTIVE, flagged 0.0028, S1 r -0.383 (control -0.068)"
+   },
+   "T-E": {
+    "share_rapid_wrong": 0.004253914395196169,
+    "share_slow_tail": 0.14402091020396224,
+    "learner_days_ge20_rows": 11553,
+    "learners": 666,
+    "within_learner_r": -0.13486980069136703,
+    "ci95": [
+     -0.15708602240609473,
+     -0.11176365123553032
+    ],
+    "note": "exploratory: effort-state has no signed prediction (rung none, no signatures)",
+    "string": "T-E: TRADE OFF, r -0.135 [-0.157, -0.112]"
+   },
+   "T-P": {
+    "problem_views": 125079,
+    "share_abandoned": 0.048601283988519255,
+    "learners_with_an_abandon": 613,
+    "slope_logodds_per_wrong_first_attempt_steps_held": 0.4993661913654636,
+    "within_problem_lpm_slope": 0.018280066496953736,
+    "ci95": [
+     0.016476048051313506,
+     0.02009174646086084
+    ],
+    "note": "exploratory: attribution-persistence is at C0; its rivals have no signatures and all predict a rise, so no direction separates them",
+    "string": "T-P: RISES WITH ERRORS, slope +0.018 [+0.016, +0.020]"
+   },
+   "T-A": {
+    "mastery": "3 consecutive correct first attempts with no hint on the combination, latched",
+    "rows_after_hint": 28461,
+    "rows_practice_alone": 79447,
+    "learners_after_hint": 620,
+    "learners_practice_alone": 652,
+    "slip_rate_after_hint": 0.4499841888900601,
+    "slip_rate_practice_alone": 0.27969589789419363,
+    "note": "exploratory, no prediction: a hint after an error on a mastered step is chosen by the learner, so its rows select for not knowing; the match on E3's P removes only what E3 sees",
+    "OR_matched": 1.3126891777485423,
+    "ci95": [
+     1.2693824289484184,
+     1.3574733965757178
+    ],
+    "string": "T-A: MORE SLIPS AFTER A HINT, OR 1.313 [1.269, 1.357]"
+   },
+   "label": "TERTIARY: exploratory, no binding prediction (R0214)",
+   "seconds": 18,
+   "side_file": {
+    "built": true,
+    "why": null
+   },
+   "rivals": {
+    "label": "TERTIARY: exploratory, no binding prediction (R0225)",
+    "E3 residual": {
+     "R2 (Best-LR residual; tertiary since v2)": {
+      "F": {
+       "T": -0.08286876352739517,
+       "ci": [
+        -0.09050180011900331,
+        -0.07624851160108716
+       ],
+       "learners": 643,
+       "rows": 74716
+      },
+      "R": {
+       "T": -0.05681866528447555,
+       "ci": [
+        -0.06747490386109,
+        -0.04602949174580271
+       ],
+       "learners": 637,
+       "rows": 25517
+      },
+      "word": "FORGETTING SIDE"
+     },
+     "R3 (Best-LR residual; tertiary since v2)": {
+      "F": {
+       "T": -0.07253027180040414,
+       "ci": [
+        -0.08099381499529182,
+        -0.06400502332531598
+       ],
+       "learners": 640,
+       "rows": 74193
+      },
+      "R": {
+       "T": -0.07994809281169718,
+       "ci": [
+        -0.08942045201455125,
+        -0.07031983626404073
+       ],
+       "learners": 642,
+       "rows": 26533
+      },
+      "word": "FORGETTING SIDE"
+     },
+     "R6 (Best-LR residual; tertiary since v2)": {
+      "F": {
+       "T": -0.06962916810407102,
+       "ci": [
+        -0.07549043441777346,
+        -0.06371342554759912
+       ],
+       "learners": 645,
+       "rows": 88316
+      },
+      "R": {
+       "T": -0.0711290323782745,
+       "ci": [
+        -0.07634983957029987,
+        -0.06589564683054983
+       ],
+       "learners": 645,
+       "rows": 101132
+      },
+      "word": "FORGETTING SIDE"
+     },
+     "R8 (Best-LR residual; tertiary since v2)": {
+      "F": {
+       "T": -0.018776593029412772,
+       "ci": [
+        -0.023319342281945227,
+        -0.014438274007409246
+       ],
+       "learners": 645,
+       "rows": 101132
+      },
+      "R": {
+       "T": 0.00980741498293172,
+       "ci": [
+        0.007181906519904048,
+        0.012651876872725943
+       ],
+       "learners": 645,
+       "rows": 101132
+      },
+      "word": "FORGETTING SIDE"
+     },
+     "R4 (Best-LR residual; tertiary since v2)": {
+      "F": {
+       "T": -0.059981811925273895,
+       "ci": [
+        -0.06774013399948553,
+        -0.05260312975307193
+       ],
+       "learners": 643,
+       "rows": 87831
+      },
+      "R": {
+       "T": -0.0711290323782745,
+       "ci": [
+        -0.07634983957029987,
+        -0.06589564683054983
+       ],
+       "learners": 645,
+       "rows": 101132
+      },
+      "word": "FORGETTING SIDE"
+     },
+     "R7 (Best-LR residual; tertiary since v2)": {
+      "F": {
+       "T": -0.0089407786962903,
+       "ci": [
+        -0.012430783403718323,
+        -0.005582704210250194
+       ],
+       "learners": 645,
+       "rows": 101132
+      },
+      "R": {
+       "T": -0.008060951439211188,
+       "ci": [
+        -0.01151300090392697,
+        -0.004769425531386727
+       ],
+       "learners": 645,
+       "rows": 101132
+      },
+      "word": "FORGETTING SIDE"
+     },
+     "reasons": {
+      "R2": "outcome-based strata bias the nulls (v1 floor)",
+      "R3": "outcome-based strata bias the nulls (v1 floor)",
+      "R8": "time and intervening rows are collinear (v1 floor)",
+      "R4": "day-matched contrast: tertiary since v2 (its rival is read by size)",
+      "R7": "dose within weekday: tertiary since v2 (its rival is read by size)",
+      "R6": "untested (R0240 M2): a per-combination constant is absorbed by Best-LR's one-hots at any size, so its size exclusion was built in"
+     },
+     "SETTLING IN (E3 residual)": {
+      "F": {
+       "T": -0.007452735790111672,
+       "ci": [
+        -0.024735651770420395,
+        0.011131418272790333
+       ],
+       "learners": 444,
+       "rows": 38335
+      },
+      "R": {
+       "T": -0.004949896947671631,
+       "ci": [
+        -0.019671395958986915,
+        0.009316533197281351
+       ],
+       "learners": 449,
+       "rows": 11510
+      },
+      "word": "NOT SEPARATED"
+     },
+     "R1 (E3 residual)": {
+      "F": {
+       "T": -0.0017387622543908725,
+       "ci": [
+        -0.009340266122131633,
+        0.005780282942455848
+       ],
+       "learners": 640,
+       "rows": 45276
+      },
+      "R": {
+       "T": -0.014779133048021932,
+       "ci": [
+        -0.02246055032764091,
+        -0.006840460795432284
+       ],
+       "learners": 626,
+       "rows": 55607
+      },
+      "word": "RIVAL SIDE"
+     },
+     "R2 (E3 residual)": {
+      "F": {
+       "T": -0.017908371063855667,
+       "ci": [
+        -0.024502527026912975,
+        -0.011774403010918255
+       ],
+       "learners": 643,
+       "rows": 74716
+      },
+      "R": {
+       "T": 0.01862179861414958,
+       "ci": [
+        0.008134255535485541,
+        0.02913595807295853
+       ],
+       "learners": 637,
+       "rows": 25517
+      },
+      "word": "FORGETTING SIDE"
+     },
+     "R3 (E3 residual)": {
+      "F": {
+       "T": -0.009075506536002708,
+       "ci": [
+        -0.017663935090689094,
+        -0.0007575591871197334
+       ],
+       "learners": 640,
+       "rows": 74193
+      },
+      "R": {
+       "T": -0.004980483042355136,
+       "ci": [
+        -0.014468178426674399,
+        0.00475091714055343
+       ],
+       "learners": 642,
+       "rows": 26533
+      },
+      "word": "FORGETTING SIDE"
+     },
+     "R4 (E3 residual)": {
+      "F": {
+       "T": 0.009672426271932308,
+       "ci": [
+        0.0017997532692979985,
+        0.017167080460757204
+       ],
+       "learners": 643,
+       "rows": 87831
+      },
+      "R": {
+       "T": -0.005249635052684792,
+       "ci": [
+        -0.010320284015145204,
+        -0.00020543121824471633
+       ],
+       "learners": 645,
+       "rows": 101132
+      },
+      "word": "NOT SEPARATED"
+     },
+     "R5 (E3 residual)": {
+      "F": {
+       "T": 0.000979120000438001,
+       "ci": [
+        -0.012545238942999975,
+        0.01491129386907108
+       ],
+       "learners": 437,
+       "rows": 14109
+      },
+      "R": {
+       "T": -0.00815742730744359,
+       "ci": [
+        -0.02132730940859563,
+        0.0043682780547540205
+       ],
+       "learners": 442,
+       "rows": 14148
+      },
+      "word": "NOT SEPARATED"
+     },
+     "R6 (E3 residual)": {
+      "F": {
+       "T": -0.001607521478127205,
+       "ci": [
+        -0.007539266021973689,
+        0.004370617125506356
+       ],
+       "learners": 645,
+       "rows": 88316
+      },
+      "R": {
+       "T": -0.005249635052684792,
+       "ci": [
+        -0.010320284015145204,
+        -0.00020543121824471633
+       ],
+       "learners": 645,
+       "rows": 101132
+      },
+      "word": "RIVAL SIDE"
+     },
+     "R7 (E3 residual)": {
+      "F": {
+       "T": -0.002874848922885919,
+       "ci": [
+        -0.006415228747688808,
+        0.0005616736844857151
+       ],
+       "learners": 645,
+       "rows": 101132
+      },
+      "R": {
+       "T": -0.0011021371553607006,
+       "ci": [
+        -0.004608666808602035,
+        0.0021275713258165603
+       ],
+       "learners": 645,
+       "rows": 101132
+      },
+      "word": "NOT SEPARATED"
+     },
+     "R8 (E3 residual)": {
+      "F": {
+       "T": -0.0046809833968600245,
+       "ci": [
+        -0.009062361824509597,
+        -0.00026784240382105343
+       ],
+       "learners": 645,
+       "rows": 101132
+      },
+      "R": {
+       "T": 0.003275513645639679,
+       "ci": [
+        0.0005986469226732913,
+        0.006087807366431345
+       ],
+       "learners": 645,
+       "rows": 101132
+      },
+      "word": "FORGETTING SIDE"
+     }
+    },
+    "other readouts": {
+     "SETTLING IN gap dose (slope on log(1 + gap), within learner)": {
+      "T": -0.008060951439211188,
+      "ci": [
+       -0.01151300090392697,
+       -0.004769425531386727
+      ],
+      "learners": 645,
+      "rows": 101132
+     },
+     "SETTLING IN rapid wrong answers (< 5 s) excluded": {
+      "T_all": {
+       "T": -0.0711290323782745,
+       "ci": [
+        -0.07634983957029987,
+        -0.06589564683054983
+       ],
+       "learners": 645,
+       "rows": 101132
+      },
+      "T_excluded": {
+       "T": -0.07364185780753653,
+       "ci": [
+        -0.0788721050758697,
+        -0.06829211037219776
+       ],
+       "learners": 645,
+       "rows": 100382
+      },
+      "dT": -0.002512825429262025
+     },
+     "R1 section change with no gap (same rows: new section vs same section)": {
+      "T": -0.029342337812160165,
+      "ci": [
+       -0.03678898121019158,
+       -0.02181337484946716
+      ],
+      "learners": 648,
+      "rows": 65592
+     },
+     "R2 (i) open-step gap rows (Step Start Time 1 h or more before)": {
+      "count": 0,
+      "share_of_gap_rows": 0.0,
+      "T_excluding": {
+       "T": -0.0711290323782745,
+       "ci": [
+        -0.07634983957029987,
+        -0.06589564683054983
+       ],
+       "learners": 645,
+       "rows": 101132
+      }
+     },
+     "R4 weekdays with no row from any learner (holidays, from structure)": {
+      "count": 9
+     },
+     "R7 clock-time sentinel": {
+      "weekday_share": 0.9921513607929497,
+      "school_hours_share": 0.8391420715476643,
+      "pass": true
+     },
+     "R3 x R1 (T by mastered x same-section)": {
+      "mastered, same section": {
+       "T": -0.07022862304967854,
+       "ci": [
+        -0.07869179190733752,
+        -0.06150036899803436
+       ],
+       "learners": 635,
+       "rows": 41887
+      },
+      "mastered, new section": {
+       "T": -0.07562130363251889,
+       "ci": [
+        -0.08643562652800528,
+        -0.06451807489157378
+       ],
+       "learners": 601,
+       "rows": 32306
+      },
+      "unmastered, same section": {
+       "T": -0.08433003494582195,
+       "ci": [
+        -0.09772899460103446,
+        -0.07161886905862708
+       ],
+       "learners": 633,
+       "rows": 15433
+      },
+      "unmastered, new section": {
+       "T": -0.06313873859351572,
+       "ci": [
+        -0.07684784197976825,
+        -0.048664238932834995
+       ],
+       "learners": 606,
+       "rows": 11100
+      }
+     },
+     "R5 returns of 1-6 h against same-session rows": {
+      "T": -0.038245755134780894,
+      "ci": [
+       -0.07939486622011026,
+       -0.0014451020877026717
+      ],
+      "learners": 126,
+      "rows": 1888
+     }
+    },
+    "seconds": 5
+   }
+  },
+  "suffixes": {
+   "S-H1": " (SECONDARY S-H1: PASS, D -0.035 [-0.044, -0.025])",
+   "tertiary": " (TERTIARY, EXPLORATORY: T-S4 READ, T-G READ, T-E READ, T-P READ, T-A READ)"
+  },
+  "flight": "FLIGHT 1: RETENTION PASSED (RIVALS NOT EXCLUDED AS THE WHOLE DROP: R1, R4, R7; UNTESTED: R2, R3, R6, R8, R9, R10, R11) (SECONDARY S-H1: PASS, D -0.035 [-0.044, -0.025]) (TERTIARY, EXPLORATORY: T-S4 READ, T-G READ, T-E READ, T-P READ, T-A READ)",
+  "flight1_replication": "replication on half B: PASS",
+  "long_gap_line_at_reading": {
+   "m50_preRUNOPEN": null,
+   "m50_E3_halfwidth": null
+  },
+  "pass_wording": {
+   "wording": "E3, with its gap term fitted on half B's training learners, leaves no detected residual drop at a return out of fold (U: T +0.003 [-0.003, +0.008]; Best-LR -0.063 [-0.068, -0.058]; ALL ROWS: T -0.005 [-0.010, +0.000]; Best-LR -0.071 [-0.076, -0.066]); a rival on the forgetting side is excluded as the whole drop, not as a share of it (rivals not excluded as the whole drop: R1, R4, R7); untested by this flight: R2, R3, R6, R8, R9, R10, R11; retention over returns of 1 day or more, pooled (about 85% of gap rows under 28 days)",
+   "beside": "E3 WITHOUT GAP TERM: T U -0.067 [-0.072, -0.062], ALL ROWS -0.075 [-0.080, -0.070]; BEST-LR WITH PER-KC TIME WINDOWS: NOT READ (floor)",
+   "share_of_gap_rows_under_28d": 0.8503342166673259,
+   "mixing_bounds": "FORGETTING SIDE excludes a rival only as the whole drop: SETTLING IN could be up to about .70 of the drop and R5 up to about .74, by linear mixing of the pure floor worlds on half A (approximate; no mixture was planted), and still read FORGETTING SIDE (the amendments review, M3; the A8-A9 review, m1)",
+   "m50_line": "a miss confined to gaps of 28 days or more is detectable at about 50% only from m50 = not computed",
+   "per_bin_report_beside": "s4.4 (report only)",
+   "known_misses": "E3 flies with a registered change (Amendment 12: items seen 30 or more times take a slip asymptote profiled on such items; the gap term's dose is unbounded; an ABNORMAL gap pass is refitted), chosen on the spent G6 worlds that also judge it (on spent half A its closest clause, the real-strength item-frequency pair, passed at +.0023 against a limit of .0025), and with three known misses flown as flagged gaps: it mis-places items with little calibration data when difficulty depends on frequency (on half B's structure: the real-strength paired offset +0.0024 [+0.0005, +0.0044] against the limit of .0025, and the stress family ITEM-FREQUENCY STRESS FAMILY (report only): systematic +0.0016, paired +0.0040 [+0.0013, +0.0067], 5 of 25 fits over the clip cap (0.066-0.105)); it under-fits item-by-learner learning slopes (paired offset on half B's structure -0.0016 [-0.0027, -0.0005]); and on the simulator its knowledge-state intervals are over-confident (80% coverage 0.54-0.71, false mastery 0.13-0.30, from the committed A12 recovery job records at the current E3, recovery and runner code (plain world, seeds 0, 1, 39, 40)). The first pushes T toward a pass, the second toward a fail."
+  },
+  "per_bin_report_only": {
+   "1-3": {
+    "U": {
+     "E3": {
+      "T": -0.01194914632511886,
+      "ci": [
+       -0.02802539762292176,
+       0.0018289077302278529
+      ],
+      "null_offset": {
+       "k": 20,
+       "mean": -0.0020367263188175526,
+       "sd": 0.00758730337860818,
+       "se": 0.0016965726120481712,
+       "ci": [
+        -0.005587693605884711,
+        0.0015142409682496055
+       ],
+       "inside": false
+      },
+      "bias_corrected": {
+       "T": -0.009912420006301307,
+       "ci": [
+        -0.02635456899476859,
+        0.004231531739709785
+       ],
+       "reading": "NO SHORT-GAP CONTRAST DETECTED",
+       "null_mean": -0.0020367263188175526,
+       "null_se": 0.0016965726120481712
+      }
+     },
+     "Best-LR": {
+      "T": -0.05207987805390597,
+      "ci": [
+       -0.06692375529891133,
+       -0.03839107715954287
+      ],
+      "null_offset": {
+       "k": 20,
+       "mean": -0.0011737780621150573,
+       "sd": 0.007204013268228568,
+       "se": 0.0016108663378569504,
+       "ci": [
+        -0.004545360055686276,
+        0.0021978039314561612
+       ],
+       "inside": true
+      },
+      "bias_corrected": {
+       "T": -0.05090609999179092,
+       "ci": [
+        -0.06609517337913491,
+        -0.036872102955089164
+       ],
+       "reading": "MISSES SHORT-GAP FORGETTING",
+       "null_mean": -0.0011737780621150573,
+       "null_se": 0.0016108663378569504
+      }
+     }
+    },
+    "all": {
+     "E3": {
+      "T": -0.016472349183926864,
+      "ci": [
+       -0.031263044689128404,
+       -0.0024442784254430313
+      ],
+      "null_offset": {
+       "k": 20,
+       "mean": -0.001950200503451503,
+       "sd": 0.006456755463612228,
+       "se": 0.0014437744130730112,
+       "ci": [
+        -0.004972055079152553,
+        0.0010716540722495473
+       ],
+       "inside": true
+      },
+      "bias_corrected": {
+       "T": -0.01452214868047536,
+       "ci": [
+        -0.029588081515731213,
+        -0.00021884059193721245
+       ],
+       "reading": "MISSES SHORT-GAP FORGETTING",
+       "null_mean": -0.001950200503451503,
+       "null_se": 0.0014437744130730112
+      }
+     },
+     "Best-LR": {
+      "T": -0.05701169498237804,
+      "ci": [
+       -0.07171121902582643,
+       -0.04279903680244231
+      ],
+      "null_offset": {
+       "k": 20,
+       "mean": -0.0009464326425111687,
+       "sd": 0.006264526610436527,
+       "se": 0.0014007907347792419,
+       "ci": [
+        -0.0038783213455964114,
+        0.0019854560605740736
+       ],
+       "inside": true
+      },
+      "bias_corrected": {
+       "T": -0.056065262339866875,
+       "ci": [
+        -0.07102319880230289,
+        -0.04159419174094352
+       ],
+       "reading": "MISSES SHORT-GAP FORGETTING",
+       "null_mean": -0.0009464326425111687,
+       "null_se": 0.0014007907347792419
+      }
+     }
+    },
+    "rehearsed_halfA_best_lr_null_offset": {
+     "k": 20,
+     "mean": -0.0010840845020468266,
+     "sd": 0.004816178883215802,
+     "se": 0.0010769303374669552,
+     "ci": [
+      -0.0033381256032872213,
+      0.0011699565991935685
+     ],
+     "inside": true
+    },
+    "floor_clauses_report_only": {
+     "rule": {
+      "N_centring": true,
+      "N_calibration": true,
+      "family_systematic": true,
+      "S": true,
+      "K": false
+     },
+     "pass": false
+    }
+   },
+   "3-7": {
+    "U": {
+     "E3": {
+      "T": 0.003510107946494555,
+      "ci": [
+       -0.00418544971464004,
+       0.011077954109913836
+      ],
+      "null_offset": {
+       "k": 20,
+       "mean": -0.001332003196084257,
+       "sd": 0.004042074553137992,
+       "se": 0.0009038353470938635,
+       "ci": [
+        -0.0032237523187761963,
+        0.0005597459266076822
+       ],
+       "inside": true
+      },
+      "bias_corrected": {
+       "T": 0.004842111142578812,
+       "ci": [
+        -0.0030563567570025194,
+        0.01261286754444483
+       ],
+       "reading": "NO SHORT-GAP CONTRAST DETECTED",
+       "null_mean": -0.001332003196084257,
+       "null_se": 0.0009038353470938635
+      }
+     },
+     "Best-LR": {
+      "T": -0.06326558599162099,
+      "ci": [
+       -0.07059572642992401,
+       -0.05612008231876464
+      ],
+      "null_offset": {
+       "k": 20,
+       "mean": -0.0003776882096180234,
+       "sd": 0.003921245760702518,
+       "se": 0.0008768172077413702,
+       "ci": [
+        -0.0022128877167398387,
+        0.0014575112975037919
+       ],
+       "inside": true
+      },
+      "bias_corrected": {
+       "T": -0.06288789778200297,
+       "ci": [
+        -0.07041927003725203,
+        -0.05554116229220059
+       ],
+       "reading": "MISSES SHORT-GAP FORGETTING",
+       "null_mean": -0.0003776882096180234,
+       "null_se": 0.0008768172077413702
+      }
+     }
+    },
+    "all": {
+     "E3": {
+      "T": -0.0027723409429901043,
+      "ci": [
+       -0.010686237943956943,
+       0.005628903616062291
+      ],
+      "null_offset": {
+       "k": 20,
+       "mean": -0.0013720397468694827,
+       "sd": 0.003915598482709737,
+       "se": 0.0008755544379934006,
+       "ci": [
+        -0.0032045962465336183,
+        0.0004605167527946528
+       ],
+       "inside": true
+      },
+      "bias_corrected": {
+       "T": -0.0014003011961206215,
+       "ci": [
+        -0.009492748492705422,
+        0.007179493658549736
+       ],
+       "reading": "NO SHORT-GAP CONTRAST DETECTED",
+       "null_mean": -0.0013720397468694827,
+       "null_se": 0.0008755544379934006
+      }
+     },
+     "Best-LR": {
+      "T": -0.07005154125918399,
+      "ci": [
+       -0.07759453252824987,
+       -0.062143394662446644
+      ],
+      "null_offset": {
+       "k": 20,
+       "mean": -0.0003202430361869292,
+       "sd": 0.0037750297338263444,
+       "se": 0.0008441223101918643,
+       "ci": [
+        -0.002087011336281213,
+        0.0014465252639073545
+       ],
+       "inside": true
+      },
+      "bias_corrected": {
+       "T": -0.06973129822299706,
+       "ci": [
+        -0.07744946220202614,
+        -0.0616479789162965
+       ],
+       "reading": "MISSES SHORT-GAP FORGETTING",
+       "null_mean": -0.0003202430361869292,
+       "null_se": 0.0008441223101918643
+      }
+     }
+    },
+    "rehearsed_halfA_best_lr_null_offset": {
+     "k": 20,
+     "mean": -0.0013586256190653337,
+     "sd": 0.004317914768961032,
+     "se": 0.0009655150944447166,
+     "ci": [
+      -0.0033794719366324355,
+      0.000662220698501768
+     ],
+     "inside": true
+    },
+    "floor_clauses_report_only": {
+     "rule": {
+      "N_centring": true,
+      "N_calibration": true,
+      "family_systematic": true,
+      "S": true,
+      "K": true
+     },
+     "pass": true
+    }
+   },
+   "7-14": {
+    "U": {
+     "E3": {
+      "T": 0.013568808889685252,
+      "ci": [
+       0.0020333451941946376,
+       0.022250656737856853
+      ],
+      "null_offset": {
+       "k": 20,
+       "mean": 0.0010823122077972956,
+       "sd": 0.005670171939921552,
+       "se": 0.0012678889901776443,
+       "ci": [
+        -0.001571409946963974,
+        0.0037360343625585653
+       ],
+       "inside": true
+      },
+      "bias_corrected": {
+       "T": 0.012486496681887957,
+       "ci": [
+        0.0006500558757301829,
+        0.021469321640726718
+       ],
+       "reading": "OVER-PREDICTS FORGETTING",
+       "null_mean": 0.0010823122077972956,
+       "null_se": 0.0012678889901776443
+      }
+     },
+     "Best-LR": {
+      "T": -0.06179837288457797,
+      "ci": [
+       -0.072642618837445,
+       -0.05323809366393746
+      ],
+      "null_offset": {
+       "k": 20,
+       "mean": 0.0020628556638296555,
+       "sd": 0.005150048336383671,
+       "se": 0.001151585816756359,
+       "ci": [
+        -0.00034744115135684284,
+        0.004473152479016154
+       ],
+       "inside": true
+      },
+      "bias_corrected": {
+       "T": -0.06386122854840763,
+       "ci": [
+        -0.07496455904895166,
+        -0.055041864780090106
+       ],
+       "reading": "MISSES SHORT-GAP FORGETTING",
+       "null_mean": 0.0020628556638296555,
+       "null_se": 0.001151585816756359
+      }
+     }
+    },
+    "all": {
+     "E3": {
+      "T": 0.0018128966741597491,
+      "ci": [
+       -0.00890818298580736,
+       0.01162835096697867
+      ],
+      "null_offset": {
+       "k": 20,
+       "mean": 0.0017898479695488661,
+       "sd": 0.00567657788116569,
+       "se": 0.0012693214021858206,
+       "ci": [
+        -0.0008668722580013396,
+        0.004446568197099072
+       ],
+       "inside": true
+      },
+      "bias_corrected": {
+       "T": 2.3048704610883e-05,
+       "ci": [
+        -0.010995122637241641,
+        0.01013559467931522
+       ],
+       "reading": "NO SHORT-GAP CONTRAST DETECTED",
+       "null_mean": 0.0017898479695488661,
+       "null_se": 0.0012693214021858206
+      }
+     },
+     "Best-LR": {
+      "T": -0.07379780764745557,
+      "ci": [
+       -0.08409172447680302,
+       -0.0641796409724285
+      ],
+      "null_offset": {
+       "k": 20,
+       "mean": 0.0028453669871089915,
+       "sd": 0.00511444744813514,
+       "se": 0.0011436252161380503,
+       "ci": [
+        0.0004517319005041512,
+        0.0052390020737138315
+       ],
+       "inside": false
+      },
+      "bias_corrected": {
+       "T": -0.07664317463456456,
+       "ci": [
+        -0.08718629904407629,
+        -0.06677580037937322
+       ],
+       "reading": "MISSES SHORT-GAP FORGETTING",
+       "null_mean": 0.0028453669871089915,
+       "null_se": 0.0011436252161380503
+      }
+     }
+    },
+    "rehearsed_halfA_best_lr_null_offset": {
+     "k": 20,
+     "mean": 0.001235225239105925,
+     "sd": 0.006245406252146151,
+     "se": 0.0013965152926900986,
+     "ci": [
+      -0.0016877148608435112,
+      0.004158165339055361
+     ],
+     "inside": true
+    },
+    "floor_clauses_report_only": {
+     "rule": {
+      "N_centring": false,
+      "N_calibration": true,
+      "family_systematic": true,
+      "S": true,
+      "K": true
+     },
+     "pass": false
+    }
+   },
+   "14-28": {
+    "U": {
+     "E3": {
+      "T": 0.0020288937618795125,
+      "ci": [
+       -0.009749953823395963,
+       0.015304544057926535
+      ],
+      "null_offset": {
+       "k": 20,
+       "mean": 0.001836215774560833,
+       "sd": 0.004388003414976944,
+       "se": 0.0009811873921389666,
+       "ci": [
+        -0.0002174330390681818,
+        0.0038898645881898478
+       ],
+       "inside": true
+      },
+      "bias_corrected": {
+       "T": 0.00019267798731867954,
+       "ci": [
+        -0.011732924941239396,
+        0.013615083626648301
+       ],
+       "reading": "NO SHORT-GAP CONTRAST DETECTED",
+       "null_mean": 0.001836215774560833,
+       "null_se": 0.0009811873921389666
+      }
+     },
+     "Best-LR": {
+      "T": -0.06822052550955755,
+      "ci": [
+       -0.07941469857421662,
+       -0.05398279620331071
+      ],
+      "null_offset": {
+       "k": 20,
+       "mean": 0.00339674277637194,
+       "sd": 0.004523160042782495,
+       "se": 0.0010114093328772514,
+       "ci": [
+        0.001279838713806793,
+        0.005513646838937087
+       ],
+       "inside": false
+      },
+      "bias_corrected": {
+       "T": -0.07161726828592949,
+       "ci": [
+        -0.08296503463295996,
+        -0.057225945697311265
+       ],
+       "reading": "MISSES SHORT-GAP FORGETTING",
+       "null_mean": 0.00339674277637194,
+       "null_se": 0.0010114093328772514
+      }
+     }
+    },
+    "all": {
+     "E3": {
+      "T": -0.009012515987872002,
+      "ci": [
+       -0.020973639067003266,
+       0.0038293028466816247
+      ],
+      "null_offset": {
+       "k": 20,
+       "mean": 0.0014224204074286026,
+       "sd": 0.004676622824740799,
+       "se": 0.0010457246541247512,
+       "ci": [
+        -0.0007663064479423106,
+        0.003611147262799516
+       ],
+       "inside": true
+      },
+      "bias_corrected": {
+       "T": -0.010434936395300604,
+       "ci": [
+        -0.022564291193393194,
+        0.0025751141582143477
+       ],
+       "reading": "NO SHORT-GAP CONTRAST DETECTED",
+       "null_mean": 0.0014224204074286026,
+       "null_se": 0.0010457246541247512
+      }
+     },
+     "Best-LR": {
+      "T": -0.07947614022299768,
+      "ci": [
+       -0.0927579788393358,
+       -0.06691337005234928
+      ],
+      "null_offset": {
+       "k": 20,
+       "mean": 0.002896658431001406,
+       "sd": 0.005130863767671162,
+       "se": 0.0011472960167803405,
+       "ci": [
+        0.0004953402703533143,
+        0.005297976591649498
+       ],
+       "inside": false
+      },
+      "bias_corrected": {
+       "T": -0.08237279865399909,
+       "ci": [
+        -0.09584883406411171,
+        -0.06961583168957619
+       ],
+       "reading": "MISSES SHORT-GAP FORGETTING",
+       "null_mean": 0.002896658431001406,
+       "null_se": 0.0011472960167803405
+      }
+     }
+    },
+    "rehearsed_halfA_best_lr_null_offset": {
+     "k": 20,
+     "mean": 0.00454472936110581,
+     "sd": 0.007264957349193628,
+     "se": 0.001624493848643363,
+     "ci": [
+      0.0011446246596569214,
+      0.007944834062554699
+     ],
+     "inside": false
+    },
+    "floor_clauses_report_only": {
+     "rule": {
+      "N_centring": false,
+      "N_calibration": true,
+      "family_systematic": false,
+      "S": true,
+      "K": true
+     },
+     "pass": false
+    }
+   },
+   "28-56": {
+    "U": {
+     "E3": {
+      "T": -0.00035802593070047696,
+      "ci": [
+       -0.016972236104256255,
+       0.015810280120914375
+      ],
+      "null_offset": {
+       "k": 20,
+       "mean": 4.567124364136028e-05,
+       "sd": 0.008951060124583616,
+       "se": 0.00200151789092567,
+       "ci": [
+        -0.004143553847394653,
+        0.004234896334677374
+       ],
+       "inside": true
+      },
+      "bias_corrected": {
+       "T": -0.00040369717434183725,
+       "ci": [
+        -0.0174808201103074,
+        0.016227521639682798
+       ],
+       "reading": "NO SHORT-GAP CONTRAST DETECTED",
+       "null_mean": 4.567124364136028e-05,
+       "null_se": 0.00200151789092567
+      }
+     },
+     "Best-LR": {
+      "T": -0.06205717465157851,
+      "ci": [
+       -0.07882069033827035,
+       -0.042603548565880625
+      ],
+      "null_offset": {
+       "k": 20,
+       "mean": 0.004447194996250511,
+       "sd": 0.010560211001927285,
+       "se": 0.002361334965705057,
+       "ci": [
+        -0.0004951358874855927,
+        0.009389525879986614
+       ],
+       "inside": false
+      },
+      "bias_corrected": {
+       "T": -0.06650436964782902,
+       "ci": [
+        -0.0838499732867581,
+        -0.0464686556098939
+       ],
+       "reading": "MISSES SHORT-GAP FORGETTING",
+       "null_mean": 0.004447194996250511,
+       "null_se": 0.002361334965705057
+      }
+     }
+    },
+    "all": {
+     "E3": {
+      "T": -0.010804515374441968,
+      "ci": [
+       -0.02868076431622518,
+       0.004471179350521016
+      ],
+      "null_offset": {
+       "k": 20,
+       "mean": -0.00037732045369682317,
+       "sd": 0.007940484768169968,
+       "se": 0.0017755463715929706,
+       "ci": [
+        -0.004093581719158304,
+        0.0033389408117646575
+       ],
+       "inside": true
+      },
+      "bias_corrected": {
+       "T": -0.010427194920745144,
+       "ci": [
+        -0.02866481938960477,
+        0.005209875331294255
+       ],
+       "reading": "NO SHORT-GAP CONTRAST DETECTED",
+       "null_mean": -0.00037732045369682317,
+       "null_se": 0.0017755463715929706
+      }
+     },
+     "Best-LR": {
+      "T": -0.07252779678976029,
+      "ci": [
+       -0.09020277069580805,
+       -0.057554984361636134
+      ],
+      "null_offset": {
+       "k": 20,
+       "mean": 0.004155054758336173,
+       "sd": 0.009613272754021985,
+       "se": 0.002149593136423977,
+       "ci": [
+        -0.00034409538339021193,
+        0.008654204900062558
+       ],
+       "inside": false
+      },
+      "bias_corrected": {
+       "T": -0.07668285154809647,
+       "ci": [
+        -0.09489277459119581,
+        -0.06117508998292072
+       ],
+       "reading": "MISSES SHORT-GAP FORGETTING",
+       "null_mean": 0.004155054758336173,
+       "null_se": 0.002149593136423977
+      }
+     }
+    },
+    "rehearsed_halfA_best_lr_null_offset": {
+     "k": 20,
+     "mean": 0.00762536244860636,
+     "sd": 0.009685201876165995,
+     "se": 0.0021656769770915666,
+     "ci": [
+      0.00309254844147544,
+      0.01215817645573728
+     ],
+     "inside": false
+    },
+    "floor_clauses_report_only": {
+     "rule": {
+      "N_centring": false,
+      "N_calibration": true,
+      "family_systematic": false,
+      "S": true,
+      "K": true
+     },
+     "pass": false
+    }
+   },
+   "56-inf": {
+    "U": {
+     "E3": {
+      "T": -0.00892874131309758,
+      "ci": [
+       -0.028811468917109867,
+       0.008437298050713775
+      ],
+      "null_offset": {
+       "k": 20,
+       "mean": 0.0014063961817388844,
+       "sd": 0.00835174715732849,
+       "se": 0.0018675074374677133,
+       "ci": [
+        -0.00250234180666746,
+        0.005315134170145229
+       ],
+       "inside": false
+      },
+      "bias_corrected": {
+       "T": -0.010335137494836465,
+       "ci": [
+        -0.030574144484331222,
+        0.007387181254457361
+       ],
+       "reading": "NO SHORT-GAP CONTRAST DETECTED",
+       "null_mean": 0.0014063961817388844,
+       "null_se": 0.0018675074374677133
+      }
+     },
+     "Best-LR": {
+      "T": -0.07792219228381647,
+      "ci": [
+       -0.09792307763545686,
+       -0.05850759437071863
+      ],
+      "null_offset": {
+       "k": 20,
+       "mean": -0.0027310582583047853,
+       "sd": 0.008305998026397057,
+       "se": 0.001857277620800291,
+       "ci": [
+        -0.006618384994354028,
+        0.0011562684777444575
+       ],
+       "inside": false
+      },
+      "bias_corrected": {
+       "T": -0.07519113402551168,
+       "ci": [
+        -0.09552540054849978,
+        -0.055443154941066136
+       ],
+       "reading": "MISSES SHORT-GAP FORGETTING",
+       "null_mean": -0.0027310582583047853,
+       "null_se": 0.001857277620800291
+      }
+     }
+    },
+    "all": {
+     "E3": {
+      "T": -0.017322017859066518,
+      "ci": [
+       -0.03559697268557026,
+       0.0010681378098763837
+      ],
+      "null_offset": {
+       "k": 20,
+       "mean": 0.0010118218353305896,
+       "sd": 0.009131653992619925,
+       "se": 0.0020418999074505516,
+       "ci": [
+        -0.0032619237876575138,
+        0.0052855674583186935
+       ],
+       "inside": false
+      },
+      "bias_corrected": {
+       "T": -0.018333839694397107,
+       "ci": [
+        -0.037040555859993524,
+        0.0004880773136384728
+       ],
+       "reading": "NO SHORT-GAP CONTRAST DETECTED",
+       "null_mean": 0.0010118218353305896,
+       "null_se": 0.0020418999074505516
+      }
+     },
+     "Best-LR": {
+      "T": -0.0855779770482483,
+      "ci": [
+       -0.10578461691390473,
+       -0.0662033852774405
+      ],
+      "null_offset": {
+       "k": 20,
+       "mean": -0.0025739087943967105,
+       "sd": 0.008851067714154441,
+       "se": 0.001979158908230301,
+       "ci": [
+        -0.006716335996819216,
+        0.001568518408025795
+       ],
+       "inside": false
+      },
+      "bias_corrected": {
+       "T": -0.08300406825385158,
+       "ci": [
+        -0.1035873005987944,
+        -0.06325288400375742
+       ],
+       "reading": "MISSES SHORT-GAP FORGETTING",
+       "null_mean": -0.0025739087943967105,
+       "null_se": 0.001979158908230301
+      }
+     }
+    },
+    "rehearsed_halfA_best_lr_null_offset": {
+     "k": 20,
+     "mean": -0.0018723269770116908,
+     "sd": 0.00936982347921207,
+     "se": 0.0020951562236691777,
+     "ci": [
+      -0.006257539350894554,
+      0.0025128853968711725
+     ],
+     "inside": false
+    },
+    "floor_clauses_report_only": {
+     "rule": {
+      "N_centring": false,
+      "N_calibration": true,
+      "family_systematic": false,
+      "S": true,
+      "K": true
+     },
+     "pass": false
+    }
+   },
+   "e3_offsets_include_invalid_fits": "(includes invalid fits: itemfreq:s3003, itemfreq:s3005)"
+  },
+  "dose_s4_5": {
+   "folds": [
+    {
+     "fold": 0,
+     "step": 0.40986942965561,
+     "g28d": 0.2350599867514088,
+     "g56d": 0.29248269218871453,
+     "g365d": 0.15912273501857552,
+     "g3000d": 0.15912273501857552,
+     "delta_3000_28": -0.07593725173283328
+    },
+    {
+     "fold": 1,
+     "step": 0.26417555433462847,
+     "g28d": 0.37756022662954264,
+     "g56d": 0.4118467575997249,
+     "g365d": 0.3760229127809236,
+     "g3000d": 0.3760229127809236,
+     "delta_3000_28": -0.0015373138486190485
+    },
+    {
+     "fold": 2,
+     "step": 0.2747897956155004,
+     "g28d": 0.3659493712644672,
+     "g56d": 0.40924152039796846,
+     "g365d": 0.35305398105687463,
+     "g3000d": 0.35305398105687463,
+     "delta_3000_28": -0.01289539020759256
+    },
+    {
+     "fold": 3,
+     "step": 0.22911202131503133,
+     "g28d": 0.37998811616671113,
+     "g56d": 0.44171949027058355,
+     "g365d": 0.5178439979887136,
+     "g3000d": 0.5178439979887136,
+     "delta_3000_28": 0.13785588182200248
+    },
+    {
+     "fold": 4,
+     "step": 0.28754653174703965,
+     "g28d": 0.3365359702725135,
+     "g56d": 0.4064954653176819,
+     "g365d": 0.2681015206727687,
+     "g3000d": 0.2681015206727687,
+     "delta_3000_28": -0.06843444959974476
+    }
+   ],
+   "shape": "FLAT",
+   "rule": "s4.5 (NEW threshold .05; report only)"
+  },
+  "relearning_s4_6": {
+   "level_answers_11_and_later": {
+    "n": 114623,
+    "mean": 0.012931667795268142
+   },
+   "returns": {
+    ">=7d": {
+     "1": {
+      "n": 43953,
+      "learners": 628,
+      "mean_resid": 0.019034399182643463,
+      "offset": 0.006102731387375321,
+      "ci": [
+       0.0009711248864525833,
+       0.01168295919971864
+      ]
+     },
+     "2": {
+      "n": 33410,
+      "learners": 624,
+      "mean_resid": -0.005287206639863617,
+      "offset": -0.01821887443513176,
+      "ci": [
+       -0.022584367174655687,
+       -0.013707842045089201
+      ]
+     },
+     "3": {
+      "n": 25346,
+      "learners": 621,
+      "mean_resid": 0.00713749376960935,
+      "offset": -0.005794174025658792,
+      "ci": [
+       -0.010493174766678905,
+       -0.0009577468696189326
+      ]
+     },
+     "4-5": {
+      "n": 37507,
+      "learners": 615,
+      "mean_resid": 0.016247908293150884,
+      "offset": 0.003316240497882742,
+      "ci": [
+       -0.00035004538362019973,
+       0.007442605181796589
+      ]
+     }
+    },
+    ">=28d": {
+     "1": {
+      "n": 14568,
+      "learners": 538,
+      "mean_resid": 0.013424811253587889,
+      "offset": 0.0004931434583197464,
+      "ci": [
+       -0.008099378525082647,
+       0.009046732916819941
+      ]
+     },
+     "2": {
+      "n": 10546,
+      "learners": 512,
+      "mean_resid": -0.004133060116141386,
+      "offset": -0.017064727911409526,
+      "ci": [
+       -0.025554114762682198,
+       -0.008856887330996956
+      ]
+     },
+     "3": {
+      "n": 7830,
+      "learners": 491,
+      "mean_resid": 0.011635997585720434,
+      "offset": -0.0012956702095477078,
+      "ci": [
+       -0.010631437908119861,
+       0.007115513193254254
+      ]
+     },
+     "4-5": {
+      "n": 11764,
+      "learners": 476,
+      "mean_resid": 0.021328997845065034,
+      "offset": 0.008397330049796892,
+      "ci": [
+       0.0023056236843600657,
+       0.015185165417413923
+      ]
+     }
+    }
+   },
+   "reading_s4_6": "AS PREDICTED (offset_2 >= 7 d below 0, point in [-.03, -.005]); report only: no floor was rehearsed, so this is no finding about relearning"
+  },
+  "strata_U_report_only": {
+   "rows": {
+    "U (all)": {
+     "n_U": 934391,
+     "E3-Best-LR": 0.0005513761912004922,
+     "E3-Best-LR_ci": [
+      -0.0003159707092947522,
+      0.0014052189721560668
+     ]
+    },
+    "U-strict": {
+     "n_U": 876970,
+     "E3-Best-LR": -0.0017543349200371816,
+     "E3-Best-LR_ci": [
+      -0.002737534643419079,
+      -0.0007461315679544414
+     ]
+    },
+    ">=30 rows": {
+     "n_U": 366049,
+     "E3-Best-LR": 0.006976925974285342,
+     "E3-Best-LR_ci": [
+      0.00623456729831747,
+      0.007863897749608318
+     ]
+    },
+    "<30 rows": {
+     "n_U": 568342,
+     "E3-Best-LR": -0.004212247968722882,
+     "E3-Best-LR_ci": [
+      -0.0055463741699464195,
+      -0.002627875933919837
+     ]
+    },
+    "rows 0-0": {
+     "n_U": 277203,
+     "E3-Best-LR": -0.003008015840661349,
+     "E3-Best-LR_ci": [
+      -0.0056198347936631254,
+      -0.00040832010637814544
+     ]
+    },
+    "rows 1-4": {
+     "n_U": 90902,
+     "E3-Best-LR": -0.011140903965909277,
+     "E3-Best-LR_ci": [
+      -0.015046161272211303,
+      -0.007152459038242006
+     ]
+    },
+    "rows 5-14": {
+     "n_U": 93473,
+     "E3-Best-LR": -0.005902500890641704,
+     "E3-Best-LR_ci": [
+      -0.00800405075251413,
+      -0.0037006305224007966
+     ]
+    },
+    "rows 15-29": {
+     "n_U": 106764,
+     "E3-Best-LR": 0.0011019993319227872,
+     "E3-Best-LR_ci": [
+      -0.0002855438752537103,
+      0.00290668698955783
+     ]
+    },
+    "rows 30-99": {
+     "n_U": 225618,
+     "E3-Best-LR": 0.00740352365958441,
+     "E3-Best-LR_ci": [
+      0.006375318243545416,
+      0.008434564824813624
+     ]
+    },
+    "rows 100-inf": {
+     "n_U": 140431,
+     "E3-Best-LR": 0.005974864071405905,
+     "E3-Best-LR_ci": [
+      0.004807143691377902,
+      0.00704635138100092
+     ]
+    },
+    "first encounter": {
+     "n_U": 59732,
+     "E3-Best-LR": -0.004067963598310853,
+     "E3-Best-LR_ci": [
+      -0.007070319892214435,
+      -0.0009553105621040003
+     ]
+    },
+    "not first encounter": {
+     "n_U": 874659,
+     "E3-Best-LR": -0.00015131899689890815,
+     "E3-Best-LR_ci": [
+      -0.0011429685414141382,
+      0.0008134792545600235
+     ]
+    },
+    "cold start (first 10)": {
+     "n_U": 6484,
+     "E3-Best-LR": 0.0024748160460393853,
+     "E3-Best-LR_ci": [
+      -0.005803062562952588,
+      0.011603722516019018
+     ]
+    },
+    "after first 10": {
+     "n_U": 927907,
+     "E3-Best-LR": 0.00037999057412418935,
+     "E3-Best-LR_ci": [
+      -0.0006612323332424314,
+      0.0014015949275193258
+     ]
+    },
+    "multi-KC": {
+     "n_U": 52388,
+     "E3-Best-LR": 0.008416902985927122,
+     "E3-Best-LR_ci": [
+      0.0036730645359145967,
+      0.012872494631354526
+     ]
+    },
+    "single-KC": {
+     "n_U": 882003,
+     "E3-Best-LR": -0.0007123834361475456,
+     "E3-Best-LR_ci": [
+      -0.001606595230505678,
+      0.00015793833047615948
+     ]
+    },
+    "return (gap >= 1 h)": {
+     "n_U": 115125,
+     "E3-Best-LR": 0.002610980544607844,
+     "E3-Best-LR_ci": [
+      0.000789956532544725,
+      0.004516541098980633
+     ]
+    },
+    "within sitting": {
+     "n_U": 759534,
+     "E3-Best-LR": -0.003897541912184721,
+     "E3-Best-LR_ci": [
+      -0.00497566990024787,
+      -0.0029313540492959173
+     ]
+    },
+    "first step of a view": {
+     "n_U": 121653,
+     "E3-Best-LR": 0.0018575602472128416,
+     "E3-Best-LR_ci": [
+      -0.00014756548005490918,
+      0.003960612840539019
+     ]
+    },
+    "later step": {
+     "n_U": 812738,
+     "E3-Best-LR": 0.00037025690731151695,
+     "E3-Best-LR_ci": [
+      -0.0005933385126023927,
+      0.0013053342606558441
+     ]
+    }
+   },
+   "mechanism_flag_s5_1": {
+    "E3-Best-LR": -0.004212247968722882,
+    "at_or_below_-.05": false
+   }
+  },
+  "known_misses_line": "E3 flies with a registered change (Amendment 12: items seen 30 or more times take a slip asymptote profiled on such items; the gap term's dose is unbounded; an ABNORMAL gap pass is refitted), chosen on the spent G6 worlds that also judge it (on spent half A its closest clause, the real-strength item-frequency pair, passed at +.0023 against a limit of .0025), and with three known misses flown as flagged gaps: it mis-places items with little calibration data when difficulty depends on frequency (on half B's structure: the real-strength paired offset +0.0024 [+0.0005, +0.0044] against the limit of .0025, and the stress family ITEM-FREQUENCY STRESS FAMILY (report only): systematic +0.0016, paired +0.0040 [+0.0013, +0.0067], 5 of 25 fits over the clip cap (0.066-0.105)); it under-fits item-by-learner learning slopes (paired offset on half B's structure -0.0016 [-0.0027, -0.0005]); and on the simulator its knowledge-state intervals are over-confident (80% coverage 0.54-0.71, false mastery 0.13-0.30, from the committed A12 recovery job records at the current E3, recovery and runner code (plain world, seeds 0, 1, 39, 40)). The first pushes T toward a pass, the second toward a fail.",
+  "seconds": 1096,
+  "gate": "G1: open line present; G1: review APPROVED WITH CONDITIONS, conditions 1-5 met with commits; G2: pinned files match the code check; G3: flight2-h0.json: H0: PASS at the current code; G4: flight2-g4-rehearsal.json: G4 REHEARSAL: PASS at the current code; G5: flight2-fullpath-rehearsal.json: FULL-PATH REHEARSAL: PASS at the current code; G6: flight2-e3null-rehearsal-v2-A.json: E3 NULL RULE V2: PASS; flight2-e3null-rehearsal-v2-bridge06.json: E3 NULL RULE V2: PASS; E3 NULL RULE V2: FAIL: slopes paired; accepted by R0444 (human:david), naming flight2-e3null-rehearsal-v2-assist17.json at 4456fffb; G7: flight2-blr-assist17-rehearsal.json: Retention floor: FAIL at 5fce3445: N-centring, N-calibration, family; accepted by R0259 (human:david); flight2-blr-assist17-rehearsal.json unchanged since 2dc1e65e; prior prior-flight2-blr-assist17-1107.json committed before this version of flight2-blr-assist17-rehearsal.json; at the current code; G8: the eight simulator nulls' spreads on flight 2's proxies are committed (A2.2; a DEPENDS never blocks); G9: Retention floor: PASS at 02cc337d (at the current code); G10: flight.yaml's computed block reads flight 2 CAN FLY; G14: roster amendment 2026-11-16-flight2-roster-amendment.md registered, reviewed and code-checked; the R0319 and R0382 safeguards pinned, their self-tests run now: PASS, each exercising its guarded production code and failing when a failure is planted in it; MANIFEST.json (263 files) unchanged; pinned files match the code check; every job's record and the load's present, run at the pinned code (the run-time pins of studies/simulation/whole-model/reviews/2026-11-16-flight2-code-check.md at a338f1723^; flight2.py amended since; studies/simulation/whole-model/traces/untested_spread.py accepted at blob 4385f5b3); roster read-open condition: SECONDARY MANIFEST COMMITTED",
+  "unpinned_modules": [],
+  "strings": {
+   "retention": "FLIGHT 2 RETENTION: PASS (RIVALS NOT EXCLUDED AS THE WHOLE DROP: R1, R4, R7; UNTESTED: R2, R3, R6, R8, R9, R10, R11)",
+   "next_answers": "FLIGHT 2 NEXT ANSWERS: PASS",
+   "false_mastery": "FALSE MASTERY WITHIN TOLERANCE",
+   "flight": "FLIGHT 2: RETENTION PASSED (RIVALS NOT EXCLUDED AS THE WHOLE DROP: R1, R4, R7; UNTESTED: R2, R3, R6, R8, R9, R10, R11) (SECONDARY S-H1: PASS, D -0.035 [-0.044, -0.025]) (TERTIARY, EXPLORATORY: T-S4 READ, T-G READ, T-E READ, T-P READ, T-A READ)",
+   "region": "(a) confirmed: E3's CI covers 0 within the band and separates from Best-LR on U and on all rows",
+   "flight1_replication": "replication on half B: PASS",
+   "floor_of_record": "out/flight2-floor.json Retention floor: PASS at 02cc337d ()",
+   "S-H1": "S-H1: PASS, D -0.035 [-0.044, -0.025]",
+   "RIVAL SETTLING IN": "SETTLING IN: FORGETTING SIDE, F -0.039 [-0.057, -0.021], R -0.038 [-0.053, -0.024]",
+   "RIVAL R1": "R1: NOT READ (floor)",
+   "RIVAL R4": "R4: NOT READ (size)",
+   "RIVAL R5": "R5: FORGETTING SIDE, F -0.030 [-0.044, -0.016], R -0.042 [-0.055, -0.028]",
+   "RIVAL R7": "R7: NOT READ (size)",
+   "DECOMPOSITION": "DECOMPOSITION: NOT READ (floor)",
+   "E3 WITHOUT GAP TERM": "E3 WITHOUT GAP TERM: T U -0.067 [-0.072, -0.062], ALL ROWS -0.075 [-0.080, -0.070]",
+   "BEST-LR WITH PER-KC TIME WINDOWS": "BEST-LR WITH PER-KC TIME WINDOWS: NOT READ (floor)",
+   "T-S4": "T-S4: SINK LINE NOT CROSSED, OR 0.924 [0.898, 0.950]",
+   "T-G": "T-G: DESCRIPTIVE, flagged 0.0028, S1 r -0.383 (control -0.068)",
+   "T-E": "T-E: TRADE OFF, r -0.135 [-0.157, -0.112]",
+   "T-P": "T-P: RISES WITH ERRORS, slope +0.018 [+0.016, +0.020]",
+   "T-A": "T-A: MORE SLIPS AFTER A HINT, OR 1.313 [1.269, 1.357]"
+  }
+ }
+}

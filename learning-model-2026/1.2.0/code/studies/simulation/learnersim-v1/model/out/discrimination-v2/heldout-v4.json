@@ -1,0 +1,480 @@
+{
+ "rows": {
+  "AT1_d": {
+   "read": true,
+   "key": "AT1_d",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "OUT ([sealed] SE outside)"
+  },
+  "AT3_beta": {
+   "read": true,
+   "key": "AT3_beta",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "IN"
+  },
+  "AT3_quit": {
+   "read": true,
+   "key": "AT3_quit",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "IN"
+  },
+  "AT4_r": {
+   "read": true,
+   "key": "AT4_r",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "IN"
+  },
+  "AT5_d": {
+   "read": true,
+   "key": "AT5_d",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "IN"
+  },
+  "B1_test": {
+   "read": true,
+   "key": "B1_test",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "IN"
+  },
+  "D1_interactivity": {
+   "read": true,
+   "key": "D1_interactivity",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "OUT ([sealed] SE outside)"
+  },
+  "D1_trap": {
+   "read": true,
+   "key": "D1_trap",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "IN"
+  },
+  "G2_heavy_ts": {
+   "read": true,
+   "key": "G2_heavy_ts",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "IN"
+  },
+  "G2_partial": {
+   "read": true,
+   "key": "G2_partial",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "IN"
+  },
+  "G3_pap": {
+   "read": true,
+   "key": "G3_pap",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "IN"
+  },
+  "G4_map": {
+   "read": true,
+   "key": "G4_map",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "IN"
+  },
+  "G4_skip": {
+   "read": true,
+   "key": "G4_skip",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "IN"
+  },
+  "G4_wa": {
+   "read": true,
+   "key": "G4_wa",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "IN"
+  },
+  "H1_bottom_1101b": {
+   "read": false,
+   "why": "no band"
+  },
+  "H1_top_1101b": {
+   "read": false,
+   "why": "no band"
+  },
+  "IL1_d1": {
+   "read": true,
+   "key": "IL1_d1",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "OUT ([sealed] SE outside)"
+  },
+  "KPa_intuitive": {
+   "read": true,
+   "key": "KPa_intuitive",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "IN"
+  },
+  "KPg_gap": {
+   "read": true,
+   "key": "KPg_gap",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "IN"
+  },
+  "LA_diff": {
+   "read": true,
+   "key": "LA_diff",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "OUT ([sealed] SE outside)"
+  },
+  "LA_r": {
+   "read": true,
+   "key": "LA_r",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "IN"
+  },
+  "LC_rho": {
+   "read": true,
+   "key": "LC_rho",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "OUT ([sealed] SE outside)"
+  },
+  "LF_rt": {
+   "read": true,
+   "key": "LF_rt",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "IN"
+  },
+  "M4_density": {
+   "read": true,
+   "key": "M4_density",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "IN"
+  },
+  "N2_bottom": {
+   "read": true,
+   "key": "N2_bottom",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "IN"
+  },
+  "NWa_r": {
+   "read": true,
+   "key": "NWa_r",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "OUT ([sealed] SE outside)"
+  },
+  "P10_spurt": {
+   "read": true,
+   "key": "P10_spurt",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "OUT ([sealed] SE outside)"
+  },
+  "P10_var_ratio": {
+   "read": true,
+   "key": "P10_var_ratio",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "OUT ([sealed] SE outside)"
+  },
+  "P1_gain_1101b": {
+   "read": false,
+   "why": "no band"
+  },
+  "P1_share_1101b": {
+   "read": false,
+   "why": "no band"
+  },
+  "P3_d10": {
+   "read": true,
+   "key": "P3_d10",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "IN"
+  },
+  "P4_expert": {
+   "read": true,
+   "key": "P4_expert",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "IN"
+  },
+  "P4_novice": {
+   "read": true,
+   "key": "P4_novice",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "OUT ([sealed] SE outside)"
+  },
+  "P7_level_ratio": {
+   "read": true,
+   "key": "P7_level_ratio",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "OUT ([sealed] SE outside)"
+  },
+  "P8_pre_gain": {
+   "read": true,
+   "key": "P8_pre_gain",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "IN"
+  },
+  "P8_pre_post": {
+   "read": true,
+   "key": "P8_pre_post_dis",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "IN"
+  },
+  "PS1_spin": {
+   "read": true,
+   "key": "PS1_spin",
+   "mean": 0.1382833333333333,
+   "se": 0.005322735419469862,
+   "band": [
+    0.005,
+    0.12
+   ],
+   "verdict": "OUT (3.4 SE outside)"
+  },
+  "RF1_d": {
+   "read": true,
+   "key": "RF1_d",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "OUT ([sealed] SE outside)"
+  },
+  "TF_ratio": {
+   "read": true,
+   "key": "TF_ratio",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "IN"
+  },
+  "TG_routine": {
+   "read": true,
+   "key": "TG_routine",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "IN"
+  },
+  "TK_trap": {
+   "read": true,
+   "key": "TK_trap",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "IN"
+  },
+  "Z3_increase": {
+   "read": true,
+   "key": "Z3_increase",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "OUT ([sealed] SE outside)"
+  },
+  "IAFM_theta_below_mastery": {
+   "read": false,
+   "why": "no band"
+  },
+  "IAFM_theta": {
+   "read": false,
+   "why": "no band"
+  },
+  "IAFM_delta_positive": {
+   "read": false,
+   "why": "no band"
+  },
+  "IAFM_delta": {
+   "read": false,
+   "why": "no band"
+  }
+ },
+ "new": {
+  "G2_heavy_ts": {
+   "read": true,
+   "key": "G2_heavy_ts",
+   "mean": null,
+   "se": null,
+   "band": [
+    null,
+    null
+   ],
+   "verdict": "IN",
+   "floor": "PASS"
+  },
+  "PS1_spin": {
+   "read": true,
+   "key": "PS1_spin",
+   "mean": 0.1382833333333333,
+   "se": 0.005322735419469862,
+   "band": [
+    0.005,
+    0.12
+   ],
+   "verdict": "OUT (3.4 SE outside)",
+   "floor": "PASS"
+  }
+ }
+}

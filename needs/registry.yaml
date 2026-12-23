@@ -1,0 +1,830 @@
+# Research needs registry (docs/specs/RELEASE-REPORT-FORMAT.md, section 19); written by board/research_needs.py.
+# Status changes are edits here (status, by, date); ids are never reused.
+schema: research-needs/1
+needs:
+- id: NEED-0001
+  type: data
+  type_basis: keyword rule /\bcorpus\b|\bdataset|\bTIMSS\b|\bIDCLASS\b|\bdata\b/ (board/research_needs.py TYPE_RULES)
+  what: 'UNVERIFIED: whether IDCLASS is the 2023 or 2024 class; whether the PV conditioning model includes belonging.'
+  why: not stated in the source
+  cards:
+  - learners/belonging-g4g5
+  items: []
+  source:
+    path: studies/learners/belonging-g4g5/README.md
+    line: 48
+    lead: Blocks and open items (UNVERIFIED only)
+  status: open
+  added: '2026-12-07'
+- id: NEED-0002
+  type: experiment
+  type_basis: keyword rule /registration|\brival\b|\btest\b|\bfit\b|\bfloor\b|\brerun|\bread\b|\bcompare/ (board/research_needs.py
+    TYPE_RULES)
+  what: The rapid flag is a response-time proxy for the model's rapid guess; item order within a sitting is UNVERIFIED, so
+    no stamina (position) test is possible on this table.
+  why: not stated in the source
+  cards:
+  - learners/effort-sitting
+  items: []
+  source:
+    path: studies/learners/effort-sitting/README.md
+    line: 51
+    lead: Blocks and open items (UNVERIFIED only)
+  status: open
+  added: '2026-12-07'
+- id: NEED-0003
+  type: experiment
+  type_basis: keyword rule /registration|\brival\b|\btest\b|\bfit\b|\bfloor\b|\brerun|\bread\b|\bcompare/ (board/research_needs.py
+    TYPE_RULES)
+  what: 'The flight''s draft registration is `studies/simulation/whole-model/reviews/2026-12-04-flight3-registration-DRAFT.md`.
+    It is still DRAFT: it needs a review, David''s proxy decision, the Best-LR+ and time-aware KT comparators, the simulator
+    prediction and David''s lift.'
+  why: not stated in the source
+  cards:
+  - measurement/flight3-persistence-floor
+  items: []
+  source:
+    path: studies/measurement/flight3-persistence-floor/README.md
+    line: 162
+    lead: Next. The flight's draft registration is
+  status: open
+  added: '2026-12-07'
+- id: NEED-0004
+  type: method-update
+  type_basis: keyword rule /recalibrat|refit|\bdecide\b/ (board/research_needs.py TYPE_RULES)
+  what: Decide R1178's cued/uncued clause (David).
+  why: not stated in the source
+  cards:
+  - models/e3-confusion-lapse
+  items: &id001 []
+  source:
+    path: studies/models/e3-confusion-lapse/README.md
+    line: 272
+    lead: Remaining work
+  status: open
+  added: '2026-12-07'
+- id: NEED-0005
+  type: method-update
+  type_basis: keyword rule /recalibrat|refit|\bdecide\b/ (board/research_needs.py TYPE_RULES)
+  what: 'Decide whether L-NB becomes E3-A14 given the caveats (David): the secondary construction fails, and claim volume
+    falls.'
+  why: not stated in the source
+  cards:
+  - models/e3-confusion-lapse
+  items: *id001
+  source:
+    path: studies/models/e3-confusion-lapse/README.md
+    line: 273
+    lead: Remaining work
+  status: open
+  added: '2026-12-07'
+- id: NEED-0006
+  type: experiment
+  type_basis: keyword rule /registration|\brival\b|\btest\b|\bfit\b|\bfloor\b|\brerun|\bread\b|\bcompare/ (board/research_needs.py
+    TYPE_RULES)
+  what: Fit separate V for cued and uncued domains, and examine the cued interval body (coverage .72).
+  why: not stated in the source
+  cards:
+  - models/e3-confusion-lapse
+  items: *id001
+  source:
+    path: studies/models/e3-confusion-lapse/README.md
+    line: 275
+    lead: Remaining work
+  status: open
+  added: '2026-12-07'
+- id: NEED-0007
+  type: untyped
+  type_basis: no keyword rule matched; to type at triage
+  what: Identify the confusion-independent collapse that L-HIER fits in the CONF worlds (misconception or familiarity; vsource's
+    MIS and FAM switch-off worlds).
+  why: not stated in the source
+  cards:
+  - models/e3-confusion-lapse
+  items: *id001
+  source:
+    path: studies/models/e3-confusion-lapse/README.md
+    line: 276
+    lead: Remaining work
+  status: open
+  added: '2026-12-07'
+- id: NEED-0008
+  type: experiment
+  type_basis: keyword rule /registration|\brival\b|\btest\b|\bfit\b|\bfloor\b|\brerun|\bread\b|\bcompare/ (board/research_needs.py
+    TYPE_RULES)
+  what: The surplus variance is a learner trait and a day state shared across components, so the fix belongs in E3's filter
+    as a learner-level random effect, not in a claim-layer V. If the claim layer is to be kept, BODY's bins could be fitted
+    per curve construction with a coverage target. That would be a n…
+  why: so the fix belongs in E3's filter as a learner-level random effect, not in a claim-layer V. If the claim layer is to
+    be kept, BODY's bins could be fitted per curve construction with a coverage target. That would be a new registration on
+    new fresh seeds; 456 onward are free.
+  cards:
+  - models/e3-domain-v
+  items: []
+  source:
+    path: studies/models/e3-domain-v/README.md
+    line: 182
+    lead: What next
+  status: open
+  added: '2026-12-07'
+- id: NEED-0009
+  type: experiment
+  type_basis: study.yaml
+  what: Port EB into LearnerSim's E3 as an E3-A12+RE option and repeat the read on the benchmark's spent corpora (EDM Cup
+    first).
+  why: The simulation read must be repeated on real answers; the answers fit needs no truth.
+  cards:
+  - models/e3-filter-re
+  items: &id002 []
+  source:
+    path: studies/models/e3-filter-re/study.yaml
+    line: null
+    lead: next
+  status: open
+  added: '2026-12-07'
+- id: NEED-0010
+  type: experiment
+  type_basis: study.yaml
+  what: Combine with e3-confusion-lapse's uncued lapse.
+  why: The uncued claims are still over-promised in every arm (EB -.528 on 2,332 claims); that lapse is owned there.
+  cards:
+  - models/e3-filter-re
+  items: *id002
+  source:
+    path: studies/models/e3-filter-re/study.yaml
+    line: null
+    lead: next
+  status: open
+  added: '2026-12-07'
+- id: NEED-0011
+  type: method-update
+  type_basis: study.yaml
+  what: A recalibrated version (items and prior refitted with the random effects, methods review section 5).
+  why: To see whether the attenuation of the fitted components costs coverage.
+  cards:
+  - models/e3-filter-re
+  items: *id002
+  source:
+    path: studies/models/e3-filter-re/study.yaml
+    line: null
+    lead: next
+  status: open
+  added: '2026-12-07'
+- id: NEED-0012
+  type: experiment
+  type_basis: keyword rule /registration|\brival\b|\btest\b|\bfit\b|\bfloor\b|\brerun|\bread\b|\bcompare/ (board/research_needs.py
+    TYPE_RULES)
+  what: 'Bridge06 needs a floor that sees a margin-sized loss there before its reading counts. Options: a plant on all rows,
+    or a margin scaled to the long-gap share. Changing either is a new registration, not an edit to this one.'
+  why: not stated in the source
+  cards:
+  - models/e3-forgetting-actr
+  items: &id003
+  - e3-forgetting-actr
+  source:
+    path: studies/models/e3-forgetting-actr/README.md
+    line: 88
+    lead: Open
+  status: open
+  added: '2026-12-07'
+- id: NEED-0013
+  type: data
+  type_basis: keyword rule /\bcorpus\b|\bdataset|\bTIMSS\b|\bIDCLASS\b|\bdata\b/ (board/research_needs.py TYPE_RULES)
+  what: ACT-R's long-gap loss on every corpus, and a combined short-lag/long-gap law as the next rival.
+  why: not stated in the source
+  cards:
+  - models/e3-forgetting-actr
+  items: *id003
+  source:
+    path: studies/models/e3-forgetting-actr/README.md
+    line: 90
+    lead: Open
+  status: open
+  added: '2026-12-07'
+- id: NEED-0014
+  type: untyped
+  type_basis: no keyword rule matched; to type at triage
+  what: The 30-day bias in forget30 is the gap offset h under ATT_ETA0 and is fixed separately (item `e3-forgetting-actr`
+    note).
+  why: not stated in the source
+  cards:
+  - models/e3-forgetting-actr
+  items: *id003
+  source:
+    path: studies/models/e3-forgetting-actr/README.md
+    line: 91
+    lead: Open
+  status: open
+  added: '2026-12-07'
+- id: NEED-0015
+  type: experiment
+  type_basis: keyword rule /registration|\brival\b|\btest\b|\bfit\b|\bfloor\b|\brerun|\bread\b|\bcompare/ (board/research_needs.py
+    TYPE_RULES)
+  what: '**Fix the misconception mechanism first.** Test a rival in which hybrids are drawn at a component''s first encoding
+    only, against the current per-lesson draw. Choose between them on known answers and the C4S targets, before any pacing
+    guidance is read.'
+  why: not stated in the source
+  cards:
+  - simulation/lesson-schedule
+  items: &id004 []
+  source:
+    path: studies/simulation/lesson-schedule/README.md
+    line: 270
+    lead: 'Proposed follow-up (not run): pacing designs with known answ'
+  status: open
+  added: '2026-12-07'
+- id: NEED-0016
+  type: data
+  type_basis: keyword rule /\bcorpus\b|\bdataset|\bTIMSS\b|\bIDCLASS\b|\bdata\b/ (board/research_needs.py TYPE_RULES)
+  what: '**Arms** (each at matched teaching time, read at matched level and at matched gain): - spiral review: short revisits
+    of earlier components at expanding gaps; - interleaved re-teaching: lessons on two components alternating, against blocked;
+    - mastery-gated re-teaching: a re-teach lesson only for lea…'
+  why: not stated in the source
+  cards:
+  - simulation/lesson-schedule
+  items: *id004
+  source:
+    path: studies/simulation/lesson-schedule/README.md
+    line: 273
+    lead: 'Proposed follow-up (not run): pacing designs with known answ'
+  status: open
+  added: '2026-12-07'
+- id: NEED-0017
+  type: experiment
+  type_basis: keyword rule /registration|\brival\b|\btest\b|\bfit\b|\bfloor\b|\brerun|\bread\b|\bcompare/ (board/research_needs.py
+    TYPE_RULES)
+  what: '**Known-answer plants from published pacing experiments**, each with its effect read from the paper before it sets
+    a band: - interleaved against blocked mathematics practice in classrooms (Rohrer, Dedrick, Hartwig & Cheung, 2020); -
+    the optimal gap as a share of the retention interval (Cepeda et al.…'
+  why: not stated in the source
+  cards:
+  - simulation/lesson-schedule
+  items: *id004
+  source:
+    path: studies/simulation/lesson-schedule/README.md
+    line: 279
+    lead: 'Proposed follow-up (not run): pacing designs with known answ'
+  status: open
+  added: '2026-12-07'
+- id: NEED-0018
+  type: data
+  type_basis: keyword rule /\bcorpus\b|\bdataset|\bTIMSS\b|\bIDCLASS\b|\bdata\b/ (board/research_needs.py TYPE_RULES)
+  what: '**Datasets that could validate it**, all listed in `data/data-sources.json` (check `holdout.yaml` before any use):
+    - `osf-pfeg4`, the data of the Rohrer et al. interleaved mathematics trial: a direct known answer at class scale; - `osf-aqng6`,
+    interleaved retrieval practice; - `osf-j6esa`, 33 random…'
+  why: not stated in the source
+  cards:
+  - simulation/lesson-schedule
+  items: *id004
+  source:
+    path: studies/simulation/lesson-schedule/README.md
+    line: 287
+    lead: 'Proposed follow-up (not run): pacing designs with known answ'
+  status: open
+  added: '2026-12-07'
+- id: NEED-0019
+  type: tooling
+  type_basis: 'keyword rule /\bport\b|\bPR #\d+|driver|\bscript\b|tooling/ (board/research_needs.py TYPE_RULES)'
+  what: 'LearnerSim PR #425 (D0064, band review, switches off).'
+  why: not stated in the source
+  cards:
+  - simulation/practice-accuracy
+  items: &id005 []
+  source:
+    path: studies/simulation/practice-accuracy/README.md
+    line: 599
+    lead: Next.
+  status: open
+  added: '2026-12-07'
+- id: NEED-0020
+  type: experiment
+  type_basis: keyword rule /registration|\brival\b|\btest\b|\bfit\b|\bfloor\b|\brerun|\bread\b|\bcompare/ (board/research_needs.py
+    TYPE_RULES)
+  what: The release session reruns with r2_11's settings if it adopts them.
+  why: not stated in the source
+  cards:
+  - simulation/practice-accuracy
+  items: *id005
+  source:
+    path: studies/simulation/practice-accuracy/README.md
+    line: 600
+    lead: Next.
+  status: open
+  added: '2026-12-07'
+- id: NEED-0021
+  type: experiment
+  type_basis: 'the source: ''Each, if run, becomes a pre-registered study'''
+  what: 'A5 parental-help selection rival: Implement help that rises with the child''s recent struggle (Silinskas) beside
+    the current entry-fixed help, and compare the sign and size of the simulated frequency-achievement correlation with Barger
+    et al.''s r = -.15. Prediction that separates them: under se…'
+  why: suggested by the learning-model-2026 literature review
+  cards: []
+  items: []
+  source:
+    path: research/readiness/learning-model-2026/literature.md
+    line: 751
+    lead: Suggested analyses for David
+  literature_suggestion: A5
+  status: open
+  added: '2026-12-07'
+- id: NEED-0022
+  type: experiment
+  type_basis: 'the source: ''Each, if run, becomes a pre-registered study'''
+  what: 'A10 schooling versus age: Implement capacity growth that accrues on school days only. Summer separates the two: under
+    schooling-driven growth capacity is flat over the break. Check whether any on-age corpus with fall and spring tests (ECLS-K:2011)
+    can tell them apart, given the summer-…'
+  why: suggested by the learning-model-2026 literature review
+  cards: []
+  items: []
+  source:
+    path: research/readiness/learning-model-2026/literature.md
+    line: 755
+    lead: Suggested analyses for David
+  literature_suggestion: A10
+  status: open
+  added: '2026-12-07'
+- id: NEED-0023
+  type: experiment
+  type_basis: 'the source: ''Each, if run, becomes a pre-registered study'''
+  what: 'A4 distractor choice: Fit a nested logit to TIMSS G4 (and Eedi, if its ages fit) distractor data: does the misconception
+    option''s share among wrong answers rise with ability, and is the floor over the other options uniform or concentrated
+    on functioning distractors?'
+  why: suggested by the learning-model-2026 literature review
+  cards: []
+  items: []
+  source:
+    path: research/readiness/learning-model-2026/literature.md
+    line: 759
+    lead: Suggested analyses for David
+  literature_suggestion: A4
+  status: open
+  added: '2026-12-07'
+- id: NEED-0024
+  type: experiment
+  type_basis: 'the source: ''Each, if run, becomes a pre-registered study'''
+  what: 'A3 recognition form: Compare the threshold form with a continuous signal-detection form on xes3g5m multiple-choice
+    versus fill-in items, and check the Rodriguez constraint: the model''s latent correlation between stem-equivalent formats
+    should be near 1.'
+  why: suggested by the learning-model-2026 literature review
+  cards: []
+  items: []
+  source:
+    path: research/readiness/learning-model-2026/literature.md
+    line: 762
+    lead: Suggested analyses for David
+  literature_suggestion: A3
+  status: open
+  added: '2026-12-07'
+- id: NEED-0025
+  type: experiment
+  type_basis: 'the source: ''Each, if run, becomes a pre-registered study'''
+  what: 'A8 conjunctivity and failure learning: Item-by-item G-DINA Wald tests of conjunctive versus compensatory combination
+    on an on-age corpus; a PFA fit for success and failure gains to replace `FAIL_LEARN .5`.'
+  why: suggested by the learning-model-2026 literature review
+  cards: []
+  items: []
+  source:
+    path: research/readiness/learning-model-2026/literature.md
+    line: 765
+    lead: Suggested analyses for David
+  literature_suggestion: A8
+  status: open
+  added: '2026-12-07'
+- id: NEED-0026
+  type: experiment
+  type_basis: 'the source: ''Each, if run, becomes a pre-registered study'''
+  what: 'A9 summer predictions: From plain model runs, report summer loss, its spread across learners, and its correlation
+    with the preceding school-year gain; compare signs with Kuhfeld 2019 and Atteberry & McEachin 2021. Read no held-out row.'
+  why: suggested by the learning-model-2026 literature review
+  cards: []
+  items: []
+  source:
+    path: research/readiness/learning-model-2026/literature.md
+    line: 767
+    lead: Suggested analyses for David
+  literature_suggestion: A9
+  status: open
+  added: '2026-12-07'
+- id: NEED-0027
+  type: experiment
+  type_basis: 'the source: ''Each, if run, becomes a pre-registered study'''
+  what: 'A6 slip: Fit fixed versus contextual slip on xes3g5m (the slip-versus-difficulty slope SCOPE names).'
+  why: suggested by the learning-model-2026 literature review
+  cards: []
+  items: []
+  source:
+    path: research/readiness/learning-model-2026/literature.md
+    line: 770
+    lead: Suggested analyses for David
+  literature_suggestion: A6
+  status: open
+  added: '2026-12-07'
+- id: NEED-0028
+  type: experiment
+  type_basis: 'the source: ''Each, if run, becomes a pre-registered study'''
+  what: 'A1 transfer span: Test whether far-transfer success in an on-age source rises with prior success at distance (the
+    model) or with age and instruction (Chen & Klahr); split distance into context and content.'
+  why: suggested by the learning-model-2026 literature review
+  cards: []
+  items: []
+  source:
+    path: research/readiness/learning-model-2026/literature.md
+    line: 771
+    lead: Suggested analyses for David
+  literature_suggestion: A1
+  status: open
+  added: '2026-12-07'
+- id: NEED-0029
+  type: experiment
+  type_basis: 'the source: ''Each, if run, becomes a pre-registered study'''
+  what: 'A2 peer identification: Before using SOCIOMET-F, simulate whether the model''s influence can be separated from homophily
+    in friendship-only data of that shape (Shalizi & Thomas); if not, the corpus cannot test the mechanism.'
+  why: suggested by the learning-model-2026 literature review
+  cards: []
+  items: []
+  source:
+    path: research/readiness/learning-model-2026/literature.md
+    line: 773
+    lead: Suggested analyses for David
+  literature_suggestion: A2
+  status: open
+  added: '2026-12-07'
+- id: NEED-0030
+  type: experiment
+  type_basis: 'the source: ''Each, if run, becomes a pre-registered study'''
+  what: 'A7 rich-task G-study: A generalizability study on simulated rich-task scores: person x task share against Shavelson
+    et al.''s finding that task sampling dominates at elementary level.'
+  why: suggested by the learning-model-2026 literature review
+  cards: []
+  items: []
+  source:
+    path: research/readiness/learning-model-2026/literature.md
+    line: 775
+    lead: Suggested analyses for David
+  literature_suggestion: A7
+  status: open
+  added: '2026-12-07'
+- id: NEED-0031
+  type: tooling
+  type_basis: entered by hand
+  what: 'LearnerSim site/explorer.html is stale (tools/build_explorer.py --check reports it), and a fresh build adds held-out
+    target names that LearnerSim''s sealed check refuses: the explorer build must drop or redact sealed keys before it can
+    be rebuilt.'
+  why: The public site's explorer cannot be refreshed, and the L0 release summary and Known-issues view planned beside it
+    (spec section 21) share its build path.
+  cards: []
+  items: []
+  source:
+    path: docs/specs/RELEASE-REPORT-FORMAT.md
+    line: null
+    lead: entered
+  status: open
+  added: '2026-12-07'
+- id: NEED-0032
+  type: method-update
+  type_basis: entered by hand
+  what: 'P4, tail calibration among claimed learners: fix E3''s tail calibration on the claims it issues, then measure it
+    among claimed learners only, at issuance under first-crossing reads and at a fixed read, with the outcome corrected for
+    probe noise (m, f).'
+  why: 'P4 fails: on the held-out check claims expected to hold at .976 held at .871 (22,528 claims, eps about .105), so the
+    theorem guarantees about .845, not .95. Calibration over the whole population does not imply calibration among claimed
+    learners, and first-crossing reads with a misspecified model can inflate claims.'
+  cards:
+  - measurement/mastery-claim-heldout
+  - measurement/mastery-claim-tail
+  - measurement/claim-tail-vsource
+  items:
+  - e3-claim-tail-calibration
+  source:
+    path: docs/specs/claim-premises.md
+    line: null
+    lead: entered
+  status: open
+  added: '2026-12-07'
+  priority: 1
+  work:
+  - estimation-fix
+  - simulation
+  closes_when: a registered read, on held-out worlds and then on a public corpus, finds the realised share among claimed learners
+    (noise-corrected) at least the mean posterior mass less .05, at issuance under first-crossing reads and at a fixed read
+    (studies/measurement/claim-tail-calibration). Under R1198 the read is on unannounced truth; on held-out worlds LAPSE-RLC
+    holds (R1199, studies/measurement/claim-lapse-recency) at low coverage. The public-corpus read needs a cohort-level proxy
+    for whether a component was announced, since LAPSE-RLC's component term pools a cohort working the same components at
+    the same time.
+  premise: P4
+  claims: &id006
+  - CLM-scoped-mastery-claim
+- id: NEED-0033
+  type: data
+  type_basis: entered by hand
+  what: 'P6, simulator to reality: measure delta by flights that score issued claims on public data (real precision >= q_sim
+    - delta / mass_real(claimed)), with the probe''s slip and false-pass rates (m, f) estimated or taken from the literature.'
+  why: Not yet measured. The one real reading (EDM Cup, 643 claims, .683 against .899) rests on a unit test with unknown m
+    and f, so it bounds neither delta nor P4 on real learners.
+  cards:
+  - measurement/mastery-claim-qualifiers
+  items:
+  - e3-claim-qualifiers
+  source:
+    path: docs/specs/claim-premises.md
+    line: null
+    lead: entered
+  status: open
+  added: '2026-12-07'
+  priority: 2
+  work:
+  - flight-public-data
+  - literature
+  closes_when: a flight on a public corpus scores issued claims against a probe of known m and f (a validation subsample or
+    published estimates), and reports delta with an interval beside q_sim.
+  premise: P6
+  claims: *id006
+- id: NEED-0034
+  type: experiment
+  type_basis: entered by hand
+  what: 'P5, scope transfer: write a receiving readiness decision and test how far a claim on one scope (task pool, context,
+    horizon) licenses a receiving requirement on another.'
+  why: 'Unsupported: no receiving readiness function exists, and transfer claims held at .544 against .976 expected, so no
+    transport premise is assumed.'
+  cards:
+  - measurement/mastery-claim-heldout
+  items:
+  - claim-transfer-kernel
+  source:
+    path: docs/specs/claim-premises.md
+    line: null
+    lead: entered
+  status: open
+  added: '2026-12-07'
+  priority: 3
+  work:
+  - simulation
+  - literature
+  closes_when: a receiving readiness function exists and a registered study measures claim precision on a receiving scope
+    that differs from the claim's, with the transport rule it licenses (exact match or a stated margin).
+  premise: P5
+  claims: *id006
+- id: NEED-0035
+  type: method-update
+  type_basis: study.yaml
+  what: Replace tail.xcut and lapse.xinv with claim_reader at the next registered read of tail, vstate, vsource, e3-confusion-lapse
+    or e3-domain-v.
+  why: They keep the grid inversion for reproducibility; 7 of 22,521 Delta-0 decisions move on the same cells.
+  cards:
+  - measurement/mastery-claim-grid-fix
+  items: []
+  source:
+    path: studies/measurement/mastery-claim-grid-fix/study.yaml
+    line: null
+    lead: next
+  status: open
+  added: '2026-12-07'
+- id: NEED-0036
+  type: experiment
+  type_basis: study.yaml
+  what: carry GAP_DROP=1 (GAP_STEP .15, GAP_DOSE 1.45) into the next fitting wave's base and read the full tuned target set
+    on it
+  why: this study read only MF, VS, P13, ES and MF_short_drop; the rest of the tuned set is unread under GAP_DROP
+  cards:
+  - simulation/gapdrop-longgap
+  items: []
+  source:
+    path: studies/simulation/gapdrop-longgap/study.yaml
+    line: null
+    lead: next
+  status: open
+  added: '2026-12-07'
+- id: NEED-0037
+  type: method-update
+  type_basis: study.yaml
+  what: re-read wave 6's memory calls C01 and C04 with GAP_DROP as a non-memory route
+  why: C04's conflict is avoided by a term outside the memory box
+  cards:
+  - simulation/gapdrop-longgap
+  items: []
+  source:
+    path: studies/simulation/gapdrop-longgap/study.yaml
+    line: null
+    lead: next
+  status: open
+  added: '2026-12-07'
+- id: NEED-0038
+  type: method-update
+  type_basis: study.yaml
+  what: score each call in score_log.json against wave 6's reading
+  why: the adopt-or-drop rule
+  cards:
+  - simulation/w6-memory-screen
+  items: []
+  source:
+    path: studies/simulation/w6-memory-screen/study.yaml
+    line: null
+    lead: next
+  status: done
+  by: simulation/w6-memory-screen
+  date: '2026-12-09'
+  added: '2026-12-07'
+- id: NEED-0039
+  type: experiment
+  type_basis: study.yaml
+  what: Register a test of why day-91 claims hold at .11 and repeat claims on days 60 and 150 at about .5.
+  why: The P4 miss is concentrated on claim days, not spread over the tail (exploratory table in the README).
+  cards:
+  - measurement/claim-tail-calibration
+  items: []
+  source:
+    path: studies/measurement/claim-tail-calibration/study.yaml
+    line: null
+    lead: next
+  status: done
+  by: measurement/claim-day-miss
+  date: '2026-12-08'
+  added: '2026-12-07'
+- id: NEED-0040
+  type: method-update
+  type_basis: study.yaml
+  what: Run heldout-type jobs for E3-A12+RE and read that arm with claimcal.py.
+  why: NEED-0032 asks for the estimator fix to be measured the same way.
+  cards:
+  - measurement/claim-tail-calibration
+  items: []
+  source:
+    path: studies/measurement/claim-tail-calibration/study.yaml
+    line: null
+    lead: next
+  status: open
+  added: '2026-12-07'
+- id: NEED-0041
+  type: data
+  type_basis: entered by hand
+  what: 'Post-error targets PE_gap_trap and PE_gap_other (LearnerSim PR #468): a learner-sequence corpus that tags misconception-trap
+    items, or an all-attempt Eedi export on questions with labelled distractors, or a trap coder checked against labelled
+    distractors.'
+  why: 'Both targets are registered with expected signs and no band, and are UNANSWERABLE on every corpus held or open: none
+    tags trap items. PE_gap_other is the one cell whose sign separates the rival post-error-adjustment.'
+  cards: []
+  items: []
+  source:
+    path: studies/simulation/whole-model/out/audit/post-error-split-handoff-2026-12-09.md
+    line: null
+    lead: entered
+  status: open
+  added: '2026-12-10'
+- id: NEED-0042
+  type: data
+  type_basis: entered by hand
+  what: Verify the TIMSS 2019 G4 eTIMSS block-to-position map, per-item responses with IDBOOK, and the screen-time variable
+    names (header only) in timss2019-idb-allcountries
+  why: The stamina transfer test (QUEUE stamina step 3) reads the within-student correlation of maths and science position
+    slopes; it needs block positions per booklet
+  cards: []
+  items: []
+  source:
+    path: studies/learners/stamina/METHODS-REVIEW.md
+    line: null
+    lead: entered
+  status: open
+  added: '2026-12-10'
+- id: NEED-0043
+  type: data
+  type_basis: entered by hand
+  what: Check whether the TIMSS 2023 Longitudinal G4-G5 files (timss2023-longitudinal-g45) carry item-level responses with
+    booklet ids
+  why: The cross-lag form of the stamina transfer test (G4 maths decline predicting G5 science decline) needs item responses
+    and positions in both waves
+  cards: []
+  items: []
+  source:
+    path: studies/learners/stamina/METHODS-REVIEW.md
+    line: null
+    lead: entered
+  status: open
+  added: '2026-12-10'
+- id: NEED-0044
+  type: data
+  type_basis: entered by hand
+  what: Request a licensed Prowise Learn / Math Garden export with two or more subjects, item order and response time per
+    attempt (a request for David)
+  why: The only observational corpus that could show whether within-sitting decline trained by practice in one subject carries
+    to another at ages 4-12; no open deposit exists
+  cards: []
+  items: []
+  source:
+    path: studies/learners/stamina/METHODS-REVIEW.md
+    line: null
+    lead: entered
+  status: open
+  added: '2026-12-10'
+- id: NEED-0045
+  type: experiment
+  type_basis: entered by hand
+  what: Randomise effort-contingent reward against matched practice volume in one subject and measure within-sitting decline
+    (accuracy, NT10/NT30 rapid share) in a new subject
+  why: Only an experiment separates a trainable capacity, learned industriousness and expertise on David's question whether
+    study stamina is trainable and transfers
+  cards: []
+  items: []
+  source:
+    path: studies/learners/stamina/METHODS-REVIEW.md
+    line: null
+    lead: entered
+  status: open
+  added: '2026-12-10'
+- id: NEED-0046
+  type: literature
+  type_basis: entered by hand
+  what: Read in full Eisenberger et al. 1979, 1982, 1985, Clay et al. 2022, Goldhammer et al. 2017 and Nagy et al. 2019 for
+    transfer designs, sizes and cross-domain correlations of decline
+  why: The stamina methods review cites them at abstract or record level; none may set a constant, band or plant until read
+  cards: []
+  items: []
+  source:
+    path: studies/learners/stamina/METHODS-REVIEW.md
+    line: null
+    lead: entered
+  status: open
+  added: '2026-12-10'
+- id: NEED-0047
+  type: label-or-coding
+  type_basis: entered by hand
+  what: A human coder, blind to both model coders, codes a stratified 200 Explore SEL terms into the five step-3 groups
+  why: The step-3 codes are model-coded; 200 terms give model-against-human alpha to about +-.07, the reference CLAUDE.md
+    asks for
+  cards: []
+  items: []
+  source:
+    path: studies/learners/sel-constructs/METHODS-REVIEW.md
+    line: null
+    lead: entered
+  status: open
+  added: '2026-12-10'
+- id: NEED-0048
+  type: data
+  type_basis: entered by hand
+  what: Check which ECLS-K:2011 split-A variables measure one SEL trait by two methods (child self-report and teacher rating)
+  why: An MTMM test of a step-3 gap candidate needs two methods per trait; no other held corpus has them
+  cards: []
+  items: []
+  source:
+    path: studies/learners/sel-constructs/METHODS-REVIEW.md
+    line: null
+    lead: entered
+  status: open
+  added: '2026-12-10'
+- id: NEED-0049
+  type: data
+  type_basis: entered by hand
+  what: List the social-and-emotional scales PISA 2022 carries beyond effort, growth mindset and perseverance, with item-level
+    availability
+  why: The step-4 discriminant-validity test (CICFA, HTMT, ESEM) of gap candidates against self-efficacy and anxiety
+  cards: []
+  items: []
+  source:
+    path: studies/learners/sel-constructs/METHODS-REVIEW.md
+    line: null
+    lead: entered
+  status: open
+  added: '2026-12-10'
+- id: NEED-0050
+  type: method-update
+  type_basis: entered by hand
+  what: Validate definition embeddings against Explore SEL relatedness (rank correlation, AUC at 0.5, pre-registered floor)
+    before any use as a third coder
+  why: Text similarity measures the field's vocabulary as much as the constructs (Arnulf et al. 2014); it must clear a reference
+    before it codes
+  cards: []
+  items: []
+  source:
+    path: studies/learners/sel-constructs/METHODS-REVIEW.md
+    line: null
+    lead: entered
+  status: open
+  added: '2026-12-10'
+- id: NEED-0051
+  type: literature
+  type_basis: entered by hand
+  what: Read in full Eisenberg et al. 2019, Duckworth & Kern 2011, Ronkko & Cho 2022 and Gonzalez et al. 2021
+  why: The SEL methods review cites them at abstract level; step 4 may not set a discriminant-validity cutoff from them until
+    read
+  cards: []
+  items: []
+  source:
+    path: studies/learners/sel-constructs/METHODS-REVIEW.md
+    line: null
+    lead: entered
+  status: open
+  added: '2026-12-10'
+- id: NEED-0052
+  type: literature
+  type_basis: entered by hand
+  what: Rival mechanisms for the SEL constructs come from the research literature, not from framework definitions
+  why: Explore SEL step 3 found no usable rival in 663 framework terms (coder A 1, coder B 0), since the definitions
+    describe competencies, not causal routes; rival cards need a literature review per gap (David, 10 Dec 2026)
+  cards: []
+  items: []
+  source:
+    path: studies/learners/sel-constructs/README.md
+    line: null
+    lead: entered
+  status: open
+  added: '2026-12-10'

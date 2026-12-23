@@ -1,0 +1,163 @@
+{
+ "rule": {
+  "passes": true,
+  "fails": [],
+  "hstar": 60
+ },
+ "arms": {
+  "DECAY-120": {
+   "worlds": 10,
+   "called": 7,
+   "rerun_worlds": 10,
+   "rerun_called": 4,
+   "rise": 0,
+   "delta": {
+    "mean": 0.35280631402210266,
+    "min": 0.03985552488118452,
+    "max": 0.6596446969629237
+   },
+   "h_hat": {
+    "median": 270.0,
+    "q25": 120.0,
+    "q75": 270.0,
+    "share_inf": 0.1
+   },
+   "early": 0.6772490214774711
+  },
+  "DECAY-15": {
+   "worlds": 10,
+   "called": 10,
+   "rerun_worlds": 0,
+   "rerun_called": 0,
+   "rise": 0,
+   "delta": {
+    "mean": 1.0368153679733287,
+    "min": 0.8594880573902716,
+    "max": 1.1861356662106444
+   },
+   "h_hat": {
+    "median": 15.0,
+    "q25": 10.0,
+    "q75": 21.0,
+    "share_inf": 0.0
+   },
+   "early": 0.6765159000113286
+  },
+  "DECAY-30": {
+   "worlds": 10,
+   "called": 10,
+   "rerun_worlds": 0,
+   "rerun_called": 0,
+   "rise": 0,
+   "delta": {
+    "mean": 0.7742413739752998,
+    "min": 0.5049535315005538,
+    "max": 1.0387596184679395
+   },
+   "h_hat": {
+    "median": 45.0,
+    "q25": 30.0,
+    "q75": 90.0,
+    "share_inf": 0.0
+   },
+   "early": 0.6723116670351841
+  },
+  "DECAY-60": {
+   "worlds": 10,
+   "called": 10,
+   "rerun_worlds": 0,
+   "rerun_called": 0,
+   "rise": 0,
+   "delta": {
+    "mean": 0.6455742218888492,
+    "min": 0.40929513961266795,
+    "max": 0.9978786427907524
+   },
+   "h_hat": {
+    "median": 60.0,
+    "q25": 45.0,
+    "q75": 90.0,
+    "share_inf": 0.0
+   },
+   "early": 0.6835120219403628
+  },
+  "DECAY-7": {
+   "worlds": 10,
+   "called": 10,
+   "rerun_worlds": 0,
+   "rerun_called": 0,
+   "rise": 0,
+   "delta": {
+    "mean": 1.0668414024579262,
+    "min": 0.7683785533743345,
+    "max": 1.3983365247245534
+   },
+   "h_hat": {
+    "median": 7.0,
+    "q25": 7.0,
+    "q75": 7.0,
+    "share_inf": 0.0
+   },
+   "early": 0.6805360503978077
+  },
+  "HET": {
+   "worlds": 10,
+   "called": 0,
+   "rerun_worlds": 0,
+   "rerun_called": 0,
+   "rise": 0,
+   "delta": {
+    "mean": 0.02668626515892673,
+    "min": -0.1560746608925323,
+    "max": 0.25225323984457193
+   },
+   "h_hat": {
+    "median": 730.0,
+    "q25": 730.0,
+    "q75": Infinity,
+    "share_inf": 0.5
+   },
+   "early": 0.6344658840859585
+  },
+  "NODECAY": {
+   "worlds": 10,
+   "called": 1,
+   "rerun_worlds": 0,
+   "rerun_called": 0,
+   "rise": 1,
+   "delta": {
+    "mean": -0.008426019926330436,
+    "min": -0.3436367082252285,
+    "max": 0.43391068212382594
+   },
+   "h_hat": {
+    "median": Infinity,
+    "q25": Infinity,
+    "q75": Infinity,
+    "share_inf": 0.8
+   },
+   "early": 0.6639724682590332
+  },
+  "NULL-G": {
+   "worlds": 10,
+   "called": 0,
+   "rerun_worlds": 0,
+   "rerun_called": 0,
+   "rise": 0,
+   "delta": {
+    "mean": -0.08797705494183097,
+    "min": -0.25964232382990465,
+    "max": 0.1421729162934895
+   },
+   "h_hat": {
+    "median": 2.0,
+    "q25": 1.0,
+    "q75": 60.0,
+    "share_inf": 0.1
+   },
+   "early": -0.012380342473954774
+  }
+ },
+ "worlds": 90,
+ "seconds_median": 27.847418189048767
+}

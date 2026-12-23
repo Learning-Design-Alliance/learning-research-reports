@@ -1,0 +1,47 @@
+{
+ "source": "kddcup2010-bridge0809 half A, KC(KTracedSkills), layout only (no outcome column parsed)",
+ "stream": {
+  "checks": {
+   "md5": true,
+   "bytes": true,
+   "A_learners": true,
+   "A_rows": true,
+   "B_learners": true,
+   "B_rows": true,
+   "A_ids": true,
+   "all_ids": true
+  },
+  "rows_streamed": {
+   "A": 10104065,
+   "B": 9908433
+  },
+  "rows_kept": 5677512,
+  "learners": 2956,
+  "skills": 804,
+  "skill_sets": 958,
+  "layout_sha256": "49fa881c4c27f68b65a3c512821f39b13da743875bffd0dc7cbab9f2f1a9252b",
+  "seconds": 90
+ },
+ "layout_sha256": "49fa881c4c27f68b65a3c512821f39b13da743875bffd0dc7cbab9f2f1a9252b",
+ "analysis_learners": 1106,
+ "analysis_rows": 4236837,
+ "probes": 8088,
+ "probes_per_learner": {
+  "10": 2.0,
+  "50": 7.0,
+  "90": 13.0,
+  "100": 20.0
+ },
+ "learners_ge_4_probes": 937,
+ "d_at_probes_percentiles": {
+  "5": 14.0,
+  "10": 18.0,
+  "25": 27.0,
+  "50": 32.0,
+  "75": 40.0,
+  "90": 111.0,
+  "95": 117.0
+ },
+ "singles_in_analysis": 3813442,
+ "R_CAP": 8
+}

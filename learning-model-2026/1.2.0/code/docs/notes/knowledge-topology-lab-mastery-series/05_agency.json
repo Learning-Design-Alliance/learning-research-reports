@@ -1,0 +1,237 @@
+{
+  "worlds": {
+    "attention_bottleneck": {
+      "attention": 0.25,
+      "conditional_efficiency": 0.8,
+      "participation": 0.6,
+      "gain_given_participation": {
+        "baseline": 0.2,
+        "attention_support": 0.4,
+        "instruction_support": 0.23076923076923078
+      },
+      "delayed_probe_p_after_one_participating_activity": {
+        "baseline": 0.36,
+        "attention_support": 0.52,
+        "instruction_support": 0.38461538461538464
+      },
+      "p_after_5_voluntary_opportunities": 0.57781446656
+    },
+    "acquisition_bottleneck": {
+      "attention": 0.8,
+      "conditional_efficiency": 0.25,
+      "participation": 0.6,
+      "gain_given_participation": {
+        "baseline": 0.2,
+        "attention_support": 0.23076923076923078,
+        "instruction_support": 0.4
+      },
+      "delayed_probe_p_after_one_participating_activity": {
+        "baseline": 0.36,
+        "attention_support": 0.38461538461538464,
+        "instruction_support": 0.52
+      },
+      "p_after_5_voluntary_opportunities": 0.57781446656
+    }
+  },
+  "baseline_formula": "-(1 - p0)*(-a*eta + 1)**j + 1",
+  "baseline_product_jacobian_rank": 1,
+  "independent_probe_error": [
+    {
+      "independent_probe_replications": 0,
+      "posterior_decision_error": 0.5,
+      "expected_regret": 0.06769230769230769
+    },
+    {
+      "independent_probe_replications": 1,
+      "posterior_decision_error": 0.4323076923076923,
+      "expected_regret": 0.05852781065088757
+    },
+    {
+      "independent_probe_replications": 2,
+      "posterior_decision_error": 0.4258508875739645,
+      "expected_regret": 0.05765365862539827
+    },
+    {
+      "independent_probe_replications": 5,
+      "posterior_decision_error": 0.37687602121663266,
+      "expected_regret": 0.05102321518009796
+    },
+    {
+      "independent_probe_replications": 10,
+      "posterior_decision_error": 0.3288390373337183,
+      "expected_regret": 0.044519746592872625
+    },
+    {
+      "independent_probe_replications": 20,
+      "posterior_decision_error": 0.27243524150279086,
+      "expected_regret": 0.036883540388070145
+    },
+    {
+      "independent_probe_replications": 40,
+      "posterior_decision_error": 0.19445840681228754,
+      "expected_regret": 0.026326676614586618
+    },
+    {
+      "independent_probe_replications": 80,
+      "posterior_decision_error": 0.11084703327991485,
+      "expected_regret": 0.015006982967126933
+    },
+    {
+      "independent_probe_replications": 160,
+      "posterior_decision_error": 0.041802346029622746,
+      "expected_regret": 0.005659394539395079
+    }
+  ],
+  "two_stratum_ATE": 0.15,
+  "selection": [
+    {
+      "high_choose_guidance": 0.05,
+      "low_choose_guidance": 0.95,
+      "naive_logged_difference": -0.345,
+      "true_ATE": 0.15
+    },
+    {
+      "high_choose_guidance": 0.1,
+      "low_choose_guidance": 0.9,
+      "naive_logged_difference": -0.29,
+      "true_ATE": 0.15
+    },
+    {
+      "high_choose_guidance": 0.15,
+      "low_choose_guidance": 0.85,
+      "naive_logged_difference": -0.235,
+      "true_ATE": 0.15
+    },
+    {
+      "high_choose_guidance": 0.2,
+      "low_choose_guidance": 0.8,
+      "naive_logged_difference": -0.18,
+      "true_ATE": 0.15
+    },
+    {
+      "high_choose_guidance": 0.25,
+      "low_choose_guidance": 0.75,
+      "naive_logged_difference": -0.125,
+      "true_ATE": 0.15
+    },
+    {
+      "high_choose_guidance": 0.3,
+      "low_choose_guidance": 0.7,
+      "naive_logged_difference": -0.07,
+      "true_ATE": 0.15
+    },
+    {
+      "high_choose_guidance": 0.35,
+      "low_choose_guidance": 0.65,
+      "naive_logged_difference": -0.015,
+      "true_ATE": 0.15
+    },
+    {
+      "high_choose_guidance": 0.4,
+      "low_choose_guidance": 0.6,
+      "naive_logged_difference": 0.04,
+      "true_ATE": 0.15
+    },
+    {
+      "high_choose_guidance": 0.45,
+      "low_choose_guidance": 0.55,
+      "naive_logged_difference": 0.095,
+      "true_ATE": 0.15
+    },
+    {
+      "high_choose_guidance": 0.5,
+      "low_choose_guidance": 0.5,
+      "naive_logged_difference": 0.15,
+      "true_ATE": 0.15
+    },
+    {
+      "high_choose_guidance": 0.55,
+      "low_choose_guidance": 0.45,
+      "naive_logged_difference": 0.205,
+      "true_ATE": 0.15
+    },
+    {
+      "high_choose_guidance": 0.6,
+      "low_choose_guidance": 0.4,
+      "naive_logged_difference": 0.26,
+      "true_ATE": 0.15
+    },
+    {
+      "high_choose_guidance": 0.65,
+      "low_choose_guidance": 0.35,
+      "naive_logged_difference": 0.315,
+      "true_ATE": 0.15
+    },
+    {
+      "high_choose_guidance": 0.7,
+      "low_choose_guidance": 0.3,
+      "naive_logged_difference": 0.37,
+      "true_ATE": 0.15
+    },
+    {
+      "high_choose_guidance": 0.75,
+      "low_choose_guidance": 0.25,
+      "naive_logged_difference": 0.425,
+      "true_ATE": 0.15
+    },
+    {
+      "high_choose_guidance": 0.8,
+      "low_choose_guidance": 0.2,
+      "naive_logged_difference": 0.48,
+      "true_ATE": 0.15
+    },
+    {
+      "high_choose_guidance": 0.85,
+      "low_choose_guidance": 0.15,
+      "naive_logged_difference": 0.535,
+      "true_ATE": 0.15
+    },
+    {
+      "high_choose_guidance": 0.9,
+      "low_choose_guidance": 0.1,
+      "naive_logged_difference": 0.59,
+      "true_ATE": 0.15
+    },
+    {
+      "high_choose_guidance": 0.95,
+      "low_choose_guidance": 0.05,
+      "naive_logged_difference": 0.645,
+      "true_ATE": 0.15
+    }
+  ],
+  "relevance_explanation_factorial": [
+    {
+      "relevance_support": 0,
+      "explanation_support": 0,
+      "participation": 0.4,
+      "practiced_gain_per_opportunity": 0.064,
+      "novel_gain_per_opportunity": 0.016,
+      "conditional_novel_gain_given_participation": 0.04
+    },
+    {
+      "relevance_support": 1,
+      "explanation_support": 0,
+      "participation": 0.8,
+      "practiced_gain_per_opportunity": 0.128,
+      "novel_gain_per_opportunity": 0.032,
+      "conditional_novel_gain_given_participation": 0.04
+    },
+    {
+      "relevance_support": 0,
+      "explanation_support": 1,
+      "participation": 0.4,
+      "practiced_gain_per_opportunity": 0.064,
+      "novel_gain_per_opportunity": 0.048,
+      "conditional_novel_gain_given_participation": 0.12
+    },
+    {
+      "relevance_support": 1,
+      "explanation_support": 1,
+      "participation": 0.8,
+      "practiced_gain_per_opportunity": 0.128,
+      "novel_gain_per_opportunity": 0.096,
+      "conditional_novel_gain_given_participation": 0.12
+    }
+  ],
+  "novel_gain_interaction": 0.032
+}

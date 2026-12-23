@@ -1,0 +1,100 @@
+{
+ "cells": [
+  {
+   "channel": "SNAPSHOT",
+   "note": "equal Sigma0 by construction (any Sigma0 has the A = 0 twin); spillover 1->2 1 vs 0; forecast coefficient equal (1/6)",
+   "verdict": "not separable",
+   "worlds": [
+    "INFLUENCE",
+    "COMMON"
+   ]
+  },
+  {
+   "channel": "LAG-1",
+   "note": "Sigma1 = A Sigma0 identifies A = Sigma1 Sigma0^-1 within the VAR(1) class",
+   "verdict": "separable",
+   "worlds": [
+    "INFLUENCE",
+    "COMMON"
+   ]
+  },
+  {
+   "channel": "ASSIGNED",
+   "note": "mean shift of skill 2 per unit sustained practice on skill 1: 1 vs 0",
+   "verdict": "separable",
+   "worlds": [
+    "INFLUENCE",
+    "COMMON"
+   ]
+  },
+  {
+   "channel": "SNAPSHOT + LAG-1",
+   "note": "VAR-TWIN reads a spillover 1->2 of 4/11 where FACTOR has none",
+   "verdict": "not separable",
+   "worlds": [
+    "FACTOR",
+    "VAR-TWIN"
+   ]
+  },
+  {
+   "channel": "LAG-2",
+   "note": "A*^2 Sigma0 = rho^2 lambda lambda^T v only if v lambda^T Sigma0^-1 lambda = 1, false when D > 0",
+   "verdict": "separable",
+   "worlds": [
+    "FACTOR",
+    "VAR-TWIN"
+   ]
+  },
+  {
+   "channel": "ASSIGNED",
+   "note": "FACTOR: no mean shift on skill 2; VAR-TWIN: 4/11",
+   "verdict": "separable",
+   "worlds": [
+    "FACTOR",
+    "VAR-TWIN"
+   ]
+  }
+ ],
+ "label": "SYMBOLIC (exact rational moments; linear-Gaussian, so equal moments are equal laws)",
+ "literature": "katz-1953 (resolvent influence); LITERATURE.md 5.2 item 6; LearnerSim RivalPairs influence vs common cause on second moments (LEAN-PROVED)",
+ "row": "R5 E3 covariance as susceptibility",
+ "what_is_identified": {
+  "ASSIGNED": "the resolvent column R e_j directly",
+  "LAG-1": "A within the VAR(1) class; confounded by a dynamic common factor (FACTOR vs VAR-TWIN tie)",
+  "LAG-2 and more": "separates a dynamic common factor with unique variance from a VAR(1)",
+  "SNAPSHOT (E3 prior covariance)": "the forecast of a never-met skill from met ones (Sigma_cw Sigma_ww^-1, equal in every world sharing Sigma0); NOT the susceptibility"
+ },
+ "worlds": {
+  "COMMON": {
+   "A": "[[0, 0], [0, 0]]",
+   "Sigma0": "[[4/3, 2/9], [2/9, 41/27]]",
+   "forecast_coef_2_on_1": "1/6",
+   "resolvent": "[[1, 0], [0, 1]]",
+   "spillover_1_to_2": "0"
+  },
+  "FACTOR": {
+   "Sigma0": "[[11/6, 4/3], [4/3, 11/6]]",
+   "Sigma1": "[[2/3, 2/3], [2/3, 2/3]]",
+   "Sigma2": "[[1/3, 1/3], [1/3, 1/3]]",
+   "forecast_coef_2_on_1": "8/11",
+   "resolvent": "I (no spillover)"
+  },
+  "INFLUENCE": {
+   "A": "[[1/2, 0], [1/4, 1/2]]",
+   "Sigma0": "[[4/3, 2/9], [2/9, 41/27]]",
+   "forecast_coef_2_on_1": "1/6",
+   "resolvent": "[[2, 0], [1, 2]]",
+   "spillover_1_to_2": "1"
+  },
+  "VAR-TWIN": {
+   "A": "[[4/19, 4/19], [4/19, 4/19]]",
+   "Q": "[[59/38, 20/19], [20/19, 59/38]]",
+   "Q_positive_definite": true,
+   "Sigma0": "[[11/6, 4/3], [4/3, 11/6]]",
+   "Sigma2": "[[16/57, 16/57], [16/57, 16/57]]",
+   "forecast_coef_2_on_1": "8/11",
+   "resolvent": "[[15/11, 4/11], [4/11, 15/11]]",
+   "spillover_1_to_2": "4/11"
+  }
+ }
+}

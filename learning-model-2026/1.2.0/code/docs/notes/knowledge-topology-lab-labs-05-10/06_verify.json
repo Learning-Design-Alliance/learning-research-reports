@@ -1,0 +1,19 @@
+{
+  "AND_merge_fine_commutation_counterexample": "unsat",
+  "AND_merge_macro_commutation_exists": "sat",
+  "projection_bound_violation_k1": "unsat",
+  "projection_bound_violation_k2": "unsat",
+  "projection_bound_violation_k3": "unsat",
+  "projection_bound_violation_k4": "unsat",
+  "tree_context_unconstrained": "sat",
+  "tree_context_with_knowledge_topology": "unsat",
+  "tree_context_local_0_0": "sat",
+  "tree_context_local_0_1": "sat",
+  "tree_context_local_1_1": "sat",
+  "tree_context_local_1_2": "sat",
+  "tree_context_local_2_2": "sat",
+  "tree_context_local_2_3": "sat",
+  "tree_context_local_3_3": "sat",
+  "tree_context_local_3_4": "sat",
+  "tree_context_remove_one": "sat"
+}

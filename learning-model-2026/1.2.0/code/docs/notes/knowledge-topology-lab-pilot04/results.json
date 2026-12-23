@@ -1,0 +1,419 @@
+{
+  "worlds": 130,
+  "candidate_queries": [
+    "G",
+    "AG",
+    "BG",
+    "CG",
+    "ABG",
+    "ACG",
+    "BAG",
+    "BCG",
+    "CAG",
+    "CBG",
+    "ABCG",
+    "ACBG",
+    "BACG",
+    "BCAG",
+    "CABG",
+    "CBAG"
+  ],
+  "oracle_lengths": {
+    "4": 9,
+    "3": 35,
+    "2": 52,
+    "1": 34
+  },
+  "baseline_mean_regret_offers": 1.853846153846154,
+  "baseline_worst_regret_offers": 3,
+  "channels": {
+    "goal": {
+      "1": {
+        "cells": 2,
+        "decision_ready_cells": 1,
+        "decision_ready_worlds": 34,
+        "singleton_worlds": 0,
+        "largest_cell": 96,
+        "largest_unresolved": 96
+      },
+      "2": {
+        "cells": 9,
+        "decision_ready_cells": 8,
+        "decision_ready_worlds": 86,
+        "singleton_worlds": 2,
+        "largest_cell": 44,
+        "largest_unresolved": 44
+      },
+      "3": {
+        "cells": 36,
+        "decision_ready_cells": 36,
+        "decision_ready_worlds": 130,
+        "singleton_worlds": 18,
+        "largest_cell": 34,
+        "largest_unresolved": 0
+      },
+      "4": {
+        "cells": 47,
+        "decision_ready_cells": 47,
+        "decision_ready_worlds": 130,
+        "singleton_worlds": 31,
+        "largest_cell": 34,
+        "largest_unresolved": 0
+      },
+      "all_cells_sizes": {
+        "1": 31,
+        "2": 4,
+        "3": 5,
+        "5": 1,
+        "4": 2,
+        "7": 1,
+        "12": 1,
+        "10": 1,
+        "34": 1
+      },
+      "adaptive_cap_3": {
+        "dp_states": 553,
+        "policies": {
+          "worst": {
+            "first_query": "CBG",
+            "worst_queries": 4,
+            "mean_queries": 3.1615384615384614,
+            "mean_queries_exact": "411/130",
+            "worst_attempts": 12,
+            "mean_attempts": 7.5,
+            "query_count_histogram": {
+              "4": 21,
+              "3": 109
+            }
+          },
+          "mean": {
+            "first_query": "AG",
+            "worst_queries": 5,
+            "mean_queries": 2.8384615384615386,
+            "mean_queries_exact": "369/130",
+            "worst_attempts": 14,
+            "mean_attempts": 6.130769230769231,
+            "query_count_histogram": {
+              "5": 10,
+              "3": 29,
+              "2": 66,
+              "4": 25
+            }
+          }
+        }
+      },
+      "nonadaptive_cap_3": {
+        "queries": 8,
+        "minimum_designs": 1,
+        "cheapest_among_min_count": [
+          "G",
+          "AG",
+          "BG",
+          "CG",
+          "ABG",
+          "ACG",
+          "BCG",
+          "CBG"
+        ],
+        "attempts": 19,
+        "terminal_level_tested": 45
+      },
+      "adaptive_cap_4": {
+        "dp_states": 1234,
+        "policies": {
+          "worst": {
+            "first_query": "CBG",
+            "worst_queries": 4,
+            "mean_queries": 3.1615384615384614,
+            "mean_queries_exact": "411/130",
+            "worst_attempts": 12,
+            "mean_attempts": 7.5,
+            "query_count_histogram": {
+              "4": 21,
+              "3": 109
+            }
+          },
+          "mean": {
+            "first_query": "AG",
+            "worst_queries": 5,
+            "mean_queries": 2.8384615384615386,
+            "mean_queries_exact": "369/130",
+            "worst_attempts": 14,
+            "mean_attempts": 6.130769230769231,
+            "query_count_histogram": {
+              "5": 10,
+              "3": 29,
+              "2": 66,
+              "4": 25
+            }
+          }
+        }
+      },
+      "nonadaptive_cap_4": {
+        "queries": 8,
+        "minimum_designs": 1,
+        "cheapest_among_min_count": [
+          "G",
+          "AG",
+          "BG",
+          "CG",
+          "ABG",
+          "ACG",
+          "BCG",
+          "CBG"
+        ],
+        "attempts": 19,
+        "terminal_level_tested": 6435
+      }
+    },
+    "trace": {
+      "1": {
+        "cells": 2,
+        "decision_ready_cells": 1,
+        "decision_ready_worlds": 34,
+        "singleton_worlds": 0,
+        "largest_cell": 96,
+        "largest_unresolved": 96
+      },
+      "2": {
+        "cells": 22,
+        "decision_ready_cells": 18,
+        "decision_ready_worlds": 86,
+        "singleton_worlds": 5,
+        "largest_cell": 18,
+        "largest_unresolved": 18
+      },
+      "3": {
+        "cells": 90,
+        "decision_ready_cells": 90,
+        "decision_ready_worlds": 130,
+        "singleton_worlds": 69,
+        "largest_cell": 9,
+        "largest_unresolved": 0
+      },
+      "4": {
+        "cells": 90,
+        "decision_ready_cells": 90,
+        "decision_ready_worlds": 130,
+        "singleton_worlds": 69,
+        "largest_cell": 9,
+        "largest_unresolved": 0
+      },
+      "all_cells_sizes": {
+        "1": 69,
+        "2": 14,
+        "4": 1,
+        "9": 1,
+        "6": 1,
+        "3": 3,
+        "5": 1
+      },
+      "adaptive_cap_3": {
+        "dp_states": 670,
+        "policies": {
+          "worst": {
+            "first_query": "CBG",
+            "worst_queries": 4,
+            "mean_queries": 2.5076923076923077,
+            "mean_queries_exact": "163/65",
+            "worst_attempts": 12,
+            "mean_attempts": 6.269230769230769,
+            "query_count_histogram": {
+              "3": 49,
+              "4": 16,
+              "2": 50,
+              "1": 15
+            }
+          },
+          "mean": {
+            "first_query": "CBG",
+            "worst_queries": 4,
+            "mean_queries": 2.5076923076923077,
+            "mean_queries_exact": "163/65",
+            "worst_attempts": 12,
+            "mean_attempts": 6.269230769230769,
+            "query_count_histogram": {
+              "3": 49,
+              "4": 16,
+              "2": 50,
+              "1": 15
+            }
+          }
+        }
+      },
+      "nonadaptive_cap_3": {
+        "queries": 8,
+        "minimum_designs": 1,
+        "cheapest_among_min_count": [
+          "G",
+          "AG",
+          "BG",
+          "CG",
+          "ABG",
+          "ACG",
+          "BCG",
+          "CBG"
+        ],
+        "attempts": 19,
+        "terminal_level_tested": 45
+      },
+      "adaptive_cap_4": {
+        "dp_states": 1021,
+        "policies": {
+          "worst": {
+            "first_query": "CBG",
+            "worst_queries": 4,
+            "mean_queries": 2.5076923076923077,
+            "mean_queries_exact": "163/65",
+            "worst_attempts": 12,
+            "mean_attempts": 6.269230769230769,
+            "query_count_histogram": {
+              "3": 49,
+              "4": 16,
+              "2": 50,
+              "1": 15
+            }
+          },
+          "mean": {
+            "first_query": "CBG",
+            "worst_queries": 4,
+            "mean_queries": 2.5076923076923077,
+            "mean_queries_exact": "163/65",
+            "worst_attempts": 12,
+            "mean_attempts": 6.269230769230769,
+            "query_count_histogram": {
+              "3": 49,
+              "4": 16,
+              "2": 50,
+              "1": 15
+            }
+          }
+        }
+      },
+      "nonadaptive_cap_4": {
+        "queries": 8,
+        "minimum_designs": 1,
+        "cheapest_among_min_count": [
+          "G",
+          "AG",
+          "BG",
+          "CG",
+          "ABG",
+          "ACG",
+          "BCG",
+          "CBG"
+        ],
+        "attempts": 19,
+        "terminal_level_tested": 6435
+      }
+    }
+  },
+  "full_permutation_trace_cells": 130,
+  "length2_witness": [
+    {
+      "family": [
+        "\u2205",
+        "A",
+        "AB",
+        "ABC",
+        "ABCG"
+      ],
+      "optimal": [
+        "ABCG"
+      ],
+      "observed_short": {
+        "G": 0,
+        "AG": 0,
+        "BG": 0,
+        "CG": 0
+      }
+    },
+    {
+      "family": [
+        "\u2205",
+        "A",
+        "AB",
+        "ABC",
+        "ABG",
+        "ABCG"
+      ],
+      "optimal": [
+        "ABG"
+      ],
+      "observed_short": {
+        "G": 0,
+        "AG": 0,
+        "BG": 0,
+        "CG": 0
+      }
+    }
+  ],
+  "pairwise_overlap_witness": [
+    {
+      "family": [
+        "\u2205",
+        "A",
+        "B",
+        "AB",
+        "C",
+        "AC",
+        "BC",
+        "ABC",
+        "AG",
+        "BG",
+        "ABG",
+        "ACG",
+        "BCG",
+        "ABCG"
+      ],
+      "optimal": [
+        "AG",
+        "BG"
+      ]
+    },
+    {
+      "family": [
+        "\u2205",
+        "A",
+        "B",
+        "AB",
+        "C",
+        "AC",
+        "BC",
+        "ABC",
+        "AG",
+        "ABG",
+        "CG",
+        "ACG",
+        "BCG",
+        "ABCG"
+      ],
+      "optimal": [
+        "AG",
+        "CG"
+      ]
+    },
+    {
+      "family": [
+        "\u2205",
+        "A",
+        "B",
+        "AB",
+        "C",
+        "AC",
+        "BC",
+        "ABC",
+        "BG",
+        "ABG",
+        "CG",
+        "ACG",
+        "BCG",
+        "ABCG"
+      ],
+      "optimal": [
+        "BG",
+        "CG"
+      ]
+    }
+  ]
+}

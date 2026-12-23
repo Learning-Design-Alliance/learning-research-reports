@@ -1,0 +1,3411 @@
+# Limitations register (docs/specs/RELEASE-REPORT-FORMAT.md, section 20); seeded 7 Dec 2026 by board/limitations.py --seed
+# from learning-model-2026 1.1.0 and 1.0.0, section 7. Every seed is unassessed and in triage: link, size and give guidance here.
+schema: limitations-register/1
+limitations:
+- id: LIM-0001
+  statement: Model-graded targets (Disclosure 8, in part).
+  validity: construct
+  kind: coder-or-reference-gap
+  kind_basis: keyword rule /single-reader|model-graded|graded by|coded by|one AI session/ (board/limitations.py KIND_RULES)
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '8'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.1'
+    line: 1932
+    release: learning-model-2026@1.1.0
+  text: '**Model-graded targets (Disclosure 8, in part).** The evidence grade of each target''s band was set by two language
+
+    models from different model families, each blind to the model''s output, reconciled by a fixed rule. No human reference
+
+    sample has been coded, so the grades are not validated against a human reader. They order the targets by how firmly
+
+    their sources support them; they are not evidence that a band is right. A human coding panel is listed as optional
+
+    future work.'
+  triage: true
+- id: LIM-0002
+  statement: The rival-audit codes are single-reader (Disclosure 8).
+  validity: construct
+  kind: coder-or-reference-gap
+  kind_basis: keyword rule /single-reader|model-graded|graded by|coded by|one AI session/ (board/limitations.py KIND_RULES)
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '8'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.1'
+    line: 1938
+    release: learning-model-2026@1.1.0
+  text: '**The rival-audit codes are single-reader (Disclosure 8).** One AI session made every code in the audit of rival
+
+    explanations: whether each rival''s parts are present, partly present or absent in the simulator, how buildable each is,
+
+    and which targets could see it. No second coder and no human reference sample checked them. They describe the work
+
+    done. They are not used here as evidence for or against any rival, and they are not used as a predictor, target or
+
+    gate until a blind second reader has coded a sample. The same holds for the grades that ordered the fixes before the
+
+    freeze by their likely effect on design advice.'
+  triage: true
+- id: LIM-0003
+  statement: No expertise reversal before version 1's worked-example cost (Disclosure 10).
+  validity: construct
+  kind: model-defect
+  kind_basis: keyword rule /not right|does not represent|fades more slowly|no expertise reversal|barely shown/ (board/limitations.py
+    KIND_RULES)
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '10'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.1'
+    line: 1945
+    release: learning-model-2026@1.1.0
+  text: '**No expertise reversal before version 1''s worked-example cost (Disclosure 10).** In the published pattern, assistance
+
+    that helps novices hurts learners who already know the material. In the version tested before the worked-example cost
+    of Disclosure 22 was adopted, assistance still helped the top
+
+    third by prior attainment. The target statistic read above its band, which comes from Tetzlaff, Simonsmeier, Peters &
+    Brod (2025). The
+
+    only term that could make assistance hurt, a cost for reading worked steps the learner had already automated, could not
+
+    reverse the sign, because the relief from overload outweighed it even for the top third. The miss was in the model,
+
+    not in the statistic that read it: two independent readouts agreed exactly, and every registered run since the target
+
+    was adopted read above the band. For novices the statistic read inside its band. That band is pooled across the ages of
+
+    Tetzlaff et al.''s (2025) studies. At the simulator''s ages the novices'' interval contains zero, but an interval that
+    wide is not evidence of no effect.
+
+    The pooled band was therefore kept as the novice target, and the target is recorded as not supported at these ages. The
+    worked-example cost adopted for version 1 reverses the sign for the top third and misses
+
+    the novice band instead: on the version 1 base the novice statistic reads below its band (Table 3a)
+
+    (Disclosure 22). The form of that cost follows Kalyuga and Sweller (2004), but the size of its charge is unsourced.'
+  triage: true
+- id: LIM-0004
+  statement: Value and achievement at age 9-10 (Disclosure 11).
+  validity: construct
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '11'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.1'
+    line: 1957
+    release: learning-model-2026@1.1.0
+  text: '**Value and achievement at age 9-10 (Disclosure 11).** The simulator ties how much a child values mathematics to
+    how
+
+    well they do in it a little too closely at about age ten. In the source''s Grade 4 sample, intrinsic value and a
+
+    concurrent mathematics test correlate 0.22 (Garon-Carrier et al., 2016); the band, projected to that study''s
+
+    instruments, is 0.168 to 0.271. On the base tested before the freeze, the simulator reads 0.281 (seed standard error
+
+    0.015) on that scale, as the expected correlation at the source''s reliabilities (value 0.78, test 0.81). On the version
+    1 base the final calibration recorded only the observed form of the statistic, 0.308 (0.016), and
+
+    found it above the same band (Section 5.2). The expected correlation at the source''s reliabilities was not recorded on
+
+    that base. The band itself is contested. A second source, the TIMSS 2023 longitudinal study, gives 0.123 [0.098, 0.168]
+    for
+
+    Grade 4, below the first source''s band. The two sources therefore disagree about where the target lies, and the
+
+    simulator reads above both. A refit that had
+
+    this target in its objective, fitted to the union of the two sources'' bands, left the miss in place.'
+  triage: true
+- id: LIM-0005
+  statement: A learner's fit to a rich task now varies between sittings (Disclosure 13).
+  validity: construct
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '13'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.1'
+    line: 1968
+    release: learning-model-2026@1.1.0
+  text: '**A learner''s fit to a rich task now varies between sittings (Disclosure 13).** In the version tested before the
+    freeze, a learner''s fit to a particular rich task was almost entirely stable from one
+
+    sitting to the next. In a crossed person-by-task-by-occasion design on the simulator''s own rich tasks, the
+
+    person-by-task variance was about 41 times the variance that changes between occasions. In the published studies of that
+    design it is about half of it. It is 0.51 in the report version of Shavelson, Baxter
+
+    and Gao''s (1993) study (Shavelson, Gao & Baxter, 1993), and 0.52 on a second design over the same students'' data
+
+    (Shavelson, Ruiz-Primo and Wiley, 1999). Students also changed the procedures they used from one occasion to the next
+
+    (Ruiz-Primo, Baxter and Shavelson, 1993). Version 1 adds a term for the approach a learner takes to a task on a given
+
+    day, drawn afresh for each learner, task and day, and sized by formula to the 0.51 ratio; with it the simulator reads
+
+    0.47. Of the 414 simulator statistics, only the four rich-task statistics move: the person-by-task share of
+
+    single-occasion score variance rises from 0.58 to 0.82, inside its band of 0.45 to 0.85, and no target''s verdict
+
+    changes. The size rests on two analyses of one group of fifth- and sixth-grade students, of 26 students in the first
+
+    design and 27 in the second, which report no standard errors.'
+  triage: true
+- id: LIM-0006
+  statement: Item memory's short boost fades more slowly than the corpus it was sized on (Disclosure 12).
+  validity: construct
+  kind: data-gap
+  kind_basis: keyword rule /\bcorpus\b|one dataset|\bdata\b|held-out/ (board/limitations.py KIND_RULES)
+  affects:
+    claims: []
+    targets: []
+    mechanisms:
+    - item-memory
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '12'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.1'
+    line: 1980
+    release: learning-model-2026@1.1.0
+  text: '**Item memory''s short boost fades more slowly than the corpus it was sized on (Disclosure 12).** The simulator''s
+    short
+
+    item boost (Disclosure 2) halves in about 20 hours. In the analysis of the corpus it was sized on, the item gain''s fitted
+    half-life is 13.9 hours [9.7, 18.8]. After
+
+    correcting for that analysis''s own upward bias, which was measured by planting a known half-life, it is about 9.6 to
+
+    11.6 hours [6.7, 15.6]. The simulator''s value lies above the corpus value on either
+
+    scale. It was not re-tuned, for four reasons. The correction rests on one planted value. The analysis states that its
+
+    half-lives describe curves rather than the parameters of a memory model. The boost''s size and its duration were sized
+
+    together. And the second corpus points the other way (an item half-life of 91 hours [56, 144]). A re-tune would move the
+    item-memory
+
+    statistics and the advice that depends on item memory after the targets were scored.'
+  triage: true
+- id: LIM-0007
+  statement: Familiarity fades more slowly than recall, by a judgement (Disclosure 14).
+  validity: construct
+  kind: model-defect
+  kind_basis: keyword rule /not right|does not represent|fades more slowly|no expertise reversal|barely shown/ (board/limitations.py
+    KIND_RULES)
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '14'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.1'
+    line: 1989
+    release: learning-model-2026@1.1.0
+  text: '**Familiarity fades more slowly than recall, by a judgement (Disclosure 14).** In the simulator, familiarity, which
+
+    lets a learner recognize a right answer among options, fades three times more slowly than recall. No source gives this
+
+    ratio, and the literature does not settle its direction. The review the setting cites (Yonelinas, 2002) gives a different
+    reading at each delay:
+
+
+    | Delay | What the review reports |
+
+    |---|---|
+
+    | a few seconds | familiarity falls while recollection holds |
+
+    | up to seven days | the two fall at comparable rates |
+
+    | months | recollection often falls more, which the review cautions may be a floor effect |
+
+    | five weeks (one study it reviews) | familiarity falls faster |
+
+
+    At the simulator''s timescale,
+
+    days to months, the best-supported reading is therefore a ratio of about 1.
+
+
+    The value 3 is kept as a judgement, under a rule written before the check was run: keep the value if setting the ratio
+
+    to 1 moves no tuned or held-out target into or out of its band. The check was read on two bases, and the value 3 was kept.
+    The table gives what setting
+
+    the ratio to 1 did on each.
+
+
+    | Base | What a ratio of 1 did |
+
+    |---|---|
+
+    | the simulator''s own defaults, over ten seeds paired with base runs of the same code | no target changed verdict (67
+    could be compared; 14 of the 81 could not be computed), and no statistic moved by three base-run standard deviations,
+    although the setting does reach the statistics that read familiarity |
+
+    | the same | two held-out statistics that the setting drives missed their bands under both values, so the setting is not
+    what makes them miss: the standardized gap between multiple-choice and constructed-response scores on the same items,
+    and the correlation of mathematics scores from fall to spring |
+
+    | the base in use when the check was run, before the quitting curve (Disclosure 15) and the defaults of Disclosures 20
+    to 22 joined it | one tuned target crossed its band''s edge: the rate of help-seeking after an error among learners of
+    low prior attainment went from 0.1984 to 0.2003, against an upper edge of 0.20 and a base standard error of 0.002; nothing
+    else moved by three base standard deviations |'
+  triage: true
+- id: LIM-0008
+  statement: A wrong answer followed by the answer keeps one study's worth of fact memory (Disclosure 16).
+  validity: construct
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '16'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.1'
+    line: 2013
+    release: learning-model-2026@1.1.0
+  text: '**A wrong answer followed by the answer keeps one study''s worth of fact memory (Disclosure 16).** In version 1,
+    a fact
+
+    answered wrongly and then shown the answer keeps the memory stability of one study session, which is less than a
+
+    correct recall gives. That order comes from Kornell, Hays and Bjork (2009), and the simulator keeps it for new and for
+
+    already-studied facts across its whole grid of settings. Two parts of the rule are judgements rather than sourced
+
+    sizes. First, the rule gives exactly one study''s worth. That matches the equality of the two conditions in their Experiment
+    2,
+
+    not the advantage of 9 to 21 percentage points that a failed attempt had over study in their Experiments 1 and 3 to 6.
+    Second, a correct first answer on a fact never studied counts as a study followed by a success, which keeps the fact
+
+    for about 96 days. Only the order of that case has a source. It occurs in about 115 of 30,000 cells (a learner and a
+
+    fact) per seed. Kornell et al. tested undergraduates on items never studied before, so applying the order to facts
+
+    already studied is an extrapolation. On the base the rule was tested on, no tuned or held-out target and no known
+
+    answer changed verdict.'
+  triage: true
+- id: LIM-0009
+  statement: Pretesting uses a size scaled for children, and the productive-failure check drifts (Disclosure 17).
+  validity: construct
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '17'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.1'
+    line: 2024
+    release: learning-model-2026@1.1.0
+  text: '**Pretesting uses a size scaled for children, and the productive-failure check drifts (Disclosure 17).** In version
+    1,
+
+    a failed attempt before study raises the gain from that study by 0.112. This is the adult size taken from adult
+
+    studies of pretesting, 0.317, multiplied by 0.355, the ratio of the children''s effect to the adults'' in a meta-analysis
+
+    of the prequestion effect (St. Hilaire, Chan & Ahn, 2024). Its authors do not treat that age moderator as robust, and
+
+    the children''s interval includes zero. Every simulated learner is aged 8.5 to 10.55, so a size scaled by age and this
+
+    single value are the same thing here; a population over 12 would need the scaling itself, which the code does not hold.
+
+    With this size, the pretesting known answer reads g = 0.152 (it read 0.126 before), still about a third of its
+
+    published size of 0.45 (Richland, Kornell & Kao, 2009). The productive-failure known answer drifts from g = −0.053 to
+
+    −0.017 and still passes, and no tuned or held-out target changed verdict. Two studies of children suggest a form in which
+    the gain applies only when a prequestion on an item is followed by
+
+    its answer (Carneiro, Lapa & Finn, 2018; de Lima & Jaeger, 2020). That form could not be expressed, because the
+
+    pretest of the pretesting check and the problem solving before instruction of the productive-failure check compile to
+
+    the same operation in the simulator.'
+  triage: true
+- id: LIM-0010
+  statement: Fact memory's growth after a success is set by a fit, and the testing-effect band excludes its source's own size
+    (Disclosure 18).
+  validity: construct
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '18'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.1'
+    line: 2037
+    release: learning-model-2026@1.1.0
+  text: '**Fact memory''s growth after a success is set by a fit, and the testing-effect band excludes its source''s own size
+
+    (Disclosure 18).** In version 1''s fact memory, a successful recall multiplies a fact''s stability by 15, and one study
+
+    leaves a fact with a stability of 6.75 days. No source gives either value. Both were set by a fit: the settings on a
+
+    grid that came closest to Roediger and Karpicke''s (2006) five retention ratios at one week, subject to the testing
+
+    effect''s standardized difference (d) lying between 0.30 and 0.80. The registered band of the testing-effect target is
+
+    0.20 to 0.90, and Roediger and Karpicke''s own d at one week in their Experiment 2 is 1.26, outside it. Fitted to the
+
+    source alone, the settings would put the target''s d at 1.05 to 1.3, also outside the band, so the band, not the
+
+    source, chose the settings. On the base the fit was adopted on, before the defaults of Disclosures 20 to 22 joined it,
+
+    the target reads d = 0.779 (standard error 0.012), inside its band.
+
+    Every ordering of the conditions at one week is the source''s, but the conditions that restudy without testing read
+
+    higher than the source and the condition tested repeatedly reads lower.'
+  triage: true
+- id: LIM-0011
+  statement: Split attention is barely shown (Disclosure 19).
+  validity: construct
+  kind: known-answer-failure
+  kind_basis: keyword rule /known answer|known-answer|battery/ (board/limitations.py KIND_RULES)
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '19'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.1'
+    line: 2049
+    release: learning-model-2026@1.1.0
+  text: '**Split attention is barely shown (Disclosure 19).** In the split-attention known answer, learners who study a worked
+
+    example with its parts integrated beat learners who study the same example split across two places by g = +0.011
+
+    (standard error 0.005) ten days later. The reference is the size for children, g = 0.46 (standard error 0.24): all
+
+    three arms of Mwangi and Sweller''s (1998) Experiments 2 and 3, pooled by inverse variance, which are the only evidence
+
+    at these ages and this delay. With the storage setting of Disclosure 21, before the sleep and worked-example defaults
+
+    of Disclosures 20 and 22 joined the base, the check reads z = −1.87 against it. Ginns''s (2006) meta-analytic size for
+
+    material high in element interactivity, d = 0.78 [0.69, 0.87], stays as the reference for adults; it codes neither the
+
+    delay nor the learners'' expertise. Version 1 states this miss and does not fix it. Two forms were fitted, a different
+
+    reading of split presentation and a cost of its own for split attention, and neither reached the published size; a
+
+    rival in which the cost comes from extraneous design was tested and disfavored. A likely cause is that one
+
+    worked-example session stores too little for a delayed check: a gap in practice accuracy of g = 0.75 to 0.90 becomes a
+
+    gap of 0.23 to 0.28 ten days later. The storage setting of Disclosure 21 did not move this check. Self-explanation is
+    not represented in version 1, because Mwangi and Sweller''s arms disagree about it. With
+
+    self-explanation, d was 1.36 in Experiment 2 and −0.34 in Experiment 3; without it, 0.43 in Experiment 3. A switch for
+
+    it waits for a source that sizes self-explanation by format.'
+  triage: true
+- id: LIM-0012
+  statement: Further limits of memory and forgetting (Disclosure 24, in part).
+  validity: construct
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '24'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.1'
+    line: 2064
+    release: learning-model-2026@1.1.0
+  text: '**Further limits of memory and forgetting (Disclosure 24, in part).** Four further limits of the memory process models
+    were found in the triage before version 1 and are stated rather
+
+    than fixed.
+
+
+    | Limit | In the simulator | In the sources |
+
+    |---|---|---|
+
+    | a failed retrieval of a knowledge component with the answer shown | shortens that knowledge component''s half-life instead
+    of acting at least as a study, so its effective half-life is about 20 days; a correction is built and switched off (facts
+    have their own correction, Disclosure 16) | about six and a half months in the literature |
+
+    | the stability an item keeps after a lapse | half, so lapses are milder in the simulator | a share of 0.1 to 0.3 in the
+    open-source FSRS scheduler |
+
+    | the forgetting floor | a share of the peak level of knowledge | every source measures it as a share of the gain above
+    prior knowledge |
+
+    | the spacing known answer at equal dose | not reached at any of 35 settings of the mapping from practice to memory, nor
+    by any of the 13 storage rivals of Disclosure 21 | this is a miss of the model''s form, not of its tuning |'
+  triage: true
+- id: LIM-0013
+  statement: Effort, value, goals and self-concept (Disclosure 24, in part).
+  validity: construct
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms:
+    - carry-over
+    glossary:
+    - V8E2_A
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '24'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.1'
+    line: 2074
+    release: learning-model-2026@1.1.0
+  text: '**Effort, value, goals and self-concept (Disclosure 24, in part).** Four limits of the motivational process models
+    are stated. The first concerns effort. In the version tested before
+
+    the freeze, the effort state carried over from day to day with a half-life of ten school days. The published
+
+    carry-over, from experience-sampling studies of adolescents, halves within one session. Version 1 replaces it with a
+
+    short-lived state that carries 0.21 of itself to the next school day, whose own limits Disclosure 38 states. The
+
+    second concerns value. Value is one weekly state that follows a first-order autoregressive process. It therefore
+
+    cannot represent variation within a person at the scale of days and at the scale of months at once, and the statistic
+
+    for that variation stays at its lowest possible value. Goals barely move at any setting of their scale, so the simulator
+    does not reach the
+
+    targets for change in goals. And the self-concept constant `V8E2_A` cannot move the far-domain rows of the
+
+    dimensional-comparison targets (how achievement in one subject shapes self-concept in another) at any value from 0.15
+
+    to 0.40. Effort''s dynamics over weeks are also untested, because no corpus to hand records weekly effort at these ages.'
+  triage: true
+- id: LIM-0014
+  statement: Two targets in options and discussion (Disclosure 24, in part).
+  validity: construct
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '24'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.1'
+    line: 2085
+    release: learning-model-2026@1.1.0
+  text: '**Two targets in options and discussion (Disclosure 24, in part).** Two targets that would distinguish rival accounts
+
+    left to a later version were missed on the base of the triage before version 1. Neither has been read on the version 1
+    base, and the first miss does not hold on a later base.
+
+
+    | Target | What it requires | Readings |
+
+    |---|---|---|
+
+    | the share of wrong answers that are systematic | a rise with attainment of at least 0.15 from the bottom third to the
+    top third | 0.094 on the triage''s base; on a later base, before the defaults of Disclosures 20 to 22 joined it, 0.239,
+    and 0.312 with the measured quitting curve, so the miss does not hold there; not read on the version 1 base |
+
+    | switches of answer during peer discussion of concept questions | switches from a wrong answer to a right one outnumber
+    switches from right to wrong at least fivefold | 2.18 on the triage''s base; not read again for this paper |'
+  triage: true
+- id: LIM-0015
+  statement: 'Gaming the tutor: what three published readings can test (Disclosure 31).'
+  validity: construct
+  kind: data-gap
+  kind_basis: keyword rule /\bcorpus\b|one dataset|\bdata\b|held-out/ (board/limitations.py KIND_RULES)
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '31'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.1'
+    line: 2093
+    release: learning-model-2026@1.1.0
+  text: '**Gaming the tutor: what three published readings can test (Disclosure 31).** Three readings of the simulator''s
+    gaming of the tutor were compared with published values, and none changes version 1.
+
+
+    | Reading | Simulator | Published value | What follows |
+
+    |---|---|---|---|
+
+    | the correlation between performance-approach goals and hint harvesting | not printed: a held-out target | a band from
+    Baker et al. (2008) | the band cannot tell the simulator''s link from no link at all, so the setting is left as it is
+    |
+
+    | how stable a learner''s rate of gaming of either kind is, as a split-half reliability at 120 attempts a half | 0.934
+    [I3 0.928, 0.940] | 0.973 (Muldner, Burleson, Van de Sande & VanLehn, 2011) | a report-only target, not a calibration
+    target, until the unit (an attempt against a problem) and the matched count are checked against that paper |
+
+    | the correlation between frustration and gaming | 0.382, and 0.294 with the link from frustration to gaming switched
+    off | a band around Baker et al.''s 0.228 | inside the band, but a gamed attempt counts as an error in the measure of
+    frustration; the link is therefore tested by a within-learner reading of frustration before gaming starts, not by this
+    band |'
+  triage: true
+- id: LIM-0016
+  statement: The fall-to-spring correlation is read on the scale its source implies (Disclosure 39).
+  validity: construct
+  kind: data-gap
+  kind_basis: keyword rule /\bcorpus\b|one dataset|\bdata\b|held-out/ (board/limitations.py KIND_RULES)
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '39'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.1'
+    line: 2101
+    release: learning-model-2026@1.1.0
+  text: '**The fall-to-spring correlation is read on the scale its source implies (Disclosure 39).** The band of the held-out
+
+    target for the correlation between fall and spring mathematics scores is the observed correlation of
+
+    tests whose reliability is 0.95 to 0.98 (NWEA, 2026). The simulator''s own 40-item sitting had a reliability of about
+    0.86 to 0.89
+
+    before the motivation stack joined the base, and about 0.81 after it, so the observed band cannot be reached whatever
+    the simulated learners do. Version 1 therefore reads the target corrected
+
+    for the reliability of both sittings, against the source''s band converted to the same scale. The observed reading fell
+    when the motivation stack joined the base, partly because the sitting''s reliability fell and
+
+    partly because learners'' ranks became less stable. An earlier diagnosis put it all down to reliability. That diagnosis
+
+    rested on a construct whose detection floor had failed, and an independent review corrected it.'
+  triage: true
+- id: LIM-0017
+  statement: The shape of forgetting over long gaps is not right on the 1.1.0 base (new in version 1.1.0).
+  validity: internal
+  kind: model-defect
+  kind_basis: keyword rule /not right|does not represent|fades more slowly|no expertise reversal|barely shown/ (board/limitations.py
+    KIND_RULES)
+  affects:
+    claims: [CLM-tuned-findings-1-1-0]
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: [simulation/consolidation]
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.1.0
+  version_resolved: null
+  guidance: 'Quoted from the source: "Any result of the simulator that reads material months after it was taught is affected."'
+  need: null
+  disclosure: []
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2111
+    release: learning-model-2026@1.1.0
+  text: '**The shape of forgetting over long gaps is not right on the 1.1.0 base (new in version 1.1.0).** A study made after
+    the 1.1.0
+
+    base was fixed simulated a seven-week course and read how much of the gain taught in it the simulated learners keep
+
+    30, 90, 180 and 365 days after it ends, on ten fresh seeds. The course keeps 0.79, 0.55, 0.38 and 0.21 of its taught
+
+    gain. A review of what students keep from courses (Semb & Ellis, 1994, Table 2), with each study''s gain adjusted for
+
+    its pretest, gives 0.53 to 0.86 at about 90 days, 0.49 to 0.81 at 180 and 0.42 to 0.70 at 365. The simulated course
+
+    lies inside at 90 days, near the lower edge, and below the range at 180 and 365 days. Almost all of a lesson''s gain
+
+    sits in the short-lived part of memory under the 1.1.0 base''s form of forgetting, which loses it once its stability is
+
+    passed; version 1''s form kept more. Any result of the simulator that reads material months after it was taught is
+
+    affected; among this paper''s results that includes the loss over the summer break, a tuned target that stays inside
+
+    its band. A further tuned target, added after these readings, points the other way on a
+
+    different measure: in one tutor''s logs (KDD Cup 2010 Bridge to Algebra 2008-09) accuracy on a skill falls by 0.109
+
+    after a gap of 60 days or more, and on spent seeds the 1.1.0 base falls by about half that, outside the band on every
+
+    seed: 0.051 against a band of 0.072 to 0.17 (LearnerSim decision D0072). That target was not in version 1.1.0''s count
+
+    of 28 scored tuned targets (its Section 5.2), because the calibration''s readout did not compute it then; the readout
+
+    version 1.2.0 reads computes it, and it is one of the six of the 32 scored tuned findings outside their bands (version
+
+    1.2.0, Section 5.1; -0.049 against a band ending at -0.072). The two readings measure different things, the gain from a whole course and practice
+
+    on a skill already in review, and together they say that the shape of forgetting over weeks to months is not yet right.
+
+    Source: `code/studies/simulation/consolidation/` (README and `out/consolidation.json`, the arm named BASE).'
+  triage: true
+- id: LIM-0018
+  statement: Spacing and productive failure on the 1.1.0 base (new in version 1.1.0).
+  validity: internal
+  kind: known-answer-failure
+  kind_basis: keyword rule /known answer|known-answer|battery/ (board/limitations.py KIND_RULES)
+  affects:
+    claims: [CLM-known-answer-battery-1-1-0]
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: [simulation/release-1-1-0-reread, simulation/consolidation, simulation/battery-level]
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.1.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure: []
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2129
+    release: learning-model-2026@1.1.0
+  text: '**Spacing and productive failure on the 1.1.0 base (new in version 1.1.0).** Two designs of the known-answer battery
+
+    that version 1''s base passed fail on the 1.1.0 base (Table 3). A diagnostic on the same seeds switched the base''s
+
+    changes off one at a time and found that the change in the form of forgetting, with the fix of its defect, is the step
+
+    that loses both, and that the later fit of practice accuracy turns productive failure into a clear benefit. It also
+
+    found that spacing was never near its source''s size on any base: at the battery''s delayed test spaced practice leads
+
+    heavy massed practice by 0.003 in proportion correct on the 1.1.0 base and 0.006 on version 1''s settings, against 74%
+
+    and 49% correct a week later in the source (Rohrer & Taylor, 2007). The battery''s arms answer at 0.12 to 0.37 correct,
+
+    against 0.42 to 0.81 in its sources, so every contrast is compressed near the floor. Read with each arm given the dose
+
+    at which its first check matches its source''s accuracy, a design made for the study above and not the battery''s
+
+    registered design, spacing reads g = 0.26 [0.25, 0.28] on the 1.1.0 base, still below its band of 0.4 to 1.5, and
+
+    productive failure still shows a benefit, g = 0.07 [0.03, 0.10]. For spacing the registered level was set in advance
+
+    as unreachable and was not met, so its reading is not at its source''s accuracy; and that design''s other contrasts,
+
+    which are not reported here, do not all agree with the battery. Source:
+
+    `code/studies/simulation/release-1-1-0-reread/` (README and `out/triage-ka.json`) and
+
+    `code/studies/simulation/consolidation/out/consolidation.json`.'
+  triage: true
+- id: LIM-0019
+  statement: Retention from one day to two weeks (new in version 1.1.0).
+  validity: internal
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: [models/e3-gap-decomposition, simulation/consolidation]
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.1.0
+  version_resolved: null
+  guidance: 'Quoted from the source: "this version does not repair the miss."'
+  need: null
+  disclosure: []
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2145
+    release: learning-model-2026@1.1.0
+  text: '**Retention from one day to two weeks (new in version 1.1.0).** Four tutor corpora (EDM Cup 2023, ASSISTments 2012-13,
+
+    KDD Cup 2010 Bridge to Algebra 2006-07 and XES3G5M; Table 1) give a band for how much accuracy on a skill falls when the
+
+    gap since it was last practiced grows from one day to 3, 7, 14 and 30 days, pooled across the four. The 1.1.0 base
+
+    falls by 0.084 at 7 days, against a band of 0.009 to 0.052, and by 0.090 at 14 days, against 0.015 to 0.088, so it
+
+    lies outside at both. The other forms of memory tried in the consolidation study fell by nearly the same amount, but
+
+    they were read before the fix to its switch described below and are not reported, so they suggest rather than show
+
+    that the cause is not the form of forgetting. A diagnostic places the cause in what the simulated curriculum practices:
+    after a gap
+
+    of one or two school days learners are almost always practicing the component being taught, and after four or more,
+
+    review, which they answer less accurately. The band''s corpora are not conditioned on the same distinction, so this
+
+    version does not repair the miss; the simulator''s clock also counts school days only, with no forgetting or practice
+    on
+
+    weekends and holidays. Source: the band, `code/studies/models/e3-gap-decomposition/out/bands-1d.json`; the readings,
+
+    `code/studies/simulation/consolidation/out/consolidation.json` (`band_1d`).'
+  triage: true
+- id: LIM-0020
+  statement: A candidate repair is under test, off by default (new in version 1.1.0).
+  validity: internal
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.1.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure: []
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2158
+    release: learning-model-2026@1.1.0
+  text: '**A candidate repair is under test, off by default (new in version 1.1.0).** The LearnerSim repository at the pinned
+
+    commit holds a switch, off by default, that moves a share of each fall of the short-lived trace into the lasting part
+
+    of memory, with the strength conserved, and two rival rules for the same transfer. It is a candidate repair of the
+
+    first limitation above, the loss of a course''s gain, and of the two battery failures. A first study of it was read before
+    a fix to the switch''s rules in the simulator (which
+
+    made one rule''s result depend on how often the simulator reads memory, and let another raise the share kept), so its
+
+    readings are superseded and are not reported here; it is to be run again. The switch is not part of the 1.1.0 base,
+
+    and no result in this paper uses it. The programme adopts a change into the base only when nothing it is judged on
+
+    gets worse, which needs the repaired readings and a refit of the tuned settings with the switch on. The fix leaves the
+
+    base unchanged: with the switch off the simulator gives the same output, and the base''s digest is the same.'
+  triage: true
+- id: LIM-0021
+  statement: Design advice is simulator output, not an intervention claim (Disclosure 7).
+  validity: internal
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: [CLM-scoped-mastery-claim]   # 11 Dec 2026: named by its certainty downgrade (corrections-1.2.0-cards-3, N10)
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '7'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2168
+    release: learning-model-2026@1.1.0
+  text: '**Design advice is simulator output, not an intervention claim (Disclosure 7).** When the simulator says one design
+
+    beats another, it reports what the simulated learners did under the simulator''s assumptions. It is not evidence that
+    the
+
+    design would cause the same difference in real learners. The program has ruled claims about what an intervention
+
+    causes out of scope until an attribution test passes, and that test has no targets yet (no randomized completion
+
+    target, no non-monotonicity target, no pooled-bound target), so it cannot pass. The known answers check the simulator
+
+    against published effects (Section 4.3); they do not validate its advice for other designs. On the version 1 base
+
+    every design the battery scores has its published direction, but spacing at equal dose and interleaving read far below
+
+    their published sizes, and one known answer cannot be expressed. On the 1.1.0 base spacing at equal dose shows no
+
+    detectable effect and productive failure has the wrong sign (Section 5.2), and the design advice of Section 5.3, which
+
+    was read on version 1''s base, has not been read again on it: an advice that ranks spaced retrieval rests on a
+
+    mechanism that the 1.1.0 base''s battery does not show.'
+  triage: true
+- id: LIM-0022
+  statement: Known answers that cannot be read as scored (Disclosure 24, in part).
+  validity: internal
+  kind: known-answer-failure
+  kind_basis: keyword rule /known answer|known-answer|battery/ (board/limitations.py KIND_RULES)
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '24'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2180
+    release: learning-model-2026@1.1.0
+  text: '**Known answers that cannot be read as scored (Disclosure 24, in part).** Four known answers cannot be read in the
+    way
+
+    the battery scores them. The testing effect at zero delay is reported only and decides nothing, because the simulator''s
+
+    retrieval condition gives feedback, unlike the test without feedback in its source (Roediger & Karpicke, 2006). The expected
+    sizes of the worked-example known answers come from adults tested in the same session as their
+
+    instruction (Kalyuga et al., 2001). The check reads learners aged 8 to 11 seven days later, so it is reported outside
+
+    the known-answer score. The productive-failure known answer is checked for sign only, because its source''s subgroup at
+
+    these ages prints an interval that excludes its own point estimate (Sinha & Kapur, 2021). And the model cannot express
+
+    learners who have mastered the procedures but not the choice of which one to use: under blocked practice, simulated
+
+    practice accuracy stays between 0.25 and 0.43, against 0.99 in Taylor and Rohrer (2010).'
+  triage: true
+- id: LIM-0023
+  statement: How the design advice is settled (Disclosure 24, in part).
+  validity: internal
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '24'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2189
+    release: learning-model-2026@1.1.0
+  text: '**How the design advice is settled (Disclosure 24, in part).** The advice rule treats a difference between two designs
+
+    as material only when it exceeds 0.05 standard deviations. That margin is a judgement, and on the version 1 base two
+
+    comparisons (A7 and A9) settle only because of it. The advice was also settled on one simulated world, the
+
+    version 1 base, with only the spread across seeds. Across the rival configurations of the world ensemble, the readings
+
+    of each configuration are reported beside the ensemble''s verdict, and none is used to give a configuration more
+
+    weight (Section 4.5).'
+  triage: true
+- id: LIM-0024
+  statement: How far the advice moves with settings left out of the ensemble (Disclosure 28).
+  validity: internal
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary:
+    - ANSWER_AI_P
+    - CHOOSE_COMPOSITE
+    - CHOOSE_NEWEST
+    - G_LESSON
+    - G_STAB
+    - G_UNANCHORED
+    - MIS_K
+    - NOTICE_K
+    - PROF_RATE
+    - SC_MAX
+    - SKIP_PAV
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '28'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2196
+    release: learning-model-2026@1.1.0
+  text: '**How far the advice moves with settings left out of the ensemble (Disclosure 28).** The world ensemble is the
+
+    model''s uncertainty analysis: running the simulator across the settings and rival forms that are still uncertain
+
+    shows how much a conclusion depends on them (Section 4.5). Some settings were left out of that analysis. Their effect
+
+    on the design advice was measured separately instead, and it was small: no recommendation reversed and no advice
+
+    label changed when any of them was moved. The table lists them, with the largest shift each produced in the three
+
+    comparisons that the earlier readings had left open at some setting (A6, A7 and A9).
+
+
+    | Setting left out | Code name | Values read (version 1''s value) | A6 | A7 | A9 | Recommendation reversed |
+
+    |---|---|---|---|---|---|---|
+
+    | How sharply the chance of noticing that a knowledge component applies falls with distance from the taught context |
+    `NOTICE_K` | 4 and 16 (8) | 0.015 | 0.058 | 0.032 | no |
+
+    | How much teaching or discussion that addresses a misconception weakens it | `REFUTE` | 0.1 and 0.4 (0.2) | 0.016 | 0.073
+    | 0.030 | no |
+
+    | How strongly performance-avoidance goals make a learner skip assigned work | `SKIP_PAV` | 0.3 and 1.2 (0.6 when read)
+    | 0.016 | 0.047 | 0.037 | no |
+
+    | How strongly a misconception wins over the correct method on a trap item | `MIS_K` | 2 and 8 (4) | 0.017 | 0.073 | 0.027
+    | no |
+
+    | The chance of using a newly found shortcut at the next opportunity | `PK0` | 0.053 and 0.182 (0.10) | 0.023 | 0.059
+    | 0.009 | no |
+
+    | The ceiling of the cue raised by a teacher who knows the misconception | `SC_MAX` | 0.8 and 3.2 (1.6) | 0.018 | 0.071
+    | 0.034 | no |
+
+    | The chance that an answer handed to the learner (by an answer tool, a friend or a parent) is right | `ANSWER_AI_P` |
+    0.905 and 0.974 (0.95) | 0.019 | 0.084 | 0.033 | no |
+
+    | The share of a lesson''s gain kept when the lesson is not anchored in what the learner knows | `G_UNANCHORED` | 1/15
+    and 2/9 (1/8) | 0.017 | 0.072 | 0.040 | no |
+
+    | The size of the gain from a lesson | `G_LESSON` | 0.175 and 0.7 (0.35) | 0.017 | 0.076 | 0.036 | no |
+
+    | How fast a newly found shortcut becomes accurate | `PROF_RATE` | 0.025 and 0.1 (0.05) | 0.018 | 0.064 | does not reach
+    | no |
+
+    | How fast a learner tires within a session (a default of the design tool) | `SLOT_TAU` | 0.025 and 0.10 per practice
+    slot (0.05) | 0.017 | 0.064 | 0.033 | no |
+
+    | The order of practice (a default of the design tool) | order | interleaved (blocked) | 0.013 | 0.054 | 0.025 | no |
+
+    | Whether hints are offered (a default of the design tool) | hints | off (on) | 0.017 | 0.083 | 0.037 | no |
+
+    | The learners'' prior attainment (a default of the design tool) | prior attainment | novice and advanced (mixed) | does
+    not reach | does not reach | 0.048 | no (A9 open at advanced) |
+
+    | The share of practice given to the newest knowledge component (a default of the design tool) | `CHOOSE_NEWEST` | 0.538
+    and 0.824 (0.7) | 0.019 | 0.072 | 0.031 | no |
+
+    | The share of practice items that combine knowledge components (a default of the design tool) | `CHOOSE_COMPOSITE` |
+    0.176 and 0.462 (0.3) | 0.016 | 0.077 | 0.045 | no |
+
+
+    *Each cell is a bound on how far the setting moved the comparison, in standard deviations of the outcome (g), over
+
+    31 spent seeds. It is the largest, over the values read, of the size of the comparison''s shift from the base plus
+
+    three standard errors of that shift (the Formally block below). "Does not reach" marks a comparison whose output did not
+    change at all when the setting
+
+    was moved. The advice rule counts a difference as material from 0.05. The first ten rows are inputs that the emulator
+    which screened the world ensemble left out. The last six are
+
+    convenience defaults of the tool that runs the design comparisons: values chosen by judgement that the comparisons use
+
+    unless they are changed. `SKIP_PAV` was 0.6 when these reads were made and is 0.53 in version 1
+
+    (Disclosure 38). Source: `code/studies/simulation/whole-model/diag/out/row403b/report.json`.*
+
+
+    The emulator left out twelve of the simulator''s inputs. Two of them, how much an item''s memory stability grows at a
+
+    successful retrieval (`G_STAB`) and its stability after the first success (`S0`), return to the ensemble; the other ten
+
+    are the table''s first ten rows. The design tool''s defaults stay outside the ensemble as convenience defaults. Each
+
+    setting was moved, one at a time, to both ends of its screening range, or for a default
+
+    to each alternative, and A6, A7 and A9 were read again at every one of these 34 ends.
+
+
+    The three largest bounds were 0.023 for A6 (`PK0` at its higher value), 0.084 for A7 (`ANSWER_AI_P` at its lower value)
+
+    and 0.048 for A9 (prior attainment set to advanced). A6 stayed at no material difference at every end. A9 stayed at no
+
+    material difference at every end but one. With the learners'' prior attainment set to advanced, A9 was open with its
+
+    sign not settled (g = −0.013 [I3 −0.056, +0.030]), within 0.06 of zero, and it is reported as open, not as a change.
+
+
+    These reads were made on the base before the three defaults of Disclosures 20 to 22 were adopted. On that base A7 read
+
+    open, with problem solving ahead. A7 settled with problem solving ahead at 16 of the 32 ends that reach it, stayed
+
+    open at the other 16, and reversed its sign at none. No advice label changed. Interactions between the settings were
+
+    not read.
+
+
+    <details class="formal"><summary>Formally: the shift, its bound and the labels in Disclosure 28</summary>
+
+
+    For a setting end *e*, a comparison *c* and a spent seed *s*, let Δ<sub>s</sub> = *g*<sub>e,s</sub> − *g*<sub>base,s</sub>,
+
+    the difference between the comparison''s standardized difference with the setting moved and on the base, paired on the
+
+    same seed. The shift is the mean of Δ<sub>s</sub> over the 31 seeds, and SE is its paired standard error. Each cell
+
+    of the table is max over the setting''s ends of |shift| + 3 SE. An end does not reach *c* when *c*''s per-seed raw
+
+    difference is bit-identical to the base''s on every seed. Each end''s label comes from its own 31 seeds by the advice
+
+    rule: I3 = *ḡ* ± 3 standard errors; arm ahead if I3 ≥ +0.05, no material difference if I3 lies inside (−0.05, +0.05),
+
+    reference ahead if I3 ≤ −0.05, and open otherwise. For a comparison settled on the base, a recommendation changes at
+
+    an end that settles in another class; for one open on the base, at an end that settles in the class of the opposite
+
+    sign or is open with the opposite sign clear.
+
+
+    </details>'
+  triage: true
+- id: LIM-0025
+  statement: A ninth comparison was held out of the advice and has returned to it (Disclosure 27).
+  validity: internal
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '27'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2260
+    release: learning-model-2026@1.1.0
+  text: '**A ninth comparison was held out of the advice and has returned to it (Disclosure 27).** A10 compares game-based
+
+    mastery practice of facts, spread over five sessions in two weeks, with one session of drill of fifteen rounds, at a
+
+    test 30 days later. On an earlier base, before the same-day rule of item memory, the motivation stack and the final
+
+    calibration''s settled changes joined it, A10 read g = −0.012, no material difference. A spaced schedule doing no better
+    than one massed session
+
+    after a month runs against the literature on spacing (Cepeda, Vul, Rohrer, Wixted & Pashler, 2008), so the comparison
+
+    was held out of the advice and diagnosed. The diagnosis found an artifact of the simulator''s fact memory: repeats on
+    the
+
+    same day grow a fact''s memory by the rule meant for reviews on different days. The drill arm was credited 6.15 log units
+    of memory stability a fact from its same-day repeats, where the open-source
+
+    FSRS-6 scheduler''s rule for same-day reviews credits none. The ceiling on recall at the delayed test then hid the
+
+    storage of both arms: 96% and 94% of their facts sat at it. With a same-day rule in FSRS-6''s form, A10 reads +5.46 [I3
+    +5.35, +5.56], mastery practice far ahead. The simulator
+
+    then reproduces the spacing effect of Cepeda et al.''s (2008) own design. The ratio of recall after an 11-day gap to
+
+    recall after no gap, at a 35-day test, is 1.67, inside the band of 1.2 to 2.5 set from that study, against 1.06
+
+    without the rule. The drill also gives 15 attempts a fact against the mastery arm''s 8.6, so exposure
+
+    differs between the arms as well. The registered verdict of the diagnosis was that its detection floor failed, because
+    one tolerance was set below the
+
+    precision at which the simulator stores memory. An amendment changed only that tolerance, and the registered verdict
+
+    is reported beside the amended one.
+
+
+    The same-day rule then joined the base, in a corrected form of FSRS-6''s rule, and A10 was read again under a rule
+
+    written before the re-read. It read mastery practice ahead on both bases since:
+
+
+    | Base | A10, g [I3] | Recall at 30 days, drill against mastery practice | Spacing ratio of Cepeda et al.''s (2008) design
+    (band 1.2 to 2.5) |
+
+    |---|---|---|---|
+
+    | before the final calibration | +4.92 [+4.82, +5.02] | 0.28 against 0.67 | 1.36 |
+
+    | with the rule for failures on the same day that the final calibration then added (Disclosure 38), which is the version
+    1 base (Table 4) | +4.26 [+4.14, +4.37] | not restated | 1.60 |
+
+
+    A10 has therefore returned to the advice: game-based mastery practice is ahead of one session of drill at a
+
+    month. Its size is not comparable with the other comparisons'', because the simulated learners vary very little on this
+
+    outcome, so the direction, not the size, is the advice. Two qualifications apply. The tolerance of one control was
+
+    registered again after the first re-read failed it, and the re-read used the same spent seeds as the reads before it.
+
+    The growth of fact memory between days was not refitted (Disclosure 33). On earlier bases it read differently. Before
+    the fact-memory corrections of Disclosures 16 and 18, it depended on a growth constant: mastery practice was
+
+    ahead below one value and drill ahead above it. After them, it depended on the fitted growth constant of Disclosure
+
+    18 instead (drill ahead at values of 7.5 and below, against the fitted 15), and on the session schedule. On that base,
+    schedules that compress or cut the sessions put the drill ahead (g = −0.118 and −0.224). The default,
+
+    equal and many-session schedules showed no material difference. A design that names a schedule of sessions therefore
+
+    states its session days.'
+  triage: true
+- id: LIM-0026
+  statement: Spacing's lead in the design advice, with quitting off and on (Disclosure 9).
+  validity: internal
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '9'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2294
+    release: learning-model-2026@1.1.0
+  text: '**Spacing''s lead in the design advice, with quitting off and on (Disclosure 9).** In the simulator, spaced retrieval
+
+    leads massed retrieval in test accuracy 30 days later whether or not simulated learners may quit a session, and
+
+    quitting adds about a quarter of the lead. With quitting off, spaced retrieval is ahead by +0.0362 (standard error
+
+    0.0012; g = +0.186 [+0.176, +0.197]) over 31 spent seeds at 400 learners each. With quitting on, it is ahead by +0.0482
+
+    (standard error 0.0012; g = +0.254). Quitting''s share of the lead is 0.25 [0.20, 0.29] with the measured quitting curve
+
+    and 0.24 [0.19, 0.28] without it. An earlier statement, that the lead came from quitting alone, described a base
+
+    version 1 no longer uses. Version 1 switches the measured quitting curve on (Disclosure 15), so the share with the curve
+
+    (0.25) is the one its default configuration corresponds to. These readings were made on an earlier base. On the version
+    1 base the lead is +0.0572 (standard error 0.0017; g = +0.366) with quitting on and +0.0505 (0.0011;
+
+    g = +0.316) with it off. Quitting therefore accounts for about 0.12 of the lead there, and that share''s interval was
+
+    not computed on this base.'
+  triage: true
+- id: LIM-0027
+  statement: Learners stop according to a quitting curve measured on one dataset (Disclosure 15).
+  validity: internal
+  kind: data-gap
+  kind_basis: keyword rule /\bcorpus\b|one dataset|\bdata\b|held-out/ (board/limitations.py KIND_RULES)
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '15'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2305
+    release: learning-model-2026@1.1.0
+  text: '**Learners stop according to a quitting curve measured on one dataset (Disclosure 15).** In version 1, a learner''s
+
+    chance of stopping a sitting after a failed attempt rises with how long they have been at it, and steps up after two
+
+    errors in a row. Both sizes come from the program''s own analysis of ASSISTments 2012-13 practice logs, which ships with
+
+    this release and is not published elsewhere. The analysis is a within-learner Mantel-Haenszel analysis, which estimates
+    one odds ratio pooled over strata (here,
+
+    each learner compared with themselves; Mantel & Haenszel, 1959). It gives an exponent of 0.433 [0.417, 0.450] for the
+
+    rise with position in the sitting, after correcting the estimator''s attenuation by planting a known exponent in
+
+    synthetic worlds. It gives an odds ratio of 1.20 for stopping after two errors in a row against one. The
+
+    simulator applies that step as a change in the log-odds of quitting, which is a different model from the one the odds
+
+    ratio was estimated in.
+
+
+    On the base in use when the curve was adopted, before the defaults of Disclosures 20 to 22 joined it, over ten paired
+
+    seeds with and without the curve, two tuned targets move outside their bands.
+
+    The share of tutor attempts spent gaming the system goes from 0.0576 to 0.0612, against an upper edge of 0.06. The
+
+    link from earlier achievement to later intrinsic value for mathematics goes from 0.0971 to 0.0872, against a lower edge
+
+    of 0.09 and a base standard error of 0.009. Two known answers move from fail to pass (spacing at equal dose, and the
+
+    worked-example check for novices), and none gets worse. Whether any design recommendation changes with the curve is
+
+    not established: the check of the design advice could not be read, because its planted effect was detected at only
+
+    2.6 standard errors, short of the 3 required. The final joint calibration is re-run with the curve on. The curve also
+    acts only after a failed attempt. The same analysis finds that stopping after a correct answer rises
+
+    with the length of the sitting by about as much, so advice that depends on quitting rests on half of the measured
+
+    process (Disclosure 24, in part).'
+  triage: true
+- id: LIM-0028
+  statement: Three defaults chosen from rivals the targets do not separate (Disclosures 20 to 22).
+  validity: internal
+  kind: data-gap
+  kind_basis: keyword rule /\bcorpus\b|one dataset|\bdata\b|held-out/ (board/limitations.py KIND_RULES)
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - 20 to 22
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2326
+    release: learning-model-2026@1.1.0
+  text: '**Three defaults chosen from rivals the targets do not separate (Disclosures 20 to 22).** Three of version 1''s
+
+    defaults were chosen as the best-scoring of several rival forms (Section 4.5). In each case the targets the forms were
+
+    scored on are also the targets their settings were fitted to, so none of the scores is a held-out test. In each case,
+    too, the choice is weaker than the leading form''s score suggests. For the storage setting and
+
+    the sleep form, the leading form is not well separated from its nearest rivals, so the choice of default is a choice
+
+    among forms the evidence nearly ties. The worked-example form, although clearly the best-scoring, misses one part of
+
+    the target that decides it. The three are described in turn.'
+  triage: true
+- id: LIM-0029
+  statement: How much one study session stores (Disclosure 21).
+  validity: internal
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '21'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2333
+    release: learning-model-2026@1.1.0
+  text: '**How much one study session stores (Disclosure 21).** The default sets the memory stored by one study session to
+    an
+
+    eighth of its earlier calibration and halves how long the fast memory trace lasts, to 1.74 days. It scored highest
+
+    of 13 rival settings, with a relative fit score of 0.146 [0.122, 0.172], and it scored highest in 82% of the seed
+
+    resamples. Seven rivals are not separated from it: 0.129, 0.121, 0.113, 0.106, 0.094, 0.084 and 0.071. The
+
+    earlier calibration scores 0.048. A rule taken from Roediger and Karpicke (2006) scores 0.002, and the same rule
+
+    applied to Pyc and Rawson (2009) fails the constraints every rival had to meet. With the default, the testing-effect
+
+    known answer reads g = +0.524 (z = −0.64, its distance from the published size in standard errors), where the earlier
+    calibration read +0.246
+
+    (z = −1.72). The spacing known answer and the summer loss in Grades 3 to 5 are unchanged in verdict, and the
+
+    split-attention known answer is not moved. Every level of the two settings that was compared is unsourced: no source
+
+    found reports how fast restudied material is forgotten, which is what the two settings encode. The four targets the
+
+    score read are wide enough (the testing effect has a published uncertainty of about 0.26 in g) that they rank the rivals
+    but do not give
+
+    most of the score to one.'
+  triage: true
+- id: LIM-0030
+  statement: The cost of studying worked steps a learner already knows (Disclosure 22).
+  validity: internal
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '22'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2346
+    release: learning-model-2026@1.1.0
+  text: '**The cost of studying worked steps a learner already knows (Disclosure 22).** In the default form, a step of a worked
+    example adds to the load on working memory once the learner can already
+
+    execute it, which is how Kalyuga and Sweller (2004) count a step as known. The simulator''s own estimate of what the
+
+    learner knows decides whether a step counts. Twelve families of forms were scored on one base and the same seeds, three
+    of them built after reading the
+
+    five worked-example articles. The default family scored highest, with a relative fit score of 0.55 [0.47, 0.62],
+
+    and scored highest in every seed resample. Its nearest rivals score as follows:
+
+
+    | Family | Relative fit score |
+
+    |---|---|
+
+    | the default | 0.55 [0.47, 0.62] |
+
+    | a cost weighted by element interactivity | 0.12 |
+
+    | a cost only for steps known past a threshold (the default adopted before this scoring) | 0.11 |
+
+    | a maximum | 0.06 |
+
+    | a mean | 0.05 |
+
+    | a motivational account, the forms with no cost, and the form used before either default | about 0.001 each |
+
+
+    The default''s charge was the top of its first grid, so three higher charges were screened on the same base and
+
+    seeds. The default still scored highest (0.48 [0.39, 0.57]), and a higher charge moves the novice statistic
+
+    further below its band.
+
+
+    The default misses the novice part of the expertise-reversal target (Disclosure 10). In the scoring, assistance hurt
+
+    the most knowledgeable third, as published, but helped novices less than the published range. On the version 1 base the
+    held-out read places the
+
+    novice statistic below its band (Table 3a), and the statistic for the most knowledgeable third is not among the
+
+    targets that read outside their bands. Every family with a load misses the novice part, the
+
+    families with no cost and the motivational account miss the part for the most knowledgeable third, and no family meets
+
+    both. Which family leads depends on how the novice band is read: under the primary-school stratum of Tetzlaff et al.
+
+    (2025), the sum before capacity leads instead. Version 1 keeps the pooled band (Disclosure 10), and under it, as under
+
+    the on-age replication of Leahy and Sweller (2005), the default leads. Without the expertise-reversal target the sum
+
+    before capacity leads, at 0.14, so the worked-example designs alone do not choose a form. Every family''s grid and the
+
+    scale of the known state that the default reads are unsourced. The scoring was made on the base before the final
+
+    calibration, which already held the storage setting of Disclosure 21 and the sleep form of Disclosure 20.'
+  triage: true
+- id: LIM-0031
+  statement: How a night of sleep acts on memory (Disclosure 20).
+  validity: internal
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '20'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2377
+    release: learning-model-2026@1.1.0
+  text: '**How a night of sleep acts on memory (Disclosure 20).** Version 1 adds an assumed night of sleep to the simulator''s
+
+    clock. In the default form, all of the fast memory trace is moved at the first sleep into a stabilized share that
+
+    fades over about 1.9 days, and the fast trace does not fade during sleep. It scored highest of eleven forms, and highest
+    in every seed resample. Three forms with the same
+
+    structure follow it:
+
+
+    | Form | Relative fit score |
+
+    |---|---|
+
+    | the default | 0.539 [0.518, 0.559] |
+
+    | the trace also fades during sleep, and moves mostly, not wholly, at bedtime | 0.174 |
+
+    | the testing-conditioned form, which adds a durable path for items last recalled correctly before sleep, with that path
+    removed | 0.143 |
+
+    | the second form without its novelty term | 0.135 |
+
+
+    These four forms all have a sleep step whose stabilized share fades over 1.4 to 1.9 days, and
+
+    together they take 99% of the score. The score does not separate them: when the readings of each of the four
+
+    are taken as the truth, the score gives that form only 0.31 to 0.46. They are treated as one
+
+    family. Forms with no sleep step, with a durable stabilization, or with a gradient of vulnerability since learning in
+
+    place of a step all score 0.009 or less. Of the five forms specified before the scoring, the one in which
+
+    the trace fades during sleep and moves mostly at bedtime leads, at 0.949 among those five. Sleep is not represented as
+    protecting memory from later learning. That form scores 0.023, against
+
+    0.977 for no protection, which is consistent with the two replications that found none (Bailes et al., 2020; Pöhlchen
+
+    et al., 2021) rather than with Ellenbogen et al. (2006, 2009).
+
+
+    Two published results are not reproduced by any form. Sleep shrinks the testing effect by about 10.6 points (Bäuml,
+
+    Holterman & Abel, 2014; Abel et al., 2019); every form reads about zero, and the form with a separate path for
+
+    recalled items reads the wrong sign. Seven days after learning, sleeping first leaves recall about 3 points lower
+
+    (Abel et al., 2019); the default reads +0.1, and only the durable forms move, in the wrong direction. The forms'' settings
+    were fitted to the same studies they are scored on, so none of them is held out. Those studies
+
+    are Gais, Lucas and Born (2006), Payne et al. (2012), Bailes et al. (2020), Ellenbogen et al. (2009) and Wilhelm,
+
+    Diekelmann and Born (2008).
+
+    Wilhelm et al. do not say whether answers were shown at learning. They are coded as having shown them, because the
+
+    same laboratory''s study of children in the same year did (Backhaus et al., 2008). That coding is unverified until the
+
+    rest of Backhaus et al.''s method is read. Almost all of the fitted studies are of adults; only Wilhelm et al.''s are
+    of children
+
+    aged 6 to 8. The default sleep form is built into the simulator behind a switch, together with a clock within the day
+    on which it
+
+    acts. Both are on in the version 1 base, and the final calibration was run on the base with them on (Section 4.4).'
+  triage: true
+- id: LIM-0032
+  statement: What moves the worked-example comparisons (Disclosure 29).
+  validity: internal
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '29'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2410
+    release: learning-model-2026@1.1.0
+  text: '**What moves the worked-example comparisons (Disclosure 29).** The comparison of faded worked examples with problem
+    solving for the top third by prior attainment (A7) has read a
+
+    different class at each of its last four readings. Three came after single changes to the base, and the fourth on the
+
+    version 1 base, which added three further changes together.
+
+
+    | Reading | A7, g | Class |
+
+    |---|---|---|
+
+    | after the storage default of Disclosure 21 | −0.100 | problem solving ahead |
+
+    | after the worked-example cost of Disclosure 22 | +0.014 | no material difference |
+
+    | after the sleep form of Disclosure 20 | +0.035 [I3 +0.005, +0.065] | open, with its sign toward the worked examples
+    (a move of +0.021, not larger than three standard errors) |
+
+    | the version 1 base, 1,600 learners a seed | +0.031 [I3 +0.018, +0.044] | no material difference |
+
+    | the version 1 base, 400 learners a seed | +0.049 [+0.022, +0.076] | open |
+
+
+    The wording in Section 5.3 replaces an earlier one, "open, sign clear", whose sign was problem solving''s.
+
+
+    The worked-example default of Disclosure 22 made two changes under one switch. It added a load for worked steps the
+
+    learner already knows, and it removed a halving of the gain from assisted attempts. Together they move A6 by +0.058
+
+    [I3 +0.049, +0.066] and A7 by +0.126 [+0.097, +0.155], toward the worked examples. Removing the halving alone accounts
+
+    for +0.075 [+0.066, +0.084] and +0.178 [+0.150, +0.206]; the load, measured with the halving already removed, moves them
+
+    back by −0.017 [−0.026, −0.008] and −0.052 [−0.083, −0.021]. So the shift toward the worked examples comes from the
+
+    removed halving, and without it A7 reads problem solving ahead. Because one switch controls both parts, the load could
+
+    only be measured after the halving was removed, and the interaction of the two is not known. A switch for each part is
+
+    now built (Disclosure 33), but the two parts have not been read separately with it. The change reaches no other comparison.'
+  triage: true
+- id: LIM-0033
+  statement: Settings that are judgement (Disclosure 4).
+  validity: internal
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary:
+    - ANSWER_AI_P
+    - E_INNER
+    - GAMMA_R
+    - G_LESSON
+    - G_UNANCHORED
+    - MIS_K
+    - NOTICE_K
+    - PROF_RATE
+    - Q_RUN
+    - SC_MAX
+    - SKIP_PAV
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '4'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2433
+    release: learning-model-2026@1.1.0
+  text: '**Settings that are judgement (Disclosure 4).** Most of the simulator''s settings are judgement: values chosen by
+    the
+
+    modelers, with no published estimate behind them. In the audit of the settings'' provenance made on 12 November 2026,
+    262 of 381 module constants were judgement, and
+
+    150 of those were read at the default configuration. Of the judgement constants, 177 had not been audited beyond the
+
+    simulator and the program''s own notes. These counts are the audit''s and were
+
+    not recounted for version 1. Eleven judgement constants had an influence of about 1 or more on a one-seed screen and no
+    published estimate
+
+    when the audit listed them, and a twelfth, `GAMMA_R`, reached that level only on the screen''s secondary reading (2.1).
+
+    For four of the eleven (`Q_RUN`, `PK0`, `ANSWER_AI_P` and `G_UNANCHORED`), the screen detected no shift in the
+
+    held-out statistics, either all together or one at a time. It detected shifts only in the design comparisons'' outputs,
+
+    at a level the audit judged close to its noise. For
+
+    `Q_RUN` the largest of those shifts was in completion, which only it and one other constant moved beyond the detection
+
+    limit, and which the audit judged the most plausible of these detections. A later search at the sources of eleven of the
+    twelve, all but `ANSWER_AI_P`, found a sourced range for one, bounds
+
+    for six and no estimate for two. The remaining two are structural choices that no study could fix alone (Disclosure
+
+    26). Every design comparison the
+
+    simulator reports depends on them to an extent not yet measured in full.
+
+
+    | Constant | Value at the screen | Value in version 1 | Screen influence |
+
+    |---|---|---|---|
+
+    | `E_INNER` | 3.0 | 3.0 | 2.350 |
+
+    | `NOTICE_K` | 8.0 | 8.0 | 1.744 |
+
+    | `Q_RUN` | 0.5 | 0.74 | 1.373 |
+
+    | `SKIP_PAV` | 0.6 | 0.53 | 1.305 |
+
+    | `MIS_K` | 4.0 | 4.0 | 1.232 |
+
+    | `PK0` | 0.10 | 0.10 | 1.229 |
+
+    | `SC_MAX` | 1.6 | 1.6 | 1.218 |
+
+    | `ANSWER_AI_P` | 0.95 | 0.95 | 1.208 |
+
+    | `G_UNANCHORED` | 1/8 | 1/8 | 1.199 |
+
+    | `G_LESSON` | 0.35 | 0.35 | 1.176 |
+
+    | `PROF_RATE` | 0.05 | 0.05 | 1.008 |
+
+    | `GAMMA_R` | 0.5 | 0.5 | 0.969 |
+
+
+    *A constant''s screen influence is the larger of two ratios on one seed, taken at whichever end of its screening range
+
+    gives more. The first is the root mean square shift of the held-out statistics, in base seed standard deviations,
+
+    divided by the 95th percentile of the same quantity between pairs of base seeds. The second is the largest shift in a
+
+    design comparison divided by its own 95th percentile. An influence of 1 is the screen''s detection limit. The secondary
+    reading divides the largest shift in a
+
+    single held-out statistic by its own 95th percentile. The influence is printed at the precision the screen recorded.
+
+    `Q_RUN` and `SKIP_PAV` changed value in the final calibration''s settled changes (Disclosure 38).*'
+  triage: true
+- id: LIM-0034
+  statement: What the sources say about the influential judgement constants (Disclosure 26).
+  validity: internal
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary:
+    - ANSWER_AI_P
+    - E_INNER
+    - GAMMA_R
+    - G_LESSON
+    - G_UNANCHORED
+    - MIS_K
+    - NOTICE_K
+    - PROF_RATE
+    - Q_RUN
+    - SC_MAX
+    - SKIP_PAV
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '26'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2470
+    release: learning-model-2026@1.1.0
+  text: '**What the sources say about the influential judgement constants (Disclosure 26).** Eleven of the twelve constants
+    in the table above, all but `ANSWER_AI_P`, were then searched at their sources. Where a
+
+    source could be mapped to a quantity the simulator produces, that quantity was read on the simulator, and the design
+
+    advice was read again with the constant moved across the range the source allows. These reads say how far each constant
+    is supported and how much it matters to the advice. They led to a rival test of six of the constants over the ranges their
+    sources allow. Two of them, `Q_RUN` and
+
+    `SKIP_PAV`, then changed value in the version 1 base among the final calibration''s settled changes (Disclosure 38).
+
+    The reads below were made before that test, at the values the table gives as searched.
+
+
+    | Constant | Value searched | What the sources give | The advice with the constant moved |
+
+    |---|---|---|---|
+
+    | `Q_RUN` | 0.5 (0.74 in version 1) | a sourced range of 0.74 to 0.81 per consecutive error (Johansson, Savi, van der
+    Maas & Hofman, 2024, a preprint) | no recommendation changes at 0.74 or 0.81, with the measured quitting curve on or off
+    |
+
+    | `NOTICE_K` | 8.0 | bounded, about 0.75 to 12.2 (Gick & Holyoak, 1983, adults) | no recommendation changes at 0.75, 1.5
+    or 3, below the earlier screen |
+
+    | `GAMMA_R` | 0.5 | bounded, about 1.4 to 2.7 logits per variable beyond three (Halford, Baker, McCredden & Bain, 2005,
+    adults) | no advice label changes at 1.4, 2.0 or 2.7 |
+
+    | `PK0` | 0.10 | bounded by mapping: near 0 at the next session, 0.73 to 0.80 within the same session (Siegler & Stern,
+    1998) | no recommendation changed at the screen''s ends |
+
+    | `G_UNANCHORED` | 1/8 | bounded in direction (Simonsmeier, Flaig, Deiglmayr, Schalk & Schneider, 2022) | not read; no
+    recommendation changed at the screen''s ends |
+
+    | `SKIP_PAV` | 0.6 (0.53 in version 1) | bounded relative to the weight on mastery goals (Schwinger et al., 2022) | not
+    read; no recommendation changed at the screen''s ends |
+
+    | `G_LESSON` | 0.35 | bounded together with the starting level (Koedinger, Carvalho, Liu & McLaughlin, 2023) | moves A3
+    without changing its recommendation |
+
+    | `MIS_K` | 4.0 | no published estimate found | no recommendation changed at the screen''s ends |
+
+    | `PROF_RATE` | 0.05 | no published estimate found | no recommendation changed at the screen''s ends |
+
+    | `E_INNER` | 3.0 | a structural choice, in units the model defines | not read |
+
+    | `SC_MAX` | 1.6 | a structural choice, in units the model defines | no recommendation changed at the screen''s ends |
+
+
+    The overload penalty `GAMMA_R` is the furthest from its source. Halford et al. (2005) found that experienced adults''
+    accuracy at interpreting a graph fell by about 1.41 to 2.02
+
+    logits for each variable beyond three that had to be considered together. After removing the gain from guessing
+
+    between two answers, it fell by 2.04 to 2.72. At its value of 0.5,
+
+    the simulator''s accuracy falls by 0.358 logits for each element of overload on the observed scale, and by 0.482 before
+
+    guessing. Reaching the lower edge of the source''s range needs a value of about 2.2 to 2.3. At 1.4, 2.0 and 2.7 no advice
+    label changes, though four comparisons move:
+
+
+    | Comparison | With `GAMMA_R` at 1.4, 2.0 or 2.7 |
+
+    |---|---|
+
+    | massed restudy against retrieval practice (A3) | moves toward zero by 0.024 to 0.029, by more than three standard errors
+    |
+
+    | spaced retrieval''s lead (A1) | at 2.7, falls by 0.028, by more than three standard errors |
+
+    | the leaderboard''s effect on curriculum attempts (A8) | at 2.7, goes from settled to open with its sign clear, which
+    the advice rule does not count as a change of label |
+
+    | the top third (A7) | open with its sign toward the worked examples at 0.5; no material difference, or open with its
+    sign not settled, at 1.4 to 2.7 |
+
+
+    Whether to move `GAMMA_R` is a separate calibration question, because
+
+    the source''s participants were expert adults working on one kind of task.
+
+
+    The chance that a learner uses a newly found shortcut at the next opportunity, `PK0`, is kept at 0.10. In Siegler and
+    Stern''s (1998) study of second graders, a newly discovered shortcut was used on 73% to 80% of the
+
+    trials just after its first use in the same session. Almost no child used it at the start of the next session, a week
+
+    later. The value 0.10 matches the next-session reading. In the simulator, however, 30.4% [I3 29.8%, 31.0%] of the next
+
+    opportunities after a discovery fall on the same day, where the source reads 0.73 to 0.80. The gap to the next
+
+    opportunity is also short (a median of one school day) against the source''s week. The sources point to a chance that
+    is high within a sitting and
+
+    falls back across days, which the simulator cannot represent without a change to its code.
+
+
+    Two of the mappings run against the simulator. The correlation between prior knowledge and the normalized gain from a
+    lesson, a held-out target,
+
+    reads above the interval Simonsmeier et al. (2022) report at every value of `G_UNANCHORED` from 1/15 to 1, and it
+
+    rises as the constant rises. So no value of the constant reaches the source
+
+    with prior knowledge read as the absolute level of the taught knowledge component. Read as a share of the learner''s own
+    limit, the correlation lies inside that interval at every value read. Which reading
+
+    corresponds to the source''s pretest is decided before the constant is moved. The correlation between
+
+    performance-avoidance goals and the share of assigned work a learner skips, also a held-out target, was read at
+
+    `SKIP_PAV` 0.53, 0.6 and 0.94 against the correlation between those goals and self-handicapping in Schwinger et
+
+    al.''s (2022) meta-analysis. This version does not print the readings. The constant stays a judgement, and whether skipping
+    in the simulator has too few causes
+
+    besides goals is an open question. These two reads, and the reads of `Q_RUN` and `NOTICE_K`, were made on the base
+
+    before the three defaults of Disclosures 20 to 22 were adopted.
+
+
+    The new-shortcut accuracy curve is less supported still. How fast a newly found shortcut becomes accurate (`PROF_RATE`)
+
+    has no published estimate in the sources read: Delaney, Reder, Staszewski and Ritter (1998) exclude error trials and
+
+    model time only, and Rickard (1997) reports errors by session, not by strategy. The simulator assumes that a newly found
+    shortcut starts out less accurate than the method it replaces (`PROF0` =
+
+    0.6), and the sources do not support that either. In Siegler and Stern (1998) the new shortcut was correct on every use
+
+    from the first, against 73% to 74% for the old method. Delaney et al. (1998) found the cost of a new strategy in time,
+
+    not accuracy. That is one study of one
+
+    kind of shortcut, so the question is not settled in general. The lesson-gain setting `G_LESSON` and the starting level
+    are bounded together by Koedinger et al.''s (2023) finding
+
+    of how often learners answer correctly at their first practice opportunity after instruction. The check
+
+    against that bound reads a target held out for a registered test, so it is not made here. Halving and doubling `G_LESSON`
+    moves the restudy comparison (A3) by +0.120 and −0.180 without
+
+    changing its recommendation. Finally, `E_INNER` (the number of elements an unmastered knowledge component poses) and `SC_MAX`
+    (the ceiling of a cue
+
+    that starts at 1) are set in units the model itself defines, so no study could fix either alone. They are structural
+
+    choices rather than settings for which nothing has been published.'
+  triage: true
+- id: LIM-0035
+  statement: '"Not detected at one seed" is not "insensitive" (Disclosure 6).'
+  validity: internal
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '6'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2537
+    release: learning-model-2026@1.1.0
+  text: '**"Not detected at one seed" is not "insensitive" (Disclosure 6).** A further 104 judgement constants were found
+    to
+
+    move no output in a screen that ran each at one or two levels on one seed. In that screen a shift was detectable only
+    from about 2.6 full-size base standard deviations spread across the
+
+    statistics, or about 5.2 in a single statistic. And 33 constants moved a single statistic beyond the screen''s
+
+    95th-percentile threshold, where about 7 would be expected by chance. These 104 constants are therefore described as not
+    detected at one seed. None is presented as having no effect
+
+    on the design advice; their share of the advice''s uncertainty is not measured.'
+  triage: true
+- id: LIM-0036
+  statement: Settings the screens and fits did not reach (Disclosure 24, in part).
+  validity: internal
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary:
+    - GAME_BASE
+    - KC_HALF
+    - KT_FAIL_CREDIT
+    - REC_LEARN
+    - START_H
+    - START_SCALE
+    - V8F_H
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '24'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2543
+    release: learning-model-2026@1.1.0
+  text: '**Settings the screens and fits did not reach (Disclosure 24, in part).** Several settings lie outside the screens
+    and
+
+    fits behind Disclosures 4 to 6. Two constants, `KC_HALF` and `V8F_H`, were never varied in the emulator used for
+
+    calibration, and the grid for `GAME_BASE` leaves out its base value, so the spread across simulated worlds does not
+
+    include them. Four of the dimensional-comparison targets for self-concept are left out of matching, because their
+
+    configuration has not been established. A further 112 module constants act only behind a switch or a stack of switches
+
+    and were not screened. Nor were the constants made settable by two patches of the fix pass (for example `START_SCALE`,
+
+    `START_H`, `KT_FAIL_CREDIT` and `REC_LEARN`), or the 159 numeric literals in the simulator''s code beyond the listed
+
+    constants, most of which seed random streams. The influence of all of these on the design advice is not measured. One
+
+    term of the joint fit had too narrow a resampling standard error at 16 seeds, and its noise was scaled up by the square
+
+    root of 6, which changed no label. Finally, not every target with a published source has yet been checked against that
+
+    source with the location of its number recorded.'
+  triage: true
+- id: LIM-0037
+  statement: Nine constants fitted to hazy targets (Disclosure 5).
+  validity: internal
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary:
+    - GAME_BASE
+    - V8E2_A
+    - V8E2_PSI
+    - V8F_AV
+    - V8F_BI
+    - V8F_BV
+    - V8F_CP
+    - V8F_PHI_S
+    - V8F_WC
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '5'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2555
+    release: learning-model-2026@1.1.0
+  text: '**Nine constants fitted to hazy targets (Disclosure 5).** Nine constants were fitted to published targets whose bands
+
+    are hazy or contested: `V8E2_A`, `V8E2_PSI`, `V8F_BV`, `V8F_BI`, `V8F_AV`, `V8F_PHI_S`, `V8F_WC`, `V8F_CP` and
+
+    `GAME_BASE`. The calibration treated those bands as hard constraints. Their provenance is the literature, but their
+
+    values are no better supported than judgement, they are classed as judgement here, and their fit is not evidence that
+    the
+
+    values are right. A refit that treats hazy bands as soft constraints is left to a later version.'
+  triage: true
+- id: LIM-0038
+  statement: A stated calibration with no record (Disclosure 3).
+  validity: internal
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary:
+    - OPT_SLOPE
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '3'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2561
+    release: learning-model-2026@1.1.0
+  text: '**A stated calibration with no record (Disclosure 3).** The fading optimism of self-concept with age, `OPT0` = 0.2
+    at
+
+    age 8.5 falling by `OPT_SLOPE` = 0.04 a year, is described in the simulator''s documentation as a calibration on
+
+    Scherrer and Preckel (2019). No record of that fit exists. Both values are judgement and are labelled so. They are read
+
+    only when the adolescence branch is on.'
+  triage: true
+- id: LIM-0039
+  statement: Item memory's short boost is derived from an unpublished analysis (Disclosure 2).
+  validity: internal
+  kind: data-gap
+  kind_basis: keyword rule /\bcorpus\b|one dataset|\bdata\b|held-out/ (board/limitations.py KIND_RULES)
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '2'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2566
+    release: learning-model-2026@1.1.0
+  text: '**Item memory''s short boost is derived from an unpublished analysis (Disclosure 2).** The simulator''s item memory
+
+    includes a short boost of 1.2 logits that fades with an e-folding time of 1.2 days, on by default. The two values were
+
+    sized on the program''s own analysis of a public tutoring corpus (XES3G5M, Chinese primary mathematics), with a second
+
+    corpus (ASSISTments 2012-13) as a check. They do not come from a published source, and which run produced them is not
+
+    recorded. When the 444 settings were audited, these were the only dataset-derived values read at the default configuration.
+
+    The two sizes of the quitting curve have joined them since: they were measured on the program''s own analysis of
+
+    ASSISTments logs and are read at the default (Disclosure 15). A configuration with item memory switched off ships with
+    the
+
+    code, and it is one of the configurations of the world ensemble (Section 5.3).'
+  triage: true
+- id: LIM-0040
+  statement: Ablation switches that do more than their name, and process models with no fingerprint (Disclosure 24, in part).
+  validity: internal
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '24'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2575
+    release: learning-model-2026@1.1.0
+  text: '**Ablation switches that do more than their name, and process models with no fingerprint (Disclosure 24, in part).**
+    Some
+
+    switches that remove a process model also remove part of another. Setting the coupling between knowledge components to
+    exactly zero
+
+    also switches off the encoding of lessons onto prior knowledge, so version 1''s evidence that the knowledge components
+    share a
+
+    common cause cannot be separated from that encoding. Several other ablation switches turn off more than one path at once:
+    those for peers, for the paths into
+
+    self-concept, for the learner state, for attribution and for belonging. Their results speak to a process model and not
+
+    to one path. A process model is credited with a fingerprint only when removing
+
+    it moves a held-out target by at least three base standard deviations. On the version 1 base, eight ablation arms have
+    no such fingerprint. They are the arms that remove confusion between
+
+    neighboring knowledge components, the known state, rapid guessing, task-class knowledge, the dependence of a lesson''s
+
+    encoding on the learner''s own anchors, chunking, quitting after a run of errors, and the link from identity to effort
+
+    on difficult work. Version 1 makes no claim that any of those
+
+    process models alone moves a target. Removing forgetting, which had no fingerprint on the base tested before the freeze,
+
+    now moves eleven held-out targets.'
+  triage: true
+- id: LIM-0041
+  statement: Help-seeking moves six held-out targets, none of them alone (Disclosure 23).
+  validity: internal
+  kind: data-gap
+  kind_basis: keyword rule /\bcorpus\b|one dataset|\bdata\b|held-out/ (board/limitations.py KIND_RULES)
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '23'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2588
+    release: learning-model-2026@1.1.0
+  text: '**Help-seeking moves six held-out targets, none of them alone (Disclosure 23).** On the version 1 base, the arm that
+    removes help-seeking (requests for hints and for help from a friend or the
+
+    teacher, with gaming kept) moves six held-out targets by at least the three base standard deviations that a
+
+    fingerprint needs. Each of the six is also moved by at least one other arm, so version 1 still makes no claim that
+
+    help-seeking alone moves a target.
+
+
+    | Held-out target moved by the help-seeking arm | Also moved by |
+
+    |---|---|
+
+    | the rate of help-seeking after an error, learners of low prior attainment | at least one other arm |
+
+    | the rate of help-seeking after an error, learners of high prior attainment | at least one other arm |
+
+    | the density of the network of who helps whom in a class | the arm that removes peers, by exactly as much |
+
+    | the rise in an item''s difficulty with its interactivity | at least one other arm |
+
+    | the population learning rate of the individualized additive factors model, first form | at least one other arm |
+
+    | the same learning rate, second form | at least one other arm |
+
+
+    On the base tested before the freeze the arm moved none.
+
+    The help-seeking process model''s entry cited a fingerprint there: a shift of more than three base standard deviations
+    in the
+
+    negative link between mastery-approach goals and dishonesty, a held-out target. That shift belonged to the arm that removes
+    goals, which
+
+    help-seeking shares. The arm that removes help-seeking moved the same statistic by
+
+    less than three base standard deviations.'
+  triage: true
+- id: LIM-0042
+  statement: Rivals not built or not separated (Disclosure U1).
+  validity: internal
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - U1
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2608
+    release: learning-model-2026@1.1.0
+  text: '**Rivals not built or not separated (Disclosure U1).** Rival forms the audit wrote but version 1 could not build,
+
+    express or separate from the base are untested, so the verdicts in this paper do not exclude them.'
+  triage: true
+- id: LIM-0043
+  statement: Two spacing rivals refitted, and the sign of the similarity moderator (Disclosure 30).
+  validity: internal
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '30'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2611
+    release: learning-model-2026@1.1.0
+  text: '**Two spacing rivals refitted, and the sign of the similarity moderator (Disclosure 30).** Two rival forms of the
+
+    spacing process model were refitted with the base''s storage rates free, against the same four readouts the storage rates
+
+    had been fitted to. Refitted, the two rivals read as follows:
+
+
+    | Rival | Its form | Refitted |
+
+    |---|---|---|
+
+    | deficient processing | a first retrieval, or one on the same day, stores nothing | fixes the loss over the summer, but
+    leaves the testing-effect and pretesting known answers short, fits worse than the base refitted the same way, and pushes
+    a target outside the fit out of its band |
+
+    | failure as study | a failed attempt stores as a study would | fits the four readouts better than the base, but at every
+    setting of its best-fitting region pushes two targets outside the fit and the productive-failure known answer out (the
+    last by about seven paired standard errors: productive failure would help at ages 8 to 11), and the fit cannot identify
+    its settings |
+
+
+    Both
+
+    were tested and disfavored at their best fit, and version 1 uses neither. The registered detection floor failed, because
+    a planted version of the second rival was recovered but its settings
+
+    could not be resolved. An amendment let the floor decide on recovery and fit, and stated the lack of resolution in the
+
+    verdict. The registered verdict, that the floor failed and nothing was read, is reported beside the amended one. These
+    refits were
+
+    made before the storage default of Disclosure 21, which replaced the storage rate they held fixed for comparison.
+
+
+    The sign of a moderator of interleaving is also now reported. Brunmair and Richter (2019) found that interleaving helps
+
+    more when the categories interleaved are more similar. The known-answer battery reports this as a sign only, which enters
+    no score or verdict. On the base before version 1 the benefit rose with similarity (slope +0.481 g per unit of similarity, standard error 0.028), as published. Under the spacing-only rival it fell (−0.079, standard error 0.021). The base has since changed how a learner comes to tell similar procedures apart, and neither slope has been read on this version''s base. The source''s
+
+    moderator comes from a comparison across studies, in which similarity is confounded with the type of material.'
+  triage: true
+- id: LIM-0044
+  statement: Option-elimination errors and misconceptions (Disclosure 25).
+  validity: internal
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '25'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2632
+    release: learning-model-2026@1.1.0
+  text: '**Option-elimination errors and misconceptions (Disclosure 25).** In the version tested before the freeze, an error
+
+    made by eliminating options on a multiple-choice item weakened the learner''s misconception as if the misconception had
+    produced it, although the misconception plays no
+
+    part in that error. Version 1 corrects this: only errors the misconception itself produces now weaken it. The
+
+    correction changes no target''s verdict. It raises the rate of misconception errors among the most knowledgeable third
+
+    by about 0.025, toward those targets'' bands, and moves one known answer across its sign threshold.'
+  triage: true
+- id: LIM-0045
+  statement: Work version 1 leaves open (Disclosure 33).
+  validity: internal
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '33'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2638
+    release: learning-model-2026@1.1.0
+  text: "**Work version 1 leaves open (Disclosure 33).** Six pieces of work were listed as open before the last changes to\
+    \ the\nbase, and most of them are now done; what remains is stated as open. \n\n| Piece of work | Where it stands |\n\
+    |---|---|\n| sort every rival form with a built switch into those that would not change the advice, those some target\
+    \ could separate from the default, and those that would change the advice but that no target can separate | done (Section\
+    \ 5.3, Disclosure 36) |\n| keep time within a day, on which the sleep form of item memory acts, and a rule for repeats\
+    \ on the same day in item memory | done (Disclosure 20); A10 was read again on that base and returned to the advice (Disclosure\
+    \ 27). Still open: the refit of how fact memory grows between days, not made because its only source is a scheduler fitted\
+    \ to adults' flashcard reviews; a known answer for interleaving within a session, not yet built; and the chunking test\
+    \ of Disclosure 32 |\n| give the before and after tests of the summer break, taken on the same simulated day, one draw\
+    \ of the occasion noise each (they shared one) | done |\n| make the simulator's own defaults the version 1 base | done\
+    \ (Section 4.4) |\n| give each of the two parts of the worked-example default a switch of its own, with the default unchanged\
+    \ | done (Disclosure 29) |\n| build a form in which a newly found shortcut costs time rather than accuracy | built and\
+    \ kept off by default, because no target separates it from the default (Disclosure 37) |"
+  triage: true
+- id: LIM-0046
+  statement: The settled changes that joined the base (Disclosure 38).
+  validity: internal
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms:
+    - carry-over
+    glossary:
+    - Q_RUN
+    - SKIP_PAV
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '38'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2650
+    release: learning-model-2026@1.1.0
+  text: '**The settled changes that joined the base (Disclosure 38).** The final calibration''s pass added nine settings to
+    the base together. Each was settled by its own rival test or
+
+    registration on spent seeds.
+
+
+    | Change | What it sets |
+
+    |---|---|
+
+    | the same-day rule of item memory | applied to failures followed by the answer |
+
+    | the weight of performance avoidance in skipping work | 0.53 |
+
+    | the weight of an error run in quitting | 0.74 |
+
+    | a form of skipping with causes besides goals | its base rate re-solved so that the share of work skipped stays where
+    it was |
+
+    | a short-lived effort state | carries 0.21 of itself to the next school day |
+
+
+    Two of the constants in Disclosure 26''s table changed value here, `Q_RUN` from 0.5 to 0.74 and `SKIP_PAV` from 0.6
+
+    to 0.53; that table gives the values at which their sources were searched. Three limits remain. The effort state rests
+    on one soft target (a next-day carry-over of 0.23 in the model against
+
+    the source''s of about 0.21). The eight-week engagement episode kept with it has no source. And the skip form still
+
+    misses three goal targets. The new form changes why learners skip
+
+    more than how much: the share of work skipped now correlates +0.25 with performance avoidance, against +0.55 before.'
+  triage: true
+- id: LIM-0047
+  statement: Rivals that would resize the advice (Disclosure 36).
+  validity: internal
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '36'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2667
+    release: learning-model-2026@1.1.0
+  text: '**Rivals that would resize the advice (Disclosure 36).** Section 5.3 reports the four rival forms that some target
+    separates from the base, read on the base before the final
+
+    calibration''s settled changes.
+
+
+    | Rival form | Its effect on the advice |
+
+    |---|---|
+
+    | a learning rate shared by all learners | changes the size of a comparison by 0.05 standard deviations or more |
+
+    | a lesson''s gain capped by the curriculum | changes the size of a comparison by 0.05 standard deviations or more |
+
+    | the deficient-processing rival of spacing | leaves a comparison not settled |
+
+    | a failed attempt stored as a study would be | leaves a comparison not settled |
+
+
+    The targets that separate the first three move away from their sources under them, with
+
+    two exceptions for the deficient-processing rival, which moves the summer loss and help-seeking after an error toward
+
+    their sources while moving five other targets away. One further rival, coupling without intrinsic growth, changes the
+
+    size of a comparison and is not separable (Section 5.3). If one of these rivals were the true form, the sizes of the advice
+    would move as reported there, and no recommendation would
+
+    reverse. Two caveats apply to the sort. The first is that the control used to check it could not fail, because each seed
+    was paired with the next in its own
+
+    set. Re-read with controls that can fail, all three pass. But the part of the rule that names candidates from all 31
+
+    seeds cannot be checked by such a control on the same seeds, so the readings that rest on it alone keep that caveat. The
+    second is that the split-half re-read ran once before its registration was committed, with the 31-seed
+
+    values already public, so its reclassifications are reported with that caveat.'
+  triage: true
+- id: LIM-0048
+  statement: The final rival scores kept every default (Disclosure 37).
+  validity: internal
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '37'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2686
+    release: learning-model-2026@1.1.0
+  text: '**The final rival scores kept every default (Disclosure 37).** Before the final calibration, every open rival with
+    a
+
+    built switch was scored again against its default on the settled base, and no default was rejected by the registered
+
+    rule. Some defaults were kept because every alternative failed an admissibility guard, not because the alternatives
+
+    scored lower: with every alternative admitted, a different value of `PK0` leads. Two defaults were kept although they
+
+    miss a target, because no sourced alternative does better: the worked-example load misses the novice part of the
+
+    expertise-reversal target, and the sleep form misses the interaction of sleep with the testing effect. The
+
+    worked-example load in the base is the form in which a step counts as known once the learner can execute it, which the
+
+    scoring of Disclosure 22 preferred, with a relative fit score of 0.55 [0.47, 0.62]. The forgetting law of the
+
+    knowledge-tracing model was kept under an amendment after its registered detection floor failed, so that verdict is
+
+    read as amended, not as registered.'
+  triage: true
+- id: LIM-0049
+  statement: The final calibration kept the settled base (Disclosure 42).
+  validity: internal
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '42'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.2'
+    line: 2697
+    release: learning-model-2026@1.1.0
+  text: '**The final calibration kept the settled base (Disclosure 42).** The joint calibration of Section 4.4 adopted no
+    setting. The link between a learner''s starting level and the limit of
+
+    their knowledge therefore stays at its earlier value. The correlation between prior knowledge and the gain from a
+
+    lesson stays above the interval Simonsmeier et al. (2022) report, on twenty seeds. An independent review of the calibration
+    found four weaknesses. They change no verdict, since the
+
+    outcome was to keep the base, but they would matter for any later calibration under the same rule.
+
+
+    | Weakness | Why |
+
+    |---|---|
+
+    | the refit''s bar could not fail inside its box | most of the base''s summed implausibility came from the prior-knowledge
+    target, which any point with that setting at 0.28 or below fixes |
+
+    | one target''s scored center lay outside its own band | so the fit pushed it to the edge |
+
+    | two of the refit''s three constraints rested on emulators with no predictive skill | – |
+
+    | the guard let a target outside its band pass | – |'
+  triage: true
+- id: LIM-0050
+  statement: Ages and subject.
+  validity: external
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure: []
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.3'
+    line: 2711
+    release: learning-model-2026@1.1.0
+  text: '**Ages and subject.** The simulator is calibrated for school mathematics at ages 8 to 11. Many of its targets come
+
+    from studies of other ages (Section 4.3), and several of the corpora behind its dataset-derived settings and its tests
+
+    are of older learners or adults. Its outputs outside that range are extrapolations. Of the corpora in Table 1, only the
+
+    TIMSS 2023 Longitudinal study is of learners in the simulated range (Grades 4 and 5). The ASSISTments 2012-13 logs on
+
+    which the quitting curve was measured come from middle-school learners (Grades 6 to 8). XES3G5M, on which item memory''s
+
+    short boost was sized, comes from a Chinese primary mathematics platform whose files do not record grades. The KDD Cup
+
+    2010 logs come from algebra courses, Bridge to Algebra and Algebra I, whose files do not record the learners'' grades
+
+    either.'
+  triage: true
+- id: LIM-0051
+  statement: One corpus for the knowledge-tracing tests.
+  validity: external
+  kind: data-gap
+  kind_basis: keyword rule /\bcorpus\b|one dataset|\bdata\b|held-out/ (board/limitations.py KIND_RULES)
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary:
+    - E3
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure: []
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.3'
+    line: 2720
+    release: learning-model-2026@1.1.0
+  text: '**One corpus for the knowledge-tracing tests.** Both flights used the KDD Cup 2010 Cognitive Tutor logs: one subject
+
+    (algebra), one tutor and one era of learners, in algebra courses (Bridge to Algebra and Algebra I) whose files do
+
+    not record the learners'' grades. Half B holds no break
+
+    longer than 260 days. A pass on that corpus does not show that E3 predicts retention on other platforms, subjects or
+
+    ages.'
+  triage: true
+- id: LIM-0052
+  statement: What the model does not represent.
+  validity: external
+  kind: model-defect
+  kind_basis: keyword rule /not right|does not represent|fades more slowly|no expertise reversal|barely shown/ (board/limitations.py
+    KIND_RULES)
+  affects:
+    claims: [CLM-scoped-mastery-claim]   # 11 Dec 2026: named by its certainty downgrade (corrections-1.2.0-cards-3, N10)
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure: []
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.3'
+    line: 2726
+    release: learning-model-2026@1.1.0
+  text: "**What the model does not represent.** Several processes that the literature describes have no place in version 1,\n\
+    and the simulator's outputs say nothing about them:\n\n- Anxiety. The simulator has no anxiety state, so it shows no effect\
+    \ of timed or high-stakes work (Disclosure 24, in\n  part).\n- Learner groups. It has no learner groups, so it says nothing\
+    \ about differences between subgroups or by relative age\n  (Disclosure 24, in part).\n- The mean levels of groups. Within\
+    \ a school year it brings cohorts that start apart close together on the content\n  they are taught. It therefore does\
+    \ not support comparisons of the mean levels of cohorts, schools or groups, and no\n  target in version 1 tests them (Disclosure\
+    \ 43).\n- Stage-like change. Its learners change smoothly; a check for stage-like change in its output finds none.\n-\
+    \ Self-explanation. It is not represented, because the only studies at these ages and delays disagree about its effect\n\
+    \  (Mwangi & Sweller, 1998; Disclosure 19).\n- Protection of memory by sleep against later learning. The form that adds\
+    \ it scored low, in line with\n  two replications that found no protection (Bailes et al., 2020; Pöhlchen et al., 2021;\
+    \ Disclosure 20).\n- Design and context. The design and policy that choose what a learner is offered, and the classes,\
+    \ teachers and\n  schools around them, have no process model. The estimate of a learner's state does not feed the choice\
+    \ of what they\n  are offered next."
+  triage: true
+- id: LIM-0053
+  statement: Cohorts converge within a school year (Disclosure 43).
+  validity: external
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '43'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.3'
+    line: 2745
+    release: learning-model-2026@1.1.0
+  text: '**Cohorts converge within a school year (Disclosure 43).** A lesson adds to a learner''s level a gain that does not
+    grow with that level, while ability is read on the logarithm
+
+    of the level. A lesson therefore lifts a cohort that starts low much further than one that starts high. In a check of
+    simulated cohorts that started apart, the taught knowledge components ended
+
+    much closer together after a school year than they began, while the untaught ones kept the whole gap. Ranks within a
+
+    cohort persist, because learners'' limits and learning rates differ, so the targets read within a cohort are not
+
+    affected. The simulator therefore does not support comparisons of the mean levels of cohorts, schools or groups. A
+
+    form in which schools differ in how fast their learners learn is being tested for a later version.'
+  triage: true
+- id: LIM-0054
+  statement: Seeds and resolution.
+  validity: statistical-conclusion
+  kind: known-answer-failure
+  kind_basis: keyword rule /known answer|known-answer|battery/ (board/limitations.py KIND_RULES)
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure: []
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.4'
+    line: 2754
+    release: learning-model-2026@1.1.0
+  text: '**Seeds and resolution.** Simulator readouts are means over a small number of spent seeds. On the version 1 base
+    the tuned targets are read
+
+    on four seeds of 1,500 learners, the known answers on ten seeds of 400 learners, and the held-out targets on ten seeds
+
+    of 1,500, with five for each ablation. A difference smaller than about three seed standard errors is reported as no clear
+    change, not as no
+
+    change; a four-seed readout cannot exclude a change of about a quarter of the effect it reads.'
+  triage: true
+- id: LIM-0055
+  statement: The chunking response-time test is not read (Disclosure 32).
+  validity: statistical-conclusion
+  kind: known-answer-failure
+  kind_basis: keyword rule /known answer|known-answer|battery/ (board/limitations.py KIND_RULES)
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '32'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.4'
+    line: 2759
+    release: learning-model-2026@1.1.0
+  text: '**The chunking response-time test is not read (Disclosure 32).** A test of the chunking process model on response
+    times in
+
+    a public tutor corpus was registered, and the corpus had enough learners for it. Its detection floor failed. The registered
+    interval covered a planted known answer in 179 to 188 of 200 synthetic
+
+    replicates per world, short of the nominal 95%. Four interval methods were tried under an amendment fixed before the
+
+    run, and none passed every check. The
+
+    test is reported as an instrument that cannot reach nominal coverage at this size, and it is not read. Its ratio is to
+
+    be read only after a target on the scale of response times exists; time within a day, the other condition set when the
+
+    test was registered, is now in the simulator (Disclosure 33).'
+  triage: true
+- id: LIM-0056
+  statement: Held-out data and the choices it could influence (Disclosure 24, in part).
+  validity: statistical-conclusion
+  kind: data-gap
+  kind_basis: keyword rule /\bcorpus\b|one dataset|\bdata\b|held-out/ (board/limitations.py KIND_RULES)
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary:
+    - START_RHO
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.1.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '24'
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.4'
+    line: 2767
+    release: learning-model-2026@1.1.0
+  text: '**Held-out data and the choices it could influence (Disclosure 24, in part).** The final calibration (Section 4.4)
+    used
+
+    two held-out targets. Stage J fitted the correlation between a learner''s starting level and the limit of their
+
+    knowledge (`START_RHO`) to the correlation between prior knowledge and the gain from a lesson that Simonsmeier et al.
+
+    (2022) report, a held-out target, and that correlation entered the sum of squared implausibilities of adoption rule 1
+
+    and the largest implausibility of rule 2. Adoption rule 3 read the correlation of fall and spring scores, also a
+
+    held-out target. These rules could steer one choice, whether to adopt the calibrated point or keep the base; they could
+
+    not move the base itself. They did not steer it: rules 1 to 3 held, rule 4 failed at the general-factor share, which is
+
+    not a held-out target, and so the base was kept and the value fitted to `START_RHO` was not adopted. Under rule (iv) of
+
+    the stance a target that a choice could have depended on cannot test what that choice produced, so the verdicts of
+
+    these two targets are not independent tests of the version 1 base. The other 35 of the 37 held-out targets with a band
+
+    were neither fitted to nor named by a rule for adoption. Adoption rule 4, which protects every other finding, read
+
+    every target with a band that the patterns readout computes and that lay inside its band at the base, held-out targets
+
+    among them, except the two kept for later registered tests. That is a narrower exposure: rule 4 could only stop a
+
+    change, and it stopped none on a held-out target''s account. It could not read the 12 held-out targets outside their
+
+    bands, nor the one inside kept for a later registered test, so those 13 verdicts are independent of every choice in the
+
+    calibration; for the other 22 inside their bands, the calibration''s record does not say which rule 4 read. No other
+
+    fitting choice in version 1 used a held-out target or the data held back for later registered tests; the held-out half
+
+    of the ECLS-K corpus was not read. The one read of the held-out targets (Table 3a) came after the base was fixed. It,
+    and the code package of version
+
+    1.0.0, made held-out readings public, so a later registered test on one of those targets counts only for the choices
+
+    those readings could not have influenced (rule (iv) of the stance).'
+  triage: true
+- id: LIM-0057
+  statement: Flight intervals and rival readings.
+  validity: statistical-conclusion
+  kind: data-gap
+  kind_basis: keyword rule /\bcorpus\b|one dataset|\bdata\b|held-out/ (board/limitations.py KIND_RULES)
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure: []
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.4'
+    line: 2788
+    release: learning-model-2026@1.1.0
+  text: '**Flight intervals and rival readings.** A rival explanation of the flight 2 result read on the forgetting side is
+    excluded only as the whole drop, not as a
+
+    share of it. One rival, settling in at the start of a session, could account for up to about 0.70 of the drop. The flight
+    intervals resample learners with replacement and hold each model''s
+
+    predictions on held-out folds fixed, so they include the variation between learners but not the uncertainty of
+
+    fitting the models or of assigning learners to folds. The intervals of *T* and of the differences in AUC are 95%
+
+    percentile intervals over 200 resamples; the readouts of the rival explanations use 2,000.'
+  triage: true
+- id: LIM-0058
+  statement: One rival's reading after the fact (post hoc).
+  validity: statistical-conclusion
+  kind: null
+  kind_basis: no keyword rule matched
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure: []
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: '7.4'
+    line: 2794
+    release: learning-model-2026@1.1.0
+  text: '**One rival''s reading after the fact (post hoc).** The weekday, time-of-day and term explanation of flight 2''s
+    result (R7) read "not read (size)". The record of its size
+
+    check on half B had been written before the last amendment to the rival code, and it was set aside at the read as out
+
+    of date. A diagnosis made after the read found that nothing the
+
+    size check computes had changed in that amendment: on half A the check gives the same output, to the last bit, at the
+
+    code versions before and after it. Read from that record under the registered rules, R7 would have read `EXCLUDED BY SIZE
+    (Monday main effect), cap T
+
+    half A -0.003, half B -0.010`, as the registration had expected. The size check''s record and the diagnosis are not
+
+    shipped with this release, so a reader cannot check these values. The explanations not excluded would then have been R1
+
+    and R4. This is a reading after the fact, not a result. The committed
+
+    verdict is unchanged, and this paper reports R7 among the explanations not excluded.'
+  triage: true
+- id: LIM-0059
+  statement: No sealed data (Disclosure 24, in part).
+  validity: statistical-conclusion
+  kind: data-gap
+  kind_basis: keyword rule /\bcorpus\b|one dataset|\bdata\b|held-out/ (board/limitations.py KIND_RULES)
+  affects:
+    claims: []
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: []
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.0.0
+  version_resolved: null
+  guidance: null
+  need: null
+  disclosure:
+  - '24'
+  source:
+    path: learning-research-reports:learning-model-2026/1.0.0/article/an-open-learning-model-specification.md
+    section: '7.4'
+    line: 2459
+    release: learning-model-2026@1.0.0
+  text: '**No sealed data (Disclosure 24, in part).** Version 1 uses no sealed or reserved data: none of the data held back
+    for
+
+    later registered tests, including the held-out half of the ECLS-K corpus, was read.'
+  triage: true
+  note: in 1.0.0's section 7; 1.1.0's section 7 carries no paragraph with this lead. Whether it was resolved, merged or reworded
+    is for triage.
+- id: LIM-0060
+  statement: The claim layer is read on the seeds it was developed on.
+  validity: internal
+  kind: design
+  kind_basis: entered by hand (verification-audit-1.2.0-cards-3, V2)
+  affects:
+    claims: [CLM-scoped-mastery-claim]
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: [measurement/claim-tail-calibration, measurement/mastery-claim-heldout, measurement/mastery-claim-tail, measurement/mastery-claim-qualifiers,
+      measurement/claim-tail-vsource, measurement/claim-day-miss, measurement/mastery-claim-grid-fix]
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.2.0
+  version_resolved: null
+  guidance: Read the claim layer again on fresh seeds before its calibration is cited as held out.
+  need: null
+  disclosure: []
+  source:
+    path: research/readiness/learning-model-2026/verification-audit-1.2.0-cards-3.md
+    section: V2
+    line: null
+    release: learning-model-2026@1.2.0
+  text: 'The estimand of CLM-scoped-mastery-claim, eps at issuance against the domain truth as practice draws items
+    (claim-tail-calibration), is read only on spent seeds 0, 1, 39 and 40 (OBS 0 and 1), the seeds on which the claim
+    layer was developed, so its calibration at issuance is not a held-out estimate. The other cards that read or re-read
+    E3-A12''s claims against that truth run on the same spent seeds: mastery-claim-heldout, mastery-claim-tail,
+    mastery-claim-qualifiers, claim-tail-vsource, claim-day-miss and mastery-claim-grid-fix. claim-tail-calibration''s
+    floor was amended after its first run, before any outcome was read. The EDM Cup readings (the tail and qualifiers
+    cards) are on real data, but EDM Cup is a spent corpus as well, so they are not held out either. Three of the
+    claim''s cards read E3-A12''s claims on fresh seeds, but against other truths, so they do not read its estimand:
+    every component announced (claim-condition, seeds 548-549, where P4 holds, FC -0.008 [-0.011, -0.005]) and every
+    component unannounced (claim-condition +0.295 [+0.286, +0.305]; claim-lapse-recency, seeds 550-551, +0.258
+    [+0.250, +0.266]; claim-mixed-practice, seeds 553-554, +0.318 [+0.309, +0.326] under the status quo, all at
+    LearnerSim 254685d). They qualify the claim and are not affected by this limitation.'
+  triage: false
+- id: LIM-0061
+  statement: E3 counts a learner's answers within a session as independent.
+  validity: statistical-conclusion
+  kind: model-defect
+  kind_basis: entered by hand (corrections-24; approved for 1.2.0 by the maintainer, 15 Dec 2026)
+  affects:
+    claims: [CLM-e3-retention-after-break, CLM-e3-edmcup-ranking, CLM-e3-lazy-read-long-gaps, CLM-scoped-mastery-claim,
+      CLM-unannounced-claim-lapse-rlc, CLM-mastery-claim-policy, CLM-mixed-practice-s30]
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: [models/e3-assimilation]
+  effects: []
+  severity: unassessed
+  status: open
+  version_found: 1.2.0
+  version_resolved: null
+  guidance: Do not read E3's raw intervals for answers within a session as 90% intervals; widen them, or read a
+    learner-resampled interval, until a correlated-error term is in E3.
+  need: null
+  disclosure: []
+  source:
+    path: studies/models/e3-assimilation/README.md
+    section: Scoped findings beside the verdicts
+    line: null
+    release: learning-model-2026@1.2.0
+  text: 'Scoped finding of card models/e3-assimilation (secondary, no registered verdict; out/reading.json, GAP arm, read
+    at f9e9c72e7f): on bridge06, for answers given less than an hour after the learner''s previous answer (G1), E3''s raw
+    90% intervals for a learner''s accuracy, built as if the answers were independent, contain it for .52 of learners
+    (coverage_G1/RAW 0.518617), and the error E3''s forecasts share within a learner there is tau2_G1 +0.040 [+0.029,
+    +0.057] (0.040128 [0.029178, 0.056818], learner bootstrap); on assist17 .82 (0.823770) and +0.010 [+0.007, +0.013]
+    (0.009935 [0.007001, 0.013077]). E3 treats as independent answers whose errors a learner''s session shares, so its
+    evidence is counted more than once and its posterior is narrower than the data support. Point forecasts and the
+    claims'' readings against simulated truth are not re-read under it. The fix, a correlated-error term in E3 tested as
+    a rival to E3-A12, is planned for 1.3.0; the interval layer INFL (LearnerSim #521) addresses weeks-out intervals only
+    and is off by default in 1.2.0.'
+  triage: false
+- id: LIM-0062
+  statement: The simulated readings behind the four mastery-claim claims of Section 5.3 and the general-factor claim of Section
+    5.2 were made before the corrected setting (D0076) and were not read again on the 1.2.0 release base.
+  validity: internal
+  kind: design
+  kind_basis: entered by hand (corrections-1.2.0-cards-13, after scope audit 1.2.0 delta 1, F1)
+  affects:
+    claims: [CLM-scoped-mastery-claim, CLM-unannounced-claim-lapse-rlc, CLM-mastery-claim-policy, CLM-mixed-practice-s30,
+      CLM-g-share-early-speed]
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: [measurement/mastery-claim-heldout, measurement/mastery-claim-qualifiers, measurement/mastery-claim-tail,
+      measurement/claim-tail-vsource, measurement/mastery-claim-grid-fix, measurement/claim-tail-calibration,
+      measurement/claim-day-miss, measurement/claim-condition, measurement/claim-lapse-recency,
+      measurement/claim-mixed-practice, measurement/vstate-occasion, learners/forest-and-trees/pruning-rules]
+  effects:
+  - {claim: CLM-scoped-mastery-claim, direction: unknown}
+  - {claim: CLM-unannounced-claim-lapse-rlc, direction: unknown}
+  - {claim: CLM-mastery-claim-policy, direction: unknown}
+  - {claim: CLM-mixed-practice-s30, direction: lowers}
+  - {claim: CLM-g-share-early-speed, direction: lowers}
+  severity: unassessed
+  status: fixed
+  version_found: 1.2.0
+  version_resolved: 1.2.0
+  guidance: >-
+    Fixed before release (David, 17 Dec 2026, "Rerun the 12 cards before we release"). The twelve cards were rerun
+    at LearnerSim 254685d, the 1.2.0 release base, on their registered seeds, code and thresholds; their earlier outputs
+    are kept in each card's out/pre-d0076/ (corrections-1.2.0-cards-19). Two headlines moved. The general factor's share:
+    G-SPEED is UNANSWERABLE because its floor fails on the corrected base, and CLM-g-share-early-speed is rated very low.
+    Mixed practice: claim-mixed-practice now reads NO DESIGN RECOMMENDED (S30's NBCOV .027 against the status quo's .029),
+    because S30's refitted LAPSE-RLC sits at its coefficient bound and converges at no window, while the first reading's
+    fit still gives .065 on the corrected worlds; CLM-mixed-practice-s30 is contradicted and rated very low, and R1201's recommendation is withdrawn under the rule for broken readings, because the registered repair (a
+    penalized fit, measurement/claim-mixed-practice-repair) did not converge either. The other mastery-claim claims keep their verdicts and rungs, with numbers that moved in the second or third decimal, and
+    LAPSE-RLC's unannounced claims are narrower (NBCOV .007, was .009). vstate-occasion, INVALID on its first read
+    because of a profile-grid bug, was rerun with the fix and is answered.
+  need: null
+  disclosure: []
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: Changes in version 1.2.0
+    line: null
+    release: learning-model-2026@1.2.0
+  text: 'The simulated results of Sections 5.2 and 5.3 were not read again. The cards behind the four mastery-claim claims
+    of Section 5.3 read worlds at LearnerSim commit 2131b4a, and the card behind the general factor''s share of what a
+    learner knows (Section 5.2) read worlds at commit e78b272. Both commits hold the release base with the earlier
+    setting, .975, so these are readings of the base before the correction. They were not read again on this version''s
+    base because the twelve cards, with their floors, would take about 60 processor-hours to rerun and would then need
+    their own audits and reproductions, which could not be finished before this version was released. Their numbers may
+    differ under the corrected setting, by an amount not yet known. A probe on one world (seed 0, 300 learners, 60 school
+    days) gave identical answer logs at 2131b4a, e78b272 and 254685d with V8E_PHI_U set back to .975, and different logs
+    at 254685d as released.'
+  triage: false
+- id: LIM-0063
+  statement: The deep models E3 is ranked against on EDM Cup 2023 were trained for at most 20 epochs, and where each fit
+    stopped was not recorded.
+  validity: internal
+  kind: design
+  kind_basis: entered by hand (corrections-1.2.0-cards-54)
+  affects:
+    claims: [CLM-e3-edmcup-ranking]
+    targets: []
+    mechanisms: []
+    glossary: []
+    cards: [models/e3-benchmark-protocol, models/state-estimator-benchmark]
+  effects:
+  - {claim: CLM-e3-edmcup-ranking, direction: unknown}
+  severity: unassessed
+  status: open
+  version_found: 1.2.0
+  version_resolved: null
+  guidance: Read E3's rank on EDM Cup 2023 as its place under the benchmark's training protocol, not as its place among
+    the same models trained for longer.
+  need: null
+  disclosure: []
+  source:
+    path: research/article/an-open-learning-model-specification.md
+    section: "5.2"
+    line: null
+    release: learning-model-2026@1.2.0
+  text: 'The benchmark trained its deep models for at most 20 epochs, stopping after two without improvement, and did not
+    record where each fit stopped, so some of their scores may be floors and the order could change with longer training.'
+  triage: false

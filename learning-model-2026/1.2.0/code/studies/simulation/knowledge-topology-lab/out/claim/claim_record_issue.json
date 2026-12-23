@@ -1,0 +1,193 @@
+{
+ "cases": {
+  "abstain": {
+   "counterexamples": [],
+   "issued": false,
+   "marks": [
+    "calibration unchecked: the mass is not checked out of sample (P4) on this scope"
+   ],
+   "refusals": [
+    "ABSTAIN: OBSERVATIONS AND ASSUMPTIONS ARE INCONSISTENT: inconsistent (an abstention is never a pass)"
+   ]
+  },
+  "causal_randomised_entailed": {
+   "counterexamples": [],
+   "issued": true,
+   "marks": [
+    "calibration unchecked: the mass is not checked out of sample (P4) on this scope"
+   ],
+   "refusals": []
+  },
+  "causal_randomised_label_only": {
+   "counterexamples": [
+    {
+     "cells": [
+      "N",
+      "Y0",
+      "Y1"
+     ],
+     "check": "ATE >= 1/1000, no randomisation premise",
+     "label": "EXACT-FINITE (re-verified in rational arithmetic)",
+     "p_event_in_world": "0",
+     "theta": "1/1000",
+     "verified_exact": true,
+     "world_law": {
+      "000": "216863/1976134",
+      "011": "385602/988067",
+      "100": "891819/9880670",
+      "111": "2024258/4940335"
+     }
+    }
+   ],
+   "issued": false,
+   "marks": [
+    "calibration unchecked: the mass is not checked out of sample (P4) on this scope"
+   ],
+   "refusals": [
+    "NOT ENTAILED: ATE >= 1/1000, no randomisation premise (identified interval ['-4747839/9880670', '5132831/9880670'], theta 1/1000)"
+   ]
+  },
+  "e3_causal_transfer": {
+   "counterexamples": [
+    {
+     "cells": [
+      "N",
+      "Y0",
+      "Y1"
+     ],
+     "check": "ATE >= 1/1000 (COVAR-NEAR gain, base .8)",
+     "label": "EXACT-FINITE (re-verified in rational arithmetic)",
+     "p_event_in_world": "0",
+     "theta": "1/1000",
+     "verified_exact": true,
+     "world_law": {
+      "000": "216863/1976134",
+      "011": "385602/988067",
+      "100": "891819/9880670",
+      "111": "2024258/4940335"
+     }
+    }
+   ],
+   "issued": false,
+   "marks": [
+    "calibration unchecked: the mass is not checked out of sample (P4) on this scope"
+   ],
+   "refusals": [
+    "NEXT-ITEM AUC (OR LOG LOSS, OR A FORECAST GAIN) IS NOT A MASTERY OR TRANSFER CLAIM: a causal claim rests only on ['forecast-gain']",
+    "a causal claim on observational evidence only: a confounded twin ties it (map R4a, R5a); needs an assigned or randomised design",
+    "NOT ENTAILED: ATE >= 1/1000 (COVAR-NEAR gain, base .8) (identified interval ['-4747839/9880670', '5132831/9880670'], theta 1/1000)"
+   ]
+  },
+  "e3_forecast": {
+   "counterexamples": [],
+   "issued": true,
+   "marks": [
+    "calibration unchecked: the mass is not checked out of sample (P4) on this scope"
+   ],
+   "refusals": []
+  },
+  "joint_from_full_joint": {
+   "counterexamples": [],
+   "issued": true,
+   "marks": [
+    "calibration unchecked: the mass is not checked out of sample (P4) on this scope"
+   ],
+   "refusals": []
+  },
+  "joint_from_marginals": {
+   "counterexamples": [
+    {
+     "cells": [
+      "F_d1",
+      "F_d2",
+      "N_d1",
+      "N_d2",
+      "F_now",
+      "F_aided"
+     ],
+     "check": "joint >= .65 from marginals",
+     "label": "EXACT-FINITE (re-verified in rational arithmetic)",
+     "p_event_in_world": "129/200",
+     "theta": "13/20",
+     "verified_exact": true,
+     "world_law": {
+      "011111": "1/10",
+      "100100": "3/200",
+      "100101": "3/100",
+      "101100": "1/200",
+      "101111": "1/20",
+      "110111": "11/200",
+      "111011": "1/10",
+      "111111": "129/200"
+     }
+    }
+   ],
+   "issued": false,
+   "marks": [
+    "calibration unchecked: the mass is not checked out of sample (P4) on this scope"
+   ],
+   "refusals": [
+    "NOT ENTAILED: joint >= .65 from marginals (identified interval ['3/5', '9/10'], theta 13/20)"
+   ]
+  },
+  "joint_no_check": {
+   "counterexamples": [],
+   "issued": false,
+   "marks": [
+    "calibration unchecked: the mass is not checked out of sample (P4) on this scope"
+   ],
+   "refusals": [
+    "entailment check required and none supplied: joint-block claim from per-cell evidence: entailment check needed (marginals give only [1 - k(1 - p), min p]; MultipleClaims.four_claims_frechet)"
+   ]
+  },
+  "planted_entailed": {
+   "counterexamples": [],
+   "issued": true,
+   "marks": [
+    "calibration unchecked: the mass is not checked out of sample (P4) on this scope"
+   ],
+   "refusals": []
+  },
+  "planted_not": {
+   "counterexamples": [
+    {
+     "cells": [
+      "a",
+      "b"
+     ],
+     "check": "P(a and b) >= 1/4 from P(a)",
+     "label": "EXACT-FINITE (re-verified in rational arithmetic)",
+     "p_event_in_world": "1/8",
+     "theta": "1/4",
+     "verified_exact": true,
+     "world_law": {
+      "00": "1/2",
+      "10": "3/8",
+      "11": "1/8"
+     }
+    }
+   ],
+   "issued": false,
+   "marks": [
+    "calibration unchecked: the mass is not checked out of sample (P4) on this scope"
+   ],
+   "refusals": [
+    "NOT ENTAILED: P(a and b) >= 1/4 from P(a) (identified interval ['0', '1/2'], theta 1/4)"
+   ]
+  }
+ },
+ "checks": {
+  "abstain_refused": true,
+  "e3_causal_counterexample_recorded": true,
+  "e3_causal_refused": true,
+  "e3_forecast_issued": true,
+  "entailment_gate_alone_refuses": true,
+  "joint_full_issued": true,
+  "joint_marginals_refused_with_world": true,
+  "joint_unchecked_refused": true,
+  "planted_causal_entailed_issued": true,
+  "planted_entailed_issued": true,
+  "planted_not_refused": true
+ },
+ "pass": true
+}

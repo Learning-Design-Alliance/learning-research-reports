@@ -1,0 +1,405 @@
+{
+ "B1_e_at_most": {
+  "1/10": [
+   "4/5",
+   "1"
+  ],
+  "1/20": [
+   "17/20",
+   "19/20"
+  ],
+  "1/5": [
+   "7/10",
+   "1"
+  ],
+  "2/5": [
+   "1/2",
+   "1"
+  ]
+ },
+ "B1_matches_scope_followon_pilot": true,
+ "B1_unknown_dependence_e_known": {
+  "0": {
+   "e": "0",
+   "interval": [
+    "9/10",
+    "9/10"
+   ],
+   "interval_float": [
+    0.9,
+    0.9
+   ],
+   "lower_end_attained_by": {
+    "fails": [],
+    "law": {
+     "000": "1/10",
+     "011": "9/10"
+    },
+    "p_event": "9/10",
+    "verified_exact": true
+   },
+   "lower_verdict": "NOT ENTAILED: COUNTEREXAMPLE WORLD",
+   "o": "9/10",
+   "solvers_agree": true,
+   "upper_end_attained_by": {
+    "fails": [],
+    "law": {
+     "000": "1/10",
+     "011": "9/10"
+    },
+    "p_event": "1/10",
+    "verified_exact": true
+   },
+   "upper_verdict": "NOT ENTAILED: COUNTEREXAMPLE WORLD"
+  },
+  "1": {
+   "e": "1",
+   "interval": [
+    "0",
+    "1"
+   ],
+   "interval_float": [
+    0.0,
+    1.0
+   ],
+   "lower_end_attained_by": {
+    "fails": [],
+    "law": {
+     "100": "1/10",
+     "110": "1799/2000",
+     "111": "1/2000"
+    },
+    "p_event": "1/2000",
+    "verified_exact": true
+   },
+   "lower_verdict": "NOT ENTAILED: COUNTEREXAMPLE WORLD",
+   "o": "9/10",
+   "solvers_agree": true,
+   "upper_end_attained_by": {
+    "fails": [],
+    "law": {
+     "101": "1/10",
+     "111": "9/10"
+    },
+    "p_event": "0",
+    "verified_exact": true
+   },
+   "upper_verdict": "NOT ENTAILED: COUNTEREXAMPLE WORLD"
+  },
+  "1/10": {
+   "e": "1/10",
+   "interval": [
+    "4/5",
+    "1"
+   ],
+   "interval_float": [
+    0.8,
+    1.0
+   ],
+   "lower_end_attained_by": {
+    "fails": [],
+    "law": {
+     "000": "1/10",
+     "011": "4/5",
+     "110": "1/10"
+    },
+    "p_event": "4/5",
+    "verified_exact": true
+   },
+   "lower_verdict": "NOT ENTAILED: COUNTEREXAMPLE WORLD",
+   "o": "9/10",
+   "solvers_agree": true,
+   "upper_end_attained_by": {
+    "fails": [],
+    "law": {
+     "011": "9/10",
+     "101": "1/10"
+    },
+    "p_event": "0",
+    "verified_exact": true
+   },
+   "upper_verdict": "NOT ENTAILED: COUNTEREXAMPLE WORLD"
+  },
+  "1/20": {
+   "e": "1/20",
+   "interval": [
+    "17/20",
+    "19/20"
+   ],
+   "interval_float": [
+    0.85,
+    0.95
+   ],
+   "lower_end_attained_by": {
+    "fails": [],
+    "law": {
+     "000": "1/10",
+     "011": "17/20",
+     "110": "1/20"
+    },
+    "p_event": "17/20",
+    "verified_exact": true
+   },
+   "lower_verdict": "NOT ENTAILED: COUNTEREXAMPLE WORLD",
+   "o": "9/10",
+   "solvers_agree": true,
+   "upper_end_attained_by": {
+    "fails": [],
+    "law": {
+     "000": "101/2000",
+     "011": "1799/2000",
+     "101": "99/2000",
+     "111": "1/2000"
+    },
+    "p_event": "101/2000",
+    "verified_exact": true
+   },
+   "upper_verdict": "NOT ENTAILED: COUNTEREXAMPLE WORLD"
+  },
+  "1/5": {
+   "e": "1/5",
+   "interval": [
+    "7/10",
+    "1"
+   ],
+   "interval_float": [
+    0.7,
+    1.0
+   ],
+   "lower_end_attained_by": {
+    "fails": [],
+    "law": {
+     "000": "199/2000",
+     "011": "1401/2000",
+     "100": "1/2000",
+     "110": "399/2000"
+    },
+    "p_event": "1401/2000",
+    "verified_exact": true
+   },
+   "lower_verdict": "NOT ENTAILED: COUNTEREXAMPLE WORLD",
+   "o": "9/10",
+   "solvers_agree": true,
+   "upper_end_attained_by": {
+    "fails": [],
+    "law": {
+     "000": "1/2000",
+     "011": "1599/2000",
+     "101": "199/2000",
+     "111": "201/2000"
+    },
+    "p_event": "1/2000",
+    "verified_exact": true
+   },
+   "upper_verdict": "NOT ENTAILED: COUNTEREXAMPLE WORLD"
+  },
+  "2/5": {
+   "e": "2/5",
+   "interval": [
+    "1/2",
+    "1"
+   ],
+   "interval_float": [
+    0.5,
+    1.0
+   ],
+   "lower_end_attained_by": {
+    "fails": [],
+    "law": {
+     "000": "199/2000",
+     "011": "1001/2000",
+     "100": "1/2000",
+     "110": "799/2000"
+    },
+    "p_event": "1001/2000",
+    "verified_exact": true
+   },
+   "lower_verdict": "NOT ENTAILED: COUNTEREXAMPLE WORLD",
+   "o": "9/10",
+   "solvers_agree": true,
+   "upper_end_attained_by": {
+    "fails": [],
+    "law": {
+     "011": "3/5",
+     "101": "1/10",
+     "111": "3/10"
+    },
+    "p_event": "0",
+    "verified_exact": true
+   },
+   "upper_verdict": "NOT ENTAILED: COUNTEREXAMPLE WORLD"
+  }
+ },
+ "B2_route_logged": {
+  "cases": {
+   "external all correct": [
+    "4/5",
+    "9/10"
+   ],
+   "external all wrong": [
+    "9/10",
+    "1"
+   ],
+   "external half correct": [
+    "17/20",
+    "19/20"
+   ]
+  },
+  "e": "1/10",
+  "o": "9/10"
+ },
+ "B3_correct_route": {
+  "1/10": [
+   "4/5",
+   "9/10"
+  ],
+  "1/20": [
+   "17/20",
+   "9/10"
+  ]
+ },
+ "B4_route_independent": {
+  "e=1/5": [
+   "7/8",
+   "1"
+  ],
+  "pilot": {
+   "bounds": [
+    0.875,
+    1.0
+   ],
+   "upper_fraction": 0.2
+  },
+  "union_e_le_1/5": [
+   "7/8",
+   "1"
+  ]
+ },
+ "G_guessing_gaming": {
+  "Eedi": {
+   "4PL_reading": "the lower end (a guesser could not have done it); unknown dependence allows up to o",
+   "base_rate": 0.6433288868270626,
+   "bounds_on_independent_success": {
+    "est": {
+     "e": 0.09329648657282179,
+     "interval": [
+      0.5500324002530479,
+      0.6433288868258696
+     ]
+    },
+    "hi": {
+     "e": 0.0943686791051077,
+     "interval": [
+      0.5489602077207619,
+      0.6433288868258696
+     ]
+    },
+    "lo": {
+     "e": 0.09230697746822426,
+     "interval": [
+      0.5510219093576454,
+      0.6433288868258696
+     ]
+    }
+   },
+   "guess_share_of_correct": {
+    "est": 0.14502144779072204,
+    "hi": 0.1466880798276991,
+    "lo": 0.1434833401069599
+   },
+   "label": "exact bounds (SOLVER-PROVED-BOUNDED) on EMPIRICAL model-based inputs (4PL, spent corpora)"
+  },
+  "XES3G5M": {
+   "4PL_reading": "the lower end (a guesser could not have done it); unknown dependence allows up to o",
+   "base_rate": 0.7914244873308198,
+   "bounds_on_independent_success": {
+    "est": {
+     "e": 0.03532525981921213,
+     "interval": [
+      0.7560992275122929,
+      0.791424487331505
+     ]
+    },
+    "hi": {
+     "e": 0.03579579129018193,
+     "interval": [
+      0.7556286960413231,
+      0.791424487331505
+     ]
+    },
+    "lo": {
+     "e": 0.03488476043121373,
+     "interval": [
+      0.7565397269002913,
+      0.791424487331505
+     ]
+    }
+   },
+   "guess_share_of_correct": {
+    "est": 0.04463503515875061,
+    "hi": 0.045229572578819946,
+    "lo": 0.044078444614099224
+   },
+   "label": "exact bounds (SOLVER-PROVED-BOUNDED) on EMPIRICAL model-based inputs (4PL, spent corpora)"
+  }
+ },
+ "Z1_zpd": {
+  "interval": [
+   "3/10",
+   "2/5"
+  ],
+  "monotone": [
+   "3/10",
+   "3/10"
+  ],
+  "pilot": {
+   "P_assisted_yes_unaided_no": [
+    0.3,
+    0.4
+   ],
+   "assisted": 0.9,
+   "unaided": 0.6,
+   "under_monotone_support": 0.3
+  },
+  "s": "9/10",
+  "u": "3/5"
+ },
+ "Z2_design": {
+  "ITT_delayed_unaided": [
+   "2/25",
+   "2/25"
+  ],
+  "ITT_point_identified": true,
+  "P(ZPD and offer helps the delayed probe)": [
+   "0",
+   "19/50"
+  ],
+  "P(offer helps the delayed probe)": [
+   "2/25",
+   "19/50"
+  ],
+  "arms": {
+   "R=0": {
+    "P(Su)": "3/5",
+    "P(YD)": "31/50"
+   },
+   "R=1": {
+    "P(Sa)": "9/10",
+    "P(YD)": "7/10"
+   }
+  },
+  "label": "SOLVER-PROVED-BOUNDED (exact LP over the 16 potential-outcome types); ITT identity by randomisation",
+  "reading": "the ITT is identified (a point); whether it falls on the ZPD learners is not: the joint of arm-specific potential outcomes is unobserved (one arm per learner)",
+  "zpd_share": [
+   "3/10",
+   "2/5"
+  ]
+ },
+ "labels": {
+  "B1-B4, Z1, Z2": "SOLVER-PROVED-BOUNDED (exact LP, Z3 and HiGHS agree), witnesses EXACT-FINITE",
+  "G": "exact given EMPIRICAL inputs",
+  "Lean": "B1, B3, B4, Z1: LEAN-PROVED in LearnerSim formal/supports RouteProvenance.lean (PR to dev)"
+ },
+ "reads_no_corpus": true,
+ "what": "KTL-PROV: route of a correct answer; ZPD; join with guessing-gaming"
+}

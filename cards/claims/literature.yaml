@@ -1,0 +1,1460 @@
+# Claim-level literature (docs/specs/RELEASE-REPORT-FORMAT.md, section 18); written by board/claim_literature.py.
+# Seeded 7 Dec 2026 from research/readiness/learning-model-2026/literature-by-mechanism.yaml (learning-model-2026 1.1.0). Entries accumulate: a later
+# reading is a new entry with its own added_in; a re-search is a new run.
+schema: claim-literature/1
+strands:
+- mechanism: transfer-span
+  form_matches: partly
+  form_note: a noticing barrier that rises with distance is supported; a single scalar span and its widening by distant success
+    (SPAN_G) have no source found
+  rivals_to_add:
+  - 'structure-mapping access (LISA-type): noticing driven by relational overlap between the new case and stored cases, not
+    by a learner-level scalar span'
+  - 'multidimensional distance (Barnett & Ceci): context, modality, time and content distances act separately'
+  - 'instruction-and-age-driven transfer (Chen & Klahr): remote transfer needs explicit instruction and grows with age, not
+    with prior success at distance'
+  suggested:
+  - id: A1
+    release: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature.md, 'Suggested analyses for David'
+  runs:
+  - release: learning-model-2026@1.1.0
+    date: '2026-11-12'
+    scope: abstracts and records via Crossref (the review's 'How this was done')
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml
+  entries:
+  - doi: 10.1016/0010-0285(80)90013-4
+    ref: Gick & Holyoak (1980)
+    verdict: PRECEDENCE
+    compare: origin of the analogical-transfer paradigm; abstract not deposited, no number taken from it here
+    read: REC
+    population: adults
+    ages: adult
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/transfer-span
+  - doi: 10.1037/0033-2909.128.4.612
+    ref: Barnett & Ceci (2002)
+    verdict: CHALLENGES
+    compare: transfer distance has nine dimensions; a single effect size for far transfer is misguided (against a scalar distance)
+    read: ABS
+    population: review
+    ages: all
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/transfer-span
+  - doi: 10.1177/0963721417712760
+    ref: Sala & Gobet (2017)
+    verdict: SUPPORTS
+    compare: far transfer from chess, music and working-memory training rarely occurs; effects shrink with design quality
+    read: ABS
+    population: children (meta-analyses)
+    ages: school age
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/transfer-span
+  - doi: 10.1111/1467-8624.00081
+    ref: Chen & Klahr (1999)
+    verdict: SUPPORTS
+    compare: explicit instruction let children transfer the control-of-variables strategy; remote transfer improved with age;
+      probes alone did not help
+    read: ABS
+    population: children
+    ages: 7-10
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/transfer-span
+  - doi: 10.1080/00461520.2013.775712
+    ref: Alfieri, Nokes-Malach & Schunn (2013)
+    verdict: SUPPORTS
+    compare: case comparison d = .50 [.44, .56] over other case study; larger when asked for similarities and tested immediately
+    read: ABS
+    population: meta-analysis
+    ages: mixed
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/transfer-span
+  - doi: 10.1037/0022-0663.95.2.393
+    ref: Gentner, Loewenstein & Thompson (2003)
+    verdict: SUPPORTS
+    compare: comparing two cases beat studying them separately for schema abstraction and transfer
+    read: ABS
+    population: adults (negotiation)
+    ages: adult
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/transfer-span
+  - doi: 10.1037/0022-0663.99.3.561
+    ref: Rittle-Johnson & Star (2007)
+    verdict: SUPPORTS
+    compare: comparing solution methods raised procedural knowledge and flexibility; conceptual gains equal
+    read: ABS
+    population: 70 grade-7 students
+    ages: 12-13
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/transfer-span
+  - doi: 10.1016/S0022-5371(77)80016-9
+    ref: Morris, Bransford & Franks (1977)
+    verdict: SUGGESTS
+    compare: 'transfer-appropriate processing: the match of encoding to test sets performance (the rival tap)'
+    read: ABS
+    population: adults
+    ages: adult
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/transfer-span
+  - doi: 10.1080/00461520.2012.696438
+    ref: Day & Goldstone (2012)
+    verdict: DIFFERENT
+    compare: review framing; no quantitative claim on a noticing gate
+    read: ABS
+    population: review
+    ages: all
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/transfer-span
+  - doi: 10.1037/0033-295X.104.3.427
+    ref: Hummel & Holyoak (1997)
+    verdict: PRECEDENCE
+    compare: 'LISA, a computational model of analogical access and mapping: prior modelling of when a known structure is retrieved
+      for a new case'
+    read: REC
+    population: model
+    ages: n/a
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/transfer-span
+- mechanism: peer-help-networks
+  form_matches: partly
+  form_note: similarity-based ties and skill-based helper choice match; misconception passing between friends and complex
+    contagion of practices are extrapolated from adult or adolescent work
+  rivals_to_add:
+  - 'selection-only (homophily without influence): ties form on similarity and nothing spreads (Shalizi & Thomas show observational
+    data cannot separate it)'
+  - 'elaboration-quality: what a helper gives (explanation versus answer) sets the gain, regardless of who is chosen (Webb)'
+  suggested:
+  - id: A2
+    release: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature.md, 'Suggested analyses for David'
+  runs:
+  - release: learning-model-2026@1.1.0
+    date: '2026-11-12'
+    scope: abstracts and records via Crossref (the review's 'How this was done')
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml
+  entries:
+  - doi: 10.1146/annurev.soc.27.1.415
+    ref: McPherson, Smith-Lovin & Cook (2001)
+    verdict: SUPPORTS
+    compare: homophily structures friendship, advice and support ties; dissimilar ties dissolve faster
+    read: ABS
+    population: review
+    ages: all
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/peer-help-networks
+  - doi: 10.1037/0012-1649.29.6.970
+    ref: Kindermann (1993)
+    verdict: SUPPORTS
+    compare: peer groups formed of children with similar engagement; selection and socialization of engagement across the
+      year
+    read: ABS
+    population: 109 students in grades 4-5
+    ages: 9-11
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/peer-help-networks
+  - doi: 10.1037/dev0000314
+    ref: Gremmen, Dijkstra, Steglich & Veenstra (2017)
+    verdict: SUPPORTS
+    compare: friends selected on similar grades in year 1; influence on grades only in year 2
+    read: ABS
+    population: 601 students
+    ages: 12-14
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/peer-help-networks
+  - doi: 10.1371/journal.pone.0208173
+    ref: van Rijsewijk et al. (2018)
+    verdict: SUPPORTS
+    compare: help-network centrality linked to higher achievement; unequal help distribution to lower class achievement
+    read: ABS
+    population: 1
+    ages: 12-14
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/peer-help-networks
+  - doi: 10.2307/749186
+    ref: Webb (1991)
+    verdict: SUPPORTS
+    compare: the level of elaboration of help given and received is the critical feature of group interaction
+    read: ABS
+    population: review
+    ages: school age
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/peer-help-networks
+  - doi: 10.1037/0022-0663.87.3.406
+    ref: Webb, Troper & Fall (1995)
+    verdict: SUPPORTS
+    compare: receiving explanations then constructive activity predicted learning; help level did not predict achievement
+      directly
+    read: ABS
+    population: six grade-7 classes
+    ages: 12-13
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/peer-help-networks
+  - doi: 10.1111/1467-8624.00338
+    ref: Ryan (2001)
+    verdict: SUPPORTS
+    compare: peer groups socialized intrinsic value and achievement, not utility value or expectancies
+    read: ABS
+    population: 331 middle-school students
+    ages: 11-14
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/peer-help-networks
+  - doi: 10.1126/science.1185231
+    ref: Centola (2010)
+    verdict: PRECEDENCE
+    compare: adoption more likely with reinforcement from several neighbours (complex contagion); evidence is adult health
+      behaviour
+    read: ABS
+    population: adults online
+    ages: adult
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/peer-help-networks
+  - doi: 10.1177/0049124111404820
+    ref: Shalizi & Thomas (2011)
+    verdict: CHALLENGES
+    compare: homophily and contagion are generically confounded in observational network data; identification needs strong
+      assumptions
+    read: ABS
+    population: methods
+    ages: n/a
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/peer-help-networks
+- mechanism: familiarity-recognition
+  form_matches: partly
+  form_note: the model's form (recall as a threshold, then familiarity against lures) is the dual-process threshold form the
+    recognition literature mostly rejects in favour of signal detection; a recognition route on multiple choice is supported
+  rivals_to_add:
+  - 'continuous dual-process signal detection (Wixted): familiarity and recollection both graded, summed into one strength'
+  suggested:
+  - id: A3
+    release: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature.md, 'Suggested analyses for David'
+  runs:
+  - release: learning-model-2026@1.1.0
+    date: '2026-11-12'
+    scope: abstracts and records via Crossref (the review's 'How this was done')
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml
+  entries:
+  - doi: 10.1037/0033-295X.87.3.252
+    ref: Mandler (1980)
+    verdict: SUPPORTS
+    compare: 'origin: familiarity and retrieval as additive, separate processes in recognition'
+    read: ABS
+    population: adults
+    ages: adult
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/familiarity-recognition
+  - doi: 10.1006/jmla.2002.2864
+    ref: Yonelinas (2002)
+    verdict: SUPPORTS
+    compare: 'dual-process form: recollection a threshold process, familiarity a signal-detection process (via repository
+      strand K3)'
+    read: NOTE
+    population: review
+    ages: adult
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/familiarity-recognition
+  - doi: 10.1037/0033-295X.114.1.152
+    ref: Wixted (2007)
+    verdict: CHALLENGES
+    compare: the literature contrasting threshold and signal-detection forms is almost unanimous for signal detection; decisions
+      are not process-pure
+    read: ABS
+    population: review
+    ages: adult
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/familiarity-recognition
+  - doi: 10.1037/0033-295X.111.2.524
+    ref: Dunn (2004)
+    verdict: CHALLENGES
+    compare: a single-dimension signal-detection account is consistent with the remember-know data (the single-process rival)
+    read: ABS
+    population: 72 studies
+    ages: adult
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/familiarity-recognition
+  - doi: 10.1111/j.1467-8624.2007.01129.x
+    ref: Ghetti & Angelini (2008)
+    verdict: SUPPORTS
+    compare: familiarity improved from 6 to 8 then levelled; recollection kept improving to adolescence after semantic encoding
+    read: ABS
+    population: children and adolescents
+    ages: 6-18
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/familiarity-recognition
+  - doi: 10.1177/0956797612443370
+    ref: Little, Bjork, Bjork & Angello (2012)
+    verdict: DIFFERENT
+    compare: plausible-alternative multiple choice engages productive retrieval, not only recognition
+    read: ABS
+    population: adults
+    ages: adult
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/familiarity-recognition
+  - doi: 10.1111/j.1745-3984.2003.tb01102.x
+    ref: Rodriguez (2003)
+    verdict: CHALLENGES
+    compare: stem-equivalent multiple-choice and constructed-response items correlate near unity once disattenuated
+    read: ABS
+    population: 29 studies
+    ages: mixed
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/familiarity-recognition
+- mechanism: option-elimination
+  form_matches: partly
+  form_note: the two-stage structure (solve, then choose among wrong options) is the nested-logit structure; the uniform floor
+    and the linear rise in the misconception share are assumptions, and the floor is contradicted by distractor-functioning
+    data
+  rivals_to_add:
+  - 'nominal-response or nested-logit choice: each distractor has its own ability curve, fitted per item, instead of 1/3 +
+    2/3 share'
+  - 'functioning-distractor floor: a wrong answer spreads over plausible options only, not uniformly over all three'
+  suggested:
+  - id: A4
+    release: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature.md, 'Suggested analyses for David'
+  runs:
+  - release: learning-model-2026@1.1.0
+    date: '2026-11-12'
+    scope: abstracts and records via Crossref (the review's 'How this was done')
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml
+  entries:
+  - doi: 10.1007/BF02291411
+    ref: Bock (1972)
+    verdict: PRECEDENCE
+    compare: 'nominal response model: each option has its own curve in ability; wrong answers carry ability information, most
+      below the median'
+    read: ABS
+    population: vocabulary items
+    ages: n/a
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/option-elimination
+  - doi: 10.1111/j.1745-3984.1989.tb00326.x
+    ref: Thissen, Steinberg & Fitzpatrick (1989)
+    verdict: PRECEDENCE
+    compare: a multiple-choice model in which each distractor's choice is a function of proficiency
+    read: ABS
+    population: mathematics pilot items
+    ages: unspecified
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/option-elimination
+  - doi: 10.1007/s11336-010-9163-7
+    ref: Suh & Bolt (2010)
+    verdict: PRECEDENCE
+    compare: 'nested logit: solve first, then choose among distractors when wrong; the same two-stage structure as the mechanism'
+    read: ABS
+    population: methods
+    ages: n/a
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/option-elimination
+  - doi: 10.1177/0146621697211006
+    ref: Ben-Simon, Budescu & Nevo (1997)
+    verdict: SUPPORTS
+    compare: partial knowledge is real and higher-ability examinees judge it better
+    read: ABS
+    population: examinees
+    ages: adult
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/option-elimination
+  - doi: 10.1177/0013164493053004013
+    ref: Haladyna & Downing (1993)
+    verdict: CHALLENGES
+    compare: items seldom have more than three functioning options; non-functioning distractors draw almost nobody (against
+      a uniform 1/3 floor)
+    read: ABS
+    population: three testing programmes
+    ages: mixed
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/option-elimination
+  - doi: 10.3102/0034654317726529
+    ref: Gierl, Bulut, Guo & Zhang (2017)
+    verdict: DIFFERENT
+    compare: distractor development and analysis review; no quantitative rule for choice given ability
+    read: ABS
+    population: review
+    ages: all
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/option-elimination
+  - doi: 10.1177/014662168701100404
+    ref: Birenbaum & Tatsuoka (1987)
+    verdict: SUPPORTS
+    compare: multiple choice changes diagnosed bugs and error types relative to open-ended format (the format rival)
+    read: ABS
+    population: 285 grade-8 students
+    ages: 13-14
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/option-elimination
+- mechanism: parental-help
+  form_matches: partly
+  form_note: the supportive/intrusive split matches; help probability rising with home resources has no direct source and
+    the evocative effect (help rises with struggle) is absent from the current form, so the frequency-achievement sign is
+    not produced the way the literature explains it
+  rivals_to_add:
+  - 'involvement-type by grade (Patall): the kind of help and its sign change as children move through school'
+  suggested:
+  - id: A5
+    release: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature.md, 'Suggested analyses for David'
+  runs:
+  - release: learning-model-2026@1.1.0
+    date: '2026-11-12'
+    scope: abstracts and records via Crossref (the review's 'How this was done')
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml
+  entries:
+  - doi: 10.3102/0034654308325185
+    ref: Patall, Cooper & Robinson (2008)
+    verdict: SUPPORTS
+    compare: parent training raised completion and possibly performance in elementary school; involvement negative with mathematics
+      achievement, positive with verbal; negative in middle school
+    read: ABS
+    population: 14 training studies; 22 correlational samples
+    ages: elementary to high school
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/parental-help
+  - doi: 10.1037/a0015362
+    ref: Hill & Tyson (2009)
+    verdict: SUPPORTS
+    compare: every involvement type positive except help with homework; academic socialization strongest
+    read: ABS
+    population: 50 studies
+    ages: 11-14
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/parental-help
+  - doi: 10.1037/bul0000201
+    ref: Barger, Kim, Kuncel & Pomerantz (2019)
+    verdict: SUPPORTS
+    compare: homework assistance negatively associated with achievement (r = -.15), not with engagement or motivation; little
+      variation by age or SES
+    read: ABS
+    population: 448 studies
+    ages: all school ages
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/parental-help
+  - doi: 10.1177/0165025412456146
+    ref: Silinskas, Niemi, Lerkkanen & Nurmi (2013)
+    verdict: CHALLENGES
+    compare: 'poorer skills at the start of grades 1 and 2 predicted more parental helping later: the child''s struggle evokes
+      help (the model''s help probability does not respond to struggle)'
+    read: ABS
+    population: 2
+    ages: 7-8
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/parental-help
+  - doi: 10.1080/00220671.2014.901283
+    ref: Moroni, Dumont, Trautwein, Niggli & Baeriswyl (2015)
+    verdict: SUPPORTS
+    compare: frequency of help negative; supportive help positive; intrusive help negative; effects overestimated without
+      prior achievement and background controls
+    read: ABS
+    population: 1
+    ages: 11-12
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/parental-help
+  - doi: 10.1016/j.cedpsych.2011.09.004
+    ref: Dumont et al. (2012)
+    verdict: CHALLENGES
+    compare: interference negative, support positive; involvement did not mediate family background (against help rising with
+      home resources as the route of SES effects; via repository strand J2)
+    read: NOTE
+    population: two grade-8 samples
+    ages: 13-14
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/parental-help
+  - doi: 10.3102/003465430305567
+    ref: Pomerantz, Moorman & Litwack (2007)
+    verdict: SUPPORTS
+    compare: how parents are involved determines its effect; more is not always better
+    read: ABS
+    population: review
+    ages: school age
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/parental-help
+- mechanism: known-state
+  form_matches: partly
+  form_note: a known state with slip is the BKT form; the model's smooth sigmoid entry and one SLIP for all learners and items
+    are assumptions; no slip estimate at ages 8-11 was found
+  rivals_to_add:
+  - 'contextual slip (Baker et al. 2008): slip varies by action context'
+  - 'instance-theory automatization (Logan): accuracy and speed change gradually with no automated state'
+  suggested:
+  - id: A6
+    release: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature.md, 'Suggested analyses for David'
+  runs:
+  - release: learning-model-2026@1.1.0
+    date: '2026-11-12'
+    scope: abstracts and records via Crossref (the review's 'How this was done')
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml
+  entries:
+  - doi: 10.1007/BF01099821
+    ref: Corbett & Anderson (1994)
+    verdict: PRECEDENCE
+    compare: 'knowledge tracing: a learned/unlearned state per skill with guess and slip (Crossref dates the issue 1995)'
+    read: ABS
+    population: tutor users
+    ages: not stated in the abstract
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/known-state
+  - doi: 10.1007/978-3-540-69132-7_44
+    ref: Baker, Corbett & Aleven (2008)
+    verdict: CHALLENGES
+    compare: slip and guess estimated contextually per action fit better than fixed per-skill values (against a single SLIP)
+    read: ABS
+    population: tutor data
+    ages: high school
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/known-state
+  - doi: 10.1007/s11257-017-9193-2
+    ref: Pelánek (2017)
+    verdict: SUGGESTS
+    compare: overview of BKT and logistic learner models; the logistic-only and BKT-slip rivals are both standard
+    read: ABS
+    population: review
+    ages: n/a
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/known-state
+  - doi: null
+    ref: Khajah, Lindsey & Mozer (2016)
+    verdict: SUGGESTS
+    compare: BKT extended with recency, context, skill similarity and individual ability matches deep knowledge tracing
+    read: ABS
+    population: tutor datasets
+    ages: mixed
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/known-state
+  - doi: 10.3233/978-1-60750-028-5-531
+    ref: Pavlik, Cen & Koedinger (2009)
+    verdict: PRECEDENCE
+    compare: performance factors analysis, a logistic model with no discrete known state (the logistic-only rival in published
+      form)
+    read: ABS
+    population: tutor data
+    ages: mixed
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/known-state
+  - doi: 10.1037/0033-295X.95.4.492
+    ref: Logan (1988)
+    verdict: CHALLENGES
+    compare: automatization as gradual instance accumulation with power-law speed-up, not a threshold into a known state
+    read: ABS
+    population: adults
+    ages: adult
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/known-state
+- mechanism: task-class-rich-tasks
+  form_matches: partly
+  form_note: person x task and occasion variance and setting familiarity are supported; the task-class schema term is inert
+    (G_TASK 0, psi fixed at entry), so the mechanism as switched does nothing
+  rivals_to_add:
+  - 'generalizability-only: person x task and person x occasion variance with no task-class schema term'
+  suggested:
+  - id: A7
+    release: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature.md, 'Suggested analyses for David'
+  runs:
+  - release: learning-model-2026@1.1.0
+    date: '2026-11-12'
+    scope: abstracts and records via Crossref (the review's 'How this was done')
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml
+  entries:
+  - doi: 10.1111/j.1745-3984.1993.tb00424.x
+    ref: Shavelson, Baxter & Gao (1993)
+    verdict: SUPPORTS
+    compare: task sampling is the major source of measurement error in performance assessment; many tasks needed at elementary
+      level
+    read: ABS
+    population: elementary mathematics and science
+    ages: elementary
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/task-class-rich-tasks
+  - doi: 10.1111/j.1745-3984.1993.tb00421.x
+    ref: Ruiz-Primo, Baxter & Shavelson (1993)
+    verdict: SUPPORTS
+    compare: across occasions generalizability about .50; person x occasion residual the major error; procedures changed between
+      occasions
+    read: ABS
+    population: 29 grade-6 students
+    ages: 11-12
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/task-class-rich-tasks
+  - doi: 10.1207/s15324818ame0404_3
+    ref: Dunbar, Koretz & Hoover (1991)
+    verdict: SUPPORTS
+    compare: complex performance does not typically generalize from one task to another
+    read: ABS
+    population: review
+    ages: school age
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/task-class-rich-tasks
+  - doi: 10.2307/1176232
+    ref: Linn, Baker & Dunbar (1991)
+    verdict: DIFFERENT
+    compare: validation criteria for performance assessment; no claim on a task-class schema
+    read: ABS
+    population: review
+    ages: n/a
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/task-class-rich-tasks
+  - doi: 10.1207/s15516709cog0502_2
+    ref: Chi, Feltovich & Glaser (1981)
+    verdict: SUPPORTS
+    compare: experts categorize problems by principle, novices by surface features (a task-class schema in adults)
+    read: ABS
+    population: physics experts and novices
+    ages: adult
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/task-class-rich-tasks
+  - doi: 10.1111/1467-954X.00092
+    ref: Cooper & Dunne (1998)
+    verdict: SUPPORTS
+    compare: children from different social backgrounds read 'realistic' mathematics items differently (setting familiarity;
+      the exposure rival)
+    read: ABS
+    population: national curriculum tests
+    ages: 10-11 and 13-14
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/task-class-rich-tasks
+  - doi: 10.1016/0959-4752(94)90002-7
+    ref: Verschaffel, De Corte & Lasure (1994)
+    verdict: SUGGESTS
+    compare: record only; listed for realistic-context word problems at primary age; not read here
+    read: REC
+    population: school children
+    ages: upper primary
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/task-class-rich-tasks
+- mechanism: response-and-within-task-learning
+  form_matches: partly
+  form_note: a logistic response and a gain per attempt have direct precedents (AFM, PFA); the fixed .5 min + .5 mean blend
+    and FAIL_LEARN .5 are assumptions where the literature fits per item (G-DINA) or per component (PFA)
+  rivals_to_add:
+  - 'compensatory M2PL (Bolt & Lall): components trade off fully'
+  - 'performance factors analysis (Pavlik et al.): success and failure learning rates fitted separately per component'
+  suggested:
+  - id: A8
+    release: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature.md, 'Suggested analyses for David'
+  runs:
+  - release: learning-model-2026@1.1.0
+    date: '2026-11-12'
+    scope: abstracts and records via Crossref (the review's 'How this was done')
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml
+  entries:
+  - doi: 10.1007/BF02294171
+    ref: Embretson (1984)
+    verdict: PRECEDENCE
+    compare: 'general multicomponent latent trait model: component outcomes combine (non-compensatory) with complexity factors'
+    read: ABS
+    population: methods
+    ages: n/a
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/response-and-within-task-learning
+  - doi: 10.1177/01466210122032064
+    ref: Junker & Sijtsma (2001)
+    verdict: PRECEDENCE
+    compare: stochastic conjunctive models (DINA and NIDA) of attributes and item success
+    read: ABS
+    population: methods
+    ages: n/a
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/response-and-within-task-learning
+  - doi: 10.1007/s11336-011-9207-7
+    ref: de la Torre (2011)
+    verdict: SUGGESTS
+    compare: 'G-DINA with an item-by-item Wald test choosing conjunctive or other forms per item: the published form of the
+      per-task conjunctivity rival'
+    read: ABS
+    population: methods
+    ages: n/a
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/response-and-within-task-learning
+  - doi: 10.1177/0146621603258350
+    ref: Bolt & Lall (2003)
+    verdict: CHALLENGES
+    compare: compensatory M2PL fitted better than the noncompensatory model on real data
+    read: ABS
+    population: English usage test
+    ages: unspecified
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/response-and-within-task-learning
+  - doi: 10.1007/11774303_17
+    ref: Cen, Koedinger & Junker (2006)
+    verdict: PRECEDENCE
+    compare: 'learning factors analysis: a logistic gain per practice opportunity per component'
+    read: ABS
+    population: tutor data
+    ages: mixed
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/response-and-within-task-learning
+  - doi: 10.3233/978-1-60750-028-5-531
+    ref: Pavlik, Cen & Koedinger (2009)
+    verdict: PRECEDENCE
+    compare: 'performance factors analysis: separate gains for successes and failures (the published form of a failure share)'
+    read: ABS
+    population: tutor data
+    ages: mixed
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/response-and-within-task-learning
+  - doi: 10.1073/pnas.2221311120
+    ref: Koedinger, Carvalho, Liu & McLaughlin (2023)
+    verdict: SUPPORTS
+    compare: a per-opportunity learning rate with small variation across students after errors are followed by instruction
+    read: ABS
+    population: 27 datasets
+    ages: elementary to college
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/response-and-within-task-learning
+  - doi: 10.1207/s1532690xci2103_01
+    ref: VanLehn, Siler, Murray, Yamauchi & Baggett (2003)
+    verdict: CHALLENGES
+    compare: learning was uncommon without an impasse; explanations at impasses sometimes produced it (against a failure share
+      fixed below success)
+    read: ABS
+    population: physics tutoring
+    ages: college
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/response-and-within-task-learning
+  - doi: 10.1080/00461520.2016.1155457
+    ref: Kapur (2016)
+    verdict: SUGGESTS
+    compare: 'productive failure: conditions that maximize initial performance may not maximize later learning'
+    read: ABS
+    population: review
+    ages: school age
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/response-and-within-task-learning
+  - doi: 10.3102/00346543211019105
+    ref: Sinha & Kapur (2021)
+    verdict: SUGGESTS
+    compare: problem solving before instruction g = 0.36 [0.20, 0.51] overall, but younger learners (grades 2-5) favoured
+      instruction first
+    read: ABS
+    population: 53 studies
+    ages: grade 2 to adult
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/response-and-within-task-learning
+  - doi: 10.1146/annurev-psych-010416-044022
+    ref: Metcalfe (2017)
+    verdict: SUGGESTS
+    compare: errors followed by corrective feedback benefit learning, most for high-confidence errors
+    read: ABS
+    population: review
+    ages: mixed
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/response-and-within-task-learning
+- mechanism: summer-break
+  form_matches: partly
+  form_note: a mathematics loss over a break with no input is supported in sign; its size is test-dependent and often does
+    not replicate, so the measurement-artefact rival is as well supported as the mechanism
+  rivals_to_add:
+  - 'gain-loss coupling: summer loss scales with the preceding school-year gain (Kuhfeld), a prediction the decay form may
+    or may not make'
+  - student-specific persistent loss (Atteberry & McEachin)
+  suggested:
+  - id: A9
+    release: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature.md, 'Suggested analyses for David'
+  runs:
+  - release: learning-model-2026@1.1.0
+    date: '2026-11-12'
+    scope: abstracts and records via Crossref (the review's 'How this was done')
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml
+  entries:
+  - doi: 10.3102/00346543066003227
+    ref: Cooper, Nye, Charlton, Lindsay & Greathouse (1996)
+    verdict: SUPPORTS
+    compare: summer loss about one month, one tenth of an SD; larger for mathematics, especially computation; grows with grade
+    read: ABS
+    population: 39 studies (13 meta-analysed)
+    ages: school age
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/summer-break
+  - doi: 10.1177/0038040718801760
+    ref: von Hippel, Workman & Downey (2018)
+    verdict: CHALLENGES
+    compare: an earlier summer-gap result was partly a measurement artefact; changes after kindergarten small and inconsistent
+    read: ABS
+    population: ECLS-K cohorts
+    ages: 5-9
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/summer-break
+  - doi: 10.15195/v6.a3
+    ref: von Hippel & Hamrock (2019)
+    verdict: CHALLENGES
+    compare: scaling and test-form artefacts distort summer results; whether gaps grow faster in summer is inconsistent
+    read: ABS
+    population: three US data sets
+    ages: elementary
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/summer-break
+  - doi: 10.15195/v10.a8
+    ref: Workman, von Hippel & Merry (2023)
+    verdict: CHALLENGES
+    compare: summer losses substantial on some tests and not others; most summer patterns did not replicate across tests
+    read: ABS
+    population: ECLS-K:2011
+    ages: elementary
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/summer-break
+  - doi: 10.3102/0002831220937285
+    ref: Atteberry & McEachin (2021)
+    verdict: SUGGESTS
+    compare: 'dramatic variability: some students keep their school-year rate, others lose nearly all of it; losses recur
+      for the same students (Crossref dates it 2020 online, issue 2021)'
+    read: ABS
+    population: NWEA longitudinal
+    ages: grades 1-8
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/summer-break
+  - doi: 10.1177/0031721719871560
+    ref: Kuhfeld (2019)
+    verdict: SUGGESTS
+    compare: students with the largest school-year gains lost the most over summer
+    read: ABS
+    population: 3.4 million NWEA test takers
+    ages: school age
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/summer-break
+  - doi: 10.1080/19345747.2020.1839990
+    ref: Kuhfeld & Soland (2021)
+    verdict: CHALLENGES
+    compare: within-year growth is often not linear, which biases summer-loss estimates that assume it
+    read: ABS
+    population: 7 million students
+    ages: 5-14
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/summer-break
+- mechanism: age-development
+  form_matches: partly
+  form_note: linear capacity growth with age matches working-memory data but not processing speed, and age is confounded with
+    schooling; a motivation change that waits for puberty conflicts with declines already present at 8-11
+  rivals_to_add:
+  - 'schooling-driven capacity: capacity grows with school exposure, not age (Cahan & Cohen; Brod et al.; Ritchie & Tucker-Drob);
+    separable by summer, when age grows and schooling does not'
+  - 'decline from school entry: value and competence beliefs fall continuously from grade 1, with no adolescent trigger (Jacobs
+    et al.; Lepper et al.)'
+  - 'decelerating capacity growth (Kail): an exponential approach rather than a linear rise'
+  suggested:
+  - id: A10
+    release: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature.md, 'Suggested analyses for David'
+  runs:
+  - release: learning-model-2026@1.1.0
+    date: '2026-11-12'
+    scope: abstracts and records via Crossref (the review's 'How this was done')
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml
+  entries:
+  - doi: 10.1037/0012-1649.40.2.177
+    ref: Gathercole, Pickering, Ambridge & Wearing (2004)
+    verdict: SUPPORTS
+    compare: broadly similar linear functions of age on all working-memory measures; sizable expansion through the school
+      years
+    read: ABS
+    population: children
+    ages: 4-15
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/age-development
+  - doi: 10.1037/0033-2909.109.3.490
+    ref: Kail (1991)
+    verdict: CHALLENGES
+    compare: 'processing-speed change is exponential: rapid in childhood, slower in adolescence (against linear capacity growth)'
+    read: ABS
+    population: 72 studies
+    ages: childhood to adolescence
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/age-development
+  - doi: 10.1177/1745691615621279
+    ref: Cowan (2016)
+    verdict: SUPPORTS
+    compare: with knowledge, filtering, strategies and chunking controlled, working memory still improves during the school
+      years
+    read: ABS
+    population: review
+    ages: infancy to adolescence
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/age-development
+  - doi: 10.2307/1130797
+    ref: Cahan & Cohen (1989)
+    verdict: CHALLENGES
+    compare: schooling, not age, is the major factor in ability-test growth over grades 5 and 6
+    read: ABS
+    population: grades 5-6
+    ages: 10-12
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/age-development
+  - doi: 10.1177/0956797617699838
+    ref: Brod, Bunge & Shing (2017)
+    verdict: CHALLENGES
+    compare: a year of first grade raised executive-function accuracy more than a year of kindergarten at the same age
+    read: ABS
+    population: cutoff-born 5-year-olds
+    ages: 5-6
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/age-development
+  - doi: 10.1177/0956797618774253
+    ref: Ritchie & Tucker-Drob (2018)
+    verdict: CHALLENGES
+    compare: about 1 to 5 IQ points per additional year of education across designs
+    read: ABS
+    population: 42 data sets
+    ages: lifespan
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/age-development
+  - doi: 10.1037/0003-066X.48.2.90
+    ref: Eccles et al. (1993)
+    verdict: SUPPORTS
+    compare: 'stage-environment fit: motivation falls when school and home do not match adolescents'' needs'
+    read: ABS
+    population: review
+    ages: early adolescence
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/age-development
+  - doi: 10.1037/0012-1649.27.4.552
+    ref: Wigfield, Eccles, Mac Iver, Reuman & Midgley (1991)
+    verdict: SUPPORTS
+    compare: record only here; listed for self-perception change across the junior-high transition
+    read: REC
+    population: junior-high transition
+    ages: 11-13
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/age-development
+  - doi: 10.1111/1467-8624.00421
+    ref: Jacobs, Lanza, Osgood, Eccles & Wigfield (2002)
+    verdict: CHALLENGES
+    compare: competence beliefs and values decline from grade 1 onward, before adolescence, at domain-specific rates
+    read: ABS
+    population: 761 children
+    ages: 6-18
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/age-development
+  - doi: 10.1037/0022-0663.97.2.184
+    ref: Lepper, Corpus & Iyengar (2005)
+    verdict: CHALLENGES
+    compare: intrinsic motivation falls linearly from grade 3 to grade 8
+    read: ABS
+    population: 797 children
+    ages: 8-14
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/age-development
+- mechanism: attribution-persistence
+  form_matches: null
+  form_note: null
+  rivals_to_add: []
+  suggested: []
+  runs:
+  - release: learning-model-2026@1.1.0
+    date: '2026-11-12'
+    scope: abstracts and records via Crossref (the review's 'How this was done')
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml
+  entries:
+  - doi: 10.1037/0022-3514.36.5.451
+    ref: Diener & Dweck (1978)
+    verdict: SUPPORTS
+    compare: helpless children attributed failure to lack of ability; mastery-oriented children made few attributions and
+      self-monitored
+    read: ABS
+    population: children (helpless vs mastery-oriented)
+    ages: not stated in the abstract
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/attribution-persistence
+  - doi: 10.1037/0033-2909.130.5.711
+    ref: Mezulis, Abramson, Hyde & Hankin (2004)
+    verdict: SUPPORTS
+    compare: self-serving attributional bias source named in certainty.sources
+    read: REC
+    population: meta-analysis
+    ages: all
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/attribution-persistence
+- mechanism: spacing
+  form_matches: null
+  form_note: null
+  rivals_to_add: []
+  suggested: []
+  runs:
+  - release: learning-model-2026@1.1.0
+    date: '2026-11-12'
+    scope: abstracts and records via Crossref (the review's 'How this was done')
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml
+  entries:
+  - doi: 10.1016/j.jml.2009.01.004
+    ref: Pyc & Rawson (2009)
+    verdict: SUPPORTS
+    compare: difficult but successful retrievals produce better final memory (via repository strand K11)
+    read: NOTE
+    population: college students
+    ages: adult
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/spacing
+  - doi: 10.1111/j.1467-9280.2008.02209.x
+    ref: Cepeda, Vul, Rohrer, Wixted & Pashler (2008)
+    verdict: SUPPORTS
+    compare: optimal gap grows with test delay (the v7f rival's source)
+    read: ABS
+    population: 1
+    ages: adult
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/spacing
+- mechanism: belonging-identity
+  form_matches: null
+  form_note: null
+  rivals_to_add: []
+  suggested: []
+  runs:
+  - release: learning-model-2026@1.1.0
+    date: '2026-11-12'
+    scope: abstracts and records via Crossref (the review's 'How this was done')
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml
+  entries:
+  - doi: 10.1037/0022-3514.92.1.82
+    ref: Walton & Cohen (2007)
+    verdict: SUPPORTS
+    compare: belonging uncertainty lowered stigmatized students' sense of belonging; a belonging intervention raised their
+      grades
+    read: ABS
+    population: college students
+    ages: adult
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/belonging-identity
+  - doi: 10.1037/a0032690
+    ref: Reeve (2013)
+    verdict: SUPPORTS
+    compare: agentic engagement predicted later teacher autonomy support
+    read: ABS
+    population: 302 middle-school students
+    ages: 11-14
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/belonging-identity
+  - doi: 10.1037/a0026659
+    ref: Good, Rattan & Dweck (2012)
+    verdict: SUPPORTS
+    compare: belonging in mathematics source named in certainty.sources
+    read: REC
+    population: college mathematics
+    ages: adult
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/belonging-identity
+  - doi: 10.1126/science.ade4420
+    ref: Walton et al. (2023)
+    verdict: SUPPORTS
+    compare: the intervention worked only where students' groups were afforded opportunities to belong (affordance x appraisal);
+      an erratum exists, 10.1126/science.ads9718
+    read: ABS
+    population: 26
+    ages: adult
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/belonging-identity
+- mechanism: discrimination
+  form_matches: null
+  form_note: null
+  rivals_to_add: []
+  suggested: []
+  runs:
+  - release: learning-model-2026@1.1.0
+    date: '2026-11-12'
+    scope: abstracts and records via Crossref (the review's 'How this was done')
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml
+  entries:
+  - doi: 10.1002/acp.1598
+    ref: Taylor & Rohrer (2010)
+    verdict: SUPPORTS
+    compare: interleaving with spacing held fixed impaired practice but doubled next-day test scores; errors pointed to discrimination
+    read: ABS
+    population: children
+    ages: grade not stated in the abstract
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/discrimination
+  - doi: 10.3758/s13423-014-0588-3
+    ref: Rohrer, Dedrick & Burgess (2014)
+    verdict: SUPPORTS
+    compare: named in certainty.sources; benefit not limited to superficially similar problems
+    read: REC
+    population: grade 7
+    ages: 12-13
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/discrimination
+- mechanism: effort-state
+  form_matches: null
+  form_note: null
+  rivals_to_add: []
+  suggested: []
+  runs:
+  - release: learning-model-2026@1.1.0
+    date: '2026-11-12'
+    scope: abstracts and records via Crossref (the review's 'How this was done')
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml
+  entries:
+  - doi: 10.1037/0022-3514.36.5.451
+    ref: Diener & Dweck (1978)
+    verdict: DIFFERENT
+    compare: attributions after failure, not a per-attempt effort state; it sources one input term only
+    read: ABS
+    population: children
+    ages: not stated in the abstract
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/effort-state
+- mechanism: goals-behaviour
+  form_matches: null
+  form_note: null
+  rivals_to_add: []
+  suggested: []
+  runs:
+  - release: learning-model-2026@1.1.0
+    date: '2026-11-12'
+    scope: abstracts and records via Crossref (the review's 'How this was done')
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml
+  entries:
+  - doi: 10.1007/s10648-023-09753-1
+    ref: Fritz, González Cruz, Janke & Daumiller (2023)
+    verdict: DIFFERENT
+    compare: goals and dishonesty, a construct already ruled out for harvesting (R0103, R0104); not a source for effort, skipping
+      or careless errors
+    read: ABS
+    population: 33 studies
+    ages: mostly adolescents and adults
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/goals-behaviour
+- mechanism: misconceptions
+  form_matches: null
+  form_note: null
+  rivals_to_add: []
+  suggested: []
+  runs:
+  - release: learning-model-2026@1.1.0
+    date: '2026-11-12'
+    scope: abstracts and records via Crossref (the review's 'How this was done')
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml
+  entries:
+  - doi: 10.1103/PhysRevSTPER.4.020101
+    ref: Smith & Wittmann (2008)
+    verdict: SUPPORTS
+    compare: resources-framework clusters; context and representation dependence of similar items
+    read: ABS
+    population: university physics
+    ages: adult
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/misconceptions
+  - doi: 10.1103/PhysRevSTPER.2.010103
+    ref: Bao & Redish (2006)
+    verdict: SUPPORTS
+    compare: students hold alternate frameworks at once and use them context-dependently
+    read: ABS
+    population: university physics
+    ages: adult
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/misconceptions
+  - doi: 10.1037/0278-7393.27.6.1491
+    ref: Butterfield & Metcalfe (2001)
+    verdict: SUPPORTS
+    compare: high-confidence errors were most likely to be corrected (hypercorrection)
+    read: ABS
+    population: adults
+    ages: adult
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/misconceptions
+  - doi: 10.1207/s15516709cog2806_1
+    ref: diSessa, Gillespie & Esterly (2004)
+    verdict: SUPPORTS
+    compare: coherence versus fragmentation; named in certainty.sources
+    read: REC
+    population: school students
+    ages: mixed
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/misconceptions
+  - doi: 10.1002/tea.21235
+    ref: Potvin, Sauriol & Riopel (2015)
+    verdict: SUPPORTS
+    compare: prevalence model of conceptual change; named in certainty.sources
+    read: REC
+    population: students
+    ages: unspecified
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/misconceptions
+  - doi: 10.1207/s15327809jls0302_1
+    ref: Smith, diSessa & Roschelle (1994)
+    verdict: PRECEDENCE
+    compare: origin of the knowledge-in-pieces critique of misconceptions; not cited by the row, suggested for it
+    read: REC
+    population: theory
+    ages: n/a
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/misconceptions
+- mechanism: help-seeking-gaming
+  form_matches: null
+  form_note: null
+  rivals_to_add: []
+  suggested: []
+  runs:
+  - release: learning-model-2026@1.1.0
+    date: '2026-11-12'
+    scope: abstracts and records via Crossref (the review's 'How this was done')
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml
+  entries:
+  - doi: 10.1145/985692.985741
+    ref: Baker, Corbett, Koedinger & Wagner (2004)
+    verdict: SUPPORTS
+    compare: gaming the system associated with lower post-test scores at equal prior knowledge
+    read: ABS
+    population: middle-school tutor classrooms
+    ages: 12-14
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/help-seeking-gaming
+  - doi: 10.1145/1240624.1240785
+    ref: Baker (2007)
+    verdict: DIFFERENT
+    compare: an off-task detector and its motivational profile; off-task, not gaming
+    read: ABS
+    population: tutor users
+    ages: middle school
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/help-seeking-gaming
+  - doi: 10.1016/S0360-1315(99)00030-5
+    ref: Wood & Wood (1999)
+    verdict: SUPPORTS
+    compare: help seeking related to prior knowledge and learning outcomes in contingent tutoring
+    read: ABS
+    population: 42 pupils
+    ages: 14-15
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/help-seeking-gaming
+  - doi: 10.1016/j.learninstruc.2010.07.003
+    ref: Ryan & Shin (2011)
+    verdict: SUPPORTS
+    compare: motivational correlates of help-seeking tendencies (via repository strand J2)
+    read: NOTE
+    population: early adolescents
+    ages: 11-13
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/help-seeking-gaming
+- mechanism: self-concept-comparison
+  form_matches: null
+  form_note: null
+  rivals_to_add: []
+  suggested: []
+  runs:
+  - release: learning-model-2026@1.1.0
+    date: '2026-11-12'
+    scope: abstracts and records via Crossref (the review's 'How this was done')
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml
+  entries:
+  - doi: 10.1037/a0032459
+    ref: Möller & Marsh (2013)
+    verdict: SUPPORTS
+    compare: dimensional comparisons lower self-concept in the weaker domain and raise it in the stronger
+    read: ABS
+    population: review
+    ages: school age
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/self-concept-comparison
+- mechanism: lesson-attachment
+  form_matches: null
+  form_note: null
+  rivals_to_add: []
+  suggested: []
+  runs:
+  - release: learning-model-2026@1.1.0
+    date: '2026-11-12'
+    scope: abstracts and records via Crossref (the review's 'How this was done')
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml
+  entries:
+  - doi: 10.1038/s41539-016-0003-0
+    ref: Stern (2017)
+    verdict: SUPPORTS
+    compare: individual differences in learning potential; a review, sourcing the rate term only
+    read: ABS
+    population: review
+    ages: all
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/lesson-attachment
+- mechanism: chunking
+  form_matches: null
+  form_note: null
+  rivals_to_add: []
+  suggested: []
+  runs:
+  - release: learning-model-2026@1.1.0
+    date: '2026-11-12'
+    scope: abstracts and records via Crossref (the review's 'How this was done')
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml
+  entries:
+  - doi: 10.1016/0010-0285(73)90004-2
+    ref: Chase & Simon (1973)
+    verdict: SUPPORTS
+    compare: perceptual chunks in chess expertise
+    read: REC
+    population: chess players
+    ages: adult
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/chunking
+  - doi: 10.1207/s15516709cog0502_2
+    ref: Chi, Feltovich & Glaser (1981)
+    verdict: SUPPORTS
+    compare: experts represent problems by principle-based categories
+    read: ABS
+    population: physics experts and novices
+    ages: adult
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/chunking
+  - doi: 10.1016/S1364-6613(00)01662-4
+    ref: Gobet et al. (2001)
+    verdict: PRECEDENCE
+    compare: deliberate and automatic chunking; implemented in EPAM and CHREST models
+    read: ABS
+    population: review and models
+    ages: n/a
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/chunking
+- mechanism: item-memory
+  form_matches: null
+  form_note: null
+  rivals_to_add: []
+  suggested: []
+  runs:
+  - release: learning-model-2026@1.1.0
+    date: '2026-11-12'
+    scope: abstracts and records via Crossref (the review's 'How this was done')
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml
+  entries:
+  - doi: 10.1145/3534678.3539081
+    ref: Ye, Su & Cao (2022)
+    verdict: PRECEDENCE
+    compare: a Markov memory model behind the scheduler from which FSRS descends
+    read: ABS
+    population: 220 million memory logs
+    ages: mostly adult
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/item-memory
+  - doi: 10.1109/TKDE.2023.3251721
+    ref: Su, Ye, Nie, Cao & Chen (2023)
+    verdict: PRECEDENCE
+    compare: journal version of the memory-dynamics scheduler
+    read: REC
+    population: same platform
+    ages: mostly adult
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/item-memory
+  - doi: 10.1016/j.jml.2009.01.004
+    ref: Pyc & Rawson (2009)
+    verdict: SUPPORTS
+    compare: as for spacing
+    read: NOTE
+    population: college students
+    ages: adult
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/item-memory
+- mechanism: cognitive-load
+  form_matches: null
+  form_note: null
+  rivals_to_add: []
+  suggested: []
+  runs:
+  - release: learning-model-2026@1.1.0
+    date: '2026-11-12'
+    scope: abstracts and records via Crossref (the review's 'How this was done')
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml
+  entries:
+  - doi: 10.1007/978-1-4419-8126-4
+    ref: Sweller, Ayres & Kalyuga (2011)
+    verdict: SUPPORTS
+    compare: element interactivity, intrinsic and extraneous load
+    read: REC
+    population: book
+    ages: n/a
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/cognitive-load
+  - doi: 10.1207/S15326985EP3801_4
+    ref: Kalyuga, Ayres, Chandler & Sweller (2003)
+    verdict: SUPPORTS
+    compare: 'expertise reversal: techniques that help novices lose effect or harm with expertise'
+    read: ABS
+    population: review
+    ages: mixed
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/cognitive-load
+- mechanism: discussion-persuasion
+  form_matches: null
+  form_note: null
+  rivals_to_add: []
+  suggested: []
+  runs:
+  - release: learning-model-2026@1.1.0
+    date: '2026-11-12'
+    scope: abstracts and records via Crossref (the review's 'How this was done')
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml
+  entries:
+  - doi: 10.1016/0022-1031(86)90022-3
+    ref: Laughlin & Ellis (1986)
+    verdict: SUPPORTS
+    compare: demonstrability and social combination on mathematical tasks (the truth-wins rival's source)
+    read: REC
+    population: adult groups
+    ages: adult
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/discussion-persuasion
+  - doi: 10.2307/1131562
+    ref: Tudge (1992)
+    verdict: CHALLENGES
+    compare: after discussion without feedback, regression was as likely as improvement; benefit mainly with a more competent
+      partner
+    read: ABS
+    population: 162 children
+    ages: 5-9
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/discussion-persuasion
+- mechanism: value-achievement
+  form_matches: null
+  form_note: null
+  rivals_to_add: []
+  suggested: []
+  runs:
+  - release: learning-model-2026@1.1.0
+    date: '2026-11-12'
+    scope: abstracts and records via Crossref (the review's 'How this was done')
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml
+  entries:
+  - doi: 10.1111/cdev.70028
+    ref: Paschke, Steinmayr, Mertens, Neubauer & Spinath (2025)
+    verdict: SUPPORTS
+    compare: random-intercept r(competence, intrinsic value) .70-.89 (via repository strands K39, K40)
+    read: NOTE
+    population: German primary samples
+    ages: 8-10
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/value-achievement
+  - doi: 10.1111/cdev.12458
+    ref: Garon-Carrier et al. (2016)
+    verdict: SUPPORTS
+    compare: achievement predicted intrinsic motivation; motivation did not predict achievement
+    read: ABS
+    population: 1
+    ages: 7-10
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/value-achievement
+  - doi: 10.1037/0022-0663.97.2.184
+    ref: Lepper, Corpus & Iyengar (2005)
+    verdict: SUPPORTS
+    compare: intrinsic motivation positively correlated with grades and test scores at every grade
+    read: ABS
+    population: 797 children
+    ages: 8-14
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/value-achievement
+- mechanism: observation-measurement
+  form_matches: null
+  form_note: null
+  rivals_to_add: []
+  suggested: []
+  runs:
+  - release: learning-model-2026@1.1.0
+    date: '2026-11-12'
+    scope: abstracts and records via Crossref (the review's 'How this was done')
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml
+  entries:
+  - doi: 10.3389/fpsyg.2018.01343
+    ref: Hass, Rivera & Silvia (2018)
+    verdict: DIFFERENT
+    compare: rater variance for divergent-thinking ratings, not mathematics rich tasks; a borrowed parameter
+    read: ABS
+    population: adult lay raters
+    ages: adult
+    added_in: learning-model-2026@1.1.0
+    source: research/readiness/learning-model-2026/literature-by-mechanism.yaml#mechanisms/observation-measurement

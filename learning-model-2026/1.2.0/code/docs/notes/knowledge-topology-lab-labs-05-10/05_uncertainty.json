@@ -1,0 +1,319 @@
+{
+  "worlds": 130,
+  "queries": [
+    "G",
+    "AG",
+    "BG",
+    "CG",
+    "ABG",
+    "ACG",
+    "BAG",
+    "BCG",
+    "CAG",
+    "CBG",
+    "ACBG",
+    "BACG",
+    "BCAG",
+    "CABG",
+    "CBAG"
+  ],
+  "results": [
+    {
+      "noise": 0.0,
+      "initial_regret": 1.6538461538461537,
+      "initial_entropy": 7.022367813028454,
+      "rows": {
+        "1": {
+          "entropy": {
+            "first": "AG",
+            "regret": 0.8384615384615385,
+            "regret_exact": "109/130",
+            "mean_test_offers": 2.0,
+            "posterior_entropy_bits": 6.022538552905061
+          },
+          "evsi": {
+            "first": "AG",
+            "regret": 0.8384615384615385,
+            "regret_exact": "109/130",
+            "mean_test_offers": 2.0,
+            "posterior_entropy_bits": 6.022538552905061
+          },
+          "optimal": {
+            "first": "AG",
+            "regret": 0.8384615384615385,
+            "regret_exact": "109/130",
+            "mean_test_offers": 2.0,
+            "posterior_entropy_bits": 6.022538552905061
+          }
+        },
+        "2": {
+          "entropy": {
+            "first": "AG",
+            "regret": 0.3384615384615385,
+            "regret_exact": "22/65",
+            "mean_test_offers": 3.9846153846153847,
+            "posterior_entropy_bits": 5.0232217551025675
+          },
+          "evsi": {
+            "first": "AG",
+            "regret": 0.2846153846153846,
+            "regret_exact": "37/130",
+            "mean_test_offers": 3.9846153846153847,
+            "posterior_entropy_bits": 5.0354339598848945
+          },
+          "optimal": {
+            "first": "AG",
+            "regret": 0.2846153846153846,
+            "regret_exact": "37/130",
+            "mean_test_offers": 3.9846153846153847,
+            "posterior_entropy_bits": 5.0354339598848945
+          }
+        },
+        "3": {
+          "entropy": {
+            "first": "AG",
+            "regret": 0.2230769230769231,
+            "regret_exact": "29/130",
+            "mean_test_offers": 6.461538461538462,
+            "posterior_entropy_bits": 4.288583153908053
+          },
+          "evsi": {
+            "first": "AG",
+            "regret": 0.09230769230769231,
+            "regret_exact": "6/65",
+            "mean_test_offers": 5.676923076923077,
+            "posterior_entropy_bits": 4.572431938111556
+          },
+          "optimal": {
+            "first": "CBG",
+            "regret": 0.03076923076923077,
+            "regret_exact": "2/65",
+            "mean_test_offers": 7.092307692307692,
+            "posterior_entropy_bits": 4.189397952068103
+          }
+        }
+      },
+      "costed_lookahead_3": {
+        "0.01": {
+          "optimal_objective": 0.10169230769230769,
+          "first": "CBG",
+          "states": 1008
+        },
+        "0.05": {
+          "optimal_objective": 0.3507692307692308,
+          "first": "AG",
+          "states": 1008
+        },
+        "0.1": {
+          "optimal_objective": 0.6092307692307692,
+          "first": "AG",
+          "states": 1008
+        },
+        "0.25": {
+          "optimal_objective": 1.1961538461538461,
+          "first": "G",
+          "states": 1008
+        }
+      },
+      "exact_dp_nodes": 1295
+    },
+    {
+      "noise": 0.1,
+      "initial_regret": 1.6538461538461537,
+      "initial_entropy": 7.022367813028454,
+      "rows": {
+        "1": {
+          "entropy": {
+            "first": "AG",
+            "regret": 1.0384615384615385,
+            "regret_exact": "27/26",
+            "mean_test_offers": 2.0,
+            "posterior_entropy_bits": 6.491472678586772
+          },
+          "evsi": {
+            "first": "AG",
+            "regret": 1.0384615384615385,
+            "regret_exact": "27/26",
+            "mean_test_offers": 2.0,
+            "posterior_entropy_bits": 6.491472678586772
+          },
+          "optimal": {
+            "first": "AG",
+            "regret": 1.0384615384615385,
+            "regret_exact": "27/26",
+            "mean_test_offers": 2.0,
+            "posterior_entropy_bits": 6.491472678586772
+          }
+        },
+        "2": {
+          "entropy": {
+            "first": "AG",
+            "regret": 0.7381538461538462,
+            "regret_exact": "2399/3250",
+            "mean_test_offers": 3.9876923076923076,
+            "posterior_entropy_bits": 5.961619731465256
+          },
+          "evsi": {
+            "first": "AG",
+            "regret": 0.6596923076923077,
+            "regret_exact": "1072/1625",
+            "mean_test_offers": 3.9876923076923076,
+            "posterior_entropy_bits": 5.978491926670133
+          },
+          "optimal": {
+            "first": "AG",
+            "regret": 0.6596923076923077,
+            "regret_exact": "1072/1625",
+            "mean_test_offers": 3.9876923076923076,
+            "posterior_entropy_bits": 5.978491926670133
+          }
+        },
+        "3": {
+          "entropy": {
+            "first": "AG",
+            "regret": 0.6174153846153846,
+            "regret_exact": "10033/16250",
+            "mean_test_offers": 6.509846153846154,
+            "posterior_entropy_bits": 5.504349802129144
+          },
+          "evsi": {
+            "first": "AG",
+            "regret": 0.4859230769230769,
+            "regret_exact": "6317/13000",
+            "mean_test_offers": 5.942153846153846,
+            "posterior_entropy_bits": 5.588793490835328
+          },
+          "optimal": {
+            "first": "AG",
+            "regret": 0.4859230769230769,
+            "regret_exact": "6317/13000",
+            "mean_test_offers": 5.942153846153846,
+            "posterior_entropy_bits": 5.588793490835328
+          }
+        }
+      },
+      "costed_lookahead_3": {
+        "0.01": {
+          "optimal_objective": 0.5453446153846154,
+          "first": "AG",
+          "states": 5022
+        },
+        "0.05": {
+          "optimal_objective": 0.7830307692307692,
+          "first": "AG",
+          "states": 5022
+        },
+        "0.1": {
+          "optimal_objective": 1.0224307692307693,
+          "first": "G",
+          "states": 5022
+        },
+        "0.25": {
+          "optimal_objective": 1.4596923076923076,
+          "first": "G",
+          "states": 5022
+        }
+      },
+      "exact_dp_nodes": 5535
+    },
+    {
+      "noise": 0.2,
+      "initial_regret": 1.6538461538461537,
+      "initial_entropy": 7.022367813028454,
+      "rows": {
+        "1": {
+          "entropy": {
+            "first": "AG",
+            "regret": 1.2384615384615385,
+            "regret_exact": "161/130",
+            "mean_test_offers": 2.0,
+            "posterior_entropy_bits": 6.744357372719443
+          },
+          "evsi": {
+            "first": "AG",
+            "regret": 1.2384615384615385,
+            "regret_exact": "161/130",
+            "mean_test_offers": 2.0,
+            "posterior_entropy_bits": 6.744357372719443
+          },
+          "optimal": {
+            "first": "AG",
+            "regret": 1.2384615384615385,
+            "regret_exact": "161/130",
+            "mean_test_offers": 2.0,
+            "posterior_entropy_bits": 6.744357372719443
+          }
+        },
+        "2": {
+          "entropy": {
+            "first": "AG",
+            "regret": 1.1627692307692308,
+            "regret_exact": "3779/3250",
+            "mean_test_offers": 4.495384615384616,
+            "posterior_entropy_bits": 6.466310191646672
+          },
+          "evsi": {
+            "first": "AG",
+            "regret": 0.9972307692307693,
+            "regret_exact": "3241/3250",
+            "mean_test_offers": 3.9907692307692306,
+            "posterior_entropy_bits": 6.486359990231094
+          },
+          "optimal": {
+            "first": "AG",
+            "regret": 0.9972307692307693,
+            "regret_exact": "3241/3250",
+            "mean_test_offers": 3.9907692307692306,
+            "posterior_entropy_bits": 6.486359990231094
+          }
+        },
+        "3": {
+          "entropy": {
+            "first": "AG",
+            "regret": 0.9784615384615385,
+            "regret_exact": "318/325",
+            "mean_test_offers": 6.7393846153846155,
+            "posterior_entropy_bits": 6.195781550265848
+          },
+          "evsi": {
+            "first": "AG",
+            "regret": 0.8500307692307693,
+            "regret_exact": "13813/16250",
+            "mean_test_offers": 6.2596923076923074,
+            "posterior_entropy_bits": 6.286358216542283
+          },
+          "optimal": {
+            "first": "AG",
+            "regret": 0.8500307692307693,
+            "regret_exact": "13813/16250",
+            "mean_test_offers": 6.2596923076923074,
+            "posterior_entropy_bits": 6.286358216542283
+          }
+        }
+      },
+      "costed_lookahead_3": {
+        "0.01": {
+          "optimal_objective": 0.9091476923076923,
+          "first": "AG",
+          "states": 5022
+        },
+        "0.05": {
+          "optimal_objective": 1.1127384615384615,
+          "first": "G",
+          "states": 5022
+        },
+        "0.1": {
+          "optimal_objective": 1.3345846153846155,
+          "first": "G",
+          "states": 5022
+        },
+        "0.25": {
+          "optimal_objective": 1.6207692307692307,
+          "first": "G",
+          "states": 5022
+        }
+      },
+      "exact_dp_nodes": 5535
+    }
+  ]
+}

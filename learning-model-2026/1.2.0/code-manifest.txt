@@ -1,0 +1,1125 @@
+# Files packaged with release learning-model-2026 under code/, at the same paths as in the research
+# repository. Each file's SHA-256 is in code/SHA256SUMS. Four groups: (1) verbatim copies of the
+# LearnerSim files the article prints numbers from, and the scripts that ran and scored the
+# test flights, each at the commit named in studies/simulation/learnersim-v1/FILES.tsv (fbd6e02, the 1.2.0 release commit; the flights'
+# scripts are unchanged since 0119d08) (the simulator itself is cited by repository and commit, and
+# reproduce.py reruns it from a clone); (2) the three test flights' aggregate outputs, every arm of E3's included
+# (studies/simulation/flight-aggregates/); (3) E3 as flown in flight 2 under the
+# knowledge-tracing benchmark's protocol, as aggregates, with the script that computed them and the benchmark's
+# collector it calls (studies/models/e3-benchmark-protocol/); (4) the development records behind readings that
+# Section 7.3's disclosures print (Disclosures 4, 14, 22, 24, 28 and 31), each with the script that wrote it, made with the
+# program's development simulator before version 1; the scripts do not run from the package
+# (studies/simulation/whole-model/). No corpus file is packaged.
+# Held-out (sealed) statistics: a listed file that names one beside a value or band ships redacted by
+# shared/sealed.py (packaged below), and code/SEALED.json lists those files and the sealed names; the build does this
+# (board/package_code.py), so a redacted file is its source with the sealed entries removed, not a verbatim copy, and
+# reproduce.py compares a rerun of one after the same redaction.
+shared/sealed.py
+studies/simulation/learnersim-v1/README.md
+studies/simulation/learnersim-v1/MEMORY.md
+studies/simulation/learnersim-v1/snapshot.py
+# Figures 1 and 2: the figure script, the extracts of the model explorer it draws from, the layout it shares with the
+# report's interactive views, and the figures it wrote.
+studies/simulation/learnersim-v1/explorer_figures.py
+research/article/an-open-learning-model-specification.report/figdata.py
+research/article/an-open-learning-model-specification.report/ls-views.yaml
+research/article/an-open-learning-model-specification.report/ls-labels.yaml
+research/article/figures/learning-model-2026-steps.png
+research/article/figures/learning-model-2026-subsystems.png
+shared/figstyle.py
+studies/simulation/learnersim-v1/FILES.tsv
+studies/simulation/learnersim-v1/model/mechanisms.yaml
+studies/simulation/learnersim-v1/model/mechanisms_registry.py
+studies/simulation/learnersim-v1/model/constants.yaml
+studies/simulation/learnersim-v1/model/constants_registry.py
+studies/simulation/learnersim-v1/model/targets.yaml
+studies/simulation/learnersim-v1/model/targets-2.yaml
+studies/simulation/learnersim-v1/model/targets-3.yaml
+studies/simulation/learnersim-v1/model/target_registry.py
+studies/simulation/learnersim-v1/model/release_base.py
+studies/simulation/learnersim-v1/model/flight.yaml
+studies/simulation/learnersim-v1/model/out/release/disclosures-draft.md
+studies/simulation/learnersim-v1/decisions/D0029-final-calibration-settled-changes.md
+studies/simulation/learnersim-v1/decisions/D0030-p8-reliability-matched.md
+studies/simulation/learnersim-v1/decisions/D0031-heldout-additions.md
+studies/simulation/learnersim-v1/decisions/D0032-d0030-diagnosis-corrected.md
+studies/simulation/learnersim-v1/decisions/D0033-v1-registry-fixes.md
+studies/simulation/learnersim-v1/decisions/D0034-cross-family-grades-on-full-text.md
+studies/simulation/learnersim-v1/checks/EQUIVALENCE.md
+studies/simulation/learnersim-v1/model/diag/final_calibration.py
+studies/simulation/learnersim-v1/model/diag/out/final-calibration/stage-s.json
+studies/simulation/learnersim-v1/model/diag/out/final-calibration/stage-s.md
+studies/simulation/learnersim-v1/model/diag/out/final-calibration/stage-j.json
+studies/simulation/learnersim-v1/model/diag/out/final-calibration/stage-j.md
+studies/simulation/learnersim-v1/model/diag/out/final-calibration/stage-c.json
+studies/simulation/learnersim-v1/model/diag/out/final-calibration/stage-c.md
+studies/simulation/learnersim-v1/model/diag/out/final-calibration/PLACEMENT.md
+studies/simulation/learnersim-v1/model/discrimination_v2.py
+studies/simulation/learnersim-v1/model/out/discrimination-v2/result-v4.json
+studies/simulation/learnersim-v1/model/out/discrimination-v2/heldout-v4.json
+studies/simulation/learnersim-v1/model/out/discrimination-v2/heldout-v4.md
+studies/simulation/learnersim-v1/model/out/discrimination-v2/placement-v4.md
+studies/simulation/learnersim-v1/model/diag/row417_e7_31.py
+studies/simulation/learnersim-v1/model/diag/out/row417/report.json
+studies/simulation/learnersim-v1/model/diag/out/row417/report.md
+studies/simulation/learnersim-v1/model/diag/row425_split_half.py
+studies/simulation/learnersim-v1/model/diag/out/row425/report.json
+studies/simulation/learnersim-v1/model/diag/row426_e7_variance.py
+studies/simulation/learnersim-v1/model/diag/out/row426/report.json
+studies/simulation/learnersim-v1/model/diag/out/row426/report.md
+studies/simulation/learnersim-v1/model/diag/row26_b1_advice.py
+studies/simulation/learnersim-v1/model/diag/out/row26-b1/report.json
+studies/simulation/learnersim-v1/model/diag/out/row26-b1/README.md
+studies/simulation/learnersim-v1/model/emulator/emulator_v6.py
+studies/simulation/learnersim-v1/model/emulator/out/v6/check.json
+studies/simulation/learnersim-v1/model/emulator/out/v6/computed-in.json
+studies/simulation/learnersim-v1/model/emulator/out/v6/corners.json
+studies/simulation/learnersim-v1/model/emulator/out/v6/design.json
+studies/simulation/learnersim-v1/model/emulator/out/v6/emulator.json
+studies/simulation/learnersim-v1/model/emulator/out/v6/floor.json
+studies/simulation/learnersim-v1/model/emulator/out/v6/freeze.json
+studies/simulation/learnersim-v1/model/emulator/out/v6/match.json
+studies/simulation/learnersim-v1/model/emulator/out/v6/placement.json
+studies/simulation/learnersim-v1/model/emulator/out/v6/runs.json
+studies/simulation/learnersim-v1/model/emulator/out/v6/summary.json
+studies/simulation/learnersim-v1/model/emulator/out/v6/trace.json
+studies/simulation/learnersim-v1/model/emulator/out/v6/worlds.json
+studies/simulation/learnersim-v1/model/release/component_appendix.py
+studies/simulation/learnersim-v1/model/out/release/component-appendix.md
+studies/simulation/learnersim-v1/model/world.py
+studies/simulation/learnersim-v1/model/code_anchors.yaml
+studies/simulation/learnersim-v1/model/flights/README.md
+studies/simulation/learnersim-v1/model/flights/flight1_bridge06.py
+studies/simulation/learnersim-v1/model/flights/kt_check.py
+studies/simulation/learnersim-v1/model/flights/dry_flight.py
+studies/simulation/learnersim-v1/model/flights/retention_v2.py
+studies/simulation/learnersim-v1/model/flights/flown_forgetting.py
+studies/simulation/learnersim-v1/model/flights/reflight.py
+studies/simulation/learnersim-v1/model/flights/score_reflight.py
+studies/simulation/learnersim-v1/model/flights/reflight_rehearsal.py
+studies/simulation/learnersim-v1/model/flights/reflight_floor_v3_rehearsal.py
+studies/simulation/learnersim-v1/model/flights/reflight_floor_v3_longbins.py
+studies/simulation/learnersim-v1/model/flights/flight2_secondaries.py
+studies/simulation/learnersim-v1/model/flights/compare_aggregate.py
+studies/simulation/learnersim-v1/model/flights/run_harness.sh
+studies/simulation/learnersim-v1/model/flights/run_rest.sh
+studies/simulation/learnersim-v1/model/flights/run_analyse.sh
+studies/simulation/learnersim-v1/model/flight2.py
+studies/simulation/learnersim-v1/model/score_flight2.py
+studies/simulation/learnersim-v1/model/preflight2.py
+studies/simulation/learnersim-v1/model/score_preflight2.py
+studies/simulation/learnersim-v1/model/reflight_loader.py
+studies/simulation/learnersim-v1/model/reflight_split.py
+studies/simulation/learnersim-v1/model/estimator.py
+studies/simulation/learnersim-v1/model/e3_core.py
+studies/simulation/learnersim-v1/model/e3_forgetting_laws.py
+studies/simulation/learnersim-v1/model/layout.py
+studies/simulation/flight-aggregates/README.md
+studies/simulation/flight-aggregates/MEMORY.md
+studies/simulation/flight-aggregates/flight_aggregates.py
+studies/simulation/flight-aggregates/out/flight1-bridge06-harness.json
+studies/simulation/flight-aggregates/out/flight1-bridge06.json
+studies/simulation/flight-aggregates/out/flight2-algebra0607-halfB-secondaries.json
+studies/simulation/flight-aggregates/out/flight2-algebra0607-halfB.json
+studies/simulation/flight-aggregates/out/reflight-algebra0607-halfA.json
+studies/models/e3-benchmark-protocol/README.md
+studies/models/e3-benchmark-protocol/MEMORY.md
+studies/models/e3-benchmark-protocol/e3_benchmark_protocol.py
+studies/models/e3-benchmark-protocol/out/e3a12-benchmark.json
+# Figure 3: its script, the published benchmark's tables it reads beside E3's aggregates, and the figure.
+studies/models/e3-benchmark-protocol/figure_auc.py
+studies/models/state-estimator-benchmark/rivals/out/tables.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/summary.json
+studies/models/state-estimator-benchmark/e3v1/collect.py
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/state.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup2023_F1-fiftieth_score/e3v1_edmcup2023_F1-fiftieth_score-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup2023_F1-quarter_score/e3v1_edmcup2023_F1-quarter_score-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d0_f0/e3v1_edmcup_E3-A12_fiftieth_d0_f0-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d0_f1/e3v1_edmcup_E3-A12_fiftieth_d0_f1-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d0_f2/e3v1_edmcup_E3-A12_fiftieth_d0_f2-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d0_f3/e3v1_edmcup_E3-A12_fiftieth_d0_f3-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d0_f4/e3v1_edmcup_E3-A12_fiftieth_d0_f4-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d1_f0/e3v1_edmcup_E3-A12_fiftieth_d1_f0-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d1_f1/e3v1_edmcup_E3-A12_fiftieth_d1_f1-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d1_f2/e3v1_edmcup_E3-A12_fiftieth_d1_f2-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d1_f3/e3v1_edmcup_E3-A12_fiftieth_d1_f3-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d1_f4/e3v1_edmcup_E3-A12_fiftieth_d1_f4-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d2_f0/e3v1_edmcup_E3-A12_fiftieth_d2_f0-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d2_f1/e3v1_edmcup_E3-A12_fiftieth_d2_f1-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d2_f2/e3v1_edmcup_E3-A12_fiftieth_d2_f2-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d2_f3/e3v1_edmcup_E3-A12_fiftieth_d2_f3-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d2_f4/e3v1_edmcup_E3-A12_fiftieth_d2_f4-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d3_f0/e3v1_edmcup_E3-A12_fiftieth_d3_f0-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d3_f1/e3v1_edmcup_E3-A12_fiftieth_d3_f1-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d3_f2/e3v1_edmcup_E3-A12_fiftieth_d3_f2-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d3_f3/e3v1_edmcup_E3-A12_fiftieth_d3_f3-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d3_f4/e3v1_edmcup_E3-A12_fiftieth_d3_f4-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d4_f0/e3v1_edmcup_E3-A12_fiftieth_d4_f0-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d4_f1/e3v1_edmcup_E3-A12_fiftieth_d4_f1-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d4_f2/e3v1_edmcup_E3-A12_fiftieth_d4_f2-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d4_f3/e3v1_edmcup_E3-A12_fiftieth_d4_f3-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d4_f4/e3v1_edmcup_E3-A12_fiftieth_d4_f4-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_history-twenty_f0/e3v1_edmcup_E3-A12_history-twenty_f0-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_history-twenty_f1/e3v1_edmcup_E3-A12_history-twenty_f1-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_history-twenty_f2/e3v1_edmcup_E3-A12_history-twenty_f2-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_history-twenty_f3/e3v1_edmcup_E3-A12_history-twenty_f3-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_history-twenty_f4/e3v1_edmcup_E3-A12_history-twenty_f4-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_main_f0/e3v1_edmcup_E3-A12_main_f0-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_main_f1/e3v1_edmcup_E3-A12_main_f1-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_main_f2/e3v1_edmcup_E3-A12_main_f2-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_main_f3/e3v1_edmcup_E3-A12_main_f3-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_main_f4/e3v1_edmcup_E3-A12_main_f4-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_quarter_f0/e3v1_edmcup_E3-A12_quarter_f0-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_quarter_f1/e3v1_edmcup_E3-A12_quarter_f1-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_quarter_f2/e3v1_edmcup_E3-A12_quarter_f2-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_quarter_f3/e3v1_edmcup_E3-A12_quarter_f3-0.json
+studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_quarter_f4/e3v1_edmcup_E3-A12_quarter_f4-0.json
+research/article/figures/learning-model-2026-benchmark-auc.png
+studies/models/state-estimator-benchmark/rivals/collect.py
+# (4) Development records behind Section 7.3's disclosures (aggregates of simulated learners; the scripts need the
+# development simulator, which is not packaged).
+studies/simulation/whole-model/judgement_screen.py
+studies/simulation/whole-model/out/judgement-screen/screen.json
+studies/simulation/whole-model/diag/row262_fam_half.py
+studies/simulation/whole-model/out/row262-fam-half/result.json
+studies/simulation/whole-model/diag/row188_followup.py
+studies/simulation/whole-model/diag/out/row188-followup/result.json
+studies/simulation/whole-model/diag/row188_ks_edge.py
+studies/simulation/whole-model/diag/out/row188-ks-edge/result.json
+studies/simulation/whole-model/diag/v1_release_base_reread.py
+studies/simulation/whole-model/out/v1-release-base-reread/result.json
+studies/simulation/whole-model/diag/row403b_open_cells.py
+studies/simulation/whole-model/diag/out/row403b/report.json
+studies/simulation/whole-model/diag/row204_goal_gaming.py
+studies/simulation/whole-model/diag/out/row204/report.json
+# The recount of the scored tuned findings under prediction-interval bands (1.1.0; Section 5.2): the registered
+# study, its outputs and the scorer it imports, which re-scores the final calibration's base readings against a
+# registry at a given LearnerSim commit. Runs from code/ with a LearnerSim clone (reproduce.py, pi-band-recount).
+shared/feasibility.py
+studies/simulation/pi-band-recount/pi_band_recount.py
+studies/simulation/pi-band-recount/README.md
+studies/simulation/pi-band-recount/out/feasibility.json
+studies/simulation/pi-band-recount/out/floor.json
+studies/simulation/pi-band-recount/out/recount.json
+studies/simulation/pi-band-recount/out/recount-1.1.0-base.json
+studies/simulation/pi-band-recount/out/recount-1.2.0-base.json
+studies/simulation/whole-model/out/release-next/rescore_3b3c.py
+# LearnerSim D0072's tables read into JSON at 650ff54 (MF_longgap_drop's numbers; reproduce.py d0072-rows).
+studies/simulation/whole-model/out/release-next/d0072_rows.py
+studies/simulation/whole-model/out/release-next/d0072-rows.json
+# The release base's re-read (Sections 5.1 and 7.2; 1.1.0's Tables 3, 3b, 3c and 3d): the study, the readouts of the
+# final calibration rerun on the 1.2.0 base (stage-c-b1-1.2.0.json, LearnerSim ba917a6) and on the 1.1.0 base
+# (stage-c-b1-1.1.0.json; both reproduce.py release-1-1-0-reread), the re-scoring's
+# outputs against the registry at LearnerSim 650ff54 and e136119 (reproduce.py table3b-rescore), and the diagnostic of
+# spacing and productive failure (triage_ka.py, which ran on development trees and is not rerun).
+studies/simulation/release-1-1-0-reread/README.md
+studies/simulation/release-1-1-0-reread/reread.py
+studies/simulation/release-1-1-0-reread/triage_ka.py
+studies/simulation/release-1-1-0-reread/out/stage-c-b1-1.1.0.json
+studies/simulation/release-1-1-0-reread/out/stage-c-b1-1.2.0.json
+studies/simulation/release-1-1-0-reread/out/rescore-3b3c-1.2.0-650ff54.json
+studies/simulation/release-1-1-0-reread/out/rescore-3b3c-1.2.0.json
+studies/simulation/release-1-1-0-reread/out/rescore-3b3c-1.1.0-650ff54.json
+studies/simulation/release-1-1-0-reread/out/rescore-3b3c-1.1.0.json
+studies/simulation/release-1-1-0-reread/out/rescore-3b3c-v1readings-e136119.json
+studies/simulation/release-1-1-0-reread/out/triage-ka.json
+# The occasion check behind Section 7.4's clock disclosure (seed 0 at LearnerSim 3ee7025; reproduce.py occasion-check).
+studies/simulation/release-1-1-0-reread/occasion_check.py
+studies/simulation/release-1-1-0-reread/out/occasion-check-seed0.json
+# The known limitations of the 1.1.0 base and the candidate repair (Section 7.2): the consolidation study's record and
+# outputs, and the one-day-referenced retention band from four tutor corpora. They ran on rented machines, on a
+# development branch of LearnerSim and on corpora that are not redistributed, and are not rerun from the package.
+# The article reads only arm BASE (the switch off); the other arms were read before LearnerSim #445 and #446 fixed the
+# switch's rules and are superseded. consolidation.py ships as first registered (commit f1e20e17e9), the version that
+# wrote out/consolidation.json; the repository's copy has since been amended for a planned re-reading.
+studies/simulation/consolidation/README.md <- board/package-sources/consolidation-readme-1.1.0.md
+studies/simulation/consolidation/consolidation.py <- board/package-sources/consolidation-first-registration.py
+studies/simulation/consolidation/out/consolidation.json
+# Arm BASE read again with the last day of practice ended before each delayed check (LearnerSim D0079), on the 1.1.0
+# code at e412139 through a wrapper; the values Section 7.2 prints. Shipped as a record, not rerun from the package.
+studies/simulation/whole-model/diag/evaluator_dayend_1_2_0/README.md
+studies/simulation/whole-model/diag/evaluator_dayend_1_2_0/run_cons.py
+studies/simulation/whole-model/diag/evaluator_dayend_1_2_0/cons_job.py
+studies/simulation/whole-model/diag/evaluator_dayend_1_2_0/dayend_instr.py
+studies/simulation/whole-model/diag/evaluator_dayend_1_2_0/out/consolidation-base-dayend.json
+# The same design's other contrasts read with the last day ended (B1-B8 on matched doses); Section 7.2 says, without
+# printing them, that they do not all agree with the battery.
+studies/simulation/whole-model/diag/evaluator_dayend_1_2_0/out/consolidation-battery-dayend.json
+studies/models/e3-gap-decomposition/README.md
+studies/models/e3-gap-decomposition/retention_ref.py
+studies/models/e3-gap-decomposition/out/bands-1d.json
+# The decaying read of E3's evidence (CLM-e3-lazy-read-long-gaps; card models/e3-decay-read), 1.2.0: the study, its
+# aggregate outputs and the research-side modules it imports (the corpus loaders of the two tutor corpora, the job
+# helper, the semi-synthetic floor and the formal screen). ASSISTments' terms of use ask that the algorithms of a paper
+# on its data be public (Section 7.5), so the code ships; E3 itself is LearnerSim's at the commit out/report.json
+# names. The per-learner sums in out/agg/ and every corpus file stay out (the terms: the data are not given to anyone
+# else); the study is not rerun from the package, since it needs both corpora.
+studies/models/e3-decay-read/README.md
+studies/models/e3-decay-read/study.yaml
+studies/models/e3-decay-read/decay_read.py
+studies/models/e3-decay-read/out/report.json
+studies/models/e3-decay-read/out/feasibility.json
+studies/models/e3-decay-read/out/positivity.json
+studies/models/e3-decay-read/out/formal-screen-e3-decay-read-2026-12-09T194834Z.json
+studies/measurement/sparse-item-pooling/pool_dev.py
+studies/measurement/dry-flight-assist17/dry_flight.py
+studies/measurement/flight1-bridge06/flight1_bridge06.py
+studies/measurement/kt-pipeline-check/kt_check.py
+shared/semisynth.py <- board/package-sources/semisynth-1.2.0.py
+shared/holdout.py
+shared/formal_screen.py
+# Imported at load by flight1_bridge06.py (shared/paths.py) and by shared/semisynth.py through shared/holdout.py (the
+# held-out budget), corrections-25 (reproduction 10, F1). Both ship as published copies: paths.py without the analysis
+# machine's scratchpad path; the budget with only each corpus's and part's state, which is all semisynth.py reads.
+shared/paths.py <- board/package-sources/shared-paths.py
+studies/simulation/whole-model/holdout.yaml <- board/package-sources/holdout-corpora.yaml
+# The licences: MIT for the code (code/LICENSE) and CC BY 4.0 for the text, the records and documentation
+# included (code/LICENSE-CC-BY-4.0); R0716 (2).
+LICENSE <- board/licenses/MIT-LDA-code-package-cc-by.txt
+LICENSE-CC-BY-4.0 <- board/licenses/CC-BY-4.0.txt
+# The observability study behind Section 5.4 (RQ4; added 18 Dec 2026): its map, the scripts behind each row the article
+# cites, their outputs, the regression runner (regress.py; run with --only on the bundles below, since the pilot
+# bundles it also lists are not packaged; claim-prov reads other studies' corpus aggregates and ships as records) and
+# the script that checks the printed values (paper_values.py). The
+# observing-system simulation (osse/) needs LearnerSim and is shipped as records; the rows on learning dynamics and
+# the full-simulator C3 reading read code LearnerSim 1.2.0 does not hold and are not packaged.
+studies/simulation/knowledge-topology-lab/LITERATURE.md <- board/package-sources/ktl-literature-1.2.0.md
+studies/simulation/knowledge-topology-lab/OBSERVABILITY-MAP-ROWS.md <- board/package-sources/ktl-observability-map-rows-1.2.0.md
+studies/simulation/knowledge-topology-lab/OBSERVABILITY-MAP.md <- board/package-sources/ktl-observability-map-1.2.0.md
+studies/simulation/knowledge-topology-lab/README.md <- board/package-sources/ktl-readme-1.2.0.md
+studies/simulation/knowledge-topology-lab/c2_noise_sparsity.py
+studies/simulation/knowledge-topology-lab/c3_paired_worlds.py
+studies/simulation/knowledge-topology-lab/claim/README.md
+studies/simulation/knowledge-topology-lab/claim/e3_transfer.py
+studies/simulation/knowledge-topology-lab/claim/entail.py
+studies/simulation/knowledge-topology-lab/claim/scoped_claim.py
+studies/simulation/knowledge-topology-lab/dx/README.md
+studies/simulation/knowledge-topology-lab/dx/dx_bounds.py
+studies/simulation/knowledge-topology-lab/dx/dx_core.py
+studies/simulation/knowledge-topology-lab/dx/dx_grid.py
+studies/simulation/knowledge-topology-lab/dx/dx_screen.py
+studies/simulation/knowledge-topology-lab/dx/out/dx_bounds.json
+studies/simulation/knowledge-topology-lab/dx/out/dx_grid.json
+studies/simulation/knowledge-topology-lab/dx/out/dx_screen.json
+docs/notes/knowledge-topology-lab-scope-followon/results.json
+studies/simulation/knowledge-topology-lab/fiber/README.md <- board/package-sources/ktl-fiber-readme-1.2.0.md
+studies/simulation/knowledge-topology-lab/fiber/fiber_core.py
+studies/simulation/knowledge-topology-lab/fiber/fiber_lab.py
+studies/simulation/knowledge-topology-lab/fiber/fiber_symbolic.py
+studies/simulation/knowledge-topology-lab/fiber/ls_models.py <- board/package-sources/ktl-ls-models-1.2.0.py
+studies/simulation/knowledge-topology-lab/fiber/out/fiber_lab.json
+studies/simulation/knowledge-topology-lab/fiber/out/fiber_symbolic.json
+studies/simulation/knowledge-topology-lab/fixtures/bundles.json
+studies/simulation/knowledge-topology-lab/ktl/__init__.py
+studies/simulation/knowledge-topology-lab/ktl/kernel.py
+studies/simulation/knowledge-topology-lab/ktl/test_kernel.py
+studies/simulation/knowledge-topology-lab/map/r1_arity.py <- board/package-sources/ktl-r1-arity-1.2.0.py
+studies/simulation/knowledge-topology-lab/map/r2_memory.py
+studies/simulation/knowledge-topology-lab/map/r3_attention.py
+studies/simulation/knowledge-topology-lab/map/r4_selfselect.py
+studies/simulation/knowledge-topology-lab/map/r5_susceptibility.py
+studies/simulation/knowledge-topology-lab/osse/README.md
+studies/simulation/knowledge-topology-lab/osse/formal.py
+studies/simulation/knowledge-topology-lab/osse/osse.py
+studies/simulation/knowledge-topology-lab/osse/out/calibration.json
+studies/simulation/knowledge-topology-lab/osse/out/feasibility.json
+studies/simulation/knowledge-topology-lab/osse/out/fixture.json
+studies/simulation/knowledge-topology-lab/osse/out/floor-r1.json
+studies/simulation/knowledge-topology-lab/osse/out/floor.json
+studies/simulation/knowledge-topology-lab/osse/out/formal-screen-ktl-osse-20261218T112622Z.json
+studies/simulation/knowledge-topology-lab/osse/out/reading-cells-superseded-r0.json
+studies/simulation/knowledge-topology-lab/osse/out/reading-cells.json
+studies/simulation/knowledge-topology-lab/osse/out/reading-superseded-r0.json
+studies/simulation/knowledge-topology-lab/osse/out/reading.json
+studies/simulation/knowledge-topology-lab/osse/sim.py
+studies/simulation/knowledge-topology-lab/osse/study.yaml
+studies/simulation/knowledge-topology-lab/out/c2_noise_sparsity.json
+studies/simulation/knowledge-topology-lab/out/c3_paired_worlds.json
+studies/simulation/knowledge-topology-lab/out/calibration.json
+studies/simulation/knowledge-topology-lab/out/claim/claim_record_issue.json
+studies/simulation/knowledge-topology-lab/out/claim/e3_transfer_check.json
+studies/simulation/knowledge-topology-lab/out/claim/entail_selftest.json
+studies/simulation/knowledge-topology-lab/out/claim/scoped_claim_selftest.json
+studies/simulation/knowledge-topology-lab/out/feasibility-c2_noise_sparsity.json
+studies/simulation/knowledge-topology-lab/out/feasibility-c3_paired_worlds.json
+studies/simulation/knowledge-topology-lab/out/map/r1_arity.json
+studies/simulation/knowledge-topology-lab/out/map/r2_memory.json
+studies/simulation/knowledge-topology-lab/out/map/r3_attention.json
+studies/simulation/knowledge-topology-lab/out/map/r4_selfselect.json
+studies/simulation/knowledge-topology-lab/out/map/r5_susceptibility.json
+studies/simulation/knowledge-topology-lab/out/paper-values.json
+studies/simulation/knowledge-topology-lab/out/prov/bounds.json
+studies/simulation/knowledge-topology-lab/paper_values.py
+studies/simulation/knowledge-topology-lab/prov/README.md
+studies/simulation/knowledge-topology-lab/prov/bounds.py
+studies/simulation/knowledge-topology-lab/regress.py
+studies/simulation/knowledge-topology-lab/study.yaml <- board/package-sources/ktl-study-1.2.0.yaml
+# The program's own analyses of ASSISTments logs behind two sets of settings, 1.2.0 (Section 7.5): the quitting curve
+# (ASSISTments 2012-13, with EdNet KT1 as a second reading; Disclosure 15) and the accuracy ranges the fit of practice
+# accuracy aimed at (ASSISTments 2015 and two KDD Cup 2010 files; Disclosure 2). ASSISTments' terms of use ask that the
+# algorithms of a paper on its data be public, so the scripts ship with their aggregate outputs. Neither is rerun from
+# the package: each needs its corpora.
+studies/learners/stopping-hazard/README.md
+studies/learners/stopping-hazard/stopping_hazard.py
+studies/learners/stopping-hazard/out/result.json
+studies/learners/stopping-hazard/out/candidate_quit_curve.json
+studies/learners/stopping-hazard/out/floor.json
+studies/learners/stopping-hazard/out/posthoc.json
+studies/learners/stopping-hazard/out/sim_rule.json
+studies/simulation/practice-accuracy/pacc.py
+# Two more analyses of ASSISTments 2012-13, for the same reason (Section 7.5): the check of item memory's short boost
+# (Disclosures 2 and 12) and the study the target P5_item_repeat cites. Each ships as the whole script, with the modules it
+# imports and without its outputs; neither is rerun from the package. Edited or cut-down copies, and what was removed:
+#   exposure.py: one figure in the docstring's second paragraph (another study's result); no line of code differs.
+#   xes_sources.py: cut down to the two helpers and the import that exposure.py uses; the rest of that study, which
+#     exposure.py never calls and which is not published, is left out.
+#   e2e.py, stats.py, direction.py, rich.py: pointers in docstrings and comments to other studies and internal documents.
+# variance.py is unedited.
+studies/measurement/exposure/exposure.py <- board/package-sources/exposure-1.2.0.py
+studies/measurement/variance-sources/variance.py
+studies/measurement/difficulty-sources/xes_sources.py <- board/package-sources/xes-sources-helpers-1.2.0.py
+studies/end-to-end/xes3g5m-build/e2e.py <- board/package-sources/xes3g5m-build-e2e.py
+shared/stats.py <- board/package-sources/shared-stats.py
+shared/direction.py <- board/package-sources/shared-direction.py
+data/ingest/assist2012/rich.py <- board/package-sources/assist2012-rich.py
+studies/simulation/practice-accuracy/out/real-assist2015.json
+studies/simulation/practice-accuracy/out/real-bridge06.json
+studies/simulation/practice-accuracy/out/real-algebra0607.json
+studies/simulation/practice-accuracy/out/verdict.json
+studies/simulation/practice-accuracy/out/positivity-assist2015.json
+studies/simulation/practice-accuracy/out/positivity-bridge06.json
+studies/simulation/practice-accuracy/out/positivity-algebra0607.json
+studies/simulation/practice-accuracy/out/floor-assist2015.json
+studies/simulation/practice-accuracy/out/floor-bridge06.json
+studies/simulation/practice-accuracy/out/floor-algebra0607.json
+# Three scripts of analyses of ASSISTments Longitudinal, for the same reason (Section 7.5), without their outputs; none is rerun from
+# the package. All are edited copies:
+#   gap_dev.py: pointers to internal documents in the docstring and comments, and one record string; nothing else differs.
+#   dispersion.py: the same, and in the docstring two figures and one pointer from other studies.
+#   decay_rivals.py: pointers to internal working notes in the docstring; no line of code differs. The study's card is in this
+#   release. It needs a LearnerSim checkout.
+studies/models/e3-gap-term/gap_dev.py <- board/package-sources/e3-gap-dev-1.2.0.py
+studies/models/e3-assimilation/dispersion.py <- board/package-sources/e3-dispersion-1.2.0.py
+studies/models/e3-decay-rivals/decay_rivals.py <- board/package-sources/e3-decay-rivals-1.2.0.py
+# The scripts behind six results on ASSISTments data that Appendix A gives, for the same reason and also without outputs.
+# All six are edited copies, cut down to the result the appendix gives; each docstring says what was removed. On simulated
+# answers each gives the same estimates and verdicts as the full script. None was rerun from the package on the real data. All but outcomes.py and effort_persistence.py
+# need the code of learning-graph-budget-2026 1.0.1.
+#   engine_decay.py: the forecast half only. learning_rate.py: ASSISTments 2012-13 only, the common and per-learner rates.
+#   outcomes.py: two stopping outcomes, their shares only. long_term.py: one later outcome, the order of five states.
+#   effort_persistence.py: carry-over from one day to the next only. transfer.py: ASSISTments 2012-13 and its check only.
+studies/measurement/engine-decay/engine_decay.py <- board/package-sources/engine-decay-forecast-1.2.0.py
+studies/measurement/learning-rate/learning_rate.py <- board/package-sources/learning-rate-common-1.2.0.py
+studies/measurement/multi-outcome/outcomes.py <- board/package-sources/multi-outcome-stopping-1.2.0.py
+studies/outcomes/long-term/long_term.py <- board/package-sources/long-term-state-order-1.2.0.py
+studies/learners/effort-persistence/effort_persistence.py <- board/package-sources/effort-persistence-day-1.2.0.py
+studies/measurement/transfer/transfer.py <- board/package-sources/transfer-assistments-1.2.0.py
+# Eight more studies on the report's cards with results on ASSISTments data, for the same reason (Section 7.5), 1.2.0:
+# the scripts that read those data and the modules they import, without outputs, so that the algorithms are public. None was
+# rerun from the package on the real data, and fl4_diag.py was only read and compiled, not run. Not shipped:
+# context-forgetting's durable_forms.py, which runs on simulated learners only. forgetting-timescales' instrument.py draws
+# its planted worlds with Python's hash(), so they repeat only under one fixed PYTHONHASHSEED. The committed results of
+# forgetting-uneven were made with the older fit, kept in instrument_u.py as fe_logit_v1. guess_forms.py also reads guess_carry.py's out/exposure.json and out/targets.json, which guess_carry.py
+# writes (stages exposure and targets). decay_kappa.py, guess_forms.py and
+# fl4_diag.py need a LearnerSim checkout, as decay_rivals.py above, which decay_kappa.py imports, does.
+# Edited or cut-down copies, and what was removed:
+#   decay_kappa.py: figures of e3-decay-rivals that its card does not give, in the docstring and two notes; no other line.
+#   e3_context.py: imports e3_fits.py in place of two unpublished harnesses; no other line of code differs.
+#   e3_fits.py: the parts of those harnesses that make the forecasts e3_context.py reads; the other models are left out.
+#   edmcup_practice.py: the filter that makes the table valign.py reads; another study's unit-test counts are left out.
+studies/models/e3-decay-kappa/decay_kappa.py <- board/package-sources/e3-decay-kappa-1.2.0.py
+studies/models/forgetting-timescales/extract.py
+studies/models/forgetting-timescales/timescales.py
+studies/models/forgetting-timescales/timescales_steps.py
+studies/models/forgetting-timescales/instrument.py
+studies/models/forgetting-uneven/extract.py
+studies/models/forgetting-uneven/uneven.py
+studies/models/forgetting-uneven/instrument_u.py
+studies/models/forgetting-uneven/formal.py
+studies/models/forgetting-uneven/diag_separation.py
+shared/fe_logit.py
+studies/models/context-forgetting/ctx_forget.py
+studies/models/context-forgetting/e3_context.py <- board/package-sources/e3-context-1.2.0.py
+studies/models/context-forgetting/e3_fits.py <- board/package-sources/e3-context-fits-1.2.0.py
+studies/models/state-estimator-benchmark/code/bench_edmcup.py
+studies/learners/guess-carry/guess_carry.py
+studies/learners/guess-drift/guess_drift.py
+studies/measurement/valign-v1/valign.py
+studies/measurement/valign-v1/edmcup_practice.py <- board/package-sources/edmcup-practice-prep-1.2.0.py
+studies/simulation/guess-forms/guess_forms.py
+studies/simulation/guess-forms/fl4_diag.py
+# The two studies read on tutor logs that 1.2.0 adds (corrections-1.2.0-cards-27): the fade of a unit's evidence
+# (Section 5.2, CLM-unit-evidence-half-life; reads XES3G5M) and first attempts at skill sets not met together (Section
+# 5.4, CLM-unseen-skill-sets-compose; reads KDD Cup 2010 Bridge to Algebra 2008-09 half A). Their scripts, READMEs,
+# registrations and aggregate outputs, with the per-world floor records and the modules the scripts import. The
+# readings need the corpora and are not rerun from the package; each floor's summary is recomputed from its per-world
+# records (reproduce.py steps unit-fade-floor and composition-bridge-floor). The bridge study's floor worlds import
+# LearnerSim's development module model/composability.py (not in 1.2.0), so the worlds themselves are not rerun.
+studies/identifiability/structure-composition-bridge/README.md <- board/package-sources/composition-bridge-readme-1.2.0.md
+studies/identifiability/structure-composition-bridge/bridge_stream.py
+studies/identifiability/structure-composition-bridge/floor_summary.py
+studies/identifiability/structure-composition-bridge/out/feasibility.json
+studies/identifiability/structure-composition-bridge/out/floor.json
+studies/identifiability/structure-composition-bridge/out/floor/.keep
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219001.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219002.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219003.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219004.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219005.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219006.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219007.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219008.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219009.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219010.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219011.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219012.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219013.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219014.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219015.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219016.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219017.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219018.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219019.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219020.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219021.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219022.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219023.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219024.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219025.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219026.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219027.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219028.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219029.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219030.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219031.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219032.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219033.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219034.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219035.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219036.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219037.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219038.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219039.json
+studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219040.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219001.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219002.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219003.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219004.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219005.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219006.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219007.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219008.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219009.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219010.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219011.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219012.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219013.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219014.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219015.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219016.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219017.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219018.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219019.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219020.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219021.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219022.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219023.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219024.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219025.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219026.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219027.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219028.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219029.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219030.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219031.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219032.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219033.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219034.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219035.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219036.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219037.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219038.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219039.json
+studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219040.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219001.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219002.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219003.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219004.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219005.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219006.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219007.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219008.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219009.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219010.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219011.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219012.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219013.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219014.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219015.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219016.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219017.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219018.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219019.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219020.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219021.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219022.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219023.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219024.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219025.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219026.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219027.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219028.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219029.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219030.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219031.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219032.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219033.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219034.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219035.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219036.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219037.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219038.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219039.json
+studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219040.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219001.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219002.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219003.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219004.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219005.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219006.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219007.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219008.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219009.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219010.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219011.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219012.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219013.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219014.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219015.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219016.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219017.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219018.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219019.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219020.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219021.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219022.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219023.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219024.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219025.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219026.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219027.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219028.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219029.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219030.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219031.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219032.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219033.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219034.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219035.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219036.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219037.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219038.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219039.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219040.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219001.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219002.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219003.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219004.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219005.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219006.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219007.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219008.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219009.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219010.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219011.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219012.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219013.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219014.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219015.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219016.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219017.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219018.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219019.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219020.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219021.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219022.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219023.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219024.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219025.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219026.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219027.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219028.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219029.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219030.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219031.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219032.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219033.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219034.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219035.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219036.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219037.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219038.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219039.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219040.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219001.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219002.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219003.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219004.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219005.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219006.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219007.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219008.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219009.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219010.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219011.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219012.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219013.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219014.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219015.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219016.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219017.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219018.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219019.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219020.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219021.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219022.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219023.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219024.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219025.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219026.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219027.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219028.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219029.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219030.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219031.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219032.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219033.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219034.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219035.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219036.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219037.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219038.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219039.json
+studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219040.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219001.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219002.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219003.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219004.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219005.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219006.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219007.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219008.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219009.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219010.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219011.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219012.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219013.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219014.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219015.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219016.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219017.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219018.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219019.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219020.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219021.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219022.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219023.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219024.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219025.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219026.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219027.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219028.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219029.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219030.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219031.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219032.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219033.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219034.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219035.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219036.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219037.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219038.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219039.json
+studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219040.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219001.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219002.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219003.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219004.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219005.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219006.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219007.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219008.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219009.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219010.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219011.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219012.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219013.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219014.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219015.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219016.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219017.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219018.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219019.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219020.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219021.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219022.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219023.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219024.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219025.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219026.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219027.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219028.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219029.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219030.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219031.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219032.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219033.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219034.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219035.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219036.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219037.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219038.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219039.json
+studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219040.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219001.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219002.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219003.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219004.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219005.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219006.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219007.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219008.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219009.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219010.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219011.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219012.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219013.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219014.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219015.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219016.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219017.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219018.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219019.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219020.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219021.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219022.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219023.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219024.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219025.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219026.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219027.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219028.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219029.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219030.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219031.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219032.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219033.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219034.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219035.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219036.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219037.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219038.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219039.json
+studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219040.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219001.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219002.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219003.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219004.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219005.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219006.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219007.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219008.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219009.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219010.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219011.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219012.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219013.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219014.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219015.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219016.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219017.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219018.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219019.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219020.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219021.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219022.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219023.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219024.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219025.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219026.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219027.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219028.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219029.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219030.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219031.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219032.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219033.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219034.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219035.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219036.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219037.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219038.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219039.json
+studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219040.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219001.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219002.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219003.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219004.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219005.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219006.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219007.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219008.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219009.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219010.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219011.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219012.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219013.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219014.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219015.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219016.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219017.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219018.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219019.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219020.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219021.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219022.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219023.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219024.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219025.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219026.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219027.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219028.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219029.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219030.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219031.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219032.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219033.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219034.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219035.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219036.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219037.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219038.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219039.json
+studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219040.json
+studies/identifiability/structure-composition-bridge/out/formal-screen-structure-composition-bridge-2026-12-18T042720Z.json
+studies/identifiability/structure-composition-bridge/out/layout.json
+studies/identifiability/structure-composition-bridge/out/plants-a1.json
+studies/identifiability/structure-composition-bridge/out/plants.json
+studies/identifiability/structure-composition-bridge/out/reading.json
+studies/identifiability/structure-composition-bridge/read_extras.py <- board/package-sources/composition-bridge-read-extras-1.2.0.py
+studies/identifiability/structure-composition-bridge/register.py
+studies/identifiability/structure-composition-bridge/sc_bridge.py
+studies/identifiability/structure-composition-bridge/sc_formal.py
+studies/identifiability/structure-composition-bridge/study.yaml
+studies/measurement/unit-fade/PLAN.md <- board/package-sources/unit-fade-plan-1.2.0.md
+studies/measurement/unit-fade/README.md <- board/package-sources/unit-fade-readme-1.2.0.md
+studies/measurement/unit-fade/fade.py <- board/package-sources/unit-fade-1.2.0.py
+studies/measurement/unit-fade/fadecore.py
+studies/measurement/unit-fade/formal_checks.py
+studies/measurement/unit-fade/out/calibration-raw.json
+studies/measurement/unit-fade/out/calibration.json
+studies/measurement/unit-fade/out/feasibility.json
+studies/measurement/unit-fade/out/floor.json
+studies/measurement/unit-fade/out/floor/DECAY-120-67700.json
+studies/measurement/unit-fade/out/floor/DECAY-120-67701.json
+studies/measurement/unit-fade/out/floor/DECAY-120-67702.json
+studies/measurement/unit-fade/out/floor/DECAY-120-67703.json
+studies/measurement/unit-fade/out/floor/DECAY-120-67704.json
+studies/measurement/unit-fade/out/floor/DECAY-120-67705.json
+studies/measurement/unit-fade/out/floor/DECAY-120-67706.json
+studies/measurement/unit-fade/out/floor/DECAY-120-67707.json
+studies/measurement/unit-fade/out/floor/DECAY-120-67708.json
+studies/measurement/unit-fade/out/floor/DECAY-120-67709.json
+studies/measurement/unit-fade/out/floor/DECAY-120-68700.json
+studies/measurement/unit-fade/out/floor/DECAY-120-68701.json
+studies/measurement/unit-fade/out/floor/DECAY-120-68702.json
+studies/measurement/unit-fade/out/floor/DECAY-120-68703.json
+studies/measurement/unit-fade/out/floor/DECAY-120-68704.json
+studies/measurement/unit-fade/out/floor/DECAY-120-68705.json
+studies/measurement/unit-fade/out/floor/DECAY-120-68706.json
+studies/measurement/unit-fade/out/floor/DECAY-120-68707.json
+studies/measurement/unit-fade/out/floor/DECAY-120-68708.json
+studies/measurement/unit-fade/out/floor/DECAY-120-68709.json
+studies/measurement/unit-fade/out/floor/DECAY-15-67400.json
+studies/measurement/unit-fade/out/floor/DECAY-15-67401.json
+studies/measurement/unit-fade/out/floor/DECAY-15-67402.json
+studies/measurement/unit-fade/out/floor/DECAY-15-67403.json
+studies/measurement/unit-fade/out/floor/DECAY-15-67404.json
+studies/measurement/unit-fade/out/floor/DECAY-15-67405.json
+studies/measurement/unit-fade/out/floor/DECAY-15-67406.json
+studies/measurement/unit-fade/out/floor/DECAY-15-67407.json
+studies/measurement/unit-fade/out/floor/DECAY-15-67408.json
+studies/measurement/unit-fade/out/floor/DECAY-15-67409.json
+studies/measurement/unit-fade/out/floor/DECAY-30-67500.json
+studies/measurement/unit-fade/out/floor/DECAY-30-67501.json
+studies/measurement/unit-fade/out/floor/DECAY-30-67502.json
+studies/measurement/unit-fade/out/floor/DECAY-30-67503.json
+studies/measurement/unit-fade/out/floor/DECAY-30-67504.json
+studies/measurement/unit-fade/out/floor/DECAY-30-67505.json
+studies/measurement/unit-fade/out/floor/DECAY-30-67506.json
+studies/measurement/unit-fade/out/floor/DECAY-30-67507.json
+studies/measurement/unit-fade/out/floor/DECAY-30-67508.json
+studies/measurement/unit-fade/out/floor/DECAY-30-67509.json
+studies/measurement/unit-fade/out/floor/DECAY-60-67600.json
+studies/measurement/unit-fade/out/floor/DECAY-60-67601.json
+studies/measurement/unit-fade/out/floor/DECAY-60-67602.json
+studies/measurement/unit-fade/out/floor/DECAY-60-67603.json
+studies/measurement/unit-fade/out/floor/DECAY-60-67604.json
+studies/measurement/unit-fade/out/floor/DECAY-60-67605.json
+studies/measurement/unit-fade/out/floor/DECAY-60-67606.json
+studies/measurement/unit-fade/out/floor/DECAY-60-67607.json
+studies/measurement/unit-fade/out/floor/DECAY-60-67608.json
+studies/measurement/unit-fade/out/floor/DECAY-60-67609.json
+studies/measurement/unit-fade/out/floor/DECAY-7-67300.json
+studies/measurement/unit-fade/out/floor/DECAY-7-67301.json
+studies/measurement/unit-fade/out/floor/DECAY-7-67302.json
+studies/measurement/unit-fade/out/floor/DECAY-7-67303.json
+studies/measurement/unit-fade/out/floor/DECAY-7-67304.json
+studies/measurement/unit-fade/out/floor/DECAY-7-67305.json
+studies/measurement/unit-fade/out/floor/DECAY-7-67306.json
+studies/measurement/unit-fade/out/floor/DECAY-7-67307.json
+studies/measurement/unit-fade/out/floor/DECAY-7-67308.json
+studies/measurement/unit-fade/out/floor/DECAY-7-67309.json
+studies/measurement/unit-fade/out/floor/HET-67200.json
+studies/measurement/unit-fade/out/floor/HET-67201.json
+studies/measurement/unit-fade/out/floor/HET-67202.json
+studies/measurement/unit-fade/out/floor/HET-67203.json
+studies/measurement/unit-fade/out/floor/HET-67204.json
+studies/measurement/unit-fade/out/floor/HET-67205.json
+studies/measurement/unit-fade/out/floor/HET-67206.json
+studies/measurement/unit-fade/out/floor/HET-67207.json
+studies/measurement/unit-fade/out/floor/HET-67208.json
+studies/measurement/unit-fade/out/floor/HET-67209.json
+studies/measurement/unit-fade/out/floor/NODECAY-67100.json
+studies/measurement/unit-fade/out/floor/NODECAY-67101.json
+studies/measurement/unit-fade/out/floor/NODECAY-67102.json
+studies/measurement/unit-fade/out/floor/NODECAY-67103.json
+studies/measurement/unit-fade/out/floor/NODECAY-67104.json
+studies/measurement/unit-fade/out/floor/NODECAY-67105.json
+studies/measurement/unit-fade/out/floor/NODECAY-67106.json
+studies/measurement/unit-fade/out/floor/NODECAY-67107.json
+studies/measurement/unit-fade/out/floor/NODECAY-67108.json
+studies/measurement/unit-fade/out/floor/NODECAY-67109.json
+studies/measurement/unit-fade/out/floor/NULL-G-67000.json
+studies/measurement/unit-fade/out/floor/NULL-G-67001.json
+studies/measurement/unit-fade/out/floor/NULL-G-67002.json
+studies/measurement/unit-fade/out/floor/NULL-G-67003.json
+studies/measurement/unit-fade/out/floor/NULL-G-67004.json
+studies/measurement/unit-fade/out/floor/NULL-G-67005.json
+studies/measurement/unit-fade/out/floor/NULL-G-67006.json
+studies/measurement/unit-fade/out/floor/NULL-G-67007.json
+studies/measurement/unit-fade/out/floor/NULL-G-67008.json
+studies/measurement/unit-fade/out/floor/NULL-G-67009.json
+studies/measurement/unit-fade/out/formal-screen-unit-fade-2026-12-18T173337Z.json
+studies/measurement/unit-fade/out/result.json
+studies/measurement/unit-fade/study.yaml <- board/package-sources/unit-fade-study-1.2.0.yaml
+studies/identifiability/structure-composition/structure_composition.py
+studies/measurement/transfer-future/fcore.py
+studies/measurement/transfer-future/prep.py
+studies/measurement/transfer-battery/core.py
+studies/learners/rosetta/core.py
+# Imported by transfer-future/fcore.py and transfer-battery/core.py, and so by unit-fade's reading.
+shared/controls.py
+shared/structure_worlds.py
+# The observability study's two registered verdicts (corrections-1.2.0-cards-28, reproduction-1.2.0-cards-8 N2):
+# KTL-FIXTURES, the eight pilot bundles regress.py reruns (their verbatim scripts and committed outputs under
+# docs/notes/, about 0.9 MB) and the run that read it (out/regress-fixtures.json); KTL-CALIBRATION, the script that
+# writes out/calibration.json and the formal-screen record of the other study it reads for map row C1.
+studies/simulation/knowledge-topology-lab/calibration_feasibility.py
+studies/identifiability/claims-and-structure/voi/out/formal-screen-claims-and-structure-voi-2026-12-10T183859Z.json
+studies/simulation/knowledge-topology-lab/out/regress-fixtures.json
+docs/notes/knowledge-topology-lab-pilot/knowledge_topology_lab.py
+docs/notes/knowledge-topology-lab-pilot/topology_marginals.py
+docs/notes/knowledge-topology-lab-pilot/topology_playability.py
+docs/notes/knowledge-topology-lab-pilot/knowledge_topology_results.json
+docs/notes/knowledge-topology-lab-pilot/topology_marginals_results.json
+docs/notes/knowledge-topology-lab-pilot/topology_playability_results.json
+docs/notes/knowledge-topology-lab-pilot02/knowledge_topology_lab.py
+docs/notes/knowledge-topology-lab-pilot02/knowledge_topology_control.py
+docs/notes/knowledge-topology-lab-pilot02/topology_frontier.py
+docs/notes/knowledge-topology-lab-pilot02/topology_frontier_witness.py
+docs/notes/knowledge-topology-lab-pilot02/verify_blind_curriculum.py
+docs/notes/knowledge-topology-lab-pilot02/knowledge_topology_control_results.json
+docs/notes/knowledge-topology-lab-pilot02/topology_frontier_results.json
+docs/notes/knowledge-topology-lab-pilot02/topology_frontier_witness_results.json
+docs/notes/knowledge-topology-lab-pilot02/blind_curriculum_results.json
+docs/notes/knowledge-topology-lab-pilot03/knowledge_topology_lab.py
+docs/notes/knowledge-topology-lab-pilot03/topology_stochastic.py
+docs/notes/knowledge-topology-lab-pilot03/topology_stochastic_extensions.py
+docs/notes/knowledge-topology-lab-pilot03/topology_stochastic_checks.py
+docs/notes/knowledge-topology-lab-pilot03/topology_stochastic_atlas_results.json
+docs/notes/knowledge-topology-lab-pilot03/topology_stochastic_observation_results.json
+docs/notes/knowledge-topology-lab-pilot03/topology_stochastic_extensions_results.json
+docs/notes/knowledge-topology-lab-pilot03/topology_stochastic_checks_results.json
+docs/notes/knowledge-topology-lab-pilot04/atlas.py
+docs/notes/knowledge-topology-lab-pilot04/pilot.py
+docs/notes/knowledge-topology-lab-pilot04/scale.py
+docs/notes/knowledge-topology-lab-pilot04/smt_certify.py
+docs/notes/knowledge-topology-lab-pilot04/general_bound.py
+docs/notes/knowledge-topology-lab-pilot04/noise.py
+docs/notes/knowledge-topology-lab-pilot04/results.json
+docs/notes/knowledge-topology-lab-pilot04/scale_results.json
+docs/notes/knowledge-topology-lab-pilot04/smt_results.json
+docs/notes/knowledge-topology-lab-pilot04/general_results.json
+docs/notes/knowledge-topology-lab-pilot04/noise_results.json
+docs/notes/knowledge-topology-lab-pilot04/smt2/BAG_not_dominated_by_ABG.smt2
+docs/notes/knowledge-topology-lab-pilot04/smt2/CAG_not_dominated_by_ACG.smt2
+docs/notes/knowledge-topology-lab-pilot04/smt2/omit_ABG.smt2
+docs/notes/knowledge-topology-lab-pilot04/smt2/omit_ACG.smt2
+docs/notes/knowledge-topology-lab-pilot04/smt2/omit_AG.smt2
+docs/notes/knowledge-topology-lab-pilot04/smt2/omit_BCG.smt2
+docs/notes/knowledge-topology-lab-pilot04/smt2/omit_BG.smt2
+docs/notes/knowledge-topology-lab-pilot04/smt2/omit_CBG.smt2
+docs/notes/knowledge-topology-lab-pilot04/smt2/omit_CG.smt2
+docs/notes/knowledge-topology-lab-pilot04/smt2/omit_G.smt2
+docs/notes/knowledge-topology-lab-pilot05/atlas.py
+docs/notes/knowledge-topology-lab-pilot05/probe.py
+docs/notes/knowledge-topology-lab-pilot05/results.json
+docs/notes/knowledge-topology-lab-labs-05-10/atlas.py
+docs/notes/knowledge-topology-lab-labs-05-10/01_geometry.py
+docs/notes/knowledge-topology-lab-labs-05-10/01b_curvature.py
+docs/notes/knowledge-topology-lab-labs-05-10/02_granularity.py
+docs/notes/knowledge-topology-lab-labs-05-10/03_context.py
+docs/notes/knowledge-topology-lab-labs-05-10/04_dynamics.py
+docs/notes/knowledge-topology-lab-labs-05-10/05_uncertainty.py
+docs/notes/knowledge-topology-lab-labs-05-10/06_verify.py
+docs/notes/knowledge-topology-lab-labs-05-10/01_geometry.json
+docs/notes/knowledge-topology-lab-labs-05-10/01b_curvature.json
+docs/notes/knowledge-topology-lab-labs-05-10/02_granularity.json
+docs/notes/knowledge-topology-lab-labs-05-10/03_context.json
+docs/notes/knowledge-topology-lab-labs-05-10/04_dynamics.json
+docs/notes/knowledge-topology-lab-labs-05-10/05_uncertainty.json
+docs/notes/knowledge-topology-lab-labs-05-10/06_verify.json
+docs/notes/knowledge-topology-lab-labs-05-10/smt2/AND_merge_fine_commutation_counterexample.smt2
+docs/notes/knowledge-topology-lab-labs-05-10/smt2/AND_merge_macro_commutation_exists.smt2
+docs/notes/knowledge-topology-lab-labs-05-10/smt2/projection_bound_violation_k1.smt2
+docs/notes/knowledge-topology-lab-labs-05-10/smt2/projection_bound_violation_k2.smt2
+docs/notes/knowledge-topology-lab-labs-05-10/smt2/projection_bound_violation_k3.smt2
+docs/notes/knowledge-topology-lab-labs-05-10/smt2/projection_bound_violation_k4.smt2
+docs/notes/knowledge-topology-lab-labs-05-10/smt2/tree_context_local_0_0.smt2
+docs/notes/knowledge-topology-lab-labs-05-10/smt2/tree_context_local_0_1.smt2
+docs/notes/knowledge-topology-lab-labs-05-10/smt2/tree_context_local_1_1.smt2
+docs/notes/knowledge-topology-lab-labs-05-10/smt2/tree_context_local_1_2.smt2
+docs/notes/knowledge-topology-lab-labs-05-10/smt2/tree_context_local_2_2.smt2
+docs/notes/knowledge-topology-lab-labs-05-10/smt2/tree_context_local_2_3.smt2
+docs/notes/knowledge-topology-lab-labs-05-10/smt2/tree_context_local_3_3.smt2
+docs/notes/knowledge-topology-lab-labs-05-10/smt2/tree_context_local_3_4.smt2
+docs/notes/knowledge-topology-lab-labs-05-10/smt2/tree_context_remove_one.smt2
+docs/notes/knowledge-topology-lab-labs-05-10/smt2/tree_context_unconstrained.smt2
+docs/notes/knowledge-topology-lab-labs-05-10/smt2/tree_context_with_knowledge_topology.smt2
+docs/notes/knowledge-topology-lab-mastery-series/atlas.py
+docs/notes/knowledge-topology-lab-mastery-series/01_claims.py
+docs/notes/knowledge-topology-lab-mastery-series/02_memory.py
+docs/notes/knowledge-topology-lab-mastery-series/03_schemas.py
+docs/notes/knowledge-topology-lab-mastery-series/04_reversal.py
+docs/notes/knowledge-topology-lab-mastery-series/05_agency.py
+docs/notes/knowledge-topology-lab-mastery-series/06_equal_budget_geometry.py
+docs/notes/knowledge-topology-lab-mastery-series/07_geometry_identifiability.py
+docs/notes/knowledge-topology-lab-mastery-series/01_claims.json
+docs/notes/knowledge-topology-lab-mastery-series/02_memory.json
+docs/notes/knowledge-topology-lab-mastery-series/03_schemas.json
+docs/notes/knowledge-topology-lab-mastery-series/04_reversal.json
+docs/notes/knowledge-topology-lab-mastery-series/05_agency.json
+docs/notes/knowledge-topology-lab-mastery-series/06_equal_budget_geometry.json
+docs/notes/knowledge-topology-lab-mastery-series/07_geometry_identifiability.json
+docs/notes/knowledge-topology-lab-scope-followon/pilot.py

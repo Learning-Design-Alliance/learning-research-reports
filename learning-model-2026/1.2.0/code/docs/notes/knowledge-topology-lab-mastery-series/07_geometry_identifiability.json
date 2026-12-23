@@ -1,0 +1,157 @@
+{
+  "worlds": 11415,
+  "rows": [
+    {
+      "budget": 5,
+      "classes": 17,
+      "max_class_size": 4642,
+      "fraction_worlds_labeled_ambiguous": 0.9998247919404293,
+      "labeled_exact_recovery_ceiling": 0.0014892685063512922,
+      "unlabeled_exact_recovery_ceiling": 0.011038107752956636,
+      "fraction_worlds_shape_ambiguous": 0.9998247919404293,
+      "necessary_edge_hamming_error_floor": 0.0559658344283837,
+      "fraction_worlds_edge_signature_ambiguous": 0.9998247919404293,
+      "fraction_world_edge_bits_ambiguous": 0.36659658344283835,
+      "fraction_worlds_shortest_goal_ambiguous": 0.40665790626368814
+    },
+    {
+      "budget": 10,
+      "classes": 59,
+      "max_class_size": 2693,
+      "fraction_worlds_labeled_ambiguous": 0.9997371879106439,
+      "labeled_exact_recovery_ceiling": 0.005168637757336838,
+      "unlabeled_exact_recovery_ceiling": 0.02014892685063513,
+      "fraction_worlds_shape_ambiguous": 0.9997371879106439,
+      "necessary_edge_hamming_error_floor": 0.054380201489268504,
+      "fraction_worlds_edge_signature_ambiguous": 0.9990363556723609,
+      "fraction_world_edge_bits_ambiguous": 0.2973105562855891,
+      "fraction_worlds_shortest_goal_ambiguous": 0.1425317564607972
+    },
+    {
+      "budget": 17,
+      "classes": 406,
+      "max_class_size": 2693,
+      "fraction_worlds_labeled_ambiguous": 0.9907139728427508,
+      "labeled_exact_recovery_ceiling": 0.03556723609286027,
+      "unlabeled_exact_recovery_ceiling": 0.05501533070521244,
+      "fraction_worlds_shape_ambiguous": 0.9907139728427508,
+      "necessary_edge_hamming_error_floor": 0.04795006570302234,
+      "fraction_worlds_edge_signature_ambiguous": 0.9700394218134034,
+      "fraction_world_edge_bits_ambiguous": 0.2555891371003066,
+      "fraction_worlds_shortest_goal_ambiguous": 0.10565045992115638
+    },
+    {
+      "budget": 64,
+      "classes": 2159,
+      "max_class_size": 2693,
+      "fraction_worlds_labeled_ambiguous": 0.8807709154621113,
+      "labeled_exact_recovery_ceiling": 0.1891371003066141,
+      "unlabeled_exact_recovery_ceiling": 0.20700832238282962,
+      "fraction_worlds_shape_ambiguous": 0.8807709154621113,
+      "necessary_edge_hamming_error_floor": 0.025847568988173458,
+      "fraction_worlds_edge_signature_ambiguous": 0.8459921156373194,
+      "fraction_world_edge_bits_ambiguous": 0.15875602277704776,
+      "fraction_worlds_shortest_goal_ambiguous": 0.0
+    }
+  ],
+  "witness": [
+    {
+      "states": [
+        0,
+        1,
+        3,
+        7,
+        15,
+        23,
+        31
+      ],
+      "necessary_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "shortest_goal": 4
+    },
+    {
+      "states": [
+        0,
+        1,
+        3,
+        7,
+        11,
+        15,
+        23,
+        31
+      ],
+      "necessary_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "shortest_goal": 4
+    }
+  ],
+  "note": "Uniform counting measure on labeled atlas. Exact oracle Bayes ceilings given known observation law, including all train knowledge; not estimates on human population. Probe queries reset and deterministic."
+}

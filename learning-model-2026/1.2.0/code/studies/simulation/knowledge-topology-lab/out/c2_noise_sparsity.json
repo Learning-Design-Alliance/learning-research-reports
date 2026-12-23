@@ -1,0 +1,145 @@
+{
+ "world": {
+  "items": 8,
+  "edges": [
+   [
+    0,
+    2
+   ],
+   [
+    0,
+    4
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    5,
+    7
+   ]
+  ],
+  "states_in_support": 46,
+  "N": 9000,
+  "source": "studies/identifiability/antimatroid/floor.py @ 60e504a749"
+ },
+ "symbolic": {
+  "det_small_n": {
+   "1": {
+    "det": "1 - 2*epsilon",
+    "matches": true
+   },
+   "2": {
+    "det": "(2*epsilon - 1)**4",
+    "matches": true
+   },
+   "3": {
+    "det": "(2*epsilon - 1)**12",
+    "matches": true
+   }
+  },
+  "kronecker_induction_exponent": true,
+  "det_m": "1 - 2*epsilon",
+  "min_entry": "every entry of M_eps is a product of n factors each >= eps (eps <= 1/2), so >= eps^n > 0"
+ },
+ "eps": {
+  "0.00": {
+   "support_observed": 46,
+   "min_P": 0.0,
+   "rival_B": {
+    "kind": "max entropy given item margins and size distribution (curveball-preserved)",
+    "iterations": 119,
+    "max_constraint_error": 9.409140133698202e-15
+   },
+   "KL_A_B": 0.2691688909959567,
+   "KL_B_A": Infinity,
+   "chernoff": 0.146779165255805,
+   "chernoff_lambda": 1.0004229914667588e-09,
+   "TV": 0.19772457423808784,
+   "n_upper_bound": 15.687411009465325,
+   "n_lower_bound": 6.0185261157253676,
+   "expected_distinct_states_A": 45.99858479425944,
+   "expected_distinct_states_B": 150.29854229650292,
+   "expected_sparsity_ratio": 0.30604810992454795,
+   "eps_known_verdict": "SEPARABLE AT N >= 16",
+   "eps_free_verdict": "SEPARABLE (support 46 of 256: an unseen state is never produced; a full-support rival puts mass on it)"
+  },
+  "0.02": {
+   "support_observed": 256,
+   "min_P": 7.122558704197532e-08,
+   "rival_B": {
+    "kind": "max entropy given item margins and size distribution (curveball-preserved)",
+    "iterations": 74,
+    "max_constraint_error": 9.631184738623233e-15
+   },
+   "KL_A_B": 0.16592055964881325,
+   "KL_B_A": 0.18982221368401714,
+   "chernoff": 0.04315699935885809,
+   "chernoff_lambda": 0.4819629497211591,
+   "TV": 0.17664418291518819,
+   "n_upper_bound": 53.35368832869133,
+   "n_lower_bound": 9.763708629171003,
+   "expected_distinct_states_A": 152.07639220286387,
+   "expected_distinct_states_B": 179.789295655285,
+   "expected_sparsity_ratio": 0.8458589909292717,
+   "eps_known_verdict": "SEPARABLE AT N >= 54",
+   "eps_free_verdict": "NOT SEPARABLE (exact tie with the noise-free power set, state law P_A^eps)"
+  },
+  "0.05": {
+   "support_observed": 256,
+   "min_P": 1.756059027777778e-06,
+   "rival_B": {
+    "kind": "max entropy given item margins and size distribution (curveball-preserved)",
+    "iterations": 46,
+    "max_constraint_error": 5.412337245047638e-15
+   },
+   "KL_A_B": 0.1158414646599415,
+   "KL_B_A": 0.1197136754104608,
+   "chernoff": 0.029135868350542427,
+   "chernoff_lambda": 0.4955926755856085,
+   "TV": 0.1562686997176792,
+   "n_upper_bound": 79.02922491586486,
+   "n_lower_bound": 13.98462981071236,
+   "expected_distinct_states_A": 200.9969739003989,
+   "expected_distinct_states_B": 211.43349619747124,
+   "expected_sparsity_ratio": 0.9506392199686041,
+   "eps_known_verdict": "SEPARABLE AT N >= 80",
+   "eps_free_verdict": "NOT SEPARABLE (exact tie with the noise-free power set, state law P_A^eps)"
+  },
+  "0.10": {
+   "support_observed": 256,
+   "min_P": 2.059864197530865e-05,
+   "rival_B": {
+    "kind": "max entropy given item margins and size distribution (curveball-preserved)",
+    "iterations": 30,
+    "max_constraint_error": 5.218048215738236e-15
+   },
+   "KL_A_B": 0.07104412017522324,
+   "KL_B_A": 0.0701287467260229,
+   "chernoff": 0.017602510120093513,
+   "chernoff_lambda": 0.5015845725151924,
+   "TV": 0.13283322966208322,
+   "n_upper_bound": 130.81004227718708,
+   "n_lower_bound": 22.802731542095696,
+   "expected_distinct_states_A": 238.57952597893177,
+   "expected_distinct_states_B": 240.77101911276105,
+   "expected_sparsity_ratio": 0.990898019446423,
+   "eps_known_verdict": "SEPARABLE AT N >= 131",
+   "eps_free_verdict": "NOT SEPARABLE (exact tie with the noise-free power set, state law P_A^eps)"
+  }
+ },
+ "verdict": {
+  "eps_free_channel": "NOT SEPARABLE",
+  "eps_free_label": "SYMBOLIC",
+  "eps_known_channel_at_5pct": "SEPARABLE AT N >= 80",
+  "eps_known_label": "EXACT-FINITE"
+ }
+}

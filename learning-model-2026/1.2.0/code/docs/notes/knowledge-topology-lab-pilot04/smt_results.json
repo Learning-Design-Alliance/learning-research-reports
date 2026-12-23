@@ -1,0 +1,12 @@
+{
+  "BAG_not_dominated_by_ABG": "unsat",
+  "CAG_not_dominated_by_ACG": "unsat",
+  "omit_G": "sat",
+  "omit_AG": "sat",
+  "omit_BG": "sat",
+  "omit_CG": "sat",
+  "omit_ABG": "sat",
+  "omit_ACG": "sat",
+  "omit_BCG": "sat",
+  "omit_CBG": "sat"
+}

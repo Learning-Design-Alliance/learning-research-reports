@@ -1,0 +1,93 @@
+{
+ "cases": {
+  "assisted_route": {
+   "issuable": false,
+   "marks": [],
+   "needs_entailment": [
+    "independent attribution with external share 0.1: check the claim at the lower bound o - e (prov/ bounds)"
+   ],
+   "refusals": []
+  },
+  "auc": {
+   "issuable": false,
+   "marks": [
+    "calibration unchecked: the mass is not checked out of sample (P4) on this scope"
+   ],
+   "needs_entailment": [],
+   "refusals": [
+    "NEXT-ITEM AUC (OR LOG LOSS, OR A FORECAST GAIN) IS NOT A MASTERY OR TRANSFER CLAIM: a transfer claim rests only on ['next-item-auc']",
+    "a transfer claim with no evidence on the receiving scope and no named transfer premise"
+   ]
+  },
+  "easier": {
+   "issuable": false,
+   "marks": [],
+   "needs_entailment": [],
+   "refusals": [
+    "evidence under easier conditions than the claim: ['support hints is easier than none'] (spec: it evidences a different capability)"
+   ]
+  },
+  "good": {
+   "issuable": true,
+   "marks": [],
+   "needs_entailment": [],
+   "refusals": []
+  },
+  "joint": {
+   "issuable": false,
+   "marks": [
+    "calibration unchecked: the mass is not checked out of sample (P4) on this scope"
+   ],
+   "needs_entailment": [
+    "joint-block claim from per-cell evidence: entailment check needed (marginals give only [1 - k(1 - p), min p]; MultipleClaims.four_claims_frechet)"
+   ],
+   "refusals": []
+  },
+  "low_mass": {
+   "issuable": false,
+   "marks": [
+    "calibration unchecked: the mass is not checked out of sample (P4) on this scope"
+   ],
+   "needs_entailment": [],
+   "refusals": [
+    "posterior mass 0.9 is below tau 0.95: not issued"
+   ]
+  },
+  "now_first": {
+   "issuable": true,
+   "marks": [
+    "CLAIM_NOW from first attempts only: a static reading of a teaching probe can be wrong about the state now (DX screen, D4); read the post-update state"
+   ],
+   "needs_entailment": [],
+   "refusals": []
+  },
+  "prior_all": {
+   "issuable": false,
+   "marks": [],
+   "needs_entailment": [],
+   "refusals": [
+    "CLAIM_PRIOR (prior knowledge) read from attempts after teaching: a prior claim uses first attempts only (DX screen, D2)"
+   ]
+  },
+  "prior_first": {
+   "issuable": true,
+   "marks": [],
+   "needs_entailment": [],
+   "refusals": []
+  }
+ },
+ "fails": [],
+ "licenses": [
+  {
+   "licensed": true,
+   "why_not": []
+  },
+  {
+   "licensed": false,
+   "why_not": [
+    "contexts: required ['novel'] not in the claim"
+   ]
+  }
+ ],
+ "pass": true
+}

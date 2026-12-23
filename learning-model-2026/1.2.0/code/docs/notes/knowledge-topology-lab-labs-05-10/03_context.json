@@ -1,0 +1,162 @@
+{
+  "worlds": 672,
+  "connected_covers": 728,
+  "summary": {
+    "tree": {
+      "locally_compatible": 43517,
+      "global_sections_0": 4954,
+      "min_contexts_removed_1": 4946,
+      "global_sections_1": 28336,
+      "global_sections_2": 10227,
+      "min_contexts_removed_2": 8
+    },
+    "odd_cycle": {
+      "locally_compatible": 150866,
+      "global_sections_0": 150866,
+      "min_contexts_removed_1": 107573,
+      "min_contexts_removed_2": 39827,
+      "min_contexts_removed_3": 3258,
+      "min_contexts_removed_4": 208
+    },
+    "bipartite_cycle": {
+      "locally_compatible": 21540,
+      "global_sections_1": 13989,
+      "global_sections_0": 2175,
+      "min_contexts_removed_1": 1590,
+      "min_contexts_removed_2": 585,
+      "global_sections_2": 5376
+    }
+  },
+  "topology_obstruction_types": 438,
+  "examples": {
+    "tree": {
+      "family": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7,
+        11,
+        15,
+        23,
+        31
+      ],
+      "contexts": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "unrestricted_solutions": [
+        10,
+        21
+      ],
+      "minimum_deleted_contexts": 1,
+      "best_approximate_states": [
+        5,
+        11
+      ]
+    },
+    "odd_cycle": {
+      "family": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        11,
+        15,
+        23,
+        31
+      ],
+      "contexts": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "unrestricted_solutions": [],
+      "minimum_deleted_contexts": 1,
+      "best_approximate_states": [
+        11
+      ]
+    },
+    "bipartite_cycle": {
+      "family": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        11,
+        13,
+        15,
+        23,
+        31
+      ],
+      "contexts": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "unrestricted_solutions": [
+        9,
+        22
+      ],
+      "minimum_deleted_contexts": 1,
+      "best_approximate_states": [
+        6
+      ]
+    }
+  }
+}

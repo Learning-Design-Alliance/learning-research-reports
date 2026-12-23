@@ -1,0 +1,66 @@
+# study.yaml (schema study-card/1, shared/study_yaml.py). The lab's card: registered at M0 (1e46abe440, 18 Dec 2026),
+# read for its two registered verdicts (the fixtures and the calibration), and the record of the observability map's
+# exact, symbolic, solver and Lean rows built under the calibration's rule (M1, M2; OBSERVABILITY-MAP.md and
+# OBSERVABILITY-MAP-ROWS.md). Each M1/M2 comparison that runs a simulation registers in its own subfolder with its own
+# card, feasibility record and floor (osse/).
+schema: study-card/1
+id: simulation/knowledge-topology-lab
+title: 'Knowledge topology laboratory (KTL): which structural distinctions can an observation channel separate, and do
+  they matter for the decision or the claim?'
+question: Before any real-data structural study, which distinctions between knowledge topologies (prerequisite and
+  reversal, AND and OR gates, skills and chunks, sparse and dense, serial and parallel memory) can each corpus's
+  observation channel separate, and does separating them change an L5 decision or an L3/L4 claim? The six
+  candidate questions (README; plan section 7) are (1) observationally indistinguishable but instructionally
+  distinguishable topologies, (2) the minimum distinguishing intervention, (3) grain changes that preserve optimal
+  decisions, (4) gluing local evidence across contexts into a general claim, (5) bounds on the value of a new kind of
+  observation, (6) structural invariants across binary, graded and continuous representations.
+registration: {commit: 1e46abe440, date: 2026-12-18}
+prediction:
+  - verdict: KTL-FIXTURES
+    pass: FIXTURES REPRODUCE
+    fail: "FIXTURES DO NOT REPRODUCE: <bundle>"
+    threshold: {statistic: "bundles_passing (of 8, regress.py)", op: ge, value: 8}
+    sign: "+"
+  - verdict: KTL-CALIBRATION
+    pass: "CALIBRATION PASSES: SEPARABLE-CELL RULE IN EFFECT"
+    fail: "CALIBRATION NOT YET: <k> OF 3 ROWS NOT SEPARABLE FROM EXACT RESULTS"
+    threshold: {statistic: calibration rows not separable from exact results (of 3), op: ge, value: 3}
+    sign: "+"
+methods: [M-identifiability-screen@2, M-formal-screen@1, M-feasibility@2, M-floor-plant@1]
+deviations:
+  - {method: M-formal-screen@1, what: "M0 records no formal screen call", why: "M0 registers no stochastic comparison; it reruns committed scripts and quotes committed exact results. Each M1/M2 registration records its own screen"}
+  - {method: M-floor-plant@1, what: "exact-finite, symbolic, solver and Lean results carry no detection floor", why: "plan section 4 and handover section 7: a floor is for simulation; every simulation here is registered with one"}
+observed:
+  verdict: "CALIBRATION PASSES: SEPARABLE-CELL RULE IN EFFECT"
+  source: "out/calibration.json#/verdict"
+  estimate: {value: 3, lo: 3, hi: 3, statistic: calibration rows not separable from exact results (of 3),
+             interval: exact count, from: "out/calibration.json#/rows_not_separable_exact", prediction: KTL-CALIBRATION}
+  also:
+    # KTL-FIXTURES: the eight pilot bundles the registration names (pilot01-05, labs-05-10, mastery-series,
+    # scope-followon in fixtures/bundles.json), rerun by `regress.py --only <those eight> --out out/regress-fixtures.json`
+    # on 18 Dec after the registration: 8 of 8 PASS (all_pass true). The registration commit's own run (out/regress.json)
+    # also passed them.
+    - {verdict: FIXTURES REPRODUCE, source: "out/regress-fixtures.json#/all_pass"}
+verdict_class: answered
+decision:
+  action: >-
+    Adopt the separable-cell rule. Under it the lab built the observability map's rows from exact laws, which carry no
+    registered verdict and are recorded, row by row with label, script and output, in OBSERVABILITY-MAP.md (C1-C3,
+    D1-D6, G1-G4) and OBSERVABILITY-MAP-ROWS.md (R1a-R8): outputs in out/map/ (R1-R5), out/prov/bounds.json (R6a-R6e),
+    out/claim/ (R7, R8), out/c2_noise_sparsity.json and out/c3_paired_worlds.json (C2, C3), dx/out/ (D1-D6) and
+    fiber/out/ (G1-G4). The rows labelled LEAN-PROVED there (among them R1a, R1d, R4a, R5b, R6a, R7 and G2) are proved
+    in LearnerSim's formal/supports/LearnerSimSupports/ (ObservationTies, MultipleClaims, RouteProvenance and
+    Lumpability) at cd94c79. These rows are what claims CLM-ktl-outcome-ties, CLM-ktl-claim-scope and
+    CLM-ktl-separating-designs rest on; the simulated designs are the osse card's.
+  ledger: R1212
+  d_record: none
+terms: []
+literature: []                   # LITERATURE.md registers its sources in data/articles.json
+next:
+  - {type: method-update, what: "the map's rows still to build (QUEUE KTL); and, as claims of a later release, the rows on learning dynamics (Y1-Y4, Y1a, Y1h) and the full-simulator C3 reading (C3-FULL), which are built and recorded in OBSERVABILITY-MAP.md but read code LearnerSim 1.2.0 does not hold", why: "M1 (kernel, rows R1-R5, Lean, Z3) and M2's KTL-CLAIM, KTL-PROV, KTL-DX and the grains (R6-R8, D1-D6, G1-G4) are built, recorded and claimed in 1.2.0; the dynamics rows and C3-FULL are recorded but not claims of 1.2.0"}
+publication: {release: null, wiki: reference-only}
+bearing:   # claims of learning-model-2026 1.2.0 (RQ4) this card bears on (research/claims/register.yaml), 18 Dec 2026
+  - {claim: CLM-ktl-outcome-ties, bearing: supports}
+  - {claim: CLM-ktl-claim-scope, bearing: supports}
+  - {claim: CLM-ktl-separating-designs, bearing: supports}
+  - {claim: CLM-ktl-osse-designs, bearing: supports}

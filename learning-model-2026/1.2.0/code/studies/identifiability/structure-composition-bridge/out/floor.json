@@ -1,0 +1,218 @@
+{
+ "rule": "primary (amendment 1) verdicts: each core world right in >= 36 of 40, each mimic in >= 36 of 40; rerun once on seeds 20261219101-140 if exactly one core world has 34-35 (pass: every world wrong <= 8 of 80)",
+ "seeds": [
+  20261219001,
+  20261219040
+ ],
+ "layout_sha256": "49fa881c4c27f68b65a3c512821f39b13da743875bffd0dc7cbab9f2f1a9252b",
+ "constants_A": {
+  "GAP_A": 0.4,
+  "SLOPE_A": 0.6,
+  "LR_A": 150.0,
+  "CONT_MAX": 0.3
+ },
+ "primary": {
+  "W1": {
+   "n": 40,
+   "right": 40,
+   "verdicts": {
+    "ASSOCIATES": 40
+   },
+   "learnersim": [
+    "f36689e56243e1a6f7577512720376e01dcd9936"
+   ],
+   "seconds_median": 15.7
+  },
+  "W1t": {
+   "n": 40,
+   "right": 40,
+   "verdicts": {
+    "ASSOCIATES": 40
+   },
+   "learnersim": [
+    "f36689e56243e1a6f7577512720376e01dcd9936"
+   ],
+   "seconds_median": 15.2
+  },
+  "W2": {
+   "n": 40,
+   "right": 40,
+   "verdicts": {
+    "COMPOSES": 40
+   },
+   "learnersim": [
+    "f36689e56243e1a6f7577512720376e01dcd9936"
+   ],
+   "seconds_median": 18.1
+  },
+  "W3-24": {
+   "n": 40,
+   "right": 40,
+   "verdicts": {
+    "SWITCHES AT n = 24": 40
+   },
+   "learnersim": [
+    "f36689e56243e1a6f7577512720376e01dcd9936"
+   ],
+   "seconds_median": 21.3
+  },
+  "W3-32": {
+   "n": 40,
+   "right": 40,
+   "verdicts": {
+    "SWITCHES AT n = 32": 40
+   },
+   "learnersim": [
+    "f36689e56243e1a6f7577512720376e01dcd9936"
+   ],
+   "seconds_median": 23.9
+  },
+  "W3-40": {
+   "n": 40,
+   "right": 40,
+   "verdicts": {
+    "SWITCHES AT n = 40": 40
+   },
+   "learnersim": [
+    "f36689e56243e1a6f7577512720376e01dcd9936"
+   ],
+   "seconds_median": 23.8
+  },
+  "W4": {
+   "n": 40,
+   "right": 40,
+   "verdicts": {
+    "ASSOCIATES": 40
+   },
+   "learnersim": [
+    "f36689e56243e1a6f7577512720376e01dcd9936"
+   ],
+   "seconds_median": 15.6
+  },
+  "W5": {
+   "n": 40,
+   "right": 40,
+   "verdicts": {
+    "ASSOCIATES": 40
+   },
+   "learnersim": [
+    "f36689e56243e1a6f7577512720376e01dcd9936"
+   ],
+   "seconds_median": 15.2
+  },
+  "W6": {
+   "n": 40,
+   "right": 40,
+   "verdicts": {
+    "ASSOCIATES": 40
+   },
+   "learnersim": [
+    "f36689e56243e1a6f7577512720376e01dcd9936"
+   ],
+   "seconds_median": 16.1
+  },
+  "W7": {
+   "n": 40,
+   "right": 40,
+   "verdicts": {
+    "ASSOCIATES": 18,
+    "NOT SEPARATED": 22
+   },
+   "learnersim": [
+    "f36689e56243e1a6f7577512720376e01dcd9936"
+   ],
+   "seconds_median": 15.6
+  },
+  "W8": {
+   "n": 40,
+   "right": 40,
+   "verdicts": {
+    "COMPOSES": 40
+   },
+   "learnersim": [
+    "f36689e56243e1a6f7577512720376e01dcd9936"
+   ],
+   "seconds_median": 17.6
+  }
+ },
+ "core_failing": [],
+ "mimics_failing": [],
+ "rerun_used": false,
+ "outcome": "FLOOR PASSES: core and mimics",
+ "rival_static": {
+  "worlds": {
+   "W1": {
+    "right": 40,
+    "verdicts": {
+     "ASSOCIATES": 40
+    }
+   },
+   "W1t": {
+    "right": 40,
+    "verdicts": {
+     "ASSOCIATES": 40
+    }
+   },
+   "W2": {
+    "right": 36,
+    "verdicts": {
+     "COMPOSES": 36,
+     "NOT SEPARATED": 4
+    }
+   },
+   "W3-24": {
+    "right": 39,
+    "verdicts": {
+     "NOT SEPARATED": 1,
+     "SWITCHES AT n = 24": 39
+    }
+   },
+   "W3-32": {
+    "right": 40,
+    "verdicts": {
+     "SWITCHES AT n = 32": 40
+    }
+   },
+   "W3-40": {
+    "right": 40,
+    "verdicts": {
+     "SWITCHES AT n = 40": 40
+    }
+   },
+   "W4": {
+    "right": 40,
+    "verdicts": {
+     "ASSOCIATES": 40
+    }
+   },
+   "W5": {
+    "right": 40,
+    "verdicts": {
+     "ASSOCIATES": 40
+    }
+   },
+   "W6": {
+    "right": 40,
+    "verdicts": {
+     "ASSOCIATES": 40
+    }
+   },
+   "W7": {
+    "right": 40,
+    "verdicts": {
+     "ASSOCIATES": 33,
+     "NOT SEPARATED": 7
+    }
+   },
+   "W8": {
+    "right": 40,
+    "verdicts": {
+     "NOT SEPARATED": 40
+    }
+   }
+  },
+  "core_failing": [],
+  "mimics_failing": [],
+  "outcome": "passes"
+ }
+}

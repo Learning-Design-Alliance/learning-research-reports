@@ -1,0 +1,4360 @@
+{
+ "release": "learning-model-2026",
+ "version": "1.2.0",
+ "lifted_by": "human:david",
+ "lifted_at": "2026-12-23T19:51:05Z",
+ "source_commit": "bd2d5b60d811a2f890f8b2058c676e633adc2a62",
+ "files": [
+  {
+   "path": "1.2.0.yaml",
+   "sha256": "5253372a598593a7a252a6be4384ed41ae110a464b18ef6a1f42217ba97cbc7d"
+  },
+  {
+   "path": "INFERENCE-STANCE.md",
+   "sha256": "66495c78e9c317aa1fe88726c9c9320dbfcb853b90ca4f15f339fefcfd4bffc0"
+  },
+  {
+   "path": "REPRODUCE.md",
+   "sha256": "1c05a7acfa922981a8d5398eecc16c5ea200bd5c5b380169362ea85c84c682bd"
+  },
+  {
+   "path": "article/an-open-learning-model-specification.md",
+   "sha256": "284dbac769d757d574057e1a84fb813e6a600e07fe02972bc434118a14d72236"
+  },
+  {
+   "path": "article/figures/learning-model-2026-steps.png",
+   "sha256": "cf6b084dd2182940ce0f12561220bc8e9c85be02fbdd40c3a496a70ccc0696ac"
+  },
+  {
+   "path": "article/figures/learning-model-2026-subsystems.png",
+   "sha256": "f3af342a25715b4c930888eeec3fd7eb0c08cf4ffcdbf271fc2ff3b719eab2ed"
+  },
+  {
+   "path": "cards-snapshot.json",
+   "sha256": "471fd245108a59482c14009cc442c8d4b1848cd853993bf661a8b078e193d3a7"
+  },
+  {
+   "path": "code-manifest.txt",
+   "sha256": "2410465ad4a4e79cf70fe61ebfc0403cccf718a35d8ba31cc10ca9d13401f1f2"
+  },
+  {
+   "path": "code/LICENSE",
+   "sha256": "ef7bb46cede8155e007519c5b91b1192178f85ab1ad85e2a1d93aa454c813c3a"
+  },
+  {
+   "path": "code/LICENSE-CC-BY-4.0",
+   "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+  },
+  {
+   "path": "code/SEALED.json",
+   "sha256": "cc29061269d0962e9b0c05b897e2fb55e05347f96a42cbbf887ac2f153cb8f05"
+  },
+  {
+   "path": "code/SHA256SUMS",
+   "sha256": "d4ab93a1ab1d7cb7e5c23f4a18013b9973570b49471d6ef3d13d6c40e3d3e337"
+  },
+  {
+   "path": "code/data/ingest/assist2012/rich.py",
+   "sha256": "e46a91f781d38b8e1c97e10d864907809a36e2d483fbf6cc4fdccc8dc5ee5329"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/01_geometry.json",
+   "sha256": "8b47a412b2e8ef4bddacfe029e657a1237c18b907a9d49caecdf3904e8aabb78"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/01_geometry.py",
+   "sha256": "75cb47352ee441fd08bbe6fa548e42a4f3391660cbd939c5db7b1207e5c78881"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/01b_curvature.json",
+   "sha256": "081c67c784fb74c84ccd37e66df065a139b95b2666b584a405b477949fabf8c6"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/01b_curvature.py",
+   "sha256": "90148b8d4128778eaf5a5bbb430d2d85bdb13b47ee6b67e263600d8f3265223a"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/02_granularity.json",
+   "sha256": "d3ebeb27e2ee843f88a98c9bfa299f86fba2795a70a9c2a6486d714c602e0ba2"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/02_granularity.py",
+   "sha256": "3a10cc7d43f6a113e270a375a19a79ddefadac1c47a72e472db6d961dc69d8ed"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/03_context.json",
+   "sha256": "612aec0d636a0a998ae4c99b1ac89349e40457277cec1ac84b780439947668cf"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/03_context.py",
+   "sha256": "a78b74a4f49de62f1cd0d1d81927a8f3688c9c05d13dbec735b823b6a72794c9"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/04_dynamics.json",
+   "sha256": "2a48949cac5c81e1b2043b79048bb3702913bb80a410d543fb5979dd4a8a9c55"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/04_dynamics.py",
+   "sha256": "0e371eea01f0f8cc39e5fd35d7bb9464db8320bb0fe4209166a1f111f902ff5d"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/05_uncertainty.json",
+   "sha256": "eaa91a815c583ed85e8f9af9c6d15c1fcde348c20abe1bcac0a6335f1fdf982a"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/05_uncertainty.py",
+   "sha256": "182f771cee42d14be8f7bbcd8655bc4d9267a28bbe33c5ab315a23c2882ef293"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/06_verify.json",
+   "sha256": "5d722607caab225a6f86d172c985adb94ef7fd337b6343cafa1cfa7efa23cdca"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/06_verify.py",
+   "sha256": "238f7f8f56e873cc5094ff68c23b489008850f953b3b4271ff4ebcef8dce8034"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/atlas.py",
+   "sha256": "d6a5c3b4947814b6f6e5a8271a3e41dc51d83fe7585efa7ea58b9939a3b59eaa"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/smt2/AND_merge_fine_commutation_counterexample.smt2",
+   "sha256": "4735eec51d6921dcdd663af82fceb959b913d25f3da4ce494efb387399fcade8"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/smt2/AND_merge_macro_commutation_exists.smt2",
+   "sha256": "520d87b133df6ee8e266d0af97dd2c95e95a4c4cc9a2fafcef596d48a6d67e29"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/smt2/projection_bound_violation_k1.smt2",
+   "sha256": "dc18ffe3ebcd6ed4965467005b71aac66d42f04a55542059935ef7c81abec066"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/smt2/projection_bound_violation_k2.smt2",
+   "sha256": "5d9b4cb89dc84207d6bd868caf731e7688ba38afce55d583054b43455e95ef6a"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/smt2/projection_bound_violation_k3.smt2",
+   "sha256": "2900ca18b370b1b4523ce0235c63b358ddf0ed1987d86e280b02644a32f7388a"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/smt2/projection_bound_violation_k4.smt2",
+   "sha256": "e26d7e283b868da57696e9bb2572271ae87795c3db888eb78b7305dc54432150"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/smt2/tree_context_local_0_0.smt2",
+   "sha256": "5a8d97ac6ad33074fa4093ae4dea95f4c061a44e509ce1480a1e3ff684ea7a0f"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/smt2/tree_context_local_0_1.smt2",
+   "sha256": "e9cbf73de6f11b4c1dae8240f7e64237f71df0032ba385c8b06e5e0ccf7d592b"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/smt2/tree_context_local_1_1.smt2",
+   "sha256": "daf7f5e672bb94bd4e89b442f40a65df83cd1536dad63fe1fd32390ac67beb0d"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/smt2/tree_context_local_1_2.smt2",
+   "sha256": "a21475cfd5e78c45e55d6b26a263aa113ac4dd17865ede6b204fa633c62270a9"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/smt2/tree_context_local_2_2.smt2",
+   "sha256": "cc787c19750a73a413d00bb7f0d4fa39d7732a48ae78e431ce22f1c06fabee80"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/smt2/tree_context_local_2_3.smt2",
+   "sha256": "a52df6c82f42df9dd5e9b5603e749613455eecac8c5605174976acdf4a6c38df"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/smt2/tree_context_local_3_3.smt2",
+   "sha256": "bac19338b199719a7284cc3cce7be84baefa76184dfed5ede0189d6221cdfb7a"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/smt2/tree_context_local_3_4.smt2",
+   "sha256": "756abe42912b521f5ebb952e2b7e9496a542652fbe656a3dee99398883a78152"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/smt2/tree_context_remove_one.smt2",
+   "sha256": "c4716bcc2a8d8143d0ca30e587da134ca33f48a3a9520b701439cf8f73aa79b5"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/smt2/tree_context_unconstrained.smt2",
+   "sha256": "9bb96e23796b569fbc59b14dd8f545976ff71574c4d21d463a3220cd85940bc0"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-labs-05-10/smt2/tree_context_with_knowledge_topology.smt2",
+   "sha256": "584d7ec818f936bf6dabbc709236396071ae57ecdf4efbc4ba2d3705428b85b0"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-mastery-series/01_claims.json",
+   "sha256": "948c8ab810b2a30dbb4513cac2bd857fceaf4f85f0d26c846b26b3aaae7aacad"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-mastery-series/01_claims.py",
+   "sha256": "63e420a4546c5e4ee2671aca1182c9444d10e381b521a8ea901c975619a2f296"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-mastery-series/02_memory.json",
+   "sha256": "aa5b4ed8c219083de17493176b4da41a0f29b1a3fa5061a4c26076186d48a85e"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-mastery-series/02_memory.py",
+   "sha256": "179d250b0eaa2f480a8e47c5bbe0fc8cf0d509c75e349f953cecc170d15d3291"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-mastery-series/03_schemas.json",
+   "sha256": "24944d6ac8d31b4cef2596ff7034f0744478b565d0f150342c134a64709d070d"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-mastery-series/03_schemas.py",
+   "sha256": "fcd4b5ffa445e47214a4c11221577d55936fbaec0bbc1174df96e7a803955e0d"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-mastery-series/04_reversal.json",
+   "sha256": "d81699f4a3f2d45e4d540c0e15a27d144c4b5b4361e8a4c39d8cb9b6977f4203"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-mastery-series/04_reversal.py",
+   "sha256": "895cd42f0de3d333cc4e85536eb036af05161dfcf067ea6e611a9350bd29fccf"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-mastery-series/05_agency.json",
+   "sha256": "288ae4502b9c1dd614048722b3f2518da46f5e8e2cd4225bbacbac6f154e1767"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-mastery-series/05_agency.py",
+   "sha256": "fb94dc24d890e5acf661ef56355798b662feffa7d29b2c2e77a71c7afe92e837"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-mastery-series/06_equal_budget_geometry.json",
+   "sha256": "b00c1443bc78263bb0c91ddccac0a5c5f6874dcc297d0b446516ede03b5a6a31"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-mastery-series/06_equal_budget_geometry.py",
+   "sha256": "ef2b0f10fcde7286cb1c64298786c557d1b15093d3597ce3811bb684c7fd71b2"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-mastery-series/07_geometry_identifiability.json",
+   "sha256": "3200ff7a34e079e77a770366e4b8d0df11bf25b0233598595f064ee89a2f9947"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-mastery-series/07_geometry_identifiability.py",
+   "sha256": "92840eb513e5ad2a31d7a1ba5832d7292826d8990a67f144e39158e9620cde8c"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-mastery-series/atlas.py",
+   "sha256": "d6a5c3b4947814b6f6e5a8271a3e41dc51d83fe7585efa7ea58b9939a3b59eaa"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot/knowledge_topology_lab.py",
+   "sha256": "d6a5c3b4947814b6f6e5a8271a3e41dc51d83fe7585efa7ea58b9939a3b59eaa"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot/knowledge_topology_results.json",
+   "sha256": "460767d9a1f1cd6a3582e5bcf3ca287065954d57b2db2bffcbe1660298defea9"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot/topology_marginals.py",
+   "sha256": "afca890a749372fd793e498451c50e6b0b75c0feebea5513b7828c0e1fc700e1"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot/topology_marginals_results.json",
+   "sha256": "b9728530ee9fc3f7ce0cfea704863fcc34ae0125021dda21d22113e8e78ab749"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot/topology_playability.py",
+   "sha256": "eca3a1b077b29d763976b4508d632b6dc0d6a5aa869b1cf092d3f1cae83b4b56"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot/topology_playability_results.json",
+   "sha256": "73de140083f8e9c075373fe3a691674a4ea0f1fabd8410b60767a783d4db0a65"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot02/blind_curriculum_results.json",
+   "sha256": "cce16161bfe74469b959f9d4997767af2ce8faaef17c3026c1676a1a80c1ec69"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot02/knowledge_topology_control.py",
+   "sha256": "df9a18d263cae943eb42847a7727e348213482c9fb21d2d4a2c5860dd756759b"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot02/knowledge_topology_control_results.json",
+   "sha256": "3457c99a04d833cd8442234a7c38108f3f54a2e0ad7298dec82a019855d27cbf"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot02/knowledge_topology_lab.py",
+   "sha256": "d6a5c3b4947814b6f6e5a8271a3e41dc51d83fe7585efa7ea58b9939a3b59eaa"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot02/topology_frontier.py",
+   "sha256": "edede8e463e7ec8b3d00c37d61deb903a8a2576eefccd46688f70109ded1fd20"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot02/topology_frontier_results.json",
+   "sha256": "a447413ce648cf7ccc95b072e1afa94dda23f691a404d6af48461ff95457477f"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot02/topology_frontier_witness.py",
+   "sha256": "248a29280e0b183259fe9d5c06508672b41af3455b8192911bf1c0db8a94a6eb"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot02/topology_frontier_witness_results.json",
+   "sha256": "d50d4e5ae9197ee893a27ddc777ea6ebb33c9f46b4731b9c9cee59f7dedef858"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot02/verify_blind_curriculum.py",
+   "sha256": "44186423ec6a80a737f790ffdb3e9677492c6ba129a92f13aa5585d25de8eff4"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot03/knowledge_topology_lab.py",
+   "sha256": "d6a5c3b4947814b6f6e5a8271a3e41dc51d83fe7585efa7ea58b9939a3b59eaa"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot03/topology_stochastic.py",
+   "sha256": "fc7b6d94b6dc0789b70f84db187fb581a01cb47c9e848380b561c9ae5450bcb8"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot03/topology_stochastic_atlas_results.json",
+   "sha256": "1e5ba646b50308e1cbbdd0eab00741c96fe8029e1330cf632054af0a857236a2"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot03/topology_stochastic_checks.py",
+   "sha256": "04c00d95b04d4866ef6c2d2226ad12f207c1efc151286030c5681e2190636bd1"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot03/topology_stochastic_checks_results.json",
+   "sha256": "2afaae29f2c108abc286c7263225e819e5a865f7d9c61a607693f920294b6060"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot03/topology_stochastic_extensions.py",
+   "sha256": "7ba5923d5a985817a04e3cfa59fa692cbaa24b69387e4f64e05a2ca30ff7f3f1"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot03/topology_stochastic_extensions_results.json",
+   "sha256": "8d9bf33358f59b251a74fae2e7317f113ec91bf618c181a4f27deeac400e0415"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot03/topology_stochastic_observation_results.json",
+   "sha256": "74b4be3535d3902d5c47c22053dffa6a85060b49f3a4a669f626ae79342bf2f1"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot04/atlas.py",
+   "sha256": "d6a5c3b4947814b6f6e5a8271a3e41dc51d83fe7585efa7ea58b9939a3b59eaa"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot04/general_bound.py",
+   "sha256": "141c677eb48e8fe4495eec32266ddae585c939f4260a0b0233bfd59bb3ded8d3"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot04/general_results.json",
+   "sha256": "e97173a1bb2ebc683878f86302825601944e961a676194445653dc26ee5600cd"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot04/noise.py",
+   "sha256": "c43bb47004d3a717fd99b954f6c170666805a4d2b75affc013caacca47b3296a"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot04/noise_results.json",
+   "sha256": "cfb4b38ec6759f7591a045a1c5b51cf759166d8ad286c43e652594de1c8c8978"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot04/pilot.py",
+   "sha256": "9038c349bf761cdcbcf517f61211138df235acdaae965300ced8aa9c93a09754"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot04/results.json",
+   "sha256": "7490232587591ad72611d648a457129abda08bfac68919654eddacc0b97f07f5"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot04/scale.py",
+   "sha256": "778e7ad34c2bce50e7ae377c787c98c17446f279de9c488973e503f49c62b875"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot04/scale_results.json",
+   "sha256": "e5ac76cc9bbaf413987e9f447f5fc003f80aa875d8e7458140312483895a98ee"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot04/smt2/BAG_not_dominated_by_ABG.smt2",
+   "sha256": "ef079fe8ed6eaba19e06a77cd9b5d793689bbeaca20289b054b66cb4010e9a2d"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot04/smt2/CAG_not_dominated_by_ACG.smt2",
+   "sha256": "f88ee5221203f86ba95911725e9e922f1bfb72ee4f026b1aa88ce629c9d8baf7"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot04/smt2/omit_ABG.smt2",
+   "sha256": "3bbfcb69aa136bee85c1a51209c256f5245aeed703c2e571201e527353e79a08"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot04/smt2/omit_ACG.smt2",
+   "sha256": "09c0fbb1c0a46c70c0e18efe89e7e9bbaa5f0e895def83fd1083cab0e6383faa"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot04/smt2/omit_AG.smt2",
+   "sha256": "74723ed4f9439f01a8944214e230ff2cde08cd27244945fd29981babcaf3715c"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot04/smt2/omit_BCG.smt2",
+   "sha256": "30d62386f81b45a79354906c65f7349c8e798503df5287f66cb8d12218641718"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot04/smt2/omit_BG.smt2",
+   "sha256": "a20b3e380a1d3e87ea28111f19d9a061b042af4f799454df93294971c8a92794"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot04/smt2/omit_CBG.smt2",
+   "sha256": "1bbab8090bbe81a103e3782c366c943b8da229f1c2899901e34c6ecf21d47b62"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot04/smt2/omit_CG.smt2",
+   "sha256": "9d999de3a4458db163e7168f2bb1338aae8acd2712bf6e96339f5761429a4f68"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot04/smt2/omit_G.smt2",
+   "sha256": "724d9e8e52dd4df2d76d6fa1c48f7f1fd2393c5823c3ffe1e8a71b4c7f7ca27c"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot04/smt_certify.py",
+   "sha256": "72033a1e615ca8425e2253e7cf52036b3598d99d04dc1332dbe3d166cfedae16"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot04/smt_results.json",
+   "sha256": "df75c18039187aac1c6e38d59e8088c2001c929adc2860178f70961a26cc5bb5"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot05/atlas.py",
+   "sha256": "d6a5c3b4947814b6f6e5a8271a3e41dc51d83fe7585efa7ea58b9939a3b59eaa"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot05/probe.py",
+   "sha256": "bfa7584ca89c5fbd32a4f22f38912591b46884d8f0afa505fc757eb588d36418"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-pilot05/results.json",
+   "sha256": "46037a4c08f0ef143a3411fae863729a8bf6f5463dc13e03490e34355e6d65a2"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-scope-followon/pilot.py",
+   "sha256": "65f077796491e9967689e0bad7d5af32f8e80e6e0c36b06fe1da782543a194be"
+  },
+  {
+   "path": "code/docs/notes/knowledge-topology-lab-scope-followon/results.json",
+   "sha256": "c86ca3d4f87c0ab01e361895a54f952060e5426dac97a1afa5b7b3d77607531a"
+  },
+  {
+   "path": "code/research/article/an-open-learning-model-specification.report/figdata.py",
+   "sha256": "cc1a1c2d48102c552749fdaf8b7d070703a3eae54ed64603a7d1c967978c459f"
+  },
+  {
+   "path": "code/research/article/an-open-learning-model-specification.report/ls-labels.yaml",
+   "sha256": "d6d7caae933cdd16a34db3f36796e6e18bc74e724b40d4a8fee2c12e7773a198"
+  },
+  {
+   "path": "code/research/article/an-open-learning-model-specification.report/ls-views.yaml",
+   "sha256": "030ab8c828c3775554639d1a9cf062c8757b52421e9912de29bf3d5ee26c5fb2"
+  },
+  {
+   "path": "code/research/article/figures/learning-model-2026-benchmark-auc.png",
+   "sha256": "c9be95050f001136a7ff568a53298c98f8454ab6bd3569a355063935ba589ed4"
+  },
+  {
+   "path": "code/research/article/figures/learning-model-2026-steps.png",
+   "sha256": "cf6b084dd2182940ce0f12561220bc8e9c85be02fbdd40c3a496a70ccc0696ac"
+  },
+  {
+   "path": "code/research/article/figures/learning-model-2026-subsystems.png",
+   "sha256": "f3af342a25715b4c930888eeec3fd7eb0c08cf4ffcdbf271fc2ff3b719eab2ed"
+  },
+  {
+   "path": "code/shared/controls.py",
+   "sha256": "5b14b4d28b6b2fccf82a97e720c2ecda26b6ab98b18ac6e4038c8de680076784"
+  },
+  {
+   "path": "code/shared/direction.py",
+   "sha256": "2e84b981eb59126d355b9c5573e16a5b46c97b3078657dc04820773d12a66840"
+  },
+  {
+   "path": "code/shared/fe_logit.py",
+   "sha256": "9536a1cafe9be9c6a6887164fe280d7a31936e547edd3b8b82ff85bd23d6879c"
+  },
+  {
+   "path": "code/shared/feasibility.py",
+   "sha256": "043728ef3ab295ada5d08a09b0ee0964922e2aa4d605b166e8c70cb0a26991ec"
+  },
+  {
+   "path": "code/shared/figstyle.py",
+   "sha256": "6a05294e455bb69a05dd05f6b5671a3611851b562c00be5407eb5639ce832ab3"
+  },
+  {
+   "path": "code/shared/formal_screen.py",
+   "sha256": "ac17525873402da68e4335aec0b1134db597c4972e8bb683b3969fe701f60aad"
+  },
+  {
+   "path": "code/shared/holdout.py",
+   "sha256": "465050b26f20847ec16b5a017d8ad755eb1a793b56178c13f0ee879d1a9da6dc"
+  },
+  {
+   "path": "code/shared/paths.py",
+   "sha256": "e3b07e52a7b69cb6667037f43c7f12d70bfa27ce583ade118dc3d4b822e3e765"
+  },
+  {
+   "path": "code/shared/sealed.py",
+   "sha256": "fcce757c1650e721175f89ce9ba375d2d4e04399e9768e56a69be04914ac6b9f"
+  },
+  {
+   "path": "code/shared/semisynth.py",
+   "sha256": "1cbd32f6567706ec3a71bacdfac8609da79c1d0407e3329ca1350084deaf5200"
+  },
+  {
+   "path": "code/shared/stats.py",
+   "sha256": "a271bf95626fb81be7e52d786895547c1bb3480d657b5e24d848d0c411f0bd73"
+  },
+  {
+   "path": "code/shared/structure_worlds.py",
+   "sha256": "30c531199cb286e7672023e6bb5664b69c1c8b3d838b58ff19b88617c9ceb739"
+  },
+  {
+   "path": "code/studies/end-to-end/xes3g5m-build/e2e.py",
+   "sha256": "b3a699f4ba9ffb3960abd7154e836b08d302779f28227db5cb4a4d9e54b7ad4c"
+  },
+  {
+   "path": "code/studies/identifiability/claims-and-structure/voi/out/formal-screen-claims-and-structure-voi-2026-12-10T183859Z.json",
+   "sha256": "46f0ca3bb2f05c6fe836768748095d364f9ab1890cced9195b379dd6927b044a"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/README.md",
+   "sha256": "dc30f261d8e2c1a22cbcffdf43fa8644141cc59f0a90ab43f4233cfd95e1a603"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/bridge_stream.py",
+   "sha256": "0bddb1f66fe4990c951a51b51bf1e260a4c41365788e66769cea863dda211f9d"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/floor_summary.py",
+   "sha256": "47c5acaa8d7c10f48e1fb7bc459236ff217a1760a7adb45214aa2148d9f8992a"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/feasibility.json",
+   "sha256": "40d070308ebd358f25971a78a2defe5a0850e67b4b16acb5a14095988e3cd687"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor.json",
+   "sha256": "d3c077baeb2c79ff322e29cf9e743872b8f835885baf737f5f0dc6c34bc628af"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/.keep",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219001.json",
+   "sha256": "1fd20fa29f515301f40419b935469f04fa27a0ea02acea180c7577351917abd2"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219002.json",
+   "sha256": "f3d710cbb63ab96e5577830404639aec01d6ae67eddf40eb421ec0e6efe224b5"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219003.json",
+   "sha256": "42a56b02241fc008e937394fe5991c466a11b5eb0ab919d42b6e4228b20d7205"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219004.json",
+   "sha256": "65d7fd27a0c0ba3540794ad184973551a58e7d46fd687281a0f5f33ce80ea27c"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219005.json",
+   "sha256": "aed2384611ba8474d81a250e0a3779ff93764a0e80fd3a94e88175d8b30ec3ff"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219006.json",
+   "sha256": "91acb2c370411070ddbbe6360ebbd82e0d234ac59db1cef7c00e4a927e3d89db"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219007.json",
+   "sha256": "cd79859338ea5b7c490480c1bae7c65b19e7df80831c65898ce8b9b766af0f32"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219008.json",
+   "sha256": "88c76b91a42438fac0b0272104263f5043d1e62dfd04035fa25f7f714a54dac0"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219009.json",
+   "sha256": "3d7f4e948f8e1821cb8aeeb4a847aeebcf456e31dfe19b69e242245992d6ed3c"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219010.json",
+   "sha256": "4a2a1a63b5c2f33fcd7db755cbbc0b44fff6708ef0806c73e9654b98d3c9fa7b"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219011.json",
+   "sha256": "8cb6b8c4d4a7c0475f83997cc0bdc8124304f101b4af6b3313e1caa78600e039"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219012.json",
+   "sha256": "87d5f50bd04122990c8884663d511334bbc74acbcf32fc769d72f872a08a6468"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219013.json",
+   "sha256": "60286be0356e64f0fbcccfc35331122f6a8b0551ba3ac5ce0440c7410537777c"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219014.json",
+   "sha256": "61973d77617dab06bdf773e38ae39635f7b7d90e92b82c9991097f048821a450"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219015.json",
+   "sha256": "435331bae1df04f74d9d2988a3c09e64553e54845c36acfa518a7d9d82ddf20d"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219016.json",
+   "sha256": "462634994084a0553815d06b6611e0cc9310bd6f7210c2e10b7a7adb1eb083bc"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219017.json",
+   "sha256": "ba8cb8ffb48f6cab3f76cc7fba46a8bbdfb4bf9919fa216a068b8b18922fb1d2"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219018.json",
+   "sha256": "24b48bb22a39c0d5d96429607fa63db8d060dd95ca20ef1fa83228f990e6bf4d"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219019.json",
+   "sha256": "e4401bbcb7c3b760d702d8e2e858fc15fc08166bb3f73d668b8b2def3a1bd747"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219020.json",
+   "sha256": "f094b826a5e63438f66e8f141adf25fbeac1204ecd2fcb57019c45fc75211c6e"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219021.json",
+   "sha256": "f138bc8c2de7cea65e054b0ac0225fa49a0792f2ac95d1d873f4e2f71a6fb216"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219022.json",
+   "sha256": "02b3e1994ced49267c79eea7dd399593c0e7b531b11b84eadc451b52a615a523"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219023.json",
+   "sha256": "16d8bdabef6cf275a13147596c0a145a2bc3a805c92f7e0f9ad9815dec9e5163"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219024.json",
+   "sha256": "76e05f2691b8b5bf2a78a8681392b8350a3f14a1d293fcca5b3bebeca67671e7"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219025.json",
+   "sha256": "5d564494eb33173ec70d994b2a1094566748cd5e29cc2d7366c99c7895ea7ad5"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219026.json",
+   "sha256": "25a8473e1f9990e5dcbb62d8b4e71431621da727561ca61a79634b9350eb8bd2"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219027.json",
+   "sha256": "9c5a893329078b51e9ffe18398ed3e6f73543b797450ba8525ee82935bed7e0d"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219028.json",
+   "sha256": "f9fb06acba6d5bf0cd687545439b9eb51577a809167a8560ec2cbefcfa3f00c8"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219029.json",
+   "sha256": "218496916b51e66919d390caf27b0dcdf01e42ef27a4b7b5452c2d46d931469b"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219030.json",
+   "sha256": "1edc950f985be015f62886b507f5efc768290cddaf5af19b602789c9c11ac751"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219031.json",
+   "sha256": "ba5ff7c5f22e7d67edf13b78c5725bbf770b45900ec7b917b1d94936988b7764"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219032.json",
+   "sha256": "7402a407242c98ea10712d9ef673c262648ec60579830467d8518423a89890ec"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219033.json",
+   "sha256": "588e7671162b60a38fdaeecd613338dcc4f2f0c48c5e4c0981a396d556b6e2ff"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219034.json",
+   "sha256": "c03ce2a4e609236fb4e8ee36bfb59b62258a2c1694c49f84bdcdfee183ef8789"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219035.json",
+   "sha256": "6cfd82be27daafba6ffb29bcff07be1016d363d6b5ca1382ab212b3f19e880d1"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219036.json",
+   "sha256": "e1e3260ad1dedf88874765afffc102e5cb7a46d60e1c9fb39b2db38ba5867bf4"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219037.json",
+   "sha256": "4a9721e54922d2f48788289cfb23af34f5786b3ed4eb122897e677d39b02b54d"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219038.json",
+   "sha256": "c2ed96e2ddb5dd2bf2111d93ecd5c9c5585c6eca7fc87d29706067fa8ad1a9a6"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219039.json",
+   "sha256": "b79e02046619681bfa05705dee0ac345b53fa0239003c391783f589bc912fac8"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1-s20261219040.json",
+   "sha256": "e5e52cb84103b5921fab4cef84afd6b311495ac4618cf579f788fd1778c3b959"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219001.json",
+   "sha256": "3e6000b5cb313fd66509daa9ae38aa8e7695bc11ead96f074372210fdcdf32e0"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219002.json",
+   "sha256": "321f90b9c5da44d17b6c1d7a84a6a9d2350758f7fe3f5cf7b9ddfa8b9e4f3e2e"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219003.json",
+   "sha256": "d65fa36ae985f0d29ae0d55e2dc62fd0c7734c3d117fd799a5295a4ed075c75f"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219004.json",
+   "sha256": "981f9b46fecf36e411d75917518bc635e9efb6e2b955c43563bdfce0be464fd1"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219005.json",
+   "sha256": "222480519c5087f4fa0ab047303a81fcdee2145ea2fb8453bc380d1bbe65478c"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219006.json",
+   "sha256": "6f7337e1c264875a5fca51bb0f4ad681eb3504c50fbc90b0f7a7508c56a3b746"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219007.json",
+   "sha256": "a0a3ab10b0bb15e101b18106a2a51c95f46f60df4e595c844e752fc2aa50742f"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219008.json",
+   "sha256": "5920579772207766795a8fc8bbe6589e79774bb2118132644a175fff0bab4e2d"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219009.json",
+   "sha256": "04969e8336fea50992bafec6496817a403769045cf1b25801056422f053b202c"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219010.json",
+   "sha256": "1182375b53eb01e6aad682b59b69201590ff74cf1a5ea290c4ebce2256975c4c"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219011.json",
+   "sha256": "1019e6cb6427dd6eadebc42f8622c5cf1a9261f1c19d6fe8e3ce49cb771bf4cd"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219012.json",
+   "sha256": "c3a966c3def2a95471b03e93b6bc876f9e27d72344f5c058192b80e17ddfc7d3"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219013.json",
+   "sha256": "650b4eb03c96a293b41b654822b633e62c6fcbe04e591248651a07c467f810c4"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219014.json",
+   "sha256": "fbd187f9f9ad3ae1c88e1865c9d4236b5074d31ca67678399f8ce1a2ce31af82"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219015.json",
+   "sha256": "05a01a28d79fce66a2579ddd7c9704e5debaa22b3af773e915795fbb3e69a6b0"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219016.json",
+   "sha256": "a5c9f0ddb4866787e349e87306974345bb633d949a105cfe50ba36da17e83a0f"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219017.json",
+   "sha256": "5f2704764f4ede4a6bce413852a4111bf6426bd6acf93bec1a4caa54ba52efe2"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219018.json",
+   "sha256": "15d365c1fe03ea10eb40b9c7ab887aac6f93891a9a770754c9d355458dbb3fd9"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219019.json",
+   "sha256": "d412af61955c61dfd3d955e288248cd55a97bd465b4718c5c481635b495a692e"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219020.json",
+   "sha256": "5b1a190453c8243e3c9496737a57be1a49ae9ef781607005020f9e8e7a128e9c"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219021.json",
+   "sha256": "5ef79ec4887b52859c577742245fa39c97c20bea7344a46fdaa374e9d8cd6e35"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219022.json",
+   "sha256": "eaeb955b08dcb676f590024b9519c486a55d12092253cd24148ccb0a033ddf97"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219023.json",
+   "sha256": "e521295ac7684a48c12e65ca7e80474b3f23d3fc69920d0ac9b40cf9a4c8d837"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219024.json",
+   "sha256": "66786fae3bf20de5c4cd37fdcde07cda9284940f2d93c5aa01fd3e100d54bbd1"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219025.json",
+   "sha256": "7e83c6df7e2371871d8f2f4a85e577d32c1ae18f05e6fc91db2d17a02ac7586d"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219026.json",
+   "sha256": "add6b2cdeb1eeebac1095fd676991a6010fa855b90a899ccc5abb04b3e41fd15"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219027.json",
+   "sha256": "fe30f6f259daf0eec9c60aaeddffba005aa4abfd74e97b3942df4826c425ade2"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219028.json",
+   "sha256": "a809ddf64d3616edec6bb5f05ad29f0f283ef85767ff479ae1b23b2b3beb1ce9"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219029.json",
+   "sha256": "03eab3b426ca570c4a41371e4676c56108dfc4958d2987dc8b88eb270ec3a5c6"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219030.json",
+   "sha256": "2478ca3e7cc031eaf126921170cb3e19500b46c0c73a31d1d4de454f8312839e"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219031.json",
+   "sha256": "30a5a964da25c527ac697f14b8744d0f03d5feda10104838e9ea8717992d550d"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219032.json",
+   "sha256": "31a3941bbafaeee86122b1abea28264ad74322a1db10e4e9f986d24aaf69e182"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219033.json",
+   "sha256": "0782d4b488450dc185ac80e904cc56a21f9820e152d15dbefe1f9896d046f5e3"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219034.json",
+   "sha256": "dc206e3f08b7d322cf2a3f4cad64e62810b175cdfadc1592d09916850303a33d"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219035.json",
+   "sha256": "e6b834ccfcfc818946347196efbe88a5c24f35a98464bbc426decc1d7004f110"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219036.json",
+   "sha256": "69a14397b1ac6659d29547c47c9f568be2ca9f66ec04c982980c09d16d854f1f"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219037.json",
+   "sha256": "a5e86909e7956620bae4792ef68a99b9ce4b9a11a53f3b7621cdaec063bd01a3"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219038.json",
+   "sha256": "dd0efb7d9342f4f356ca7a8f7b016995c689e09e344f3c2b77229472492d2658"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219039.json",
+   "sha256": "3c3fd6fca428151686e8bd59327cdc96caf9cde1abae7e6ae3b4e2ffba0f4d97"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W1t-s20261219040.json",
+   "sha256": "7065f7f6145c56ce8ba4a25482782ce3de52a8b4f59fd3b8dde44bb212a8d579"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219001.json",
+   "sha256": "e2641da63fd68bb5e2ba8d5ffad5cc3786c5d0223568e4792da245f670deb248"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219002.json",
+   "sha256": "13165690717f2bab5007df4c923aa7beda939878aa7cae7632773d5499886df5"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219003.json",
+   "sha256": "dc1e8d37be2234efe375c23de4ba3912f21e185c188beb6a687042b41909c6af"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219004.json",
+   "sha256": "aa1076d20ed129a01f5cd64737d903fa69951edfc2704eab30d8d88aa621bd2e"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219005.json",
+   "sha256": "684e1b6a3de56031fbfaeec74c61a72b3e3e49599407bc7eba0d5ce7ad32e955"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219006.json",
+   "sha256": "59ad45f5104b07dbac01d0dcfd1d7f2d72855aa80de84542567918a243eca681"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219007.json",
+   "sha256": "7c3a84d24ac3dabddbb7950ca03b4ced744ba7888c0f0e54ea2336dcadb13d81"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219008.json",
+   "sha256": "481a82c7426e2fa676c54cdde3af95a7e9bfca48d3274786e0738d93633feca3"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219009.json",
+   "sha256": "062793d7c0e82b6f10ded36ecffbf8936689c20009c34930c58598515b0b71ad"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219010.json",
+   "sha256": "a7ef71f3996c10bbb3f79514f4c55d3a24bb80b257ebbc29f42bf89f8e0afb2f"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219011.json",
+   "sha256": "37ac6b70e5e462dec6599c477b8d82126f1ac4e75ba34cf9c803eb603c80b4e7"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219012.json",
+   "sha256": "a6c1afbc2f01cffc742792cd1f394015be3e926a492775f9f438aec6263863bc"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219013.json",
+   "sha256": "bb493620cfaec96e2604d102112c3f0c717fe330d14ad008f9170af53a38e647"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219014.json",
+   "sha256": "8382bd9ddecafaf927a09a7ec9cce94b4572ba35888e540a5b06ec26ee473b0a"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219015.json",
+   "sha256": "934c4e7803fed08777233b140358f1eafec5a862be57bf84208353fb42bd85f3"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219016.json",
+   "sha256": "b019dae9617845ef5c00ccec90ef099e099f6c955fa59fae78018f97d100be24"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219017.json",
+   "sha256": "b9a1c4269dc85d60134c5ca6e3951753f45d82d4ca45f776823eabb98d7f3f22"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219018.json",
+   "sha256": "9c8c38dbe3e7c80e387ec23bc4274b5c5115dd40109a733f7579214c2281f0dc"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219019.json",
+   "sha256": "ae23392f66d15daf037186aa41e65f68c5c71999490e98338c6e95151e9912a5"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219020.json",
+   "sha256": "61e0e88a853559396f8b5f45b2c2af733802244f8461d8959fd39216ab55181b"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219021.json",
+   "sha256": "aba7de0e92d706012d92befbf69bdee2947f8eb32315b947863ae58264d5a019"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219022.json",
+   "sha256": "5c5f9d0627ef1ec0356fa0d3aa35645a6c87d83821aa31777324773c3b2b4167"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219023.json",
+   "sha256": "5a5427dfb21b39ad634a5962f119da702ea4329ecaf3364d155dc650a79460ec"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219024.json",
+   "sha256": "ecbe4abad7c5c6104eedb9447f45785a8a26a90f85c1529f969bfcfc62aa7de6"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219025.json",
+   "sha256": "31a55273f1804dcf65a31590e68cd1f26b19be41966c2ce5f5c51461b46c55af"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219026.json",
+   "sha256": "8551504a8b9fb027d817f708e19ad1012081bd26e4cfdd54cf959be6428a718d"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219027.json",
+   "sha256": "0528ed189e7a86e4e27c2fcc1d5eb963f5ed71406fc8b329584e3804ca3e6885"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219028.json",
+   "sha256": "51fb22216c5ccf622999bc379932cb3a944f935f4575727844a679f60ac7a8c6"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219029.json",
+   "sha256": "64fa32278d5b8a6782d7dc2bf47e65fc4b83b5084d3405e9e5cf40f3a38aea8c"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219030.json",
+   "sha256": "070d3cee809ae121ef08dcfa2bb69ab586ffd30274dbe5486e85c138373bba3c"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219031.json",
+   "sha256": "b3a78a9d3db58aeca47283c3aa3b7547591b5ce4341d070307e12a9bb6010cf2"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219032.json",
+   "sha256": "6ebc2ea27ee51a7dbcc1991573d411ab27c25a143529bce2e93176362b14c8f7"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219033.json",
+   "sha256": "598203026cce60f709a851e46f0270b477db11a403afc8dded20c0e8dae5eb68"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219034.json",
+   "sha256": "b4dfbd4c8b6e6696e9a2a84aaa527b88ee21c8d91d2313e6649d7023c65b1b12"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219035.json",
+   "sha256": "ee495eac2b0a38db10fa71ef78953f081fcf157514d6514d1f517ceba532c8d7"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219036.json",
+   "sha256": "4da2f2537ab26256f959a07167de4c248bf1dc16e691cc273cce314a0e53d1d4"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219037.json",
+   "sha256": "808e7e11e607b117e334f117f41b2029fbea7f1443188c58f86931b66d04529c"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219038.json",
+   "sha256": "7a0fd50554d72139c368899a97cc1394620f519bae66620bf272c4de2b817f0b"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219039.json",
+   "sha256": "1781d146e69bebc9f4f00b6abe76c4d29011c424ab9c55e6eef9c48dabdbedd6"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W2-s20261219040.json",
+   "sha256": "770c99cfee57d90230432196a1d1d6b57c3d758433b31e15ae3bda75b3434ab3"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219001.json",
+   "sha256": "e4f3a2db3445408dd86c0ea8c34af465cf3a4bb6cd8b7e8748ba02b4694b623b"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219002.json",
+   "sha256": "1d3e968254cf535a63a565b032c4b4f9cb5b8904faf53c5907822266ddf12865"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219003.json",
+   "sha256": "4894df0a5755582defbcc9ee47f6dfd79a681d46bdb3aa207b288688edf74919"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219004.json",
+   "sha256": "5a28a6d170dfd9fb552571edf308975184e797d8a8355fe7d906bd5a95c5daf3"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219005.json",
+   "sha256": "62e867096d02568be796cf5f2700d74aff1ac0ac0e05601659eac02273c9c36b"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219006.json",
+   "sha256": "be65ccc204b19d9a5d05073220b4c7ca8942997e6585220beb8775a593a1bfa0"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219007.json",
+   "sha256": "60fec7aef7cc3388ff7a4ec6e71a6779644da9059b19d415803f216c04bae1af"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219008.json",
+   "sha256": "9ae8f7f10b146002ad6d8bc4103ad1df8c61cefceefc37bd68ec85b4dc5b77d6"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219009.json",
+   "sha256": "f9a276338ce362582f743e523228685d29c86c6e827f3ba754dbefc45a1dc4e7"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219010.json",
+   "sha256": "174941bff979392d85aec60bd6bf2be53e4f13824732c0968c1477d22f7b4e56"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219011.json",
+   "sha256": "7a74d832ea791cda538ae37349b135a38e53c5234d63f506088e923bf091672e"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219012.json",
+   "sha256": "aedb643431fe34e81763ad36bb16f0e2387ca960ffd0965f4ef8ddd1757eeacb"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219013.json",
+   "sha256": "05d37f1fc96af2f66245a4ce036ff5363e5a6f0c3e93b502aada9dd6d8253133"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219014.json",
+   "sha256": "35e3406f74211b61bb94f3071232fa1751402bd96627bfed9022180d980a952c"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219015.json",
+   "sha256": "d63ca4a5e41bf1fb1764a67a3db792d1828c865cee2c538a6535655c5df1524f"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219016.json",
+   "sha256": "a8816d0c07fcc23227be9a656507856255c308e6259f9e847b5b5f63795dab89"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219017.json",
+   "sha256": "26d32fd6d49fe6cde5b32746f3731ae6834abc58f2f89d0d45a518aa9cb43aac"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219018.json",
+   "sha256": "e070a9fd7fdaf45ac33d7d9f7648e7c45fc9dde91fd43d4a52b44d44eb12bb63"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219019.json",
+   "sha256": "0c32412f0eb3a3848288ef251c940e59f531b403ca9eadb12046c850a34cb0f4"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219020.json",
+   "sha256": "802f6b43327be159b2ec136fc23fb97b6a04ac91eb532ea8fc615c90be440d8c"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219021.json",
+   "sha256": "8b61c2fedd072ebe772bb2b07f6a916b44cfe596366ef0f089aa216897a5281b"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219022.json",
+   "sha256": "913229953d15a3396593b08b8274322dd070b32e50d21e30f212fd3464e89e9d"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219023.json",
+   "sha256": "017e64edb6e794f19ad593cc565b751b473a00ca002feb2ce70650c45abe5e2d"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219024.json",
+   "sha256": "0feabcbbe5b5217f107ad99add47c8638f68a1d3d980395ed0f89efa184ba06f"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219025.json",
+   "sha256": "67ee41f5f3742eedf898ca4d06fe0e480d33804de6a5d320643cd854e3820d19"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219026.json",
+   "sha256": "ab206823d4a2495d1b6980053e6261db337f75dce957d4e2c1aff6148f754804"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219027.json",
+   "sha256": "de328804b01c19f7f25663d43a651b541e9e61dc0eb3cd4734f1e0e6b60df874"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219028.json",
+   "sha256": "7c05fae8caa06073a1179a6fcc5f0e5f3cd02cd89e8dbb238f313b69a82f46dd"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219029.json",
+   "sha256": "25bd0e0f0d220d5fc24e6d7fa94f7afb15fb9f94bca1f682533b3c86fc749952"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219030.json",
+   "sha256": "a97a98c9e606f5a18997f3ee1c1a667cc6854ae4fa9b1cc40c5def715edd2cf7"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219031.json",
+   "sha256": "c6a109505db2313c87fab9d11a490e115a70fbdb46745f5ec17fb722ee03a9a4"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219032.json",
+   "sha256": "caa5c51feb8bc2d153899ba6404ba6292bb8d3ea0d008987ffa94ec130c22a82"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219033.json",
+   "sha256": "9bb101c755b35b206a9cd56f2f2b132177249207bc729a2c33eab4fc07c1ad6b"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219034.json",
+   "sha256": "55ea9a50b39a59a8cd513709f256bfff30205cb518c34807a1d7432f328d070e"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219035.json",
+   "sha256": "fd8d4e5f5e9c031453d94e4f814e7695c6c4f521119c02868008586b05be4a72"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219036.json",
+   "sha256": "a26c28536a7ddcc8d26288f78f9a2100add00ed09139d699bc17b32092f6835a"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219037.json",
+   "sha256": "546c97c38d6a4dc1ea1db1503680379b13e80fa0d7ffcf0506bef70453efa9bb"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219038.json",
+   "sha256": "41ba063fb6051fa222cc8cce63b4d7d3e0d605e509c3f36edeb435850d628634"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219039.json",
+   "sha256": "e0e3471ebf0ac4b0c5010cc6d9844d60e5fb20945387f5e1a3a70543c95f6e9a"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-24-s20261219040.json",
+   "sha256": "6738f8d3a3de1479d396ae9cc6c6fc2e80c9314f9955fae7f154cb92c1fd4884"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219001.json",
+   "sha256": "cee58266d0cc897dab611c06a64d9a3a2eb6c34b184a74fb65575ec3b50c16d5"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219002.json",
+   "sha256": "2c97a7b42b6c78fcb317e5143d7f02b5058acb028b63703bb3345850e476b98a"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219003.json",
+   "sha256": "6f32e201e5d9f7c27cdc59e551a0c14fe943059999335e55d1bb55eb1d9ba5ba"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219004.json",
+   "sha256": "da8015ba65fa39b2be971032e192273d81b8ae98ce50032c88ca5df58a9877fe"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219005.json",
+   "sha256": "43185bf0ee1f5d33e3301773be809127c6c71c43bf695c6fc850038d575f61aa"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219006.json",
+   "sha256": "1ae166bf641e595585d6cb7e999186aef76424b116bc47db43771a51d6a69737"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219007.json",
+   "sha256": "18dbe0ed0681055a08cbf678d89ed9408da641b52eb4b64d5cacb1db0c89f827"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219008.json",
+   "sha256": "2fb0a35942504663681332b6a7ce965a4091ae70b306137f31f5ee3d91b303b6"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219009.json",
+   "sha256": "0479ed2678c1583627268c4309c775ad268c2abd59ceadaf0e66b309890a202b"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219010.json",
+   "sha256": "c019ca8b5ec6e97c59b0a4ef747eff17e29a4f7469d50ab91a936bbada549373"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219011.json",
+   "sha256": "eeeaac26a0945be9c0f7ad54d2f3bb89cf83f9cd8d5e580377d6a006c81b8a14"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219012.json",
+   "sha256": "1459cec795fa099affae46b8099cac64387569a2a74d8499a70030839d346225"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219013.json",
+   "sha256": "e86c6f3ab9f3c944683b4378980e62736b425b114cbfe5fd854d5db7e012cccc"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219014.json",
+   "sha256": "91658dbb5abe0cd4a871e9d0a6e61d7a60d7f73c703da3b0b26d73c8992b4449"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219015.json",
+   "sha256": "e16010a9531d6c88354ce9b0e870b4ffc7c45469d0e363ec51e7d9c411e76ebd"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219016.json",
+   "sha256": "dbe1a9f5b505a4c58a1010fe90b413bd8ec4dec6df59992ebc01e9879b785837"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219017.json",
+   "sha256": "ac10fa4adb5a2e9c7df481ccb3916835652b8b2f1dda42d692ba953e0c72edd5"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219018.json",
+   "sha256": "ecf89bb6e33acd96afbb0a7a757bcce2c22ec5643ba47b763bac01a50a0cd381"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219019.json",
+   "sha256": "7e95145b08e7dbd7461b956bd96bc9d93b6914a40e5d29b664337ccdaee31363"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219020.json",
+   "sha256": "83bd96a96b710f8604fce5fac9a6bdf8bb35739abcadd7acbb1adda1d61ae7c8"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219021.json",
+   "sha256": "d432bb3e427ea6f096e708f9269943a502ec6d8ee0106241fd73141c7b83dc10"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219022.json",
+   "sha256": "a3791725dfa77daa00ccb2c30a7f3a84a1f377ad11c58cab709ea859a97e39aa"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219023.json",
+   "sha256": "abacc2e06ce49b024dc1fb357cb061193e5392120cc63c5e7e1c0de54951583b"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219024.json",
+   "sha256": "6f2e26df7ca5c20ad4f608b5db7959ee41a555841eeba111c1c7deef94ec8b37"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219025.json",
+   "sha256": "81f5b8fc2e93cdd3375cc0136af8544fdb80aee798c4f507afae753924aac2bc"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219026.json",
+   "sha256": "2ca0b452859c02a9cfe814dce092da8e3fe32636cc9bd51fc84c1918532e8724"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219027.json",
+   "sha256": "03188617b9f7f72a8986ba5ef66c3cd34887bfcaa25a3e99eaa5e78e7744680e"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219028.json",
+   "sha256": "c8f3c3175763f99f6ae894069370e9c5758da55ab524d9c7c1a73c6a11751f9e"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219029.json",
+   "sha256": "bb869501b2b468c76fafb687c33524cfa08d54a659c2e3009eb5d67db90992b4"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219030.json",
+   "sha256": "8458961f75ac767396b807b5946c81920927cc16ac4e48e2acedae060d2d7350"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219031.json",
+   "sha256": "fa5a603279d457ede4b00bfc8e8be8266cb2cc53d3cc635b24ccc30a51c016f9"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219032.json",
+   "sha256": "f7f9e27b46072576f4df0e92dc48796a44388ea2359730dbd90878b62e8fd9f8"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219033.json",
+   "sha256": "d6722439536949cc825b940cefe6bed787a3ce2897b72b8be3cbdef93592e035"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219034.json",
+   "sha256": "5641537533ba8ab3b7d0e777590fd873970859ee5c7160c6353a7b1e2a2e6b41"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219035.json",
+   "sha256": "911b36a39ab7959dfbe81a05a86b3a45ecb3eb3e455f03076f7764a32f44c2b6"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219036.json",
+   "sha256": "d3fabf8f379dc2d1d4479d2fd660af21af0df2ea2789d572785a0fe5e1346a49"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219037.json",
+   "sha256": "9a06446c914e8f51e8b00fa9f1ddde449c03967db6ad31deee1dfa18cd5c3eb8"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219038.json",
+   "sha256": "188e64e08f5b0b563cfa4934ef4c3164f44a56c1b903d6acd6a9dda5c63c1602"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219039.json",
+   "sha256": "5a00771f4e92c62d505649ab213df7a9585520e8c15d931301b5db8942dc7a7b"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-32-s20261219040.json",
+   "sha256": "846cfe665bbe6d21fcd5c09ef3caa68b0e7e8608fe72a49f19b6608616060739"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219001.json",
+   "sha256": "04fb14af4ddc78578aefed62860c349cc6a5c68a0dc9f4ebf03ad57022ee3bcc"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219002.json",
+   "sha256": "77049afc0d1070be54405419bed1ecbf55ae54389e040223d8be9f16fa69810a"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219003.json",
+   "sha256": "24bde260c8121265a2cc3970a7c1e294b709343b88a121775596ecc4c8b7d80a"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219004.json",
+   "sha256": "ffae0b3c0faf1f74510b0d30228c1bef18a92abe6a32e8997804f93d9f54c470"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219005.json",
+   "sha256": "38bc6291d26d93d8fb63cf37a5893c9ff8de9e1ba6c46d89a22177da03d412c4"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219006.json",
+   "sha256": "4d1d004375a2cef62d6373ea7cd49247877e8b2f9802fc0999709185c56880a9"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219007.json",
+   "sha256": "5b0a2e57aa0715326e00c64ac678bf5c13c234b3f4a4ee668d81e733bbf03877"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219008.json",
+   "sha256": "5ff027fcf87259ffebd50d52840b256e88388317c490b4529d523f16e3ca91da"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219009.json",
+   "sha256": "7fe08f3bcbeeacf66510e1509354faaee6053798072eac429b27f9e271598be5"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219010.json",
+   "sha256": "93f77f3ab735b33b61b0ca06b39565fe3e24981f1fe9cb9f08d91ca2b5f427f0"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219011.json",
+   "sha256": "a3f877a55a3a5373b5712e70e0b476fc09086bbead1127b00ea8de75d52f46d1"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219012.json",
+   "sha256": "7987d296de638ace11bddfdf5fa78363925f45fc1357aa3a1a20bae16b0017f0"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219013.json",
+   "sha256": "baf9c7f54e009bc54a93cc3aada0fd23c867043a33894eb08cb57ac8fd53f71b"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219014.json",
+   "sha256": "85b351858299d8675f8e7895f9a4cd4818e2121dd946426f95df3208329fd83d"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219015.json",
+   "sha256": "d33a668fa92e62633acc3108164b1e44768758c891d2ce3b6d06d56a116a33e9"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219016.json",
+   "sha256": "91afcd64ced6c59ffb5c999c19326c8bcdea7daa25d8df4a14cb017f52b3bf42"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219017.json",
+   "sha256": "d9eb13d929b23142ebd92b2ca764a24204789c7397b1f27830b18b120529e799"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219018.json",
+   "sha256": "c1f14f6141f7c27506a5005b6b057b50d7be8bdc9cf757b394d06b82321298ec"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219019.json",
+   "sha256": "33b2971d49d2fda546b2428d6eeedd2d7628247e265a112638f885c282187949"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219020.json",
+   "sha256": "f11f020af2d429c4369cda0a8b8b0795b6ba8ffac55a10cb6b87e3ab0afb08f9"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219021.json",
+   "sha256": "93b2df5508003be9fc076fcdd55ea0bfdd99bd7936dbbe57361e22d942310fc3"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219022.json",
+   "sha256": "9a749ed0ddbfd22c11843f54d9bd20c79a0bfdf5db7a484de74a4f3b249f8fd3"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219023.json",
+   "sha256": "bdccd77711a86446d40a84c362dd2a3db7c54073c09e93978b20699bebee3207"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219024.json",
+   "sha256": "408a9dc909fdbd12f70469eb4d5b53c2328f3854352e8c25e210795ac84d1311"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219025.json",
+   "sha256": "b5d1509c99e788a16b375b786fe46152daf318618bcc3038597748159941532e"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219026.json",
+   "sha256": "2412aa6684beff5ee58647a3917551893b12efd53494ffd32614ad23d21e5630"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219027.json",
+   "sha256": "b42d735b9014119b90dd5a158256b247977100f5dacd58098d11338113501b91"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219028.json",
+   "sha256": "bc61dc0b5be6f5bdad98011c6ee32deafe2f9cb3cfff11e1a53af7c7f2d416a5"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219029.json",
+   "sha256": "1aa6008d81f0d8bad2f8c4fe3d50e13f0f829f36c97fa027c1701b510184ed1e"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219030.json",
+   "sha256": "f0c9cb5a12a50e84cf4c382d1e7bfc0a22e1f02df8b5e1971ae329ffeb44b3a3"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219031.json",
+   "sha256": "bc8e4cce39574090ef27e03a38c07ee54097f26899b3d06c3126fc9cd284059b"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219032.json",
+   "sha256": "8a5093c69456a758f9a50eed30c20815f4ec1522a0e69f917c1dbbff6373fa4b"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219033.json",
+   "sha256": "4d57544d23f0e26a6956cea1bf8e4e0e882d7bb5dda350a21fb4fd62e06bf2b5"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219034.json",
+   "sha256": "6b48f099581b8956c6f98c491ef56adb2b92f171cf9690a35f2ab6d7b3bab4ef"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219035.json",
+   "sha256": "7366b6ffd32de9197f03d8c863a2d492ee01e62927071d259dfbcb8eb22010ad"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219036.json",
+   "sha256": "7b416a9b1df19bc4b1e4281148fed6b99d26072117c03b37f94278f03637aba3"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219037.json",
+   "sha256": "50e03d5d19a1bf8eab2906ed6230422ae6c822d2fb958cbd7f556c7853bc752b"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219038.json",
+   "sha256": "f9166a6b0c35843436777e6b832903367dde74e3bd8645be3d1fce6b4b0ddadb"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219039.json",
+   "sha256": "c943c9d847f9adf498e8a33af10e4debe38fdeb6d2d59bd2f87830d20270d8f4"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W3-40-s20261219040.json",
+   "sha256": "da00a770968fab90bf48780ef877fff37b63f8fbec6c70386c63a321ee5e392d"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219001.json",
+   "sha256": "72870303bd129bf3e553c2c6e161b2e4d677b2dcbcb948d30a0bfb834737b7c2"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219002.json",
+   "sha256": "a35b22dc9805f06c70f9bcadea75625b5e424e79c0b4264a29bb2ab0b6bf0d08"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219003.json",
+   "sha256": "a01bb02fd95dc216e86355de00d4852b4424bf669697300094bd95a869789395"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219004.json",
+   "sha256": "2461413a718427c78bf1e3978d57b2a95e6fa526204c80d5b94bcb2c4591b11c"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219005.json",
+   "sha256": "4fa4c00da28d7d801b9fc11868b15b10714f649ab32afe071f500f851a7e006e"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219006.json",
+   "sha256": "b5bfe787ca1d1bd8770e91d54ea1071b17b86e731b1e15316ebec1fec08db811"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219007.json",
+   "sha256": "5df85649c2a6340429dfb9d5902e28ac61db92231913868ed6101ad351446ef6"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219008.json",
+   "sha256": "8f7e610342024bc1c56760065f5571e9dd136dd62710c94519060516c075f263"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219009.json",
+   "sha256": "8a1464b804b1dcf68c0c8fdff723be814b2ad17115b6f6dfb79fc4c44b0599da"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219010.json",
+   "sha256": "ef849cab09a119a50529ce7bd1169beb5efbac71c3f3576e176b00fbbcf26dc1"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219011.json",
+   "sha256": "9e48c2970c8b2e978b9352e53fdea4e6d2cfecf50edceba85250b95ae053c49d"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219012.json",
+   "sha256": "29b229f7749f0965bd5474528309c747856e36f54ea8bab909e3f8319d95d5df"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219013.json",
+   "sha256": "d001853ac6d9109e2d391bf3c3ce60f520ed8b45b3ecb96828a62e5ae670f73b"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219014.json",
+   "sha256": "549c7ad674962afddcdfb06a4b44f049a76e54fccc7e894eaa9a4ee6a33f85e9"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219015.json",
+   "sha256": "92eacd8d373627b6090c3397e6a9e7501bcab7778cb101c84ef8c129ed29f930"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219016.json",
+   "sha256": "19baf1b8e97ed5890445147e2f6ab20265d1b701b5439f7b8e5b212a1af78da4"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219017.json",
+   "sha256": "fcba29cc0db32363c662ad45561f7bd83c57db878e58e6d0f343e6aff63081be"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219018.json",
+   "sha256": "8cf5a64d19f5a16c566fc4396ad0508a23f37ef69bb2a2b6d49236543f8cfd86"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219019.json",
+   "sha256": "cfed3ad5339af6aca84a380e3027004db693a0dd77eee1de16d8d7c83a235a18"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219020.json",
+   "sha256": "97a367ed634ec6e757662f1a9f38de935dbe99c7ed691dfb627d314709230b26"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219021.json",
+   "sha256": "5cba2b64414679f8821dee9cbdb2d8f74c42c08bed95ffe3bc951b0b1f17822b"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219022.json",
+   "sha256": "1c4a991178a5164b1df75ef3a24e2276f80cd38303fbcc01fd56a9e5375bdde2"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219023.json",
+   "sha256": "784c1c20638893385e54a551da134bf00c85d652fe0f226e27c6d8a25504afc6"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219024.json",
+   "sha256": "02ba655637fac11a109f34c4c137e1233d7210d37e695bba4a8210300c3526bd"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219025.json",
+   "sha256": "7cc2c065f1bf317a0303b320bfeced06dbe0651cb9b24c0aa79dc3ddd3cc8868"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219026.json",
+   "sha256": "ef1bfbbacc648862115b6e1dc4466f0f27516c01ca9324e676c5c6939ad6a0f8"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219027.json",
+   "sha256": "c722faec5c09a267d2beb59e266f2e79c6b8acd2ade26bc9f0839e6a670aeba9"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219028.json",
+   "sha256": "423dab2a694df8aea8472ff1f700e4ce1db826f15d85dcdeecbf7b7976b1be5d"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219029.json",
+   "sha256": "cfac20dd3d26cb3016e2923b4b035e4037391d9732c40f2dc87501d4a348f375"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219030.json",
+   "sha256": "7b28387c83067dd9dadc4621e3cf5f5367b8360195e0416df693a9917902636c"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219031.json",
+   "sha256": "1dbf8b62aaf24f27c79c47d4871c134db155042da9d5cf1e5288297c1f9dec19"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219032.json",
+   "sha256": "7de48a2488983fbdfa0830df60b35e221871f19593e5340d241806ebe3064965"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219033.json",
+   "sha256": "84ebf17528467c45dd382f17df9625b8cb5239526bcff974bade3ba0231c468d"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219034.json",
+   "sha256": "0c6f4f422c9697f543eb3a08c75db689eec81fc9504cb68476718fe711007789"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219035.json",
+   "sha256": "dfb17ada283b5811d6a0a9511f5232964a8e63c4ba48bc89903377ecb040e613"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219036.json",
+   "sha256": "dae32f52bbbfe01d237d8511d93ce18f58db3bf9e7ba0c7826ad04cfa5568e68"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219037.json",
+   "sha256": "273166a5f53ae044788e1121dbc34ee953640bc7d80e6aee86936c9172ad2a3e"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219038.json",
+   "sha256": "65de01302fec6a8d0a3f3d98a3ed86d5aeab6d11d2eb08c089726b7d1c42816e"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219039.json",
+   "sha256": "38a78f01558d031a257374bf0ee41246575057e342b2efaec52c1ac334a9a21a"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W4-s20261219040.json",
+   "sha256": "9fa9aa14e08deb48abbf5f014c6aeadd1ed4717211cf5be6036291a05d959062"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219001.json",
+   "sha256": "7e32a76b28331051f88b1c5b0e6aaee3e6ca12eb15adf6733243d14c28a94f2a"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219002.json",
+   "sha256": "8906fffc7335324477efab92e20b1b032437908a12dadfb65eaaabc27e00c263"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219003.json",
+   "sha256": "3f7bd50f7371684210eea8486a2bff0e0776e2cf1d149008a8bc9c67e930c125"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219004.json",
+   "sha256": "cc87142df16744f728faa95c1e55bb61e07f0ad5df2ab2275ba976a120d71af2"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219005.json",
+   "sha256": "2ad984cba9cbac9563fe2fc22dd31fcfe078bed30fcf1f5743a4b75851ff894c"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219006.json",
+   "sha256": "81462e708bc00419ef702f3de9ef062af2fb1b9fa007f9f106951fed35aa6e94"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219007.json",
+   "sha256": "367f5c2da417cdcfe0b6785836d552a417ca13fcaacbdcf87f594a3361f6a973"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219008.json",
+   "sha256": "fd30e821248ab748f06226d7a1820da7ab5a24001b6f226708e5adb203629ed8"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219009.json",
+   "sha256": "e136635b105e14a49307faf6af1fbfe0744ecd0245e7c1b07d8ecc4a2e2ffb83"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219010.json",
+   "sha256": "f30783635338c17d0fd293c2766f92fbab29bde95fe7a07759e412cec38b0f14"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219011.json",
+   "sha256": "fb4a4283a8643b33f78c846ff84ac0e4256f815f953d9a8322acd19fbf9cf359"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219012.json",
+   "sha256": "878c532c4f134226dc980bd0af89d4e46f2d19e46f1c5a4fc45fc57a1d3d8989"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219013.json",
+   "sha256": "6fc5c70940034aa1eaf6e090ffeaf0a920f90aa1ba66b175ce5cec124e1d9e6b"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219014.json",
+   "sha256": "875a4bb1cb487037b3ea012e5070f76d3811b8437724885951d4536f1805f531"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219015.json",
+   "sha256": "fb37fe352ad2995b1ccd427cca5f9313797dcf2fe438c9b0c393340d45550203"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219016.json",
+   "sha256": "3e078143b4406d637df971d374d7a35caf49db0ffe1a656a3a4231458c9b539d"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219017.json",
+   "sha256": "33ab9ccba087991d6879e53e26e0b790c5b1dcee8911c411888be5b52e1c600f"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219018.json",
+   "sha256": "435b4b3266179ccef435ea832a32358080f70771396aa2f72ccc32785faf4e84"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219019.json",
+   "sha256": "d27a8cb636ebfd9fb7b575434ce18e86bcb8fe27b98658906abd523fa50e388e"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219020.json",
+   "sha256": "9810a0dab9dea5abe357cf8fde7f05335da3ceb07f5685d5fdb9416b27de1356"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219021.json",
+   "sha256": "7c32abadd906e4ebaca0500e56fc930b21ac052a75707ab9496bd11a42831ede"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219022.json",
+   "sha256": "c02d0ca3b7cc23ab5ac77c2cb072a545752a2d71d313fc150bd8a2cd5b6047ef"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219023.json",
+   "sha256": "518f02869dcaf1efb143a839e1770101b768fca153ea2e8d026db025e450af03"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219024.json",
+   "sha256": "ae93fbb41f8f8fe68fbced72530055942d5301bcc9568fcc8fc86457756ac80b"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219025.json",
+   "sha256": "1e12be66129cf2f662916cb1a0a80ffa78bb0e9a850fe2da26ce9f894969f7d2"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219026.json",
+   "sha256": "8deb0ca118f4623d05c6d587e18c45cfbe9aeb9f37cbc31db472f808c4ccac67"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219027.json",
+   "sha256": "d684ed8c4d9c3c34f4b6c1c91d8b604b6e88a71fd5b74b813a392126cc36444a"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219028.json",
+   "sha256": "6be3b33705ad7abb26df55161e240b3af82df19e4d22843499efd140d02ce840"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219029.json",
+   "sha256": "36e67d9201ba125ec114b28ba6356a3eb77ee2a3a8a8523c544fb926b9392399"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219030.json",
+   "sha256": "cf15a2ffda40184bbd0614b49ae095095b968a506e32bff5a345a505b8819394"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219031.json",
+   "sha256": "044a8cf71356b68e0f6bd2c038dc9d8e25811c948898e6455279cf5baa698069"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219032.json",
+   "sha256": "c9b7932e03adb86daf7ce59791f7973982b9b6cb7fc4c946b25899f9a60d47dc"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219033.json",
+   "sha256": "c066bb8bcb92234b77a5cea9d701ab8415a4c12dd6f7722595d939bfe8a3043b"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219034.json",
+   "sha256": "eb7cbd2156460bc8d4af691c40fce2afeb553d9485dad9baf21b48ceab0d06a3"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219035.json",
+   "sha256": "55605941272fdbcca8e22235649be24f2aab47782fcc4dd6011159f7ae0aa521"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219036.json",
+   "sha256": "2a530b05a38d2df619a820fb4891a75e64d1cc9038692f933023a6a278e6cb35"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219037.json",
+   "sha256": "243062f5bdea895133d748ccecb2269d20b3873d689ecb116ae08fc49103e4c0"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219038.json",
+   "sha256": "02c61bbedf426f9e69adb87e9e134e6716c56544228f8e900a0c0adac50caa88"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219039.json",
+   "sha256": "41e1d4f5cff4a28c00dc82b39b80005c92c40217df4c6d8acf473984260535d5"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W5-s20261219040.json",
+   "sha256": "b4b3e1fbbc0845c8a8b63acd8f8f84799cc6782616697ee2e64c49a8f10f1fa3"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219001.json",
+   "sha256": "3900d9e72475ae79e2251346dd519d90ef45fbcc94debce438aa17c78323a0de"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219002.json",
+   "sha256": "792fb69f96b2df8e39fff6031591b7c6f39a2e6977b5e97164c376fb18788466"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219003.json",
+   "sha256": "098f8b07bc38c9b9021e8e8584879ab0d209d12382579ecfc507d9e97f737f0e"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219004.json",
+   "sha256": "664cba9bc451d498c7029b5f3069f7beebc204ced65c7db550056958bb71abdd"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219005.json",
+   "sha256": "136873179a441e34481f50a6ffb4869376e3b3257f5012474a38cb9c487fe3e0"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219006.json",
+   "sha256": "4dc130505f11f4cff20c6d13237c5077cfb5c12866ed393c08ad7514abf1601b"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219007.json",
+   "sha256": "d93745f5e83687be6801a42e6b08d7fce85e07a0d0c3fb46ed895b648bbedf53"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219008.json",
+   "sha256": "657d5f104fade90b82a42f392ed86e4befdbdecc440983347e992135a5673a7e"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219009.json",
+   "sha256": "60395a95f15498792b35a7f059ecabd8aa7708a4b1518dec30bdc5264409f0f7"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219010.json",
+   "sha256": "df03b2be154a082ca2a9c98f2e782a048de3e2924c94136cbd8f9b16913bbee9"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219011.json",
+   "sha256": "d9d83de46eeb3bdd39badebdc3481b2c5ab492d5beccc4f550b6bd3e23d86581"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219012.json",
+   "sha256": "891f687150baf50b00f8d50cdaf4f4c35b049d0c9048787dc1146e99d2fdb9df"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219013.json",
+   "sha256": "d0965c39f9c32a50556e362dbab7721aa563c305ec9212bda254b35df60e569e"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219014.json",
+   "sha256": "f7554781eb324290a45cc2878665287e496ae89e2c3a13f7ee52f05263541d62"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219015.json",
+   "sha256": "488cd9ad9063a743d811fda556fa93b2d3817b6dd6100ac85ea8bea6e211646c"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219016.json",
+   "sha256": "41211f95e0aed81fe8e99e924af92096580784210a4375c87d9936a8cb8ef5b8"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219017.json",
+   "sha256": "b23108a0eb841ae2ee4cd479b05218a88e86af99e5e232a1f505d6538a36b7ca"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219018.json",
+   "sha256": "9fe4e433f34e2ee881f362d8de165e70580fe5f5413f614928e3b4cb8b89b3ef"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219019.json",
+   "sha256": "598c17f76a367d9402c31a7112cf872f22ce067e5b32c52ffb671f38d7553399"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219020.json",
+   "sha256": "43ba1cb94af05dd49a651ab0ad360b4c2155a3fd666d33ff5373d6958919e528"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219021.json",
+   "sha256": "3c4a8d078e59f1e5362c0ce9f68477c5c1ef0758ac4e149a86f31b036138c26c"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219022.json",
+   "sha256": "578b31dd013971a718107f25fb1d5ee27bc1f3dbe9365f8555dee12a752aed81"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219023.json",
+   "sha256": "2c0c420d30430b1c4799d4aad96dd5939abb61283e67603e63b03646c73422a4"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219024.json",
+   "sha256": "05e471dba3ccb15a38be6e4149870040e5765a9bbcb14fc4a0393ac4fb1d8ff0"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219025.json",
+   "sha256": "36797995ea2d6f15302fb0cb23a9d03d5366876ebc07c1d8546fa6ee9470d85d"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219026.json",
+   "sha256": "df42a0cf7d8f3775cb989c1822f41edef32ec6543cfc99466da9ace205058449"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219027.json",
+   "sha256": "6d00c26bd0e8e0e320bb694fdc95a3e4c960bd8704bc12adb8d053a0a4019915"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219028.json",
+   "sha256": "51f07d982fa3db473cb82004a83c12f24bd48fd11be45d68a0a7811463a064da"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219029.json",
+   "sha256": "c7bc94ce43962f2cea9c75dc9d5c6a443387e5bad2838982ff5f52fd2ac0c0d7"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219030.json",
+   "sha256": "64a1ab3101b02fb1082f82f5b3c3f0f9866ff498f7da588ae63221dd109efdbc"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219031.json",
+   "sha256": "4293f825cdb7ea7dcb2545c49a5cc6e4cbc71ffe46a76193ffc88876317674ee"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219032.json",
+   "sha256": "665dd2ef52293de054cec92feaebf6253a5a20e248b61107aa8b10ff5a35716d"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219033.json",
+   "sha256": "dc3cd052e26598d6411199daccb2ee76c6089eb1e404636b46a3b8bde03e8bd5"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219034.json",
+   "sha256": "77543df992220e6dd17e72895a97dbf6f4a945fd179b0a82e53a31e658784d94"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219035.json",
+   "sha256": "06da6acfd8dcc13b6d0456d3e1f6c672f303c82999d1c93b123a84d765af7662"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219036.json",
+   "sha256": "ac99a55f98cae82c5423ae5ca1e0f0e580058d561fb6ba64db3964b5c5648379"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219037.json",
+   "sha256": "26d7b6d8dd70f0aa51dbb5c3b5939643133ded0456147636b6489ea83efc5f63"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219038.json",
+   "sha256": "1c52b82be22a9ec6fb475cfce7933e09849eb9be98be6452220c85abb915adde"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219039.json",
+   "sha256": "8e342326d3cf44ad281b63690febfa3f58d2345d4e820f7e358e6044469cb22a"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W6-s20261219040.json",
+   "sha256": "dc6042c8b2a175bacfaef0e5bac143a32ee97390a8bb48a7790955df8b4afef5"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219001.json",
+   "sha256": "1386580adebbeba7b630d031fb4fc06b188378aa7bff5788209427612b7ee479"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219002.json",
+   "sha256": "db06b88de7e241cb9bc36ad2327d367fc9988e0a12ccdd6ee289f81ce5bc1510"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219003.json",
+   "sha256": "9ff5eaf2d3b51b5c5c8339d02b68d42f5d569a5b55374dabaaeaafd2cd68d595"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219004.json",
+   "sha256": "d4b1ed6a92416654f8d8e261e6d56ccc3e65df3fc88a382cc5b2c794347dbc70"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219005.json",
+   "sha256": "065a3c07eb6eebe40166ad69f97c7c3e72d205c797045b0b5aa658726ef7498c"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219006.json",
+   "sha256": "c45243c35eadeb5bd034e16030664c97a9068125312d3b3d5baa0128ca96d0da"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219007.json",
+   "sha256": "65ac898336c3595e52c56ab45e1ac8383cd86e85d819ee5ffbcccb9722a8b66b"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219008.json",
+   "sha256": "d6c3e62c849822f2fb33883215fd5a48408d4121fd976812f08e9471a335f503"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219009.json",
+   "sha256": "90cc18882f77506f259f2c29f39a4271396d82c9537df30e0c15d29011b2cc39"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219010.json",
+   "sha256": "e4dee2b08463a2bcc61319efcc82d21f5ad4b3795d9cbfc9a412af063dfeec84"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219011.json",
+   "sha256": "4074c17663481bbc3eb6ec38a8844ceb63325ac4f17dd94bceaf1c06e4a7c48d"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219012.json",
+   "sha256": "5927e726526e6b65d4d4a0de24a928140ae81b5cc3bc9bb665aedcc31a65a9ea"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219013.json",
+   "sha256": "7c5630f1f4506906df52d13082e64764dd1409737ad85bdcd361a00b4d3418ea"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219014.json",
+   "sha256": "2b5e7f031aa92973a9066b357777e9cbffb77f4ac4044e27f6f867f3f9c5e846"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219015.json",
+   "sha256": "766675bc809420ad200f310bee457f21634e0c34166654c504a637a40be493f6"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219016.json",
+   "sha256": "ac8f8ec7fdae52a01564ffce276b711aa38d2d1ca91366682af2d3a45327f367"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219017.json",
+   "sha256": "f6acecfb1f44bbce05b06812df851dd4bf58116bf28436e0fb9329c0fcb72bbd"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219018.json",
+   "sha256": "0b6b02d3ea655ae7d1bc172298dd365e88f118c6de8a51fe409e93d33ab173db"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219019.json",
+   "sha256": "af526342c3aa305874ae4d6320297fcea392690b7aed20903b5e535ec3263903"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219020.json",
+   "sha256": "cfa5df11d32bed69837d92a4491ff5ea7149973e4dcd0f5212d42485e8c6fdbd"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219021.json",
+   "sha256": "3d2dc814c623e5baefa5f74ea7ed70ed419488c35d159e9c4e40c0de8f493799"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219022.json",
+   "sha256": "024742dd4e39e4eaafcf9b12133bd009d32eedb41423210a4bb2058cb9a7955e"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219023.json",
+   "sha256": "bdf2b27a242af0c3f7fa8e9cb67d9fc9f36a36184e8ee02d51828feeefa76605"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219024.json",
+   "sha256": "76b2bb6921f2a53791d9edc933d0db050505961e48028692634e98e5c15c30b2"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219025.json",
+   "sha256": "a5903b14544d0a669f2d3fa518b45e0bdbc60ebf85d8a29656fe05fc5a1bb09d"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219026.json",
+   "sha256": "7aecd53ce31b6c95c0b174a48ef63e93b55e908879c58fd870b5683526386546"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219027.json",
+   "sha256": "3d3e0c517c1888a04e2843018bc871a2673a5e63176b41284e04fcdd6807e8f9"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219028.json",
+   "sha256": "840cd340730fd67eb2a9220200a32e611a1914cfcb7c92af2c34b135e48ec4ea"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219029.json",
+   "sha256": "f3beab959314b18ee36a248a454f3cc7301efb33506fd367aec1adb83a7c8574"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219030.json",
+   "sha256": "ebcbd78aa2d8091dbe4c1bd7993c7bb117b2c2c9fb7003539a1eac27bdfbcb1c"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219031.json",
+   "sha256": "7187a105faf45067098f150a2a320c8d123be77c8ec073ce1cab69f97e410508"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219032.json",
+   "sha256": "173057581491f841d9d9b323d1d8918d8ac762d24f9d9b79a188ff18a67837ed"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219033.json",
+   "sha256": "2718ed79b3b0f40aad7f504c0e4682c9caab2199cf931a27af9f1140187dc2d2"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219034.json",
+   "sha256": "131389e20ac18aaee45bfd33939e8025a193b8c8038cdb3f9561ca6fec369a88"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219035.json",
+   "sha256": "ce98d4b4f12a34942116195a314909c09f9ebe8b8224d17ded2fdb0a1f8028ee"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219036.json",
+   "sha256": "44a465754e6741bb0334cd711b337ac7087343cd34e857036dffa8daca57ce4c"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219037.json",
+   "sha256": "1aab96a7f2eed96a2705199be7714f369d4db84824060ee99455860d892f77f3"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219038.json",
+   "sha256": "422e306e66026e67b022b32fd9f3d84c692a818ec13c0c0a74f13ef40b02952f"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219039.json",
+   "sha256": "6c6ded7d211052abf378e7b99c9fe0b903f8bb6d105c3fe866dc9851be83803d"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W7-s20261219040.json",
+   "sha256": "dc36e36faa9829e22b2c74fa93f47d13637382eeeb76c7cdcd30cc95324bc5be"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219001.json",
+   "sha256": "312acf45a56782fda9c0650b65f33f8e5d348446f3ba275803938f020343deb8"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219002.json",
+   "sha256": "1112eb2447c3d2dee2557653650947fd4647dabe7ad3fb4be6a397b418fa3bb6"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219003.json",
+   "sha256": "0f4f9d299431099c6cd8e2aabbd86e4e1294800e96b09dac0cd289e1fd97548d"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219004.json",
+   "sha256": "73dc454271ea78a2be51c6b585fe177d80667426a281c8a6df8607f053aa0309"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219005.json",
+   "sha256": "1ec171a11d79fe82d3a941de0525af7527ba0024fb0f49db357010075c6ce62f"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219006.json",
+   "sha256": "bc50e1aabf8c82b7f139d10b2998b8c4890a996ed060fbdf0d7009f8350174f0"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219007.json",
+   "sha256": "e83882e47e34c1ba268be35f972af731fc0624d1d6793b20b30d199ded3cfdbb"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219008.json",
+   "sha256": "11ae9eb3e79491d641901da377581fb120c47d58c7246db9ba375bc5eca65fde"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219009.json",
+   "sha256": "bc223caaad8fadb202b25b4ac95207eb6a910bfd2377e1bc4d2a2b946f7f7b92"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219010.json",
+   "sha256": "990aab941adc0355e2d63ccf1fa73fd3638c069304dc82374ec17a3e43396fe5"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219011.json",
+   "sha256": "5621cd36472ac111e0e737366c905c937843bb0e2a3f469c03c74aa951b21c98"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219012.json",
+   "sha256": "bb8ec752f147f42c788fd712e88b3d275ef1f9df6a4dfda3bf158ab52a874bc0"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219013.json",
+   "sha256": "9f6f8e9c025ac57c0453435cfdd3bf922e15e10ca3b5c9192a9f260f3af2bfbc"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219014.json",
+   "sha256": "acd6cfdb855c98f3bec112e41cc4cec0e9e35995ae20968e2283621de5e3b19a"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219015.json",
+   "sha256": "25409c979cfb32596856d4bd8884d4fcce7d797ab09170f115be74462c69c899"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219016.json",
+   "sha256": "b68ca951cb84aae846073e637720ee7ff0e28090a2148b5b470c68dd907e19ad"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219017.json",
+   "sha256": "7015af88c502efea15602291a902314fef2625cf8d4ac7f3a26a5261c27abfe5"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219018.json",
+   "sha256": "f58e9ebfc780ef473d5c207df7b71ed60ba74ebccefaa2831e8474c534c2c6e7"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219019.json",
+   "sha256": "0eb915e0f63f3daa73e2a434d9aa3cd50059b2ad53183bef31ad40c4097764bf"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219020.json",
+   "sha256": "3b153a8c341f8daf1d75485d2ddea427fc9e162a4118366413c59422855c6630"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219021.json",
+   "sha256": "6870c242a4ca9836df725126d31a48594ed4b2e8df0b62a413f0feb3a78391a2"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219022.json",
+   "sha256": "4380470b5a2f442dbaa20705ac904b4259261ecc701d53b9f5b91d0f88f9e0ac"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219023.json",
+   "sha256": "579f85d287d4ab39e02bdd451be821e5286cb872a24f828d9bdd586bfb683bce"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219024.json",
+   "sha256": "029b47c36ef871dde54586f270dead18cd1fe3cb351c151840e6b1bb07452476"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219025.json",
+   "sha256": "036318c3ab84d76daf20b09ad37b451b150ad2fdead88951dd83027606f05a73"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219026.json",
+   "sha256": "0ca1806fced1b602d9970b50214624a5ebc1530239a3c81ea4b400ae32e191bc"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219027.json",
+   "sha256": "8b4b13ad66024c0b6929dd1615c03dd2ff776a990142ea1ac18bb143cf5e3525"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219028.json",
+   "sha256": "c5d7bc8e718fc26b7030da9076021e80cce2803b052af07744d6cd569dc80f34"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219029.json",
+   "sha256": "5e549155b99a246da9d7c70118491c05440ce6e21688abb895ec842e13bc6fb1"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219030.json",
+   "sha256": "b6cba0b86bed381df0a99aac525b92fbbb3d338230a047613b502d5c1cff6bce"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219031.json",
+   "sha256": "f6b8d6839dcd0e2d3d78757d8d7017c138a5aeef887549383c60fb60fcac4056"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219032.json",
+   "sha256": "e998ef346ea242145fb55cb02ce9ed831dde0d0bf5cf7cbd74652fdbc486a2b5"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219033.json",
+   "sha256": "3e531892cb5c88198e56ddf2c1f43ec5a372d935bebb9e4d15504b711118c398"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219034.json",
+   "sha256": "9eb51e60fd62f10c79e305ef66f1658df69831a5049dad1b7ac93802da3dd271"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219035.json",
+   "sha256": "e41d623b00359b15c6c288854f709630d6f3327729c65a962b26fb2e44a5e5c9"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219036.json",
+   "sha256": "14340c04c99b8a6a26cf6dd4b49d5ef0cf5384a5f7ea055549bee1c1d1348935"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219037.json",
+   "sha256": "abe9eb157ccec20238a0dd877f767dee7f40dbba5b78b23483d88f90ff158590"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219038.json",
+   "sha256": "02ff6bb64528b4cb279a32871a8b2e703b0c933ab155c20c6ec6d7332637f604"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219039.json",
+   "sha256": "eb76448b2b65aaa1d058c180c05d9dfdd9db5addf4fa9332f004de57a70e4484"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/floor/W8-s20261219040.json",
+   "sha256": "1987d06697425f8f50aaf225b994bbf0a3e225c3f83cde8b20807be33bd49f3b"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/formal-screen-structure-composition-bridge-2026-12-18T042720Z.json",
+   "sha256": "8efe0be0e8922d8d5d72c387eb1717eb2adaa058a2614ef569cdcfb856a8c453"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/layout.json",
+   "sha256": "2828aa6a785407b1b1a4681a2e51644e810b1772065c3bcc8627352976dfe0e0"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/plants-a1.json",
+   "sha256": "9a44b2d4e7240cd55f4c91f46a186a7de1738fd3ee83eeb306bc93d6dcf91aa9"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/plants.json",
+   "sha256": "8035e51583bbb06097d94fa29243ce9725035d46b19ba7c3f06276ba6d837b5b"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/out/reading.json",
+   "sha256": "4a4432353951055432ffb559ad3b74717277556e3a391000968a6cae05eebb33"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/read_extras.py",
+   "sha256": "99856bab92e109a3ce9b7be6207559e990d9c8bcb035ca67256d3b1b69a27147"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/register.py",
+   "sha256": "ea8d4cb1f05a02faec63cd3a9aa1af029aaa5936fb10a3fe694f16dd698894c1"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/sc_bridge.py",
+   "sha256": "481cca8d83fff0cbbb5e00e509d05eba827f38f0f81989e02c6588ad31369e82"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/sc_formal.py",
+   "sha256": "df1f30fbe66ae15ca22f3aa9dd59a5cf780a6145a6d52076462c25f01d1599e6"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition-bridge/study.yaml",
+   "sha256": "40d45c110d176706a17e1fa25fb3cb3c48c0b1337f421be2580e3c90b04d6b9c"
+  },
+  {
+   "path": "code/studies/identifiability/structure-composition/structure_composition.py",
+   "sha256": "d5d3ad42a3aaa76b5d042ba5ee8c31aca27b6a64372f33759107cfb1e0fd89fb"
+  },
+  {
+   "path": "code/studies/learners/effort-persistence/effort_persistence.py",
+   "sha256": "8f19db3b5152ea07c3a4159670f86a212c73d341e9586f92b2b706a36141c2f6"
+  },
+  {
+   "path": "code/studies/learners/guess-carry/guess_carry.py",
+   "sha256": "0780f9b3894ddcf9f74dadce7ca7a0d44c951c63ad9f0780df3c7901aa5b0dbb"
+  },
+  {
+   "path": "code/studies/learners/guess-drift/guess_drift.py",
+   "sha256": "43f00898810b90a070ef2ac14ff4bbd74ef493e2d3ac7c5964d15638e2344a67"
+  },
+  {
+   "path": "code/studies/learners/rosetta/core.py",
+   "sha256": "dad7b444a767aa400388d22ca224099f6bf09724ff4b86204bb9fba536e802b0"
+  },
+  {
+   "path": "code/studies/learners/stopping-hazard/README.md",
+   "sha256": "13bf83e6d7a8cd934c4e958e264ca61356f26480c3092255a07f31fafb4f8578"
+  },
+  {
+   "path": "code/studies/learners/stopping-hazard/out/candidate_quit_curve.json",
+   "sha256": "a6345eec48ec990abfee83bcc19dfb8e66f43f1827ff73c707c89a2605745825"
+  },
+  {
+   "path": "code/studies/learners/stopping-hazard/out/floor.json",
+   "sha256": "80fb087cb821097ad5d40db3907045ecfa511e7ec55755f693da84f25ac4db62"
+  },
+  {
+   "path": "code/studies/learners/stopping-hazard/out/posthoc.json",
+   "sha256": "998c34851a9cae02c86ae60048becebac0496ca4e567f6ec91a80d7f5bfa0a98"
+  },
+  {
+   "path": "code/studies/learners/stopping-hazard/out/result.json",
+   "sha256": "bebc0f8885b941b4766d8773a62a75a4a247a226b45f73bb58e0c2ca19f26d32"
+  },
+  {
+   "path": "code/studies/learners/stopping-hazard/out/sim_rule.json",
+   "sha256": "c49c1feb50fec8bae606663cc4b2bb8741d15eb9242514132bdebaf5262bf170"
+  },
+  {
+   "path": "code/studies/learners/stopping-hazard/stopping_hazard.py",
+   "sha256": "3a3cb2bfafd26415a0bc4b81aabef117777d59e3f1171354fe97282d4062bd13"
+  },
+  {
+   "path": "code/studies/measurement/difficulty-sources/xes_sources.py",
+   "sha256": "ce0c26a2da443262937f6c2a926140ba0af0ea86a193dd27424b30e61ff0ab94"
+  },
+  {
+   "path": "code/studies/measurement/dry-flight-assist17/dry_flight.py",
+   "sha256": "ac79cb17724865dd5cea93018742996b32fae16c4e2d459fafbc10107a0f4331"
+  },
+  {
+   "path": "code/studies/measurement/engine-decay/engine_decay.py",
+   "sha256": "03534aaf3a43bc39c7835f2cb6f49ce0b45e62c00b30020e9ce78c6f1a6b3182"
+  },
+  {
+   "path": "code/studies/measurement/exposure/exposure.py",
+   "sha256": "fa90ca910de0cd964e113d0014485a67e218d3ffb66990a569f9605da2621116"
+  },
+  {
+   "path": "code/studies/measurement/flight1-bridge06/flight1_bridge06.py",
+   "sha256": "86f0919073a9dbb311fbd3e402f0932be844869d8dba9d28d23fde3aa21428fb"
+  },
+  {
+   "path": "code/studies/measurement/kt-pipeline-check/kt_check.py",
+   "sha256": "40379fff754a57866c922e7f7780376510f1ac9ebad9e40e51c65911ea21567d"
+  },
+  {
+   "path": "code/studies/measurement/learning-rate/learning_rate.py",
+   "sha256": "8b8dc7e58c1d36a33916bd2c2eb6cbe59e4199840d8240a1be078b4335f54e61"
+  },
+  {
+   "path": "code/studies/measurement/multi-outcome/outcomes.py",
+   "sha256": "d854393d2e9f45c318f8587513592ed352828db3924f718f2f8a142a46499832"
+  },
+  {
+   "path": "code/studies/measurement/sparse-item-pooling/pool_dev.py",
+   "sha256": "23dbe8f242c878db977f48a08a336159a65567c320c1cf42527c437ad513b4de"
+  },
+  {
+   "path": "code/studies/measurement/transfer-battery/core.py",
+   "sha256": "d9b282a69e101ffa160a30fdb8cbbc4fb78e679ae8650b9983d659b0a5194c9d"
+  },
+  {
+   "path": "code/studies/measurement/transfer-future/fcore.py",
+   "sha256": "26d6d6fa9d0c8dc824c48dacf642c10363f1ba33863b520b398f63cccbd992a4"
+  },
+  {
+   "path": "code/studies/measurement/transfer-future/prep.py",
+   "sha256": "fc52aea9e14831a3e9dce922904a7d275d2a208d675b060f38e64f1dad0b3b6e"
+  },
+  {
+   "path": "code/studies/measurement/transfer/transfer.py",
+   "sha256": "438678618948160c839805304b385a8014c3c28e9bd1c17d903bd87f574c2322"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/PLAN.md",
+   "sha256": "8d26c64782eaf5375926f9fc588b8a23c6bba8a51412c2d230b96e34c0f709ce"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/README.md",
+   "sha256": "51df92ef9174b227880519985e167780b3c398a41d90585746469c42f72ffe7f"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/fade.py",
+   "sha256": "fc4382b9f1a1edb5576fce1591c5de8f3567f0fc2251ced625af0e8da5bfbb25"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/fadecore.py",
+   "sha256": "7b95a65b1770d2f8a628e37d86db0f8393a7aa3542e8d22669aed025309cadef"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/formal_checks.py",
+   "sha256": "8098a032a4c1df6a7f975065e948ced5d6f232d29d0b8971a4b47eaba36cdae4"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/calibration-raw.json",
+   "sha256": "0e8a2d4b7cb3d9f38f0c83b05a78d7782f40837b53261e0dabb13b7fa9ce31e0"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/calibration.json",
+   "sha256": "eac7208e080128819be68aad9b8e65f1ec8c55e46047c3c4a258cce115885775"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/feasibility.json",
+   "sha256": "00cec7ab4cdb06a33d1a6df16b025bc2fc71d7760c5b01aa8a474ed296ee3205"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor.json",
+   "sha256": "821722b09c844512f1761d2bd16ee727c9e0df1b16b9821d649bf6dc60b2883c"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-120-67700.json",
+   "sha256": "fd20525f106cfd34bd96feb895e6c5d45f19ece9289c180c1a19ec982267a9d4"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-120-67701.json",
+   "sha256": "91d3a35cb144aa0107e9ca3ce550a1936e927802b7a447fb64bf8959641b650b"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-120-67702.json",
+   "sha256": "74df49855df3630444eba47c4ca4842eb7d0e9de65458217bb9c2a52f71a7297"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-120-67703.json",
+   "sha256": "fd577cc06e77f6a19c187670e4091b29d8792972ddc82ecf9d2c8661ab1fab9e"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-120-67704.json",
+   "sha256": "ad3c55b1289d0be381e174b34692c70868dabac5c7eb6485cbcbca164dfaea04"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-120-67705.json",
+   "sha256": "9d4ba276b62e3a79b8cc779156a0c50f9052be7ba672059bcdbefbfdbff9532d"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-120-67706.json",
+   "sha256": "e6aaaae08c993edc67e250d049b1e29ab1d05d75897a1fd5d3e5bcc473bc1b51"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-120-67707.json",
+   "sha256": "a17d707f0aa7b9f11cd2a8cd90c179990aa9091028c6afd3d56ce8a2bc7916a6"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-120-67708.json",
+   "sha256": "7494ce389ad5dd02780d0059cd9050eada94cb1b6892259bb6da523b569cc1cf"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-120-67709.json",
+   "sha256": "02c35448d8f31b5542c656fae2a75d7858071d4f1067c70710920dd27cf71923"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-120-68700.json",
+   "sha256": "3965f64eedd6f2f89ec383223a3b4c700335b30a1ea96ae69cff5282c04279ff"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-120-68701.json",
+   "sha256": "ab22a28fd46973ba8f475da8af907b3de9b2bdb2e86a252458dde1dd26d73919"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-120-68702.json",
+   "sha256": "21692d4c2deea3b8efd2b6601bd2b26325bac5abb3ca6fb3192c2c59128919b5"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-120-68703.json",
+   "sha256": "297c9dd85f43c31283a4226d1dccaa796d9b64fcf3a70257625453f5b2626b8c"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-120-68704.json",
+   "sha256": "7ac3082ee1c5b4918805adb0a6ac4f26d6c3dee8e0be3781adcfbc0bda87d160"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-120-68705.json",
+   "sha256": "74f6cff2128dfd12b3c72ddc379094d6df17d1e27eb4f3f00d7a92f2884601cd"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-120-68706.json",
+   "sha256": "11d88adb16199b979049bbd80e950237a49bf3fed0bba39c0d3c0de252872dc0"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-120-68707.json",
+   "sha256": "bd2a554d63970cb0420f7d3c057969e4f6f18720475fce220386dfffbbeca9ee"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-120-68708.json",
+   "sha256": "3d02e86ff9894783ec20713e2a5f75cd85762231e20efc56c63229cfab2a0205"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-120-68709.json",
+   "sha256": "957a737090d6de36fe6a24ccc9430cf7871a15ba78daa70653b44b06432c9b10"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-15-67400.json",
+   "sha256": "b5a8ff97238676b90c8fbf33aaf766fc2b3fc7f17fab8495762f220541925d78"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-15-67401.json",
+   "sha256": "ee6c0287bc0faa6b8b63388ff31f62c9cc2f070a31dd23d24772dbdf20599dff"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-15-67402.json",
+   "sha256": "11481b7724c324761b29e40132b59f4d944739c9c0b4ccbe5244ace0f8319d08"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-15-67403.json",
+   "sha256": "0c206fb6c7e57d2eb27d66b2b7c28c760e97ebab141d0c25c2f7dd98c682b934"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-15-67404.json",
+   "sha256": "0095fbcb1f0ad8d9465bc0387422895a2405561a2297cf4685f78c5f74efa625"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-15-67405.json",
+   "sha256": "d61a7b2401f266764729458f8e5f12a57401bce6f7cc6102c69ea912fc50b19d"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-15-67406.json",
+   "sha256": "7fb083694e25fc0e84d642f7c45de2bbfe37661ef44538987c5fce6b55e5fccd"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-15-67407.json",
+   "sha256": "a1eee097a9e7a12e4ad4f949c028d7c2660ef91a9424fc910e8d796a29f032a2"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-15-67408.json",
+   "sha256": "00fc98f2412eda6d42cdd1dddf619b548c0f32c6ada8a9f87293eace8a224070"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-15-67409.json",
+   "sha256": "c62c231deaaeb6213c2ab248369f6d24cb8bf4f706b73fd7867e02d5dc5e17ab"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-30-67500.json",
+   "sha256": "e261be35a293587c2d387984e016070dcc9f1c56d53c1a79e45b3dac16f155ee"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-30-67501.json",
+   "sha256": "da6914f95fe607c7b183ae43789d289f182ec3174c3de5d9536f2bf35886137a"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-30-67502.json",
+   "sha256": "367cb9dd73fc5af49d31942f85edd22bbbb888ac1b062f70bb1d7c0b36d8adee"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-30-67503.json",
+   "sha256": "b7b55a5d1b1f1a6497876b36b968f8ce43b205a89de9083e95713915cdaa6a83"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-30-67504.json",
+   "sha256": "eb30f134969ea719f4e402f55a8012ec1fea9e52a0bf249de646c158bfdc4f05"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-30-67505.json",
+   "sha256": "bd7826558dfe55a2d8ed2270a6639581c25320d682fc0fac978a8d1f820b7550"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-30-67506.json",
+   "sha256": "0569ab75a5ed06cddc00eb71125840c36db32722fe2b2a9b9d0552aa6e59a870"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-30-67507.json",
+   "sha256": "9e2a509b018ee22e99f752be5b25756c48b059568b7a2c01511dadcde90436d0"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-30-67508.json",
+   "sha256": "04c6107c010b48e413e72e1bb59ce31ca09deb967b0c872e8101f9f37e6d0796"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-30-67509.json",
+   "sha256": "189d108517f18ec102f183872a3725bb75b3c311a06d805abb779a3026e198e3"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-60-67600.json",
+   "sha256": "d05eab40cf618b758c112fddbd7aef59400ca7954781cde89dcdfe8fc5ec0616"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-60-67601.json",
+   "sha256": "ec63d739ba41b8f796248ba67b02359ca9464cd2eb03925eb2d748c5ed560c55"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-60-67602.json",
+   "sha256": "96b897654588ac77d16a496929fe6bcfa5a3db6562b04287aa44c440dda54eb0"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-60-67603.json",
+   "sha256": "a57c9b6b5f3c5d6c9fe5eb622b83662bd54085e9166153aad9ea8944b2852b8f"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-60-67604.json",
+   "sha256": "071f81a642fefa0bbc1b26608edab0d0bf3d1541a4b1e3d52ccf84ee78de6ebd"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-60-67605.json",
+   "sha256": "b481a61d567b5ff05527f039de67922569592a928169cb1c686415a05e7e60a7"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-60-67606.json",
+   "sha256": "87b0aec84843c7cd2d5fc7d4dcdec3320a641eeec9c36ea147dc094aa714fe06"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-60-67607.json",
+   "sha256": "02c87bce9021dafb6f631bc13bf85758362722e7e7ef0a64d753c4e9a4106482"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-60-67608.json",
+   "sha256": "e4604ccdd0150f4fd4222d270ae8be7ae307e953123afe5b897c3e9c7a51e506"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-60-67609.json",
+   "sha256": "bb57314867f6aec852e9b3a561948c33579b6d8ea4e9c6aa3eb5269a0e0251f1"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-7-67300.json",
+   "sha256": "956c565d1eacf899a72891923fd912d0ece8ffdcfcfdb43071fa1d48c66e8e4b"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-7-67301.json",
+   "sha256": "3cd4e2749f73e67336d33935f26eeeb399220a5d035fc69b7edb3c8724f0c1fe"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-7-67302.json",
+   "sha256": "2349825fb5223415921751e19e4654ab08978f6030e266b7db36b0ea333ba88c"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-7-67303.json",
+   "sha256": "1db7328c561d69487228763169db49a2bc29b4074b31072775acd621d0dfe3e7"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-7-67304.json",
+   "sha256": "52aeaeb87aa083658239a9b9f97a4e3c41e4e9a26b3db87b215bbb0687a471a6"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-7-67305.json",
+   "sha256": "0f74aff579c2b6df1ac5b1c2ef456992fef07b0e67b31f1126cd9706fa94ff0b"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-7-67306.json",
+   "sha256": "6b63759c862fe601ae83c39c830d37634587543267f2b5d0346de11f4983bfb2"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-7-67307.json",
+   "sha256": "68edf471532e6992a266a546c9093f34496f7e2686266d579f9e97ca7bd6bdf6"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-7-67308.json",
+   "sha256": "04daf3f1d72bf1d0a6dd774d7d33cb7870b0d263e2df5eecd9c146f9acec5f28"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/DECAY-7-67309.json",
+   "sha256": "c0d467ffaaeab70b1f6b417181538f8716bc2593a6fa5dd3d455a37240070ded"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/HET-67200.json",
+   "sha256": "c9ae1d7a7ae8abbaecfed1536816f808d6fdd4ec285dd340a633a264f0ebe08a"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/HET-67201.json",
+   "sha256": "f4cca94c3966319f8d21d5f00fbc5a3ed2caf4b48dac938e8b8a17e339674b8d"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/HET-67202.json",
+   "sha256": "dca4eece8eeea492efc2f1a9ad9a05f30af36dec43cfe35e231e0c8790f7bdf8"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/HET-67203.json",
+   "sha256": "960a9f2366d033af582c1d02dd3f2f66dc62e482810e03e71901ee440934fbc4"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/HET-67204.json",
+   "sha256": "9cefb258e48984d0854c9ffd46c09d1275a9ce6ff0b82267c4a55ec82e503b3e"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/HET-67205.json",
+   "sha256": "e7f00333cd95c8ab73ca84ca2ed93c837a3c9d89670cc03465453943c26f592f"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/HET-67206.json",
+   "sha256": "7188863058833bb745a8140aea7316a70962b1d9272539ddbcbae0651142bab9"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/HET-67207.json",
+   "sha256": "e36f7d6516b707bdde666cef6a0a43841c3b1cd5f63c87686cde1fb443919a23"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/HET-67208.json",
+   "sha256": "4a074a6a24f98e27640602e864bec3e638468fc8473b80e7058a9ef13fa2547b"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/HET-67209.json",
+   "sha256": "77d6a784b14876ded5c44d8255f20e332c2d4502ba2d2bc96df13288aeb80304"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/NODECAY-67100.json",
+   "sha256": "c5ec313e6ee0ded067dbc325c2d06b5921a9160573a4ed5a42a6a2adcf52d14b"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/NODECAY-67101.json",
+   "sha256": "386022b4a1322423bb2af59ab5c22111d35acd755e7f7cc3e465a92f5b680699"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/NODECAY-67102.json",
+   "sha256": "17ae60b339d8964c8444ac5cb7bdf2a08f094f2689302e26a73f9e43bfb4d6c5"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/NODECAY-67103.json",
+   "sha256": "242e006b4807ca630703298c976f3cc9bd4e93d01a7fdea0f88de511dbfa6711"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/NODECAY-67104.json",
+   "sha256": "c1c03af905c150f6539ac36637cc0c5ac59924835330d26bf2f91514deeafc37"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/NODECAY-67105.json",
+   "sha256": "6171b34d228315f1dff813597bbe02e597a52fdfbba793288a59b558db618d7f"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/NODECAY-67106.json",
+   "sha256": "79e42bea0140c827a0ffa61a26b2aeb5c436953a7b8d4bbb44a59a4e00df8071"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/NODECAY-67107.json",
+   "sha256": "574588f4a7d80f6fd7e55e986b9efc407cc88b66a3b9ad88e88d29060295d018"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/NODECAY-67108.json",
+   "sha256": "83cf82706af9acaa492cf61a0a6cc2c0327d600d5442813e617d40ee7d66c7d2"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/NODECAY-67109.json",
+   "sha256": "9e8012159709b12a85a362cc696b1521d2dcc862681c11b9bf2450a7882763d0"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/NULL-G-67000.json",
+   "sha256": "b34daff21d766c05f63741063b6e5e3dbafd7baf740d728d4aa90e47a2a67584"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/NULL-G-67001.json",
+   "sha256": "eba071079c8b15cad323ee80b3a40f9e2807698e5dc92a7577bb9b4d7930e0cc"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/NULL-G-67002.json",
+   "sha256": "cf2b80f3f4cdfe9d09cb367720d49feae67890860913d1a5ed60ff3fe53af398"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/NULL-G-67003.json",
+   "sha256": "52125b1445109fcb442a726053e730cd301b50c12e5abc4123c04ae3c205b3f2"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/NULL-G-67004.json",
+   "sha256": "8dc07a0b8c2e522baab81c6c87c57c1b00441303bd16d85525ae76aee8f05cc9"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/NULL-G-67005.json",
+   "sha256": "994f3ec97e2ef5e53b3a80c2acf42181d6c27ae103e763b9b800ddfc5b6c1969"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/NULL-G-67006.json",
+   "sha256": "1528e7bda300b4fef04bb0ffa1ea23683fdb19f445a3110acd9196cacff65713"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/NULL-G-67007.json",
+   "sha256": "53c698052a56f08f784aa4f810246b6023ce8e1881f95195b69bbf160cebe03b"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/NULL-G-67008.json",
+   "sha256": "f69d2f938d20288ec8755aa616824b097392b9fbec0c422f99ad19eaaa3d4151"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/floor/NULL-G-67009.json",
+   "sha256": "a313198718018c52e5b16ee67905f57a6e801d9ce782385b3f96e42ae0d49ef7"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/formal-screen-unit-fade-2026-12-18T173337Z.json",
+   "sha256": "ffca458407adcad45b33751427dc77f185dd61023c8b673ec311c9fe715e5bd7"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/out/result.json",
+   "sha256": "4b91cef9e9ea2e741a3af303e314c51e73222a05619bb934dc04e6f6b6ec2c6c"
+  },
+  {
+   "path": "code/studies/measurement/unit-fade/study.yaml",
+   "sha256": "9fc42aa89ad4eda350b946e295cf6eefb2d209777cce5861ecde932a879cfa00"
+  },
+  {
+   "path": "code/studies/measurement/valign-v1/edmcup_practice.py",
+   "sha256": "4160141799ae89db14f03447d0c7fb47f2aceb3b336b384bcb1c0e7cfbc04d40"
+  },
+  {
+   "path": "code/studies/measurement/valign-v1/valign.py",
+   "sha256": "ca69e150314e11d4a599184b3be9fc79b76f889c4edb2c069f39038495ef5854"
+  },
+  {
+   "path": "code/studies/measurement/variance-sources/variance.py",
+   "sha256": "7efd39441a7677230fba4f688f1cdec3c73026ac818dffdef6c2fc625789597c"
+  },
+  {
+   "path": "code/studies/models/context-forgetting/ctx_forget.py",
+   "sha256": "b2b9ea08190456bf4c60ad798cd3292004f16d12dc3e69c360d7ea004483a4a1"
+  },
+  {
+   "path": "code/studies/models/context-forgetting/e3_context.py",
+   "sha256": "2dd7b551031d8c824676fad4357de9e3bd0e8b4bc4b61baa0661717b84bf62c8"
+  },
+  {
+   "path": "code/studies/models/context-forgetting/e3_fits.py",
+   "sha256": "52d988b1cab75b55b0aa7a11e5ec85eec815a3ccda42d75599633fed646cb233"
+  },
+  {
+   "path": "code/studies/models/e3-assimilation/dispersion.py",
+   "sha256": "9219d0fdaee408f721666a1cd851f8deffbe5a0ad57ed29b1624d04d00d89f00"
+  },
+  {
+   "path": "code/studies/models/e3-benchmark-protocol/MEMORY.md",
+   "sha256": "bbcf4063c8a1acae959d4e14e638b45a0b3e378ac1abe69b53a985eec99d887b"
+  },
+  {
+   "path": "code/studies/models/e3-benchmark-protocol/README.md",
+   "sha256": "36c24ef04aef6fc2500b76bf47a7f520957467a421411efa4199ea16a0379bca"
+  },
+  {
+   "path": "code/studies/models/e3-benchmark-protocol/e3_benchmark_protocol.py",
+   "sha256": "8a2755452be86a06d073be25356fa2f9c2008841b92088e0ba312834b5e1b2c9"
+  },
+  {
+   "path": "code/studies/models/e3-benchmark-protocol/figure_auc.py",
+   "sha256": "846203f573c8bcfca278b7f39a74a5990a49ac7229295e1da7472c41771ecfec"
+  },
+  {
+   "path": "code/studies/models/e3-benchmark-protocol/out/e3a12-benchmark.json",
+   "sha256": "12dc06268e5b3166a18a44d0587227cfaf0d5180c268e7590fcf630d4d93ccd3"
+  },
+  {
+   "path": "code/studies/models/e3-decay-kappa/decay_kappa.py",
+   "sha256": "d8eed383e2b20bceb07c0375a22b03ffb7888662811b7efc8ded4a4ca73edc8f"
+  },
+  {
+   "path": "code/studies/models/e3-decay-read/README.md",
+   "sha256": "5167983e66f9ca31dc83472fa47e505095d83b8f05633cf107f0a16f738b3341"
+  },
+  {
+   "path": "code/studies/models/e3-decay-read/decay_read.py",
+   "sha256": "89ffc3b10d1ce31533b35b36589e931fe5f0ecb62b65da77e049af2842c65dcc"
+  },
+  {
+   "path": "code/studies/models/e3-decay-read/out/feasibility.json",
+   "sha256": "9f3326ba5b7899cd09e7bf21fa887cada1412867f2a4b0223611917bb4bace72"
+  },
+  {
+   "path": "code/studies/models/e3-decay-read/out/formal-screen-e3-decay-read-2026-12-09T194834Z.json",
+   "sha256": "17afa420fbf355eaab93f097ed5767d35a00c7e796d3dd67e202d840df08a06f"
+  },
+  {
+   "path": "code/studies/models/e3-decay-read/out/positivity.json",
+   "sha256": "54071ab1a6a87a34030f99bf68283a3ac2739266e7eb946d7253bc6318152856"
+  },
+  {
+   "path": "code/studies/models/e3-decay-read/out/report.json",
+   "sha256": "ee4deab04e0342c93f22629047fbf20eb2e5a0ab045b0013c1e1346126d5fb1e"
+  },
+  {
+   "path": "code/studies/models/e3-decay-read/study.yaml",
+   "sha256": "87cfcb398d04eace3ee9482fb9f9899d1866e4bc86b3e16398d7808d90515bf9"
+  },
+  {
+   "path": "code/studies/models/e3-decay-rivals/decay_rivals.py",
+   "sha256": "4b3ab553e2c8345d6c6b1cb2f149b23f10f37a3929ff492339856f7c2c892edb"
+  },
+  {
+   "path": "code/studies/models/e3-gap-decomposition/README.md",
+   "sha256": "3b2a37fb8f0caf071706cc13075ec3c1e0657902ab48dbba6fa3cec5542ef33e"
+  },
+  {
+   "path": "code/studies/models/e3-gap-decomposition/out/bands-1d.json",
+   "sha256": "88574e29663567ba514939fb91c2795f0afedeeb116b4a7a691acf4f26145894"
+  },
+  {
+   "path": "code/studies/models/e3-gap-decomposition/retention_ref.py",
+   "sha256": "7e0ded881817433152bed5fb94dcabd229d5463e87958180d03692dc123712db"
+  },
+  {
+   "path": "code/studies/models/e3-gap-term/gap_dev.py",
+   "sha256": "c974f0812e128813154c4da73e6fef1e829387e646ead926e3813d566fcf9b2f"
+  },
+  {
+   "path": "code/studies/models/forgetting-timescales/extract.py",
+   "sha256": "171afbcdbd3b4f21c38ffbdf4fbd4b48591d9a56c099e2a7b3be01912d51a595"
+  },
+  {
+   "path": "code/studies/models/forgetting-timescales/instrument.py",
+   "sha256": "49cb76619257ae3b125afbc9196a95e6a8c3711bed5f8e831ec5e917bf74a0c0"
+  },
+  {
+   "path": "code/studies/models/forgetting-timescales/timescales.py",
+   "sha256": "3fe3dcdc1336a98cd072ff6f6d02fae54e7b5bddcf2c63dc7dfa25879dcae762"
+  },
+  {
+   "path": "code/studies/models/forgetting-timescales/timescales_steps.py",
+   "sha256": "031abb97fa122b4365d786fca8cbadcc6909b35ed8a46ac34013144de830a5f0"
+  },
+  {
+   "path": "code/studies/models/forgetting-uneven/diag_separation.py",
+   "sha256": "d0eec3beb714382d7fdf26a872746feabd76bb724c234db5b119368c75b444c2"
+  },
+  {
+   "path": "code/studies/models/forgetting-uneven/extract.py",
+   "sha256": "f48900a95a30f83f157cd9d65b9443916c5cbae74d653c4a49ef9a5f01ffc4fb"
+  },
+  {
+   "path": "code/studies/models/forgetting-uneven/formal.py",
+   "sha256": "b264d40102a4e3e7424f1a0c4cdea04cef88e39f39fdbc13e8479f82fe46611c"
+  },
+  {
+   "path": "code/studies/models/forgetting-uneven/instrument_u.py",
+   "sha256": "abae9da23805bc17a37d775132466b7632027eff00febf994be19ba20afecad2"
+  },
+  {
+   "path": "code/studies/models/forgetting-uneven/uneven.py",
+   "sha256": "48453fc032a4db990b1510e730f25e5c63ba0a7fd4f1541f22c229ea373d7a2e"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/code/bench_edmcup.py",
+   "sha256": "2d83bdb9a707dfa7f09112a80c8c2c9e3b492bb5b645e532200c43785236d4a3"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/e3v1/collect.py",
+   "sha256": "0b0931578378fdb6e91c8936ea82ef7eeb93cfda486a14da52d500f1d4819941"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup2023_F1-fiftieth_score/e3v1_edmcup2023_F1-fiftieth_score-0.json",
+   "sha256": "2c31920d2b121f2d1d822fa631ecb431ca9cf69809a05678f30cd1a23594e8ab"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup2023_F1-quarter_score/e3v1_edmcup2023_F1-quarter_score-0.json",
+   "sha256": "7342ada3d4ff00cb3ee8cbbad352c2ab4c32ee578a95e81f40f4ed96f9c71704"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d0_f0/e3v1_edmcup_E3-A12_fiftieth_d0_f0-0.json",
+   "sha256": "a1ab6ac76ef8acef6c4f711e2a5f63207f90d8f93b1584ccb533387393c5f5a3"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d0_f1/e3v1_edmcup_E3-A12_fiftieth_d0_f1-0.json",
+   "sha256": "ccf160fb980dd639cce069e32b0ed425075521ca65fb23537cd487f79077162d"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d0_f2/e3v1_edmcup_E3-A12_fiftieth_d0_f2-0.json",
+   "sha256": "cf0b515b6edecff7bebf0e695bab5952d01bb0c2de8551e0fb36dedd48cd1e65"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d0_f3/e3v1_edmcup_E3-A12_fiftieth_d0_f3-0.json",
+   "sha256": "5f56d1b599feffb779ff4b1897b263f3b1004ee986aa271cd0ebb47c54fca120"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d0_f4/e3v1_edmcup_E3-A12_fiftieth_d0_f4-0.json",
+   "sha256": "d6eb9e25e8ad5b03e92d35e150e67f7881e333f47f84cec91af153869f732b97"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d1_f0/e3v1_edmcup_E3-A12_fiftieth_d1_f0-0.json",
+   "sha256": "59efc838ea3b5d99c23df7f0038131ba95d5193bfa96dcc292b4a6e3cafa1daa"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d1_f1/e3v1_edmcup_E3-A12_fiftieth_d1_f1-0.json",
+   "sha256": "e85b21b98dfb905bc89ce1b425a691c2d3e647df6efbfdbc6dc75803901d4b8f"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d1_f2/e3v1_edmcup_E3-A12_fiftieth_d1_f2-0.json",
+   "sha256": "2f4c2b755f0a0a03acf1bcc9e9e64cb0a40854292024e6c0b6215ac196f9c5af"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d1_f3/e3v1_edmcup_E3-A12_fiftieth_d1_f3-0.json",
+   "sha256": "5459f5d65da2d8fb0307be7c1aee60a837097843b49eb31bf805927c3a0a8149"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d1_f4/e3v1_edmcup_E3-A12_fiftieth_d1_f4-0.json",
+   "sha256": "3d423e946cb5e3342096437cb93b4114425d377cfaf78d2fe91a7e83935048ca"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d2_f0/e3v1_edmcup_E3-A12_fiftieth_d2_f0-0.json",
+   "sha256": "fb380575b5f4c3b11b9b8f8c02ef00ea8de00060b371fe8c606f17774f001ad7"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d2_f1/e3v1_edmcup_E3-A12_fiftieth_d2_f1-0.json",
+   "sha256": "aebde75039fb5ff8060dc75ed4ac5b4881aba44e2a1f4d0809f42d9b561a95bc"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d2_f2/e3v1_edmcup_E3-A12_fiftieth_d2_f2-0.json",
+   "sha256": "da0a9670b893319b2853cbc5c396df4865667e245de6d955d7a9d030d5334716"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d2_f3/e3v1_edmcup_E3-A12_fiftieth_d2_f3-0.json",
+   "sha256": "13e70a0cb4b9336c9fafe0529be68020e089eb4a53fc5014b3911ffc97698e4f"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d2_f4/e3v1_edmcup_E3-A12_fiftieth_d2_f4-0.json",
+   "sha256": "18348aa141131191f2201f2f389905e03e0daae3f7d451028b916a9a824bccda"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d3_f0/e3v1_edmcup_E3-A12_fiftieth_d3_f0-0.json",
+   "sha256": "7d0893868e7d77650745a3f89eec89596006fc803cf54c6851dbcb5b89bc7aa0"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d3_f1/e3v1_edmcup_E3-A12_fiftieth_d3_f1-0.json",
+   "sha256": "13c7546a61ffede45aaa4b5c9c62d2503d8d8d16ef82e08f06da8feb43f7b58f"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d3_f2/e3v1_edmcup_E3-A12_fiftieth_d3_f2-0.json",
+   "sha256": "ad71b26b32ebfca29677a180909c570f6717508bc6f419f1323c5d7b626f7078"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d3_f3/e3v1_edmcup_E3-A12_fiftieth_d3_f3-0.json",
+   "sha256": "4a776d014640b3d7caec4d184e1026bb81db1b99a61a43aec35711c92c169598"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d3_f4/e3v1_edmcup_E3-A12_fiftieth_d3_f4-0.json",
+   "sha256": "6e0dbbc0ba40f7ef891a69d93591ec094e4bdb364d514dbb2512e100c11825f4"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d4_f0/e3v1_edmcup_E3-A12_fiftieth_d4_f0-0.json",
+   "sha256": "971fb3bf4b99ec905d81bbf654dec46d2323dbf1b2ac8c9a86ba537d0b86727d"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d4_f1/e3v1_edmcup_E3-A12_fiftieth_d4_f1-0.json",
+   "sha256": "9bff8936b35feeb4e12157f1ffc2d72305696be6dc78accb226215f0c35999d9"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d4_f2/e3v1_edmcup_E3-A12_fiftieth_d4_f2-0.json",
+   "sha256": "5a2a570bfa9ed12594af3bdbf720f613786bfcbdc831e8ca6e39b187a9dd96e9"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d4_f3/e3v1_edmcup_E3-A12_fiftieth_d4_f3-0.json",
+   "sha256": "67cc3723273ca555db873062c5d58885940517c8ec6a9e07703b1aee354844f1"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_fiftieth_d4_f4/e3v1_edmcup_E3-A12_fiftieth_d4_f4-0.json",
+   "sha256": "89d53249988474b6b6f39e77b751180eaaab36919d3543a4f2809461740b24a1"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_history-twenty_f0/e3v1_edmcup_E3-A12_history-twenty_f0-0.json",
+   "sha256": "3a7dc467a6fcde4c6c1c2b426537f7564db212cef5f36949e9fb8e42d299193e"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_history-twenty_f1/e3v1_edmcup_E3-A12_history-twenty_f1-0.json",
+   "sha256": "68bd152cef97118b622be106d311016e19645395c6c54097a7529df99c6f3d30"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_history-twenty_f2/e3v1_edmcup_E3-A12_history-twenty_f2-0.json",
+   "sha256": "5d719da572468b3beb79ea9ae5ee33f18a90a857b0b2e0af4863d81de6ebfcdc"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_history-twenty_f3/e3v1_edmcup_E3-A12_history-twenty_f3-0.json",
+   "sha256": "1910742875a5a6f79345a26698a3b178f504565114ae445c6e5a28dd7ec0eeb4"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_history-twenty_f4/e3v1_edmcup_E3-A12_history-twenty_f4-0.json",
+   "sha256": "ace719a0354baf8d86c968a7bf9f57c11d8b218624b52f2aa5df7d0ad0eb13ea"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_main_f0/e3v1_edmcup_E3-A12_main_f0-0.json",
+   "sha256": "e22a8f374784223c83c574cbd3a520bfa879a2ff45167449080c2c5fadb9066b"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_main_f1/e3v1_edmcup_E3-A12_main_f1-0.json",
+   "sha256": "e82ebc79ced0726f4f313e2c5934e8af4768f2adfde13ffeffc59ef0f30907a8"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_main_f2/e3v1_edmcup_E3-A12_main_f2-0.json",
+   "sha256": "87f8af79794f1b746943c35f24047d795b39ac9d59a02c2acd6ecdf66a1e49e5"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_main_f3/e3v1_edmcup_E3-A12_main_f3-0.json",
+   "sha256": "945b6c69ee585f7049665b9e9a25c80f3fa1b87399ee3da934a9a25ac5255b88"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_main_f4/e3v1_edmcup_E3-A12_main_f4-0.json",
+   "sha256": "b35a2e64265012a1b466b6ca044019424a28fbce97e0d45448fb536b0b659274"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_quarter_f0/e3v1_edmcup_E3-A12_quarter_f0-0.json",
+   "sha256": "9810122876950cffc849767695b5d61176799c36269f22c9dc80082820d1ed40"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_quarter_f1/e3v1_edmcup_E3-A12_quarter_f1-0.json",
+   "sha256": "95939a29d2303246d627729cdf886312f3ebcd616757115a287e16fad9aac64a"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_quarter_f2/e3v1_edmcup_E3-A12_quarter_f2-0.json",
+   "sha256": "ece668f73e3aeae5d82a5afd16676b443d167eaadd2538dc0c36333b6876dd5e"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_quarter_f3/e3v1_edmcup_E3-A12_quarter_f3-0.json",
+   "sha256": "5d2fcc5ecf2415efed594e33d28a7092446c4428ead77b8f4ce47bea805ceed4"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/push/e3v1_edmcup_E3-A12_quarter_f4/e3v1_edmcup_E3-A12_quarter_f4-0.json",
+   "sha256": "50d470a1611a07c79a0d0195c5399995e4e76d38023d10ced485ee8e4d659211"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/state.json",
+   "sha256": "70629e0aafc411e0cfe8cd41b831c7bec823d639021aa61e8adc4118bc15a820"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/summary.json",
+   "sha256": "8f44c6395f6209e095c8e0b2550f8db45393e992f7df2ad21c157fef4c42ebc1"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/rivals/collect.py",
+   "sha256": "4491dc84ba6359c2f16b02ba90faf5a1cef8081e1d3054933e85256e2c5dc305"
+  },
+  {
+   "path": "code/studies/models/state-estimator-benchmark/rivals/out/tables.json",
+   "sha256": "6ec407cd7e7ef0b807841f97b547cf10398badb646995f6394baca70ea4427da"
+  },
+  {
+   "path": "code/studies/outcomes/long-term/long_term.py",
+   "sha256": "b3dc20e9edb120ee84bcf9fd0ad9a5774a57e7e605689fd3bd30923c6158a63e"
+  },
+  {
+   "path": "code/studies/simulation/consolidation/README.md",
+   "sha256": "c9f74b0eb93cc78455bb9596947b7c2b5e745b8fe1a0b2baaf0451fbce693691"
+  },
+  {
+   "path": "code/studies/simulation/consolidation/consolidation.py",
+   "sha256": "13411c4650b19130908857da0d7df2779f61ba04ac4eae40f372adf790e35dfd"
+  },
+  {
+   "path": "code/studies/simulation/consolidation/out/consolidation.json",
+   "sha256": "0d1c4492c7ea9c01e2e9c6b17e6445c46d3b1c75a9bbcbc7a66e54711c1e71d6"
+  },
+  {
+   "path": "code/studies/simulation/flight-aggregates/MEMORY.md",
+   "sha256": "f542b4bbcec9c2f74c37af596f536e17ea5a7afccf9a45bbf7e8458299a81470"
+  },
+  {
+   "path": "code/studies/simulation/flight-aggregates/README.md",
+   "sha256": "88d7b34076b9deb24082a30db586ee8fb0ecc932da31e48d0c373e2d012cbce5"
+  },
+  {
+   "path": "code/studies/simulation/flight-aggregates/flight_aggregates.py",
+   "sha256": "a311ccafbcf11611f963813cfe30dd10f8d44e28cd141084e54eaa223f7caa60"
+  },
+  {
+   "path": "code/studies/simulation/flight-aggregates/out/flight1-bridge06-harness.json",
+   "sha256": "29c6e159fbb8b88f10ed8fc5ac19f438302bc0c4118ae8eb011f6440ab33a486"
+  },
+  {
+   "path": "code/studies/simulation/flight-aggregates/out/flight1-bridge06.json",
+   "sha256": "eb5c283b64a1d828067f03cc709c8053e1b2aab34078a28426e94d06ba9606ad"
+  },
+  {
+   "path": "code/studies/simulation/flight-aggregates/out/flight2-algebra0607-halfB-secondaries.json",
+   "sha256": "e9ab8135a86ae05bced38279072e4201ed7789a53a2411fedab8730d102f838e"
+  },
+  {
+   "path": "code/studies/simulation/flight-aggregates/out/flight2-algebra0607-halfB.json",
+   "sha256": "d7312aea0cc1210a4c4e374e3d729e67f77903374e2f141d839d206bbc570592"
+  },
+  {
+   "path": "code/studies/simulation/flight-aggregates/out/reflight-algebra0607-halfA.json",
+   "sha256": "327f69b8fa4ca6aa6b7232070a7ba563bcc248973ffb9a101679e39d2ba365d8"
+  },
+  {
+   "path": "code/studies/simulation/guess-forms/fl4_diag.py",
+   "sha256": "914dbb96a68b8da84ff42fca581019ba2615579c11db8ad4e4cb38a589aa47a2"
+  },
+  {
+   "path": "code/studies/simulation/guess-forms/guess_forms.py",
+   "sha256": "ebf57412f1f83c721ea6fd42c9e99fbe595e4a7dfa64ca0fef7ba3a3b176485e"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/LITERATURE.md",
+   "sha256": "5e1061705b4687791ee1e8465270ab6f28b7e2c4e79edb14035856b20c6aae5c"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/OBSERVABILITY-MAP-ROWS.md",
+   "sha256": "e8ed7bfa482957521287856b9bc1622e54b50ffa019be2b37e01989b35c80b04"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/OBSERVABILITY-MAP.md",
+   "sha256": "061447cec81d3840c217ea711449f982a2373981354696e5844d219a53ed0972"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/README.md",
+   "sha256": "f2514456c0df1f49cbcf2a3441cf7964c4a831983e88e9fd662b6a1b09668a33"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/c2_noise_sparsity.py",
+   "sha256": "76dcc9b7edd8270885bc603be2deb542eca81580b01b7f2cf9479ad27120d8be"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/c3_paired_worlds.py",
+   "sha256": "aaae758d7d9c699904a4e926c70fe594ca5ad6f2f866d4ccb6248f702535d1b4"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/calibration_feasibility.py",
+   "sha256": "6a510dfba5b51493035de9482169162b421204426c17b472f86adb988b0ae39a"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/claim/README.md",
+   "sha256": "a426dbb1fcaeb2ca94ca4b583dec8f2117c96430c9e38f5c9fc10d384ff64552"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/claim/e3_transfer.py",
+   "sha256": "504addc777be2fc7dd63144ecf5fbbdbaf2d577c6af161af1832232ee4ee6b3f"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/claim/entail.py",
+   "sha256": "8bb11049490fc7e93966a2c8970d1199922746dad4c0357e020a4427205907e3"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/claim/scoped_claim.py",
+   "sha256": "f9c8905234e4f8e8f44036ddb96bdde3d94f16d11b612c1e6d0ecef289a3a7f6"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/dx/README.md",
+   "sha256": "69494e9dd6a8f4c780048205ad0afc75a03ed54775d719bc94cd1ba995684b8a"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/dx/dx_bounds.py",
+   "sha256": "ca12b7731c158ba897b9bc33d5515c2b648b0199a8b8447d80ad721f8d825355"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/dx/dx_core.py",
+   "sha256": "c0360c2033dc129f5a04c8c2c30da73c0dbd8970709017cd39c38ba01a758546"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/dx/dx_grid.py",
+   "sha256": "b7b9f7df53acdd26c9b0fdabbb36efe969ededb7a0d438ef1acd364e331687ab"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/dx/dx_screen.py",
+   "sha256": "dd12e031a8e80f4c4de5e5bfdb5c39e96ada7f6f7d9e98aa3f9043c3844a8421"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/dx/out/dx_bounds.json",
+   "sha256": "7b190894419e033173d3ac93070723ddbbcd4f99782146ee16b61761e8690dd3"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/dx/out/dx_grid.json",
+   "sha256": "1bab06399ad1d8b97ce1e16ad1fa02c8ff360f215378cc666e57e88f27dc010f"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/dx/out/dx_screen.json",
+   "sha256": "a65f3b967a21bb0c74a7d6a872dfdfe38e7e8f9591ead69c417b64daad8266fc"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/fiber/README.md",
+   "sha256": "c807333ba5ca85585b2f58773d086df16a5feac7a838080421cad0f4a65c3764"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/fiber/fiber_core.py",
+   "sha256": "b50989331f90a4efff68a4cb7a3fc85660236fc51c08a19e24c6ad255b016ba6"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/fiber/fiber_lab.py",
+   "sha256": "b2b9120450e207014ed993be628bf1c64e77c9a867a065e1048da5ecd2fbe990"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/fiber/fiber_symbolic.py",
+   "sha256": "1d93133b0412461a6baece4ebd6bdfc01d95a4b0f42047729e61553e7a515e42"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/fiber/ls_models.py",
+   "sha256": "f3ae3426dd0bfa48240f79063456d063ea53ff4bb293f5fd7f43efc0624765d5"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/fiber/out/fiber_lab.json",
+   "sha256": "e7e52d3821d31f0355afc0cfffb277166df4666631c0c58cd218803583cfc969"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/fiber/out/fiber_symbolic.json",
+   "sha256": "032447dbb09155d74f28149eed228ad99b1ab206126ee131505831f9705f29a9"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/fixtures/bundles.json",
+   "sha256": "43387701378625d52908564f3f5ad55daf0e6209dabb72c7bad23bb23bd0aa7c"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/ktl/__init__.py",
+   "sha256": "6dc52a3abc75200d90e5ec4105265aa1ec0142e7c9e4fe4a837d647c8650347c"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/ktl/kernel.py",
+   "sha256": "69253a7be18e91f3ac4773d414db43713a326903bd8a962adfd74f5a283c7b6d"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/ktl/test_kernel.py",
+   "sha256": "bed6ada88c15612e8d95ca414e41ac2ea265776775c7f67d4e2c108b086d8789"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/map/r1_arity.py",
+   "sha256": "9e557c55cf49a26838403d20b99f1ac829bb15b574279eca196b1719cc76feeb"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/map/r2_memory.py",
+   "sha256": "23bb36540fe7514e727fe04646d086c330a1fdf50ede249f61e14bb203a5c8a2"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/map/r3_attention.py",
+   "sha256": "0d3c6cb4e8d6f42b1e042290c6728fbd3e75accf4062e90939617e3c7042faa1"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/map/r4_selfselect.py",
+   "sha256": "c8eb0d485d1645f6f7705effd91d198ddf6c9cfb4baaf06082c7ef5b00efd203"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/map/r5_susceptibility.py",
+   "sha256": "73e121c0680e2fba78647347f4385f6c4c2440133c561f258b4a0e2be04e053d"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/osse/README.md",
+   "sha256": "4b428538cfa6169a995ecea94a16dda0ed7bf85f7cb71947bf4493d8a049f8d2"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/osse/formal.py",
+   "sha256": "b007159fcfbbad536bd63a1280a3b12a4ce61f9370f8eb9ffe0346167b69d21a"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/osse/osse.py",
+   "sha256": "1db467f66151b2cb1e6ae3c1d2f0f27373cd6198ffdf923f417234a2ffd79590"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/osse/out/calibration.json",
+   "sha256": "b7e24d0cfd1cb363c988ee76b24f08c7bb772c3a9622210bf6267766dab6916c"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/osse/out/feasibility.json",
+   "sha256": "ad1e6c5408f9c7de99acb45accdaa3e39a1f7ff076ce88988a68bfe91b12726a"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/osse/out/fixture.json",
+   "sha256": "b730ef7de8897acd1ba8c2c989ca6e808eae71aa418d63f2a6fe2f0ec79ff5b7"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/osse/out/floor-r1.json",
+   "sha256": "a5612fd8a4352a51bb3d3f2a0373bc595bb2db89f27e383af54760965494fc80"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/osse/out/floor.json",
+   "sha256": "6e4880ae067cd806e726dff07333b559dd5966c1be65350f5fa03615b28bf678"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/osse/out/formal-screen-ktl-osse-20261218T112622Z.json",
+   "sha256": "b91059e172ed50c66e1d1e4e30976c57655ec93164339e82eea26dcb1d0cf32e"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/osse/out/reading-cells-superseded-r0.json",
+   "sha256": "3c51274fa894f60a0389e3f4bbe5c0cfb919cd4f3841332cee8ff2ccf5f9d7c7"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/osse/out/reading-cells.json",
+   "sha256": "21c671be1d1b925000b56d8124a94bc371a8ff8b2102ee9b5c3b33114b619027"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/osse/out/reading-superseded-r0.json",
+   "sha256": "d4b49cc1ce80003bc0738a7cd0a668c7cc178bc1a1d09428def873842cc2a780"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/osse/out/reading.json",
+   "sha256": "9f6b6ff4d55e6e3340692f8038622d1a8d512545d6a32f168b0de025576c4d9e"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/osse/sim.py",
+   "sha256": "daf5e3e2257a942fb2ce352b4ed008ad028bd1e6045f201f295e273ced16dfca"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/osse/study.yaml",
+   "sha256": "37df373bb91f027e6dd8acfb6c200ee0ac0363411bc163ef92da25f5e609e7a6"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/out/c2_noise_sparsity.json",
+   "sha256": "34787b4022e8931fc8cb34e923e6084fd0fe651ded3c31757ea8cd3954cee5b5"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/out/c3_paired_worlds.json",
+   "sha256": "e876f758b04c4460ec11944d83d3a6c2b0b7b4dd8c6e33811e9bf4cbfec4b49c"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/out/calibration.json",
+   "sha256": "53e8658e97c4b03dfc37698345ddf3d435c630297a69528fa87d3f9b9872c51c"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/out/claim/claim_record_issue.json",
+   "sha256": "1d24a31650765a5f060f3cc4829d5af4cf192738d8602d287f125207c57f441e"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/out/claim/e3_transfer_check.json",
+   "sha256": "e58a063d46dd226221a33de8f67cc9e6667b970b2c40c0d11d443d0e369af4a0"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/out/claim/entail_selftest.json",
+   "sha256": "c6c9f33472732521b780e9d6120c8165a9cbf111011ca60edcb0a77b44e3c2f9"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/out/claim/scoped_claim_selftest.json",
+   "sha256": "0abd3371c2366316663ab6db3231f7b286fc997fe0badd77d3f7c1dc6b819882"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/out/feasibility-c2_noise_sparsity.json",
+   "sha256": "053b1b84cc6a37caa6cdb764ff9c9a75d4e943fe233b73968bbcb3dc48fb2e34"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/out/feasibility-c3_paired_worlds.json",
+   "sha256": "8679458dba9f22122ef6d217d05b97e5eb457ec9d01e6f08c8dbc30e5dd5f1e8"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/out/map/r1_arity.json",
+   "sha256": "a61957bae8462998dace596d77cbc7c1fc815b69784f591df2b434e22eabe685"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/out/map/r2_memory.json",
+   "sha256": "b1cead4edae4c177e5eb0a3c84bed4d2313984547741562434168ea4f2fbbeb2"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/out/map/r3_attention.json",
+   "sha256": "3300a0296dd554172822419a41d6c2397772007262d14fe72c667c6729b88fa0"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/out/map/r4_selfselect.json",
+   "sha256": "567ec9aedf5648f0def27ec041520867cb74e63dea13fc32ff5c8224cbbfcd98"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/out/map/r5_susceptibility.json",
+   "sha256": "b046c84a6347b6706dfec9b863a6aa1fcc5f0ce590848a654d7b56f251eae3be"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/out/paper-values.json",
+   "sha256": "1920f22956962771049eabab702c6c3a6a7253cb47d6f6c022aec18f2eb657e3"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/out/prov/bounds.json",
+   "sha256": "f3055ac8d8fb5ef9f08a5131765e76da0194a05b3c0766621587b37bfd21bad0"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/out/regress-fixtures.json",
+   "sha256": "a43d41b98c62706f48aa8e3fefe8d39e31a8f21681a4e42ff33beccbf1695d3b"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/paper_values.py",
+   "sha256": "f26bc1ed14598cb9146484ec34facc780a21c5bb9471a6c516071aed5e4a24ac"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/prov/README.md",
+   "sha256": "33919df2eaddc7b48e6706d347ae1b000ef8fac9e1e5702f37fdaab84c155b06"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/prov/bounds.py",
+   "sha256": "af072cda2ed689babb6103a1852e7e31e7d1235e3e86949961b9a70be36a1a11"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/regress.py",
+   "sha256": "476eaada90b031e7ad84e130ce91776b6ac34a074484c2e6bedf43f630d9bcbe"
+  },
+  {
+   "path": "code/studies/simulation/knowledge-topology-lab/study.yaml",
+   "sha256": "30225f01292e3bf11f1e125bf071faa43a267bdabb7d92b45834fb4f63aafc9d"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/FILES.tsv",
+   "sha256": "84e696c32403638027ac1b638e2fc444b9afb172eb8560339bc804993bbcd94d"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/MEMORY.md",
+   "sha256": "f3744640015db312ec593c20f8050a1d64d635cb228335551d5196d11f223327"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/README.md",
+   "sha256": "ca97a9a80374f971257dbca678d7ac4c0b152fb944da01ad67c20d96b045162b"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/checks/EQUIVALENCE.md",
+   "sha256": "e08d9bc5ba3f4a771bff1d202965740791f89362b72876c754c79d88cb51b8d2"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/decisions/D0029-final-calibration-settled-changes.md",
+   "sha256": "729b94dffb6ef4afef766e66e06e81b2c64a691e3e4c908ef2ac9cf56573bded"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/decisions/D0030-p8-reliability-matched.md",
+   "sha256": "f18f2ad81396bdf5d18974fceb7ebb161885b34cff65ca588ce570c9bb12862a"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/decisions/D0031-heldout-additions.md",
+   "sha256": "3334d18a8cee38531bf71ecca4dc0edeaddf97a20c429456a5da3293dbe17892"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/decisions/D0032-d0030-diagnosis-corrected.md",
+   "sha256": "29f37f2832bb1e4aaf71b3ad54e8f71bb562b2a4979aed5143c1c5d8b759b227"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/decisions/D0033-v1-registry-fixes.md",
+   "sha256": "66b86fe82b5b6530af2549f8a05172cfb758e37a97f7b178e29f95ac216c3539"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/decisions/D0034-cross-family-grades-on-full-text.md",
+   "sha256": "fe2e92f4c407904256f7d4f2f590ed8a937dcabbf6a9c6a2753962424da436b1"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/explorer_figures.py",
+   "sha256": "366d848c0e7d148c18fbdde3e64ed468d9ab2eb99a1b91a1d883bb67628b2f7b"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/code_anchors.yaml",
+   "sha256": "0fba94ffd68405ee522b45c1194f39273d2434631665890681311ee5ee882554"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/constants.yaml",
+   "sha256": "743da4dae16240064b3db7647bc25c28f5764e81f6ad292d4293d1776ec80060"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/constants_registry.py",
+   "sha256": "7e812eff42e39146d53abe92b640db102144bc06038fe462c1d81920c4c9dc08"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/final_calibration.py",
+   "sha256": "021341d2a89408cf8370bee46c4b6121eeca0a6bf750c34a5fe71c5eb1ba3248"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/out/final-calibration/PLACEMENT.md",
+   "sha256": "5310203ffd569f8382b17840a63bb2639ffca36d155a3fa5fa4ac98463e94bb8"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/out/final-calibration/stage-c.json",
+   "sha256": "93ee77ac22d0df021632d66af9c220f4de085c91611c73722a3d3148f47d2fb0"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/out/final-calibration/stage-c.md",
+   "sha256": "ed30a9f3cf5fba18658c4fc4f5af847bc59d64ffc3c737af9b0b750020c7fb33"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/out/final-calibration/stage-j.json",
+   "sha256": "4ddad02207cab7ed7cc3a060cebef29c00feb9dfeea6090b68492469413d5058"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/out/final-calibration/stage-j.md",
+   "sha256": "6f96758be7a323197008db3449bc92e39915c5e903185e1ea50f8352a1fdb3e8"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/out/final-calibration/stage-s.json",
+   "sha256": "9e9744ecc152e41de318c43319e12949f050cb3cbf9a864daea4778517a0adaf"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/out/final-calibration/stage-s.md",
+   "sha256": "7fe7d7f57ad7d6cca6ed1949b8bcbf1ac216b15b9f97df995fc5b3ef82df2372"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/out/row26-b1/README.md",
+   "sha256": "306bda48cd4e03470c94d2cb6997efa664ead48eb8985aa344955d6ac1d4ed75"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/out/row26-b1/report.json",
+   "sha256": "c0b84d222ab3ac3ee861c4b3c067720246b2d252177714e905b1710f452a3011"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/out/row417/report.json",
+   "sha256": "634555b02ab462b098795a6a38f2ae3503d3865035b5e0fdc6c3cfd5d809a677"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/out/row417/report.md",
+   "sha256": "3f5fc277cb3b2f0588939caf8c944b040c4676d3d7743faada42433f8dade7a2"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/out/row425/report.json",
+   "sha256": "f326858d36c43506355259e993e46d6c76ce34c49b9b9d46324e8e3c6e068094"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/out/row426/report.json",
+   "sha256": "33a570fc7f98a9945d49b6cc55815249aabedc92dcb92d5e72cf892d6c46fcbe"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/out/row426/report.md",
+   "sha256": "40f604174e37c8c3c1e311c300fd96672078a9b52c3666705cd203c436f51eb3"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/row26_b1_advice.py",
+   "sha256": "c41822a101ec146bf861b7e18bdb0a50e9846e498cf34778ea011c0334538729"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/row417_e7_31.py",
+   "sha256": "38181fef8975109ad183cf9ca9c65be5be481744051057fe3651072ba15ef1f1"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/row425_split_half.py",
+   "sha256": "113470369e280bb0747b4d28a1eba21fedb3f50c93f2d8ec8320cc79efa47e02"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/diag/row426_e7_variance.py",
+   "sha256": "313ea2a39a698f7b5dda902c2b00994b5a8b5e8a098cb9cf8d9f0efb51d5aceb"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/discrimination_v2.py",
+   "sha256": "7cf0715f537598d6c58b32c2d069382e6d225140068f6c3b13f13362bfa651c5"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/e3_core.py",
+   "sha256": "989004cd28d52974d6b4aff9897b3cb9bf89153307cd8e8c1678dcddbb21d373"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/e3_forgetting_laws.py",
+   "sha256": "f6f5a8ad842e1d3d4ea891ec44d584d456d2f67fdda5dd4dd10340a249da0a57"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/emulator/emulator_v6.py",
+   "sha256": "82e95647c473eb63994cd3bef38d39b146eae28222182cfbe286dc4150187c97"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/emulator/out/v6/check.json",
+   "sha256": "914cf8876f1655226804dd6414e9e5c297e4576309f7e52f70c8de1afd643950"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/emulator/out/v6/computed-in.json",
+   "sha256": "9c7644bbfa6dfb8f8741b744efd798eb07182251958a990e80d8b68363ebd4ea"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/emulator/out/v6/corners.json",
+   "sha256": "c626fa89fff774f875cd3fefcca3b03a08621c2aaa79b1622e9b5ef3ea6669a9"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/emulator/out/v6/design.json",
+   "sha256": "c724a0fdfcdd4fabb151f219f2a2c3014bb86b16bf01c6fcaff933276cffb8c9"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/emulator/out/v6/emulator.json",
+   "sha256": "9c6cb4ae8729a0c8daf1c1633c28b7235ca3f6692beed27becc2e872cc13b9a9"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/emulator/out/v6/floor.json",
+   "sha256": "9ad12af55de7b9dfc723604458f7384428a61cfdbbd0690821002800329b6775"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/emulator/out/v6/freeze.json",
+   "sha256": "3d5526769b7e479901065df69e651cda10ae640f99d220b8e586109244a89304"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/emulator/out/v6/match.json",
+   "sha256": "5c202bda264f36c66aa6b328f3adcea0c4b1943a31a45f4eec1ddbb8b2c7d7c6"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/emulator/out/v6/placement.json",
+   "sha256": "551b0a447744ca1fa55caf54d0b091802e6b2d8da0fcd488d933dd8d1cf5e6e7"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/emulator/out/v6/runs.json",
+   "sha256": "e93a5dfe6222bcd885b7bcf4db1c1d78d8c0015f7ab972f3a23fc1d34c720849"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/emulator/out/v6/summary.json",
+   "sha256": "4c19755a86f3177503e45ace0e7beeae1de08653842fa46eb48233a2eaa06713"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/emulator/out/v6/trace.json",
+   "sha256": "c70735f358db7b97c3940e655c877ddcab893c13449689587cf49e76f35d5246"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/emulator/out/v6/worlds.json",
+   "sha256": "12f29d75a30b10dfa87e6fc01a0027461af7263899ebcbfb82d280917e3522b1"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/estimator.py",
+   "sha256": "4dbf4633db34cc2148a5ca35f56af535e9909d7ad976f4e0a2f95511b72502c7"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flight.yaml",
+   "sha256": "00b8a31fcdfeaa0164de420b490bf6e2b3c4815fdfb5b3c88cd11d4cb96dd9f8"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flight2.py",
+   "sha256": "13dcd75e204274892358e3d5f19eb7e629886d234c23b23850205ce680d70345"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/README.md",
+   "sha256": "b10ac3eb5c35b4b64c616fd003fa71b17a7a67bcc02f8d332a25e24b7858611d"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/compare_aggregate.py",
+   "sha256": "5eb55a125c59bb943a98124ad4fd0fb7159ddcc87d19519d73401a5d756fe82c"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/dry_flight.py",
+   "sha256": "61f52b6276ed150ca6f9e2a76b04e6cacfc93aed8682ab554b844ecfd4df74b7"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/flight1_bridge06.py",
+   "sha256": "ad530c895d317ccf5dfced7dacfe3e2882ec840b340d2b3c111b304dde6ab16a"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/flight2_secondaries.py",
+   "sha256": "3ac4bea5f31266d258eb9e41337dc0ca61b97be0e6f3252eb0a8c349211afd7a"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/flown_forgetting.py",
+   "sha256": "8a2b4110a82c5365bbd553ce0908d4058300d5084b97b921ccdd6a81f4e4f7b0"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/kt_check.py",
+   "sha256": "3fbdb91e9efd18ae62734514fa5c3bcdc210c66c9f06f98137f9d8b135b7a262"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/reflight.py",
+   "sha256": "042345f8ce786ef5bc0826bd6c857e21afe1fb2fa47402daba04d69bbd8776d5"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/reflight_floor_v3_longbins.py",
+   "sha256": "ea2d671778cd5eae58d676ebc973e087083375833c06dcb395d8b180a07e3a2f"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/reflight_floor_v3_rehearsal.py",
+   "sha256": "06ade09a6addc095fded2eba36ad8bb8224502707836bf22feec6724f3cdbec6"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/reflight_rehearsal.py",
+   "sha256": "5a3f43bdcb4d6faa921b9ffc938422b03800f24a73388083785d714df8316206"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/retention_v2.py",
+   "sha256": "2ef79cd29b08326e2ff79d853ba22eb0fc6327bd48e7511f123c673a8affd9a6"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/run_analyse.sh",
+   "sha256": "5d546254e7e73d4e14a10c61a8b7ab1551c02e2135472b831974e44bbc990377"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/run_harness.sh",
+   "sha256": "ef933f09151f8d9fb70123596ab1aa3fee6412bc94312adf1597e7f5af59fe5b"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/run_rest.sh",
+   "sha256": "045c48d0862d7858a9fad3c2d7a1a9c781edeacd0d8b6b3a17bf26257377dc96"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/flights/score_reflight.py",
+   "sha256": "a0fabd85ad2f65b0ae29cd22694b703f70c922c10be5c349cfedb1561a6c5887"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/layout.py",
+   "sha256": "f6c3d22dc6675d314d2949fad9ee43e632b3891fbf1c550d8908c9e9b0ad7a88"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/mechanisms.yaml",
+   "sha256": "99a5f9e99088b82bc66e8ae106464153a6a4ff82d1b8495b0a2dee58d7abc103"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/mechanisms_registry.py",
+   "sha256": "fc937e692edd5a084718285b7d73dc8977db23e63cd626c488c42556ac084c86"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/out/discrimination-v2/heldout-v4.json",
+   "sha256": "ff387c586793d3fdbfbacae39d3c9fa85d4f173634e9f97233c382e5499cbfa0"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/out/discrimination-v2/heldout-v4.md",
+   "sha256": "39de1a6c4f6ae3bf96d1294e26cf8e7b50e5b99f813b160eaa908ba4426c4567"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/out/discrimination-v2/placement-v4.md",
+   "sha256": "ec24b81f6b3a78b02bd570a33eb00bc25ffd5e77b86f01fc3939e3f94e6d8e47"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/out/discrimination-v2/result-v4.json",
+   "sha256": "e1aac2b3f01d4bd9f7931be124aab64ba5da2fcadf1fe1578a22c911ad85fc81"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/out/release/component-appendix.md",
+   "sha256": "41ed1dcdcb1520f92f61a5539f45d0bed4ef376dd4aac323eec1e6ce1cf8530b"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/out/release/disclosures-draft.md",
+   "sha256": "5d850074d9852a881661656ed4e9c7fa874124e1c730fe5f489834e3a3bedfa4"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/preflight2.py",
+   "sha256": "fdb3ab1315841bbc901394f62b8339f8324dd44ce3c7a8226d737781802394f1"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/reflight_loader.py",
+   "sha256": "8a3e86527b36dc661628442121273aa67473fce3b18164147641993f3ae5d8de"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/reflight_split.py",
+   "sha256": "45519743922bebd0404c34e37f529e73d0f2777e143d9cf10bffb8c3a2f0139e"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/release/component_appendix.py",
+   "sha256": "3c0c6e9c8e78f4f4e34ec317a09d356a7f7fa3b72ef41c18c50bfd3b47b1ee3f"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/release_base.py",
+   "sha256": "84e526420fe09168f25aa4a629221bfe3d031d4265e3dceb61e231250bb0b53f"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/score_flight2.py",
+   "sha256": "111939cb78d33b6cbbbf9438a65de3c35bd26e9238c44955145fee55d540d338"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/score_preflight2.py",
+   "sha256": "489e551edb0aa7a5bca33040b136d2f8b356382aa873415b95c675df7eca747a"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/target_registry.py",
+   "sha256": "c00d80d97bd3764c54d48baa53886701cb820fc22fae386a36302db8d61d298f"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/targets-2.yaml",
+   "sha256": "d04fbd8c251e61fe3c491f35833a6f82701e136aace9cec281f17a910e942b7d"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/targets-3.yaml",
+   "sha256": "4e93a7f0b600297ef147a2f0e3e55531e01765b83e997a714ad4dc83943b85f6"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/targets.yaml",
+   "sha256": "ceeb207e56e8b97eb63170e2ebddef5f51ced049a1ab5c5b22346c074e83a444"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/model/world.py",
+   "sha256": "f7dc0e302a92aacea7352122e94f00b6c5de880f191e15c18d70bb3cc0f7c1ca"
+  },
+  {
+   "path": "code/studies/simulation/learnersim-v1/snapshot.py",
+   "sha256": "a468527cb3ad51c39fd116cd1df53364a76eb354d91a86494d584e5f036b936b"
+  },
+  {
+   "path": "code/studies/simulation/pi-band-recount/README.md",
+   "sha256": "3b33ec4e14c1fdb9492ca37e57ad9303a5573ebe9654c76e53b9d0b50e67a023"
+  },
+  {
+   "path": "code/studies/simulation/pi-band-recount/out/feasibility.json",
+   "sha256": "03e352a72c99738612a83b5bbfb91d46ee3f096282cdbbbf0d9bf6e5bed169d3"
+  },
+  {
+   "path": "code/studies/simulation/pi-band-recount/out/floor.json",
+   "sha256": "b5b2e2c3fff8a32e428c3971ecbd6a8017a002b4283fd345b131501022107941"
+  },
+  {
+   "path": "code/studies/simulation/pi-band-recount/out/recount-1.1.0-base.json",
+   "sha256": "f118c36abfcdec6b30c652bafddfed1b59843cfc3465413ec0dfaf3bf74fd98a"
+  },
+  {
+   "path": "code/studies/simulation/pi-band-recount/out/recount-1.2.0-base.json",
+   "sha256": "cb5ba77c5cb138332644f72e5a820350c1818a59f1adaff4098da7f404f955e0"
+  },
+  {
+   "path": "code/studies/simulation/pi-band-recount/out/recount.json",
+   "sha256": "58369f395cc1c85d38615166ae52da6539386f528604f3ad702b51cfbe4ffcd4"
+  },
+  {
+   "path": "code/studies/simulation/pi-band-recount/pi_band_recount.py",
+   "sha256": "39625acfba0dcefebcf760d8f659d4708f47fbe05330fd2925ab81124d478816"
+  },
+  {
+   "path": "code/studies/simulation/practice-accuracy/out/floor-algebra0607.json",
+   "sha256": "e42141b927bafba95cda7d07a61e47fc2cc49f2e3f535b0921eea377150aa8ee"
+  },
+  {
+   "path": "code/studies/simulation/practice-accuracy/out/floor-assist2015.json",
+   "sha256": "92e781ebb1ea2f5fda49b7a71dca3f9a2c7c719c900a371705d1d6c8a7cfa642"
+  },
+  {
+   "path": "code/studies/simulation/practice-accuracy/out/floor-bridge06.json",
+   "sha256": "eaf769fa8644b890e5693a5dc00f614f53fde45241ccb7fc14a9a36fce864514"
+  },
+  {
+   "path": "code/studies/simulation/practice-accuracy/out/positivity-algebra0607.json",
+   "sha256": "9ffe80e5312587ff2996affff8137e0d253054ed188050c343e40602d9a67741"
+  },
+  {
+   "path": "code/studies/simulation/practice-accuracy/out/positivity-assist2015.json",
+   "sha256": "c4f1006a21c7b9709048839e115fd846531bc298579de64b5bed7aa477b0c8ab"
+  },
+  {
+   "path": "code/studies/simulation/practice-accuracy/out/positivity-bridge06.json",
+   "sha256": "658e6c29e92ddbad8ca3fd76db497e16179e95ed62215f37e46e5f39fcdbb0cf"
+  },
+  {
+   "path": "code/studies/simulation/practice-accuracy/out/real-algebra0607.json",
+   "sha256": "f19e0284756dcb99d12ab03999cdab4f8aa4b7a695e6a57f598d259f494eec09"
+  },
+  {
+   "path": "code/studies/simulation/practice-accuracy/out/real-assist2015.json",
+   "sha256": "347e1ddc850b141145c53573ce4890ff71c455b389979cb5535c3f667df42a6f"
+  },
+  {
+   "path": "code/studies/simulation/practice-accuracy/out/real-bridge06.json",
+   "sha256": "822e8d0aaf6af4aa1ba1c1128014c3ea922ad6e3fdf4b61fadecc625a3f7f487"
+  },
+  {
+   "path": "code/studies/simulation/practice-accuracy/out/verdict.json",
+   "sha256": "8b51fba0b79afc7790ba9a5b48c4c76dc8ef3d8e1a3cb6fdd11a62e616f76f78"
+  },
+  {
+   "path": "code/studies/simulation/practice-accuracy/pacc.py",
+   "sha256": "50401a45a86a9221b94a319af4e7e347463d67afcd36edcc296e17a5e4ab3a78"
+  },
+  {
+   "path": "code/studies/simulation/release-1-1-0-reread/README.md",
+   "sha256": "64c86d12a6ca77447f57657caa5353fb4cd0d4ddfd5357340afdbcd867bb1e27"
+  },
+  {
+   "path": "code/studies/simulation/release-1-1-0-reread/occasion_check.py",
+   "sha256": "dee8274c5dc31874a6d30e04b1d48afd2cefd88baf4723738b70de41940f9196"
+  },
+  {
+   "path": "code/studies/simulation/release-1-1-0-reread/out/occasion-check-seed0.json",
+   "sha256": "9ee02f29e1eb6f0f9026b59588ec9eedab750086bb4134c0c1a36db74fa915d7"
+  },
+  {
+   "path": "code/studies/simulation/release-1-1-0-reread/out/rescore-3b3c-1.1.0-650ff54.json",
+   "sha256": "f0bb0fecb395d0acfb92a9f7b0d2f08a045bcf47b11ad1e795bf0479b19badf8"
+  },
+  {
+   "path": "code/studies/simulation/release-1-1-0-reread/out/rescore-3b3c-1.1.0.json",
+   "sha256": "be16e3f0caa146efff90ad0da8f8690e1608180640665193537ec6ef36365170"
+  },
+  {
+   "path": "code/studies/simulation/release-1-1-0-reread/out/rescore-3b3c-1.2.0-650ff54.json",
+   "sha256": "16eeec63f7c8405b13b84f7cb3eddcb67cd2df10919916f017c27cae161cf9ba"
+  },
+  {
+   "path": "code/studies/simulation/release-1-1-0-reread/out/rescore-3b3c-1.2.0.json",
+   "sha256": "b742eacf56f8eb261f241ad039130579e5f8401ac4bdb2e6feed600d5e1d02b0"
+  },
+  {
+   "path": "code/studies/simulation/release-1-1-0-reread/out/rescore-3b3c-v1readings-e136119.json",
+   "sha256": "cee8fef99c100ecced78b8dc5c957a208596454f3fd90bb05a7458dfb5841e7f"
+  },
+  {
+   "path": "code/studies/simulation/release-1-1-0-reread/out/stage-c-b1-1.1.0.json",
+   "sha256": "d6f7d6e1fb7dca24b904e5b8726f823f70133c548ffef412b864488d39bea58d"
+  },
+  {
+   "path": "code/studies/simulation/release-1-1-0-reread/out/stage-c-b1-1.2.0.json",
+   "sha256": "6a363ec8ea075372788af2b4b60886718070abd46e01b46dd3964d83eb1fc711"
+  },
+  {
+   "path": "code/studies/simulation/release-1-1-0-reread/out/triage-ka.json",
+   "sha256": "859614d44bd3dd490395e8ede3008a4bb2e4483030c3aa59e2ce7875006f90fe"
+  },
+  {
+   "path": "code/studies/simulation/release-1-1-0-reread/reread.py",
+   "sha256": "cf5cc7cc3316d35f22fa3e2aba549bb9868ca1e655adf237a8c2401d426143da"
+  },
+  {
+   "path": "code/studies/simulation/release-1-1-0-reread/triage_ka.py",
+   "sha256": "48d5b90446563aec38283e2912c0932aeca46672a1661a9afc10cc922d6ec08f"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/diag/evaluator_dayend_1_2_0/README.md",
+   "sha256": "6b6fb244387074cfac31d644c71696daf101c9f079622099fd54d4c918d09b11"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/diag/evaluator_dayend_1_2_0/cons_job.py",
+   "sha256": "2b4106a484ad42f3b0914f969b183ad7df386a61289dfa294462e75113216a46"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/diag/evaluator_dayend_1_2_0/dayend_instr.py",
+   "sha256": "4c53e89c8c1fd4d6a4954b0fa83be74d1c2f7950b266404ee9aed8c658928a5d"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/diag/evaluator_dayend_1_2_0/out/consolidation-base-dayend.json",
+   "sha256": "a1243816f5b906b0e45e091e68dca3a44debac68051da02cb64ad0b4612bf47b"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/diag/evaluator_dayend_1_2_0/out/consolidation-battery-dayend.json",
+   "sha256": "01aee6ec9e2963e104672b6ccc80fc5064586f26bfcbe4f6d9834036d3b42ff7"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/diag/evaluator_dayend_1_2_0/run_cons.py",
+   "sha256": "31f74d7d912334fd06f75232ba20663254ec607f3b549bb13fdcbb4d66f771c5"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/diag/out/row188-followup/result.json",
+   "sha256": "6775509eb8f6ea687c345cf0beaa5d62257e9ac66e479722a9ed4569c6686448"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/diag/out/row188-ks-edge/result.json",
+   "sha256": "d4ce28a6d9c48e978d4f0f3a682afa2c1fdbe3f79c7785eecfb49a8a03ed076f"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/diag/out/row204/report.json",
+   "sha256": "154d07032a91d4a0149bf895623a517dd30388ed0f5890ee50546f60af430386"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/diag/out/row403b/report.json",
+   "sha256": "ab043855a3f9e6917b8e0bb5c2d3acfc332f99df4ffebee024c4704094244471"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/diag/row188_followup.py",
+   "sha256": "afef33badc9f0cace412d211e6ffc6312af220c5ee56d538b232402370e8d1c2"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/diag/row188_ks_edge.py",
+   "sha256": "8a772284120975baeb786dd74d3b46973f788cbff87e3843e1159dec9a3ddaa8"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/diag/row204_goal_gaming.py",
+   "sha256": "c30cf928f648a1fa112e0f64a606e2085ca116ffbf38468912827c9bdee57687"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/diag/row262_fam_half.py",
+   "sha256": "4872305981131ae73fcb51241f75c6329c30effedae21af3c377a68065e48b71"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/diag/row403b_open_cells.py",
+   "sha256": "403b560a9786b1073d054b70669de7dd19590085dff9b48f1661d8ef2694a0ac"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/diag/v1_release_base_reread.py",
+   "sha256": "7cd4443c3b46b14844e91d1d4202d121691bca20ccaa8b509789e229ff49ac1a"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/holdout.yaml",
+   "sha256": "8681405e9f229df88f00d396f1d80f6880977932046082294a59ebf70fcf6174"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/judgement_screen.py",
+   "sha256": "fab4e8255c5ab5c6285e7278947d9d83012f9a8e3d0f8b7d1b9ca0785b0c1077"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/out/judgement-screen/screen.json",
+   "sha256": "378fe1e96d0b7028042fc26cdf0dfdf673c98126be6f4ca932d83d47e53051d3"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/out/release-next/d0072-rows.json",
+   "sha256": "432fe60122fd4d86f03435e7d2870f708d20c12638b66e52d9792c31aad4b541"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/out/release-next/d0072_rows.py",
+   "sha256": "ef437d0a2b0851a5d6c750963cc7f4810f26529fd7321d3d69372318767d1079"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/out/release-next/rescore_3b3c.py",
+   "sha256": "6e87f0e859ecd95009ce9b02226c7373333318638478c8e3fcc569e375a7990b"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/out/row262-fam-half/result.json",
+   "sha256": "14666e731504c7aa93c830bf524e9d00ddeeff2ad03e7f747634743fe898041b"
+  },
+  {
+   "path": "code/studies/simulation/whole-model/out/v1-release-base-reread/result.json",
+   "sha256": "4da01489904a3049cd7c1d70e0eef0a77290c6c93bafeb59f44ecb63a84cc9cd"
+  },
+  {
+   "path": "notebooks/rq1-battery.ipynb",
+   "sha256": "bc90b057d5d0e8c636a4cafa6117385d01677a33362351ab9939d7b2d6f5a1a1"
+  },
+  {
+   "path": "notebooks/rq2-retention.ipynb",
+   "sha256": "8ac712041b84eb4722d8c2d7ee20e906ba43df97c87b235342dce2e0cb30f3a5"
+  },
+  {
+   "path": "notebooks/rq4-observability.ipynb",
+   "sha256": "57d1ac5640cb85ebc2f7602d9286c5a7ca863e537be5a6319264e5b4510f70f8"
+  },
+  {
+   "path": "protocol/learnersim-simulation-and-public-corpora/1.0.0.yaml",
+   "sha256": "7742e8677079eca72522d5f81a1b2df46f16e08b96d47cb6fe0daf642ac61775"
+  },
+  {
+   "path": "readiness/readiness.yaml",
+   "sha256": "ccbf8094e9deb7e8cf92bbee719e0354e488bc0be37c8ac9dd1759d7624f2271"
+  },
+  {
+   "path": "readiness/reproduction-1.2.0-cards-12.md",
+   "sha256": "f3945b247db0fe44e73786640c46ac3606e19aa088e7d5c3c5868e62ad538ca8"
+  },
+  {
+   "path": "readiness/verification-audit-1.2.0-cards-41.md",
+   "sha256": "d983227cb27c60c0196ea66d3c7a7f7382c5f130171bf5e80d7d946f0ed59abd"
+  },
+  {
+   "path": "report/index.html",
+   "sha256": "5f78e9592236f82bf0f052166afe00dd6dd5f61af3b589a1627e108bd51fa11e"
+  },
+  {
+   "path": "report/rq1-battery.ipynb",
+   "sha256": "bc90b057d5d0e8c636a4cafa6117385d01677a33362351ab9939d7b2d6f5a1a1"
+  },
+  {
+   "path": "report/rq2-retention.ipynb",
+   "sha256": "8ac712041b84eb4722d8c2d7ee20e906ba43df97c87b235342dce2e0cb30f3a5"
+  },
+  {
+   "path": "report/rq4-observability.ipynb",
+   "sha256": "57d1ac5640cb85ebc2f7602d9286c5a7ca863e537be5a6319264e5b4510f70f8"
+  },
+  {
+   "path": "reproduce.py",
+   "sha256": "26ef527d067f3c30a558dc50c3693209b1089d371793bb7e933f0dcbf3ba8a7e"
+  }
+ ],
+ "wiki": [],
+ "cards": [
+  {
+   "path": "cards/cards.json",
+   "sha256": "e859408376e3f47cde5f60e46132fbdc292e1bcade48e54355014bbc60b326b4"
+  },
+  {
+   "path": "cards/claims/CLM-e3-edmcup-ranking.html",
+   "sha256": "1163a98bd1b252790cb262786ead72015e0151064179dae8d969531731238ea3"
+  },
+  {
+   "path": "cards/claims/CLM-e3-lazy-read-long-gaps.html",
+   "sha256": "219cafa6ca7bcad9994271c9a8c71f5bb4798315568339d62f856951cdfcdee0"
+  },
+  {
+   "path": "cards/claims/CLM-e3-pairwise-misses-and.html",
+   "sha256": "b0923ce01d9147d8c5c757ead00f324f0c76bbaf7c08f073c5c200ea5fc787fb"
+  },
+  {
+   "path": "cards/claims/CLM-e3-retention-after-break.html",
+   "sha256": "9a55e8eda3b549e5df64620d055087feb2ee2b7ac94194344d45769ecd92ea4f"
+  },
+  {
+   "path": "cards/claims/CLM-g-share-early-speed.html",
+   "sha256": "7c69b2f92ac4d81b060c25a1808001291da4468a322a3c992725d30560203c3d"
+  },
+  {
+   "path": "cards/claims/CLM-known-answer-battery-1-1-0.html",
+   "sha256": "b6dba402e1f20bc273d775bee3a4e0d768839af7b756be27491d3fb93da0d506"
+  },
+  {
+   "path": "cards/claims/CLM-ktl-claim-scope.html",
+   "sha256": "c14a4ea1bd6ca73828a44b281ae9274ab04bfcc1951371c5a95e3581c03d1751"
+  },
+  {
+   "path": "cards/claims/CLM-ktl-osse-designs.html",
+   "sha256": "9149c775c28c26100c3e768f226884747e6db818ebf85eacd28371f64738c1c4"
+  },
+  {
+   "path": "cards/claims/CLM-ktl-outcome-ties.html",
+   "sha256": "2f23a0e7119da43873689a5c77f7e3ff465c2103f23493b78de17d5396dc2130"
+  },
+  {
+   "path": "cards/claims/CLM-ktl-separating-designs.html",
+   "sha256": "af0f950fb8c8011b46c42b58bf265b415d200dfa4af4452264b8d853a01cfe28"
+  },
+  {
+   "path": "cards/claims/CLM-lesson-encoding-form.html",
+   "sha256": "28133df5d445c856ac42291000078573740d2729b47f92e93ba297ff9ef506cd"
+  },
+  {
+   "path": "cards/claims/CLM-mastery-claim-policy.html",
+   "sha256": "7474c479ee308ca15c5f4bd3cd0c75dc72621da00d265aced57f900044204d34"
+  },
+  {
+   "path": "cards/claims/CLM-mixed-practice-s30.html",
+   "sha256": "88bb955cb44eaf0653301793de6fe501f6a5b5d65c238618997b3d525a1e5e4a"
+  },
+  {
+   "path": "cards/claims/CLM-scoped-mastery-claim.html",
+   "sha256": "37bd06b85e7a434a8a0f34c5c7d9001c5fc63285d925a4636ee53bbf8d9aac26"
+  },
+  {
+   "path": "cards/claims/CLM-spacing-b2-adults.html",
+   "sha256": "73bcc39ad01bff16814063847828481304f06a4ce7d8f1fcea3b08a3e27acc8e"
+  },
+  {
+   "path": "cards/claims/CLM-tuned-findings-1-1-0.html",
+   "sha256": "8343a8f1a6e28027ffaf60a548e78e04d20636151e6d380c8552ddcf8d620c93"
+  },
+  {
+   "path": "cards/claims/CLM-unannounced-claim-lapse-rlc.html",
+   "sha256": "5882723f6fca562354297b84467b05c7d8f7f187beaed2c94c99d2e03569bfef"
+  },
+  {
+   "path": "cards/claims/CLM-unit-evidence-half-life.html",
+   "sha256": "f0e17e41710dde00196f42ac604184050c4e13653113c29bbf06c7ae30bf0a15"
+  },
+  {
+   "path": "cards/claims/CLM-unseen-skill-sets-compose.html",
+   "sha256": "97310b9631b3755c36992a5b7b5a5054e13a7ad3b45b7592757f2393fce280c4"
+  },
+  {
+   "path": "cards/claims/literature.yaml",
+   "sha256": "5e427949ae24548bcdd2384a42db72d36780a128c5a80d7caa71753370146dd9"
+  },
+  {
+   "path": "cards/claims/register.yaml",
+   "sha256": "b33c6deb40ebfbbed1f2665379fe9b062607df8d8050243a81628a697cdcc206"
+  },
+  {
+   "path": "cards/index.html",
+   "sha256": "c19593960c7f13ffb4fcc61b97dfa6ba4022a899427f23b3db76092e53fa131a"
+  },
+  {
+   "path": "glossary/battery.html",
+   "sha256": "733c136e7ef3a89a9c86412459be6708467a9d928eda2a19547bb0e890688962"
+  },
+  {
+   "path": "glossary/constant.html",
+   "sha256": "f34120942091f4872647275388c6ea10ab651a901ec36aa25a5b6fcbf91e8b6f"
+  },
+  {
+   "path": "glossary/e3.html",
+   "sha256": "21f6c3bb96c1bdaecead00c6e1d6398a58baee169779c222f5478d8d47407ebb"
+  },
+  {
+   "path": "glossary/glossary.json",
+   "sha256": "13d31f0fd621a4f0938ef71287b38f2248d49afec0c0896d9ede2825760b8d44"
+  },
+  {
+   "path": "glossary/index.html",
+   "sha256": "0c190680e4ff965174fc1c16725699f2771c3d166531694213007096d4d4616f"
+  },
+  {
+   "path": "glossary/mechanism.html",
+   "sha256": "2a428a85d8afa9a387c6c755200e952bb70a615f476f3bf8b731778a483ef8fa"
+  },
+  {
+   "path": "glossary/target.html",
+   "sha256": "a6c9bd849ddbc7697b1c7653f6bbc87cd32e53d232599d98da6cdcb92b59e3d1"
+  },
+  {
+   "path": "limitations/index.html",
+   "sha256": "0f7b4cb4311cfda0c316d4facbba3a61c2e7012b25bb8432bda7f6d85d844ebe"
+  },
+  {
+   "path": "limitations/register.yaml",
+   "sha256": "c624f818eab0a1867bc462b9cbfb8e4aa126afd88a828ea42866310a6a3ad366"
+  },
+  {
+   "path": "methods/M-control-size/1.md",
+   "sha256": "2f04372bf339b28d57fbea391940ec61e65102b4f7444ba50cf3296272a81ce6"
+  },
+  {
+   "path": "methods/M-direction-check/1.md",
+   "sha256": "65379e3f38e4a2542a38932758bd551a2a493154d4248c33a130b5751ccfbf8d"
+  },
+  {
+   "path": "methods/M-encompassing/1.md",
+   "sha256": "b17d0124a3942c90494a8b9801d374b8a862478610587ea358aab23cc5974b1a"
+  },
+  {
+   "path": "methods/M-exposure-matched-substitution/1.md",
+   "sha256": "cdc0a7eddbc8a9268a472397d22485a4c682c5648b6e10ff0260398e0c2cb7b6"
+  },
+  {
+   "path": "methods/M-family-matched-derangement/1.md",
+   "sha256": "2fe03b063e08fbca79e501cdda89fff620d9bf82f4e1792daabeb30cf193c0a3"
+  },
+  {
+   "path": "methods/M-feasibility/2.md",
+   "sha256": "7c2685e7dcfa134e8e28210c5cda9055af208b3b8504e0f10464c331a1b70d06"
+  },
+  {
+   "path": "methods/M-floor-plant/1.md",
+   "sha256": "45587cd09b0a0f5604c9a84a1bb65e9df7403bb3e888e299adf41593035e865c"
+  },
+  {
+   "path": "methods/M-formal-screen/0.md",
+   "sha256": "9efa6a8c6793bcbded3018b7e059501d5f5bfeb7c0eb4b978a26d3bb753bd9dc"
+  },
+  {
+   "path": "methods/M-formal-screen/1.md",
+   "sha256": "15d2f215842dacafbb6660334773fdc88186e1429db64a4ebff0db5102a1370e"
+  },
+  {
+   "path": "methods/M-identifiability-screen/1.md",
+   "sha256": "f3ba952751a8247a13b11cc06c0fdd108e8371e00dabedf94154f21b876f63f6"
+  },
+  {
+   "path": "methods/M-identifiability-screen/2.md",
+   "sha256": "19198a4a1ed20b742e875f67acc2a009a24d89696345878d0ae79c81505c5a59"
+  },
+  {
+   "path": "methods/M-paired-unit-bootstrap/1.md",
+   "sha256": "69e002a0eb2d124328a5b8521835edcaaf4ccf482eb2cf7352db81119533d3c4"
+  },
+  {
+   "path": "methods/M-per-stratum-slope/1.md",
+   "sha256": "003d100b35d8aa1b63252eed27771dc95187d0164d17bbeb2201efbff3c603cd"
+  },
+  {
+   "path": "methods/M-positivity/1.md",
+   "sha256": "67f4add417183f5baa3c7fcc7c23162003e925f17de2d85742f0fe4a4f9573b0"
+  },
+  {
+   "path": "methods/README.md",
+   "sha256": "6a08187b8be98e069bb188d0a77f52c6908e09e27d267c7194308886452de25f"
+  },
+  {
+   "path": "needs/index.html",
+   "sha256": "b19f91fc5e9976fcd0c9136de16a8a6e5540587929c1ca763220bd46505ae5b3"
+  },
+  {
+   "path": "needs/registry.yaml",
+   "sha256": "60d7e43bb4b2773f2fbfc5cc028b51053249ea2230737ab653b38bd964764168"
+  }
+ ]
+}

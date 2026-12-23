@@ -1,0 +1,202 @@
+{
+  "cohomology": {
+    "D0": "Matrix([[-1, 1, 0], [0, -1, 1], [1, 0, -1]])",
+    "D1_if_filled": "Matrix([[1, 1, 1]])",
+    "unfilled": {
+      "H0": 1,
+      "H1": 1
+    },
+    "filled": {
+      "H0": 1,
+      "H1": 0,
+      "H2": 0
+    },
+    "edge_offsets": [
+      "1/5",
+      "1/10",
+      "-1/10"
+    ],
+    "cycle_sum": "1/5",
+    "harmonic_residual": [
+      "1/15",
+      "1/15",
+      "1/15"
+    ],
+    "squared_energy": "1/75",
+    "filled_cocycle": false,
+    "all_single_edge_repairs_possible": true,
+    "twisted_identity": {
+      "closure": "1",
+      "H0": 1,
+      "H1": 1,
+      "determinant": "0"
+    },
+    "twisted_scale": {
+      "closure": "6/5",
+      "H0": 0,
+      "H1": 0,
+      "determinant": "-1/5"
+    }
+  },
+  "isolated_intrinsic_growth": {
+    "rows": [
+      {
+        "rho": 0.2,
+        "balance": 1.25,
+        "from_below_eigenvalue": 0.9984,
+        "linearized_e_fold_days": 624.4998665598739
+      },
+      {
+        "rho": 0.5,
+        "balance": 2.0,
+        "from_below_eigenvalue": 0.999,
+        "linearized_e_fold_days": 999.4999166249727
+      },
+      {
+        "rho": 0.8,
+        "balance": 5.000000000000001,
+        "from_below_eigenvalue": 0.9996,
+        "linearized_e_fold_days": 2499.4999666602735
+      },
+      {
+        "rho": 0.95,
+        "balance": 19.999999999999982,
+        "from_below_eigenvalue": 0.9999,
+        "linearized_e_fold_days": 9999.499991667351
+      },
+      {
+        "rho": 0.99,
+        "balance": 99.99999999999991,
+        "from_below_eigenvalue": 0.99998,
+        "linearized_e_fold_days": 49999.49999828331
+      },
+      {
+        "rho": 1.0,
+        "balance": null,
+        "from_below_eigenvalue": null,
+        "linearized_e_fold_days": null
+      },
+      {
+        "rho": 1.01,
+        "balance": null,
+        "from_below_eigenvalue": null,
+        "linearized_e_fold_days": null
+      }
+    ],
+    "note": "not full world.py run; homogeneous symmetric K=1, actual clipped intrinsic expression and source r=.002; no finite positive balance for rho>=1; overshoot fixed for rho<1 under clipping"
+  },
+  "support_attribution": {
+    "observed_success": 0.9,
+    "no_independence_bounds": [
+      {
+        "external_fraction_upper": 0,
+        "unaided_bounds": [
+          0.9,
+          0.9
+        ]
+      },
+      {
+        "external_fraction_upper": 0.05,
+        "unaided_bounds": [
+          0.85,
+          0.95
+        ]
+      },
+      {
+        "external_fraction_upper": 0.1,
+        "unaided_bounds": [
+          0.8,
+          1.0
+        ]
+      },
+      {
+        "external_fraction_upper": 0.2,
+        "unaided_bounds": [
+          0.7,
+          1.0
+        ]
+      },
+      {
+        "external_fraction_upper": 0.4,
+        "unaided_bounds": [
+          0.5,
+          1.0
+        ]
+      },
+      {
+        "external_fraction_upper": 1,
+        "unaided_bounds": [
+          0.0,
+          1.0
+        ]
+      }
+    ],
+    "external_route_independent_example": {
+      "upper_fraction": 0.2,
+      "bounds": [
+        0.875,
+        1.0
+      ]
+    },
+    "logical_ZPD_support_only": {
+      "unaided": 0.6,
+      "assisted": 0.9,
+      "P_assisted_yes_unaided_no": [
+        0.3,
+        0.4
+      ],
+      "under_monotone_support": 0.3
+    }
+  },
+  "abstraction": {
+    "states": 18,
+    "actions": [
+      "A",
+      "B",
+      "integration"
+    ],
+    "models": {
+      "mean_level": {
+        "n_groups": 5,
+        "fraction_states_claim_ambiguous": 0.1111111111111111,
+        "fraction_states_transition_ambiguous": 0.5555555555555556
+      },
+      "thresholded_component_mastery": {
+        "n_groups": 4,
+        "fraction_states_claim_ambiguous": 0.1111111111111111,
+        "fraction_states_transition_ambiguous": 0.8888888888888888
+      },
+      "levels_without_structure": {
+        "n_groups": 9,
+        "fraction_states_claim_ambiguous": 0.1111111111111111,
+        "fraction_states_transition_ambiguous": 0.0
+      },
+      "mean_plus_structure": {
+        "n_groups": 10,
+        "fraction_states_claim_ambiguous": 0.0,
+        "fraction_states_transition_ambiguous": 0.5555555555555556
+      },
+      "assisted_score": {
+        "n_groups": 2,
+        "fraction_states_claim_ambiguous": 0.4444444444444444,
+        "fraction_states_transition_ambiguous": 0.5555555555555556
+      },
+      "target_only": {
+        "n_groups": 2,
+        "fraction_states_claim_ambiguous": 0.0,
+        "fraction_states_transition_ambiguous": 0.9444444444444444
+      },
+      "exact_goal_quotient": {
+        "n_groups": 18,
+        "fraction_states_claim_ambiguous": 0.0,
+        "fraction_states_transition_ambiguous": 0.0
+      },
+      "full": {
+        "n_groups": 18,
+        "fraction_states_claim_ambiguous": 0.0,
+        "fraction_states_transition_ambiguous": 0.0
+      }
+    },
+    "note": "Hand-built deterministic toy; no LearnerSim fit. ambiguity fractions counted uniformly over finite states not people"
+  }
+}

@@ -1,0 +1,2600 @@
+{
+ "alpha": 0.05,
+ "cells": [
+  {
+   "channel": "SNAP-ideal",
+   "chernoff": null,
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "AND",
+    "OR"
+   ]
+  },
+  {
+   "channel": "SNAP-ideal",
+   "chernoff": null,
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "AND",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "SNAP-ideal",
+   "chernoff": null,
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "AND",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "SNAP-ideal",
+   "chernoff": null,
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "OR",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "SNAP-ideal",
+   "chernoff": null,
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "OR",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "SNAP-ideal",
+   "chernoff": null,
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "ADD",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "LOG-ideal",
+   "chernoff": null,
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "AND",
+    "OR"
+   ]
+  },
+  {
+   "channel": "LOG-ideal",
+   "chernoff": null,
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "AND",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "LOG-ideal",
+   "chernoff": null,
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "AND",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "LOG-ideal",
+   "chernoff": null,
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "OR",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "LOG-ideal",
+   "chernoff": null,
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "OR",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "LOG-ideal",
+   "chernoff": null,
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "ADD",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "PAIR-ideal (projected)",
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.0,
+   "separating_projections": [],
+   "verdict": "not separable",
+   "worlds": [
+    "AND",
+    "OR"
+   ]
+  },
+  {
+   "channel": "PAIR-ideal (projected)",
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.0,
+   "separating_projections": [],
+   "verdict": "not separable",
+   "worlds": [
+    "AND",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "PAIR-ideal (projected)",
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.0,
+   "separating_projections": [],
+   "verdict": "not separable",
+   "worlds": [
+    "AND",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "PAIR-ideal (projected)",
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.0,
+   "separating_projections": [],
+   "verdict": "not separable",
+   "worlds": [
+    "OR",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "PAIR-ideal (projected)",
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.0,
+   "separating_projections": [],
+   "verdict": "not separable",
+   "worlds": [
+    "OR",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "PAIR-ideal (projected)",
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.0,
+   "separating_projections": [],
+   "verdict": "not separable",
+   "worlds": [
+    "ADD",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "SNAP-noisy",
+   "chernoff": null,
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "AND",
+    "OR"
+   ]
+  },
+  {
+   "channel": "SNAP-noisy",
+   "chernoff": null,
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "AND",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "SNAP-noisy",
+   "chernoff": null,
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "AND",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "SNAP-noisy",
+   "chernoff": null,
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "OR",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "SNAP-noisy",
+   "chernoff": null,
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "OR",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "SNAP-noisy",
+   "chernoff": null,
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "ADD",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "LOG-noisy",
+   "chernoff": null,
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "AND",
+    "OR"
+   ]
+  },
+  {
+   "channel": "LOG-noisy",
+   "chernoff": null,
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "AND",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "LOG-noisy",
+   "chernoff": null,
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "AND",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "LOG-noisy",
+   "chernoff": null,
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "OR",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "LOG-noisy",
+   "chernoff": null,
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "OR",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "LOG-noisy",
+   "chernoff": null,
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "ADD",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "PAIR-noisy (projected)",
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.0,
+   "separating_projections": [],
+   "verdict": "not separable",
+   "worlds": [
+    "AND",
+    "OR"
+   ]
+  },
+  {
+   "channel": "PAIR-noisy (projected)",
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.0,
+   "separating_projections": [],
+   "verdict": "not separable",
+   "worlds": [
+    "AND",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "PAIR-noisy (projected)",
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.0,
+   "separating_projections": [],
+   "verdict": "not separable",
+   "worlds": [
+    "AND",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "PAIR-noisy (projected)",
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.0,
+   "separating_projections": [],
+   "verdict": "not separable",
+   "worlds": [
+    "OR",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "PAIR-noisy (projected)",
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.0,
+   "separating_projections": [],
+   "verdict": "not separable",
+   "worlds": [
+    "OR",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "PAIR-noisy (projected)",
+   "design": "GATED",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.0,
+   "separating_projections": [],
+   "verdict": "not separable",
+   "worlds": [
+    "ADD",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "SNAP-ideal",
+   "chernoff": 1.6739764335716711,
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": 3,
+   "tv": 0.8125,
+   "tv_exact": "13/16",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "OR"
+   ]
+  },
+  {
+   "channel": "SNAP-ideal",
+   "chernoff": 0.813374607558105,
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": 6,
+   "tv": 0.556640625,
+   "tv_exact": "285/512",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "SNAP-ideal",
+   "chernoff": 1.6739764335716711,
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": 3,
+   "tv": 0.8125,
+   "tv_exact": "13/16",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "SNAP-ideal",
+   "chernoff": 0.04351764525770379,
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": 54,
+   "tv": 0.255859375,
+   "tv_exact": "131/512",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "OR",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "SNAP-ideal",
+   "chernoff": null,
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "OR",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "SNAP-ideal",
+   "chernoff": 0.04351764525770379,
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": 54,
+   "tv": 0.255859375,
+   "tv_exact": "131/512",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "ADD",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "LOG-ideal",
+   "chernoff": 1.1631508098056804,
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": 4,
+   "tv": 0.6875,
+   "tv_exact": "11/16",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "OR"
+   ]
+  },
+  {
+   "channel": "LOG-ideal",
+   "chernoff": 0.5615708227712256,
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": 8,
+   "tv": 0.4296875,
+   "tv_exact": "55/128",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "LOG-ideal",
+   "chernoff": 1.1631508098056804,
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": 4,
+   "tv": 0.6875,
+   "tv_exact": "11/16",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "LOG-ideal",
+   "chernoff": 0.053302585992927774,
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": 44,
+   "tv": 0.265625,
+   "tv_exact": "17/64",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "OR",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "LOG-ideal",
+   "chernoff": null,
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "OR",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "LOG-ideal",
+   "chernoff": 0.053302585992927774,
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": 44,
+   "tv": 0.265625,
+   "tv_exact": "17/64",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "ADD",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "PAIR-ideal (projected)",
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.8125,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "AND",
+    "OR"
+   ]
+  },
+  {
+   "channel": "PAIR-ideal (projected)",
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.556640625,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "AND",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "PAIR-ideal (projected)",
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.8125,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "AND",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "PAIR-ideal (projected)",
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.255859375,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "OR",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "PAIR-ideal (projected)",
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.0,
+   "separating_projections": [],
+   "verdict": "not separable",
+   "worlds": [
+    "OR",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "PAIR-ideal (projected)",
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.255859375,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "ADD",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "SNAP-noisy",
+   "chernoff": 0.19741101518706317,
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": 12,
+   "tv": 0.56875,
+   "tv_exact": "91/160",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "OR"
+   ]
+  },
+  {
+   "channel": "SNAP-noisy",
+   "chernoff": 0.0878312325905631,
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": 27,
+   "tv": 0.3896484375,
+   "tv_exact": "399/1024",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "SNAP-noisy",
+   "chernoff": 0.19741101518706317,
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": 12,
+   "tv": 0.56875,
+   "tv_exact": "91/160",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "SNAP-noisy",
+   "chernoff": 0.019196291458133802,
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": 121,
+   "tv": 0.1791015625,
+   "tv_exact": "917/5120",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "OR",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "SNAP-noisy",
+   "chernoff": null,
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "OR",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "SNAP-noisy",
+   "chernoff": 0.019196291458133913,
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": 121,
+   "tv": 0.1791015625,
+   "tv_exact": "917/5120",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "ADD",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "LOG-noisy",
+   "chernoff": 0.25470245097023897,
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": 10,
+   "tv": 0.49875,
+   "tv_exact": "399/800",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "OR"
+   ]
+  },
+  {
+   "channel": "LOG-noisy",
+   "chernoff": 0.09794809208294197,
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": 24,
+   "tv": 0.303625,
+   "tv_exact": "2429/8000",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "LOG-noisy",
+   "chernoff": 0.25470245097023897,
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": 10,
+   "tv": 0.49875,
+   "tv_exact": "399/800",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "LOG-noisy",
+   "chernoff": 0.03321321002475861,
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": 70,
+   "tv": 0.2065,
+   "tv_exact": "413/2000",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "OR",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "LOG-noisy",
+   "chernoff": null,
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "OR",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "LOG-noisy",
+   "chernoff": 0.03321321002475861,
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "n_alpha": 70,
+   "tv": 0.2065,
+   "tv_exact": "413/2000",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "ADD",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "PAIR-noisy (projected)",
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.56875,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "AND",
+    "OR"
+   ]
+  },
+  {
+   "channel": "PAIR-noisy (projected)",
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.3896484375,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "AND",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "PAIR-noisy (projected)",
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.56875,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "AND",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "PAIR-noisy (projected)",
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.1791015625,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "OR",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "PAIR-noisy (projected)",
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.0,
+   "separating_projections": [],
+   "verdict": "not separable",
+   "worlds": [
+    "OR",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "PAIR-noisy (projected)",
+   "design": "GATED-A",
+   "design_assigned": false,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.1791015625,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "ADD",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "SNAP-ideal",
+   "chernoff": 0.5753641449035615,
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 6,
+   "tv": 0.4375,
+   "tv_exact": "7/16",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "OR"
+   ]
+  },
+  {
+   "channel": "SNAP-ideal",
+   "chernoff": 0.34117075740276714,
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 12,
+   "tv": 0.2890625,
+   "tv_exact": "37/128",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "SNAP-ideal",
+   "chernoff": 1.0678406300013559,
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 4,
+   "tv": 0.65625,
+   "tv_exact": "21/32",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "SNAP-ideal",
+   "chernoff": 0.030138554498287198,
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 77,
+   "tv": 0.1484375,
+   "tv_exact": "19/128",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "OR",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "SNAP-ideal",
+   "chernoff": 0.2468600779315255,
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 14,
+   "tv": 0.21875,
+   "tv_exact": "7/32",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "OR",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "SNAP-ideal",
+   "chernoff": 0.2501268442365348,
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 11,
+   "tv": 0.3671875,
+   "tv_exact": "47/128",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "ADD",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "LOG-ideal",
+   "chernoff": 0.08245800835199447,
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 28,
+   "tv": 0.375,
+   "tv_exact": "3/8",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "OR"
+   ]
+  },
+  {
+   "channel": "LOG-ideal",
+   "chernoff": 0.03033989730884059,
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 77,
+   "tv": 0.21875,
+   "tv_exact": "7/32",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "LOG-ideal",
+   "chernoff": 0.19158905794539074,
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 13,
+   "tv": 0.5625,
+   "tv_exact": "9/16",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "LOG-ideal",
+   "chernoff": 0.013063773482455375,
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 177,
+   "tv": 0.15625,
+   "tv_exact": "5/32",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "OR",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "LOG-ideal",
+   "chernoff": 0.01997016953458619,
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 116,
+   "tv": 0.1875,
+   "tv_exact": "3/16",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "OR",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "LOG-ideal",
+   "chernoff": 0.06565949561754685,
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 36,
+   "tv": 0.34375,
+   "tv_exact": "11/32",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "ADD",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "PAIR-ideal (projected)",
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.4375,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "AND",
+    "OR"
+   ]
+  },
+  {
+   "channel": "PAIR-ideal (projected)",
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.2890625,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "AND",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "PAIR-ideal (projected)",
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.65625,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "AND",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "PAIR-ideal (projected)",
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.1484375,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "OR",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "PAIR-ideal (projected)",
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.21875,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "OR",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "PAIR-ideal (projected)",
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.3671875,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "ADD",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "SNAP-noisy",
+   "chernoff": 0.06507790920936017,
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 36,
+   "tv": 0.30625,
+   "tv_exact": "49/160",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "OR"
+   ]
+  },
+  {
+   "channel": "SNAP-noisy",
+   "chernoff": 0.027900201039283895,
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 83,
+   "tv": 0.20234375,
+   "tv_exact": "259/1280",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "SNAP-noisy",
+   "chernoff": 0.1433120347575086,
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 17,
+   "tv": 0.459375,
+   "tv_exact": "147/320",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "SNAP-noisy",
+   "chernoff": 0.007532775563235219,
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 306,
+   "tv": 0.10390625,
+   "tv_exact": "133/1280",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "OR",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "SNAP-noisy",
+   "chernoff": 0.02997367998769074,
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 77,
+   "tv": 0.153125,
+   "tv_exact": "49/320",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "OR",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "SNAP-noisy",
+   "chernoff": 0.05265161275370379,
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 44,
+   "tv": 0.25703125,
+   "tv_exact": "329/1280",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "ADD",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "LOG-noisy",
+   "chernoff": 0.04290105875179976,
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 54,
+   "tv": 0.2625,
+   "tv_exact": "21/80",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "OR"
+   ]
+  },
+  {
+   "channel": "LOG-noisy",
+   "chernoff": 0.014044373323655629,
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 165,
+   "tv": 0.153125,
+   "tv_exact": "49/320",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "LOG-noisy",
+   "chernoff": 0.09905684461732615,
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 24,
+   "tv": 0.39375,
+   "tv_exact": "63/160",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "LOG-noisy",
+   "chernoff": 0.007797609157687894,
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 296,
+   "tv": 0.109375,
+   "tv_exact": "7/64",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "OR",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "LOG-noisy",
+   "chernoff": 0.010972253531282786,
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 210,
+   "tv": 0.13125,
+   "tv_exact": "21/160",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "OR",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "LOG-noisy",
+   "chernoff": 0.037222898754002025,
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 62,
+   "tv": 0.240625,
+   "tv_exact": "77/320",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "ADD",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "PAIR-noisy (projected)",
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.30625,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "AND",
+    "OR"
+   ]
+  },
+  {
+   "channel": "PAIR-noisy (projected)",
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.20234375,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "AND",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "PAIR-noisy (projected)",
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.459375,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "AND",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "PAIR-noisy (projected)",
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.10390625,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "OR",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "PAIR-noisy (projected)",
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.153125,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "OR",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "PAIR-noisy (projected)",
+   "design": "FIXED",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.25703125,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "ADD",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "SNAP-ideal",
+   "chernoff": 0.19162394945626815,
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 23,
+   "tv": 0.2021604938271605,
+   "tv_exact": "131/648",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "OR"
+   ]
+  },
+  {
+   "channel": "SNAP-ideal",
+   "chernoff": 0.09865295200511558,
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 45,
+   "tv": 0.10821759259259259,
+   "tv_exact": "187/1728",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "SNAP-ideal",
+   "chernoff": 0.5698921750255683,
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 8,
+   "tv": 0.4868827160493827,
+   "tv_exact": "631/1296",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "SNAP-ideal",
+   "chernoff": 0.008647243869882507,
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 267,
+   "tv": 0.0939429012345679,
+   "tv_exact": "487/5184",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "OR",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "SNAP-ideal",
+   "chernoff": 0.14506145384005945,
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 22,
+   "tv": 0.2847222222222222,
+   "tv_exact": "41/144",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "OR",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "SNAP-ideal",
+   "chernoff": 0.1643913141924901,
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 17,
+   "tv": 0.3786651234567901,
+   "tv_exact": "1963/5184",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "ADD",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "LOG-ideal",
+   "chernoff": 0.05064373281875503,
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 80,
+   "tv": 0.05555555555555555,
+   "tv_exact": "1/18",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "OR"
+   ]
+  },
+  {
+   "channel": "LOG-ideal",
+   "chernoff": 0.025792754561729067,
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 167,
+   "tv": 0.02854938271604938,
+   "tv_exact": "37/1296",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "LOG-ideal",
+   "chernoff": 0.24933226707691455,
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 16,
+   "tv": 0.22993827160493827,
+   "tv_exact": "149/648",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "LOG-ideal",
+   "chernoff": 0.0030307439824970427,
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 761,
+   "tv": 0.02700617283950617,
+   "tv_exact": "35/1296",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "OR",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "LOG-ideal",
+   "chernoff": 0.15853269482993976,
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 24,
+   "tv": 0.1743827160493827,
+   "tv_exact": "113/648",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "OR",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "LOG-ideal",
+   "chernoff": 0.15853269482994,
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 22,
+   "tv": 0.2013888888888889,
+   "tv_exact": "29/144",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "ADD",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "PAIR-ideal (projected)",
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.2021604938271605,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "AND",
+    "OR"
+   ]
+  },
+  {
+   "channel": "PAIR-ideal (projected)",
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.10821759259259259,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "AND",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "PAIR-ideal (projected)",
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.4868827160493827,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "AND",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "PAIR-ideal (projected)",
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.0939429012345679,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "OR",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "PAIR-ideal (projected)",
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.2847222222222222,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "OR",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "PAIR-ideal (projected)",
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.3786651234567901,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "ADD",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "SNAP-noisy",
+   "chernoff": 0.013447788454898739,
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 172,
+   "tv": 0.14151234567901236,
+   "tv_exact": "917/6480",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "OR"
+   ]
+  },
+  {
+   "channel": "SNAP-noisy",
+   "chernoff": 0.0041382433521152265,
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 557,
+   "tv": 0.07575231481481481,
+   "tv_exact": "1309/17280",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "SNAP-noisy",
+   "chernoff": 0.06889759494467829,
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 34,
+   "tv": 0.3408179012345679,
+   "tv_exact": "4417/12960",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "SNAP-noisy",
+   "chernoff": 0.0026471548733645565,
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 870,
+   "tv": 0.06576003086419753,
+   "tv_exact": "3409/51840",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "OR",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "SNAP-noisy",
+   "chernoff": 0.025294015475345766,
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 92,
+   "tv": 0.19930555555555557,
+   "tv_exact": "287/1440",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "OR",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "SNAP-noisy",
+   "chernoff": 0.04111660616224771,
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 57,
+   "tv": 0.2650655864197531,
+   "tv_exact": "13741/51840",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "ADD",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "LOG-noisy",
+   "chernoff": 0.005676777483404527,
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 407,
+   "tv": 0.03888888888888889,
+   "tv_exact": "7/180",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "OR"
+   ]
+  },
+  {
+   "channel": "LOG-noisy",
+   "chernoff": 0.0017139796712774499,
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 1346,
+   "tv": 0.019984567901234568,
+   "tv_exact": "259/12960",
+   "verdict": "separable",
+   "verdict_at_n": "undetermined at n",
+   "worlds": [
+    "AND",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "LOG-noisy",
+   "chernoff": 0.04384832852281932,
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 53,
+   "tv": 0.1613888888888889,
+   "tv_exact": "581/3600",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "AND",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "LOG-noisy",
+   "chernoff": 0.00117406164598803,
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 1962,
+   "tv": 0.01890432098765432,
+   "tv_exact": "49/2592",
+   "verdict": "separable",
+   "verdict_at_n": "undetermined at n",
+   "worlds": [
+    "OR",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "LOG-noisy",
+   "chernoff": 0.03063741800314111,
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 76,
+   "tv": 0.1233641975308642,
+   "tv_exact": "3997/32400",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "OR",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "LOG-noisy",
+   "chernoff": 0.035164437582482416,
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "n_alpha": 66,
+   "tv": 0.14140432098765432,
+   "tv_exact": "9163/64800",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "ADD",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "PAIR-noisy (projected)",
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.14151234567901236,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "AND",
+    "OR"
+   ]
+  },
+  {
+   "channel": "PAIR-noisy (projected)",
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.07575231481481481,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "AND",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "PAIR-noisy (projected)",
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.3408179012345679,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "AND",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "PAIR-noisy (projected)",
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.06576003086419753,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "OR",
+    "ADD"
+   ]
+  },
+  {
+   "channel": "PAIR-noisy (projected)",
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.19930555555555557,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "OR",
+    "NONE"
+   ]
+  },
+  {
+   "channel": "PAIR-noisy (projected)",
+   "design": "RANDOM",
+   "design_assigned": true,
+   "label": "EXACT-FINITE",
+   "max_tv": 0.2650655864197531,
+   "separating_projections": [
+    "02",
+    "12"
+   ],
+   "verdict": "separable",
+   "worlds": [
+    "ADD",
+    "NONE"
+   ]
+  }
+ ],
+ "feasible_states": {
+  "ADD": [
+   "000",
+   "100",
+   "010",
+   "110",
+   "101",
+   "011",
+   "111"
+  ],
+  "AND": [
+   "000",
+   "100",
+   "010",
+   "110",
+   "111"
+  ],
+  "NONE": [
+   "000",
+   "100",
+   "010",
+   "110",
+   "001",
+   "101",
+   "011",
+   "111"
+  ],
+  "OR": [
+   "000",
+   "100",
+   "010",
+   "110",
+   "101",
+   "011",
+   "111"
+  ]
+ },
+ "n": 1000,
+ "pairwise_support_projections": {
+  "ADD": {
+   "01": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "02": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "12": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "AND": {
+   "01": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "02": [
+    0,
+    1,
+    3
+   ],
+   "12": [
+    0,
+    1,
+    3
+   ]
+  },
+  "NONE": {
+   "01": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "02": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "12": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "OR": {
+   "01": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "02": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "12": [
+    0,
+    1,
+    2,
+    3
+   ]
+  }
+ },
+ "rate": "1/2",
+ "row": "R1 arity vs channel",
+ "summary": {
+  "FIXED | LOG-ideal": {
+   "ADD/NONE": "separable (n_alpha 36)",
+   "AND/ADD": "separable (n_alpha 77)",
+   "AND/NONE": "separable (n_alpha 13)",
+   "AND/OR": "separable (n_alpha 28)",
+   "OR/ADD": "separable (n_alpha 177)",
+   "OR/NONE": "separable (n_alpha 116)"
+  },
+  "FIXED | LOG-noisy": {
+   "ADD/NONE": "separable (n_alpha 62)",
+   "AND/ADD": "separable (n_alpha 165)",
+   "AND/NONE": "separable (n_alpha 24)",
+   "AND/OR": "separable (n_alpha 54)",
+   "OR/ADD": "separable (n_alpha 296)",
+   "OR/NONE": "separable (n_alpha 210)"
+  },
+  "FIXED | PAIR-ideal (projected)": {
+   "ADD/NONE": "separable (max pair tv 0.367)",
+   "AND/ADD": "separable (max pair tv 0.289)",
+   "AND/NONE": "separable (max pair tv 0.656)",
+   "AND/OR": "separable (max pair tv 0.438)",
+   "OR/ADD": "separable (max pair tv 0.148)",
+   "OR/NONE": "separable (max pair tv 0.219)"
+  },
+  "FIXED | PAIR-noisy (projected)": {
+   "ADD/NONE": "separable (max pair tv 0.257)",
+   "AND/ADD": "separable (max pair tv 0.202)",
+   "AND/NONE": "separable (max pair tv 0.459)",
+   "AND/OR": "separable (max pair tv 0.306)",
+   "OR/ADD": "separable (max pair tv 0.104)",
+   "OR/NONE": "separable (max pair tv 0.153)"
+  },
+  "FIXED | SNAP-ideal": {
+   "ADD/NONE": "separable (n_alpha 11)",
+   "AND/ADD": "separable (n_alpha 12)",
+   "AND/NONE": "separable (n_alpha 4)",
+   "AND/OR": "separable (n_alpha 6)",
+   "OR/ADD": "separable (n_alpha 77)",
+   "OR/NONE": "separable (n_alpha 14)"
+  },
+  "FIXED | SNAP-noisy": {
+   "ADD/NONE": "separable (n_alpha 44)",
+   "AND/ADD": "separable (n_alpha 83)",
+   "AND/NONE": "separable (n_alpha 17)",
+   "AND/OR": "separable (n_alpha 36)",
+   "OR/ADD": "separable (n_alpha 306)",
+   "OR/NONE": "separable (n_alpha 77)"
+  },
+  "GATED | LOG-ideal": {
+   "ADD/NONE": "not separable",
+   "AND/ADD": "not separable",
+   "AND/NONE": "not separable",
+   "AND/OR": "not separable",
+   "OR/ADD": "not separable",
+   "OR/NONE": "not separable"
+  },
+  "GATED | LOG-noisy": {
+   "ADD/NONE": "not separable",
+   "AND/ADD": "not separable",
+   "AND/NONE": "not separable",
+   "AND/OR": "not separable",
+   "OR/ADD": "not separable",
+   "OR/NONE": "not separable"
+  },
+  "GATED | PAIR-ideal (projected)": {
+   "ADD/NONE": "not separable",
+   "AND/ADD": "not separable",
+   "AND/NONE": "not separable",
+   "AND/OR": "not separable",
+   "OR/ADD": "not separable",
+   "OR/NONE": "not separable"
+  },
+  "GATED | PAIR-noisy (projected)": {
+   "ADD/NONE": "not separable",
+   "AND/ADD": "not separable",
+   "AND/NONE": "not separable",
+   "AND/OR": "not separable",
+   "OR/ADD": "not separable",
+   "OR/NONE": "not separable"
+  },
+  "GATED | SNAP-ideal": {
+   "ADD/NONE": "not separable",
+   "AND/ADD": "not separable",
+   "AND/NONE": "not separable",
+   "AND/OR": "not separable",
+   "OR/ADD": "not separable",
+   "OR/NONE": "not separable"
+  },
+  "GATED | SNAP-noisy": {
+   "ADD/NONE": "not separable",
+   "AND/ADD": "not separable",
+   "AND/NONE": "not separable",
+   "AND/OR": "not separable",
+   "OR/ADD": "not separable",
+   "OR/NONE": "not separable"
+  },
+  "GATED-A | LOG-ideal": {
+   "ADD/NONE": "separable (n_alpha 44)",
+   "AND/ADD": "separable (n_alpha 8)",
+   "AND/NONE": "separable (n_alpha 4)",
+   "AND/OR": "separable (n_alpha 4)",
+   "OR/ADD": "separable (n_alpha 44)",
+   "OR/NONE": "not separable"
+  },
+  "GATED-A | LOG-noisy": {
+   "ADD/NONE": "separable (n_alpha 70)",
+   "AND/ADD": "separable (n_alpha 24)",
+   "AND/NONE": "separable (n_alpha 10)",
+   "AND/OR": "separable (n_alpha 10)",
+   "OR/ADD": "separable (n_alpha 70)",
+   "OR/NONE": "not separable"
+  },
+  "GATED-A | PAIR-ideal (projected)": {
+   "ADD/NONE": "separable (max pair tv 0.256)",
+   "AND/ADD": "separable (max pair tv 0.557)",
+   "AND/NONE": "separable (max pair tv 0.812)",
+   "AND/OR": "separable (max pair tv 0.812)",
+   "OR/ADD": "separable (max pair tv 0.256)",
+   "OR/NONE": "not separable"
+  },
+  "GATED-A | PAIR-noisy (projected)": {
+   "ADD/NONE": "separable (max pair tv 0.179)",
+   "AND/ADD": "separable (max pair tv 0.390)",
+   "AND/NONE": "separable (max pair tv 0.569)",
+   "AND/OR": "separable (max pair tv 0.569)",
+   "OR/ADD": "separable (max pair tv 0.179)",
+   "OR/NONE": "not separable"
+  },
+  "GATED-A | SNAP-ideal": {
+   "ADD/NONE": "separable (n_alpha 54)",
+   "AND/ADD": "separable (n_alpha 6)",
+   "AND/NONE": "separable (n_alpha 3)",
+   "AND/OR": "separable (n_alpha 3)",
+   "OR/ADD": "separable (n_alpha 54)",
+   "OR/NONE": "not separable"
+  },
+  "GATED-A | SNAP-noisy": {
+   "ADD/NONE": "separable (n_alpha 121)",
+   "AND/ADD": "separable (n_alpha 27)",
+   "AND/NONE": "separable (n_alpha 12)",
+   "AND/OR": "separable (n_alpha 12)",
+   "OR/ADD": "separable (n_alpha 121)",
+   "OR/NONE": "not separable"
+  },
+  "RANDOM | LOG-ideal": {
+   "ADD/NONE": "separable (n_alpha 22)",
+   "AND/ADD": "separable (n_alpha 167)",
+   "AND/NONE": "separable (n_alpha 16)",
+   "AND/OR": "separable (n_alpha 80)",
+   "OR/ADD": "separable (n_alpha 761)",
+   "OR/NONE": "separable (n_alpha 24)"
+  },
+  "RANDOM | LOG-noisy": {
+   "ADD/NONE": "separable (n_alpha 66)",
+   "AND/ADD": "separable (n_alpha 1346)",
+   "AND/NONE": "separable (n_alpha 53)",
+   "AND/OR": "separable (n_alpha 407)",
+   "OR/ADD": "separable (n_alpha 1962)",
+   "OR/NONE": "separable (n_alpha 76)"
+  },
+  "RANDOM | PAIR-ideal (projected)": {
+   "ADD/NONE": "separable (max pair tv 0.379)",
+   "AND/ADD": "separable (max pair tv 0.108)",
+   "AND/NONE": "separable (max pair tv 0.487)",
+   "AND/OR": "separable (max pair tv 0.202)",
+   "OR/ADD": "separable (max pair tv 0.094)",
+   "OR/NONE": "separable (max pair tv 0.285)"
+  },
+  "RANDOM | PAIR-noisy (projected)": {
+   "ADD/NONE": "separable (max pair tv 0.265)",
+   "AND/ADD": "separable (max pair tv 0.076)",
+   "AND/NONE": "separable (max pair tv 0.341)",
+   "AND/OR": "separable (max pair tv 0.142)",
+   "OR/ADD": "separable (max pair tv 0.066)",
+   "OR/NONE": "separable (max pair tv 0.199)"
+  },
+  "RANDOM | SNAP-ideal": {
+   "ADD/NONE": "separable (n_alpha 17)",
+   "AND/ADD": "separable (n_alpha 45)",
+   "AND/NONE": "separable (n_alpha 8)",
+   "AND/OR": "separable (n_alpha 23)",
+   "OR/ADD": "separable (n_alpha 267)",
+   "OR/NONE": "separable (n_alpha 22)"
+  },
+  "RANDOM | SNAP-noisy": {
+   "ADD/NONE": "separable (n_alpha 57)",
+   "AND/ADD": "separable (n_alpha 557)",
+   "AND/NONE": "separable (n_alpha 34)",
+   "AND/OR": "separable (n_alpha 172)",
+   "OR/ADD": "separable (n_alpha 870)",
+   "OR/NONE": "separable (n_alpha 92)"
+  }
+ },
+ "z3_pairwise_support": {
+  "ADD": {
+   "max_mass_on_c_alone_matching_all_pairs": "487/10368",
+   "pairwise_channel_certifies_no_c_alone": false,
+   "true_mass_on_c_alone": "0"
+  },
+  "AND": {
+   "max_mass_on_c_alone_matching_all_pairs": "0",
+   "pairwise_channel_certifies_no_c_alone": true,
+   "true_mass_on_c_alone": "0"
+  },
+  "OR": {
+   "max_mass_on_c_alone_matching_all_pairs": "113/1296",
+   "pairwise_channel_certifies_no_c_alone": false,
+   "true_mass_on_c_alone": "0"
+  },
+  "label": "SOLVER-PROVED-BOUNDED (n = 3 skills, the RANDOM design above; an exact LP optimum)",
+  "z3": "5.5.0"
+ }
+}

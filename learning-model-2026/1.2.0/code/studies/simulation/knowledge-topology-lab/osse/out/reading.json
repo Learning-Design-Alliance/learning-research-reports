@@ -1,0 +1,804 @@
+{
+ "verdicts": {
+  "MAP": "THE MAP PREDICTS THE OSSE: 23 OF 27 CALLED CELLS AS CALLED"
+ },
+ "MAP_AGREE_SHARE": 0.8518518518518519,
+ "right": [
+  "DUR/NOVEL (SEP: RECOVERED)",
+  "DUR/PAIRED (SEP: RECOVERED)",
+  "DUR/INTEG (SEP: RECOVERED)",
+  "DUR/PREPOST (SEP: RECOVERED)",
+  "ROUTE/DELAY (SEP: RECOVERED)",
+  "ROUTE/NOVEL (SEP: RECOVERED)",
+  "ROUTE/PAIRED (SEP: RECOVERED)",
+  "ROUTE/INTEG (SEP: RECOVERED)",
+  "ROUTE/PREPOST (SEP: RECOVERED)",
+  "XFER/LOG (TIE: NOT RECOVERED)",
+  "XFER/DELAY (TIE: NOT RECOVERED)",
+  "XFER/NOVEL (TIE: NOT RECOVERED)",
+  "XFER/PAIRED (TIE: NOT RECOVERED)",
+  "XFER/INTEG (TIE: NOT RECOVERED)",
+  "XFER/PREPOST (SEP: RECOVERED)",
+  "PRE-DIR/LOG (TIE: NOT RECOVERED)",
+  "PRE-DIR/DELAY (TIE: NOT RECOVERED)",
+  "PRE-DIR/NOVEL (TIE: NOT RECOVERED)",
+  "PRE-DIR/PAIRED (TIE: NOT RECOVERED)",
+  "PRE-GATE/LOG (TIE: NOT RECOVERED)",
+  "PRE-GATE/DELAY (TIE: NOT RECOVERED)",
+  "PRE-GATE/NOVEL (TIE: NOT RECOVERED)",
+  "PRE-GATE/PAIRED (TIE: NOT RECOVERED)"
+ ],
+ "wrong": [
+  "DUR/LOG (TIE: RECOVERED)",
+  "ROUTE/LOG (TIE: RECOVERED)",
+  "PRE-DIR/ORDER (SEP: NOT RECOVERED)",
+  "PRE-GATE/ORDER (SEP: NOT RECOVERED)"
+ ],
+ "cells": {
+  "DUR": {
+   "LOG": {
+    "verdict": "RECOVERED: LOG SEPARATES DUR FROM ITS TWIN AT N 1500 (n* 569 [427, 779])",
+    "margin": 12.844432153583229,
+    "margin_90": [
+     7.257283450003275,
+     19.731113263197596
+    ],
+    "lambda": 21.168163259317897,
+    "nstar": 568.9423600088397,
+    "nstar_90": [
+     426.8782693382184,
+     779.3710351046188
+    ]
+   },
+   "DELAY": {
+    "verdict": "RECOVERED: DELAY SEPARATES DUR FROM ITS TWIN AT N 1500 (n* 526 [405, 729])",
+    "margin": 14.552326276034398,
+    "margin_90": [
+     8.294086619212816,
+     21.23946540994947
+    ],
+    "lambda": 22.834682347942014,
+    "nstar": 525.5654924355732,
+    "nstar_90": [
+     404.74290432042056,
+     729.3148678688598
+    ]
+   },
+   "NOVEL": {
+    "verdict": "RECOVERED: NOVEL SEPARATES DUR FROM ITS TWIN AT N 1500 (n* 228 [196, 259])",
+    "margin": 43.680674485446104,
+    "margin_90": [
+     37.52246918030515,
+     52.25536398299213
+    ],
+    "lambda": 51.96303055735372,
+    "nstar": 228.47655747686653,
+    "nstar_90": [
+     195.88125569697564,
+     259.4874750912226
+    ]
+   },
+   "PAIRED": {
+    "verdict": "RECOVERED: PAIRED SEPARATES DUR FROM ITS TWIN AT N 1500 (n* 269 [217, 311])",
+    "margin": 35.865382969408934,
+    "margin_90": [
+     30.037367907278497,
+     46.37757538137858
+    ],
+    "lambda": 44.1891140751436,
+    "nstar": 269.3239051412713,
+    "nstar_90": [
+     217.11350280041802,
+     310.75383479605443
+    ]
+   },
+   "INTEG": {
+    "verdict": "RECOVERED: INTEG SEPARATES DUR FROM ITS TWIN AT N 1500 (n* 673 [513, 929])",
+    "margin": 9.656959337606375,
+    "margin_90": [
+     4.824845544181451,
+     15.110256018807423
+    ],
+    "lambda": 17.93931540951399,
+    "nstar": 672.5358119147016,
+    "nstar_90": [
+     512.7937590821384,
+     928.9540712834918
+    ]
+   },
+   "PREPOST": {
+    "verdict": "RECOVERED: PREPOST SEPARATES DUR FROM ITS TWIN AT N 1500 (n* 349 [278, 449])",
+    "margin": 25.898308193230015,
+    "margin_90": [
+     18.35051530153209,
+     34.50196388732222
+    ],
+    "lambda": 34.22203929896468,
+    "nstar": 348.8675114572654,
+    "nstar_90": [
+     277.9943708655511,
+     449.3729543441448
+    ]
+   }
+  },
+  "ROUTE": {
+   "LOG": {
+    "verdict": "RECOVERED: LOG SEPARATES ROUTE FROM ITS TWIN AT N 1500 (n* 535 [339, 1031])",
+    "margin": 14.159827537913833,
+    "margin_90": [
+     3.574083623576733,
+     26.909136438972777
+    ],
+    "lambda": 22.4835586436485,
+    "nstar": 534.9383270242549,
+    "nstar_90": [
+     338.7218413238592,
+     1030.6731291554656
+    ]
+   },
+   "DELAY": {
+    "verdict": "RECOVERED: DELAY SEPARATES ROUTE FROM ITS TWIN AT N 1500 (n* 169 [124, 249])",
+    "margin": 61.7031040433378,
+    "margin_90": [
+     39.48933115837277,
+     87.080786603356
+    ],
+    "lambda": 69.98546011524542,
+    "nstar": 169.2733029140347,
+    "nstar_90": [
+     124.02122765588165,
+     248.70597240502676
+    ]
+   },
+   "NOVEL": {
+    "verdict": "RECOVERED: NOVEL SEPARATES ROUTE FROM ITS TWIN AT N 1500 (n* 149 [120, 179])",
+    "margin": 70.95810859981803,
+    "margin_90": [
+     58.0895853020873,
+     90.59206495487146
+    ],
+    "lambda": 79.24046467172565,
+    "nstar": 149.39403071933654,
+    "nstar_90": [
+     119.5975221607626,
+     178.54972392659542
+    ]
+   },
+   "PAIRED": {
+    "verdict": "RECOVERED: PAIRED SEPARATES ROUTE FROM ITS TWIN AT N 1500 (n* 180 [142, 220])",
+    "margin": 57.50453906427008,
+    "margin_90": [
+     45.725076595818344,
+     75.00332312236488
+    ],
+    "lambda": 65.82827017000474,
+    "nstar": 180.14810003465956,
+    "nstar_90": [
+     142.09994878198478,
+     219.75780445121882
+    ]
+   },
+   "INTEG": {
+    "verdict": "RECOVERED: INTEG SEPARATES ROUTE FROM ITS TWIN AT N 1500 (n* 419 [301, 634])",
+    "margin": 20.235361116650097,
+    "margin_90": [
+     10.719257338319341,
+     31.277416737137898
+    ],
+    "lambda": 28.517717188557715,
+    "nstar": 419.21371084394514,
+    "nstar_90": [
+     300.9049958465027,
+     634.0603903540244
+    ]
+   },
+   "PREPOST": {
+    "verdict": "RECOVERED: PREPOST SEPARATES ROUTE FROM ITS TWIN AT N 1500 (n* 94 [79, 105])",
+    "margin": 118.01643122240206,
+    "margin_90": [
+     103.89754734306752,
+     140.92879867235504
+    ],
+    "lambda": 126.34016232813673,
+    "nstar": 93.53881917727661,
+    "nstar_90": [
+     79.13345881159793,
+     105.35722008115681
+    ]
+   }
+  },
+  "XFER": {
+   "LOG": {
+    "verdict": "NOT RECOVERED: LOG TIES XFER WITH ITS TWIN AT N 1500",
+    "margin": -8.428018295664616,
+    "margin_90": [
+     -8.619654642513817,
+     -7.361231997250411
+    ],
+    "lambda": -0.10428718992994918,
+    "nstar": Infinity,
+    "nstar_90": [
+     24143.975541741594,
+     1000000000000.0
+    ]
+   },
+   "DELAY": {
+    "verdict": "NOT RECOVERED: DELAY TIES XFER WITH ITS TWIN AT N 1500",
+    "margin": -8.55094748418319,
+    "margin_90": [
+     -8.587997217080726,
+     -7.9173833290700655
+    ],
+    "lambda": -0.26859141227557615,
+    "nstar": Infinity,
+    "nstar_90": [
+     1000000000000.0,
+     1000000000000.0
+    ]
+   },
+   "NOVEL": {
+    "verdict": "NOT RECOVERED: NOVEL TIES XFER WITH ITS TWIN AT N 1500",
+    "margin": -8.537090885875406,
+    "margin_90": [
+     -8.568474093197125,
+     -8.008032156657672
+    ],
+    "lambda": -0.25473481396779224,
+    "nstar": Infinity,
+    "nstar_90": [
+     1000000000000.0,
+     1000000000000.0
+    ]
+   },
+   "PAIRED": {
+    "verdict": "NOT RECOVERED: PAIRED TIES XFER WITH ITS TWIN AT N 1500",
+    "margin": -8.67468330558176,
+    "margin_90": [
+     -8.672195782761017,
+     -7.973857937999456
+    ],
+    "lambda": -0.350952199847094,
+    "nstar": Infinity,
+    "nstar_90": [
+     1000000000000.0,
+     1000000000000.0
+    ]
+   },
+   "INTEG": {
+    "verdict": "NOT RECOVERED: INTEG TIES XFER WITH ITS TWIN AT N 1500",
+    "margin": -6.249663844128106,
+    "margin_90": [
+     -6.761440122257787,
+     -5.315712878159178
+    ],
+    "lambda": 2.0326922277795085,
+    "nstar": 7362.0030732936375,
+    "nstar_90": [
+     4647.69234022918,
+     10826.83359408499
+    ]
+   },
+   "PREPOST": {
+    "verdict": "RECOVERED: PREPOST SEPARATES XFER FROM ITS TWIN AT N 1500 (n* 41 [37, 45])",
+    "margin": 279.12123928504946,
+    "margin_90": [
+     250.91066526422483,
+     310.21111150052286
+    ],
+    "lambda": 287.44497039078414,
+    "nstar": 41.026193225096556,
+    "nstar_90": [
+     37.015946079827124,
+     45.49896563359133
+    ]
+   }
+  },
+  "PRE-DIR": {
+   "LOG": {
+    "verdict": "NOT RECOVERED: LOG TIES PRE-DIR WITH ITS TWIN AT N 1500",
+    "margin": -6.3355675591678775,
+    "margin_90": [
+     -7.389970880369764,
+     -3.6536577049489516
+    ],
+    "lambda": 1.9881635465667888,
+    "nstar": 7779.915159690375,
+    "nstar_90": [
+     2806.3702496240326,
+     25656.428218173838
+    ]
+   },
+   "DELAY": {
+    "verdict": "NOT RECOVERED: DELAY TIES PRE-DIR WITH ITS TWIN AT N 1500",
+    "margin": -6.768037438094835,
+    "margin_90": [
+     -7.524760019245572,
+     -4.343075696247423
+    ],
+    "lambda": 1.5556936676398319,
+    "nstar": 10892.893645003502,
+    "nstar_90": [
+     3358.26433975097,
+     36326.85733782335
+    ]
+   },
+   "NOVEL": {
+    "verdict": "NOT RECOVERED: NOVEL TIES PRE-DIR WITH ITS TWIN AT N 1500",
+    "margin": -5.931274637190235,
+    "margin_90": [
+     -7.030331711201713,
+     -3.6814540678332355
+    ],
+    "lambda": 2.3924564685444314,
+    "nstar": 6139.642002511858,
+    "nstar_90": [
+     2825.0890304255354,
+     14383.477791207157
+    ]
+   },
+   "PAIRED": {
+    "verdict": "NOT RECOVERED: PAIRED TIES PRE-DIR WITH ITS TWIN AT N 1500",
+    "margin": -5.95087199577949,
+    "margin_90": [
+     -6.904418854044054,
+     -3.3096432616220097
+    ],
+    "lambda": 2.4463218468800427,
+    "nstar": 6203.035835021432,
+    "nstar_90": [
+     2593.684186930566,
+     12465.921003387466
+    ]
+   },
+   "INTEG": {
+    "verdict": "NOT RECOVERED: INTEG TIES PRE-DIR WITH ITS TWIN AT N 1500",
+    "margin": -6.168305596269747,
+    "margin_90": [
+     -7.215371319711589,
+     -3.9839198545832772
+    ],
+    "lambda": 2.114050475637868,
+    "nstar": 7005.597182526468,
+    "nstar_90": [
+     3046.177420156534,
+     18585.372438340153
+    ]
+   },
+   "PREPOST": {
+    "verdict": "NOT RECOVERED: PREPOST TIES PRE-DIR WITH ITS TWIN AT N 1500",
+    "margin": -5.042447982486117,
+    "margin_90": [
+     -6.049289632525171,
+     -2.8649344724774255
+    ],
+    "lambda": 3.3547458601734164,
+    "nstar": 4195.139043669246,
+    "nstar_90": [
+     2362.2532368515463,
+     6542.2922245815
+    ]
+   },
+   "ORDER": {
+    "verdict": "NOT RECOVERED: ORDER TIES PRE-DIR WITH ITS TWIN AT N 1500",
+    "margin": -7.301849243478684,
+    "margin_90": [
+     -7.665557251331048,
+     -5.536572747184697
+    ],
+    "lambda": 1.2185797036605694,
+    "nstar": 21522.940200780486,
+    "nstar_90": [
+     5091.620920605776,
+     64232.19556492829
+    ]
+   }
+  },
+  "PRE-GATE": {
+   "LOG": {
+    "verdict": "NOT RECOVERED: LOG TIES PRE-GATE WITH ITS TWIN AT N 1500",
+    "margin": -8.769060934866229,
+    "margin_90": [
+     -8.788837659749888,
+     -8.671535438518577
+    ],
+    "lambda": -0.44532982913156177,
+    "nstar": Infinity,
+    "nstar_90": [
+     1000000000000.0,
+     1000000000000.0
+    ]
+   },
+   "DELAY": {
+    "verdict": "NOT RECOVERED: DELAY TIES PRE-GATE WITH ITS TWIN AT N 1500",
+    "margin": -8.659361071653798,
+    "margin_90": [
+     -8.677337206050282,
+     -8.596264116928316
+    ],
+    "lambda": -0.37700499974618445,
+    "nstar": Infinity,
+    "nstar_90": [
+     1000000000000.0,
+     1000000000000.0
+    ]
+   },
+   "NOVEL": {
+    "verdict": "NOT RECOVERED: NOVEL TIES PRE-GATE WITH ITS TWIN AT N 1500",
+    "margin": -8.64870899356,
+    "margin_90": [
+     -8.669425296950791,
+     -8.574032896369832
+    ],
+    "lambda": -0.3663529216523844,
+    "nstar": Infinity,
+    "nstar_90": [
+     1000000000000.0,
+     1000000000000.0
+    ]
+   },
+   "PAIRED": {
+    "verdict": "NOT RECOVERED: PAIRED TIES PRE-GATE WITH ITS TWIN AT N 1500",
+    "margin": -8.773919886434133,
+    "margin_90": [
+     -8.795715691049878,
+     -8.70347886052213
+    ],
+    "lambda": -0.45018878069946633,
+    "nstar": Infinity,
+    "nstar_90": [
+     1000000000000.0,
+     1000000000000.0
+    ]
+   },
+   "INTEG": {
+    "verdict": "NOT RECOVERED: INTEG TIES PRE-GATE WITH ITS TWIN AT N 1500",
+    "margin": -8.659646232520146,
+    "margin_90": [
+     -8.67927323969937,
+     -8.599362776538813
+    ],
+    "lambda": -0.3772901606125318,
+    "nstar": Infinity,
+    "nstar_90": [
+     1000000000000.0,
+     1000000000000.0
+    ]
+   },
+   "PREPOST": {
+    "verdict": "NOT RECOVERED: PREPOST TIES PRE-GATE WITH ITS TWIN AT N 1500",
+    "margin": -8.748131188722043,
+    "margin_90": [
+     -8.804896113409049,
+     -8.594783117991492
+    ],
+    "lambda": -0.42440008298737675,
+    "nstar": Infinity,
+    "nstar_90": [
+     1000000000000.0,
+     1000000000000.0
+    ]
+   },
+   "ORDER": {
+    "verdict": "NOT RECOVERED: ORDER TIES PRE-GATE WITH ITS TWIN AT N 1500",
+    "margin": -8.979733402959067,
+    "margin_90": [
+     -9.005989441697746,
+     -7.713966705699285
+    ],
+    "lambda": -0.4593044558198123,
+    "nstar": Infinity,
+    "nstar_90": [
+     87280.06470261874,
+     1000000000000.0
+    ]
+   }
+  }
+ },
+ "cheapest": {
+  "DUR": "CHEAPEST FOR DUR: NOVEL OR PAIRED (n* intervals overlap: 228 [196, 259] and 269 [217, 311])",
+  "ROUTE": "CHEAPEST FOR ROUTE: PREPOST (n* 94 [79, 105])",
+  "XFER": "CHEAPEST FOR XFER: PREPOST (n* 41 [37, 45])",
+  "PRE-DIR": "NO DESIGN RECOVERS PRE-DIR AT N 1500",
+  "PRE-GATE": "NO DESIGN RECOVERS PRE-GATE AT N 1500"
+ },
+ "static_misfit": {
+  "DUR": {
+   "LOG": {
+    "call": "NOT RECOVERED",
+    "margin": -8.823731105734666,
+    "margin_90": [
+     -8.823731105734666,
+     -8.823731105734666
+    ]
+   },
+   "DELAY": {
+    "call": "RECOVERED",
+    "margin": 156.26090693890873,
+    "margin_90": [
+     123.76752436223104,
+     199.533176111033
+    ]
+   },
+   "NOVEL": {
+    "call": "RECOVERED",
+    "margin": 31.49293054539345,
+    "margin_90": [
+     24.338938839496766,
+     41.616126618911984
+    ]
+   },
+   "PAIRED": {
+    "call": "RECOVERED",
+    "margin": 23.0014550855255,
+    "margin_90": [
+     16.838867639383928,
+     32.81753238741569
+    ]
+   },
+   "INTEG": {
+    "call": "RECOVERED",
+    "margin": 33.062216639228986,
+    "margin_90": [
+     28.30544796248056,
+     38.33548737482665
+    ]
+   },
+   "PREPOST": {
+    "call": "RECOVERED",
+    "margin": 37.978410259769085,
+    "margin_90": [
+     28.338452469237943,
+     51.191669610002684
+    ]
+   }
+  },
+  "ROUTE": {
+   "LOG": {
+    "call": "NOT RECOVERED",
+    "margin": -8.823731105734666,
+    "margin_90": [
+     -8.823731105734666,
+     -8.823731105734666
+    ]
+   },
+   "DELAY": {
+    "call": "RECOVERED",
+    "margin": 150.57129559523787,
+    "margin_90": [
+     119.54506530951218,
+     188.31665273623736
+    ]
+   },
+   "NOVEL": {
+    "call": "RECOVERED",
+    "margin": 34.560740967352736,
+    "margin_90": [
+     25.634571935402956,
+     46.22797113862179
+    ]
+   },
+   "PAIRED": {
+    "call": "RECOVERED",
+    "margin": 26.790990886003193,
+    "margin_90": [
+     18.614361840924385,
+     37.01239731789833
+    ]
+   },
+   "INTEG": {
+    "call": "RECOVERED",
+    "margin": 34.210622078045404,
+    "margin_90": [
+     31.10459761835384,
+     38.85617876367124
+    ]
+   },
+   "PREPOST": {
+    "call": "RECOVERED",
+    "margin": 34.66782677123104,
+    "margin_90": [
+     25.32843502434902,
+     46.37350727422092
+    ]
+   }
+  },
+  "XFER": {
+   "LOG": {
+    "call": "NOT RECOVERED",
+    "margin": -8.823731105734666,
+    "margin_90": [
+     -8.823731105734666,
+     -8.823731105734666
+    ]
+   },
+   "DELAY": {
+    "call": "RECOVERED",
+    "margin": 363.1972483677176,
+    "margin_90": [
+     326.6835032047357,
+     406.37724125349934
+    ]
+   },
+   "NOVEL": {
+    "call": "RECOVERED",
+    "margin": 42.73617113173121,
+    "margin_90": [
+     35.886816475362934,
+     52.3687712269021
+    ]
+   },
+   "PAIRED": {
+    "call": "RECOVERED",
+    "margin": 30.89231575971712,
+    "margin_90": [
+     24.433412648564342,
+     39.578380437906006
+    ]
+   },
+   "INTEG": {
+    "call": "RECOVERED",
+    "margin": 173.70381545909498,
+    "margin_90": [
+     160.4272089420495,
+     188.82378834347418
+    ]
+   },
+   "PREPOST": {
+    "call": "RECOVERED",
+    "margin": 59.11911762504808,
+    "margin_90": [
+     52.23937303031529,
+     69.32000452423146
+    ]
+   }
+  },
+  "PRE-DIR": {
+   "LOG": {
+    "call": "NOT RECOVERED",
+    "margin": -8.823731105734666,
+    "margin_90": [
+     -8.823731105734666,
+     -8.823731105734666
+    ]
+   },
+   "DELAY": {
+    "call": "RECOVERED",
+    "margin": 212.43128004059105,
+    "margin_90": [
+     186.0698954096506,
+     240.12184716893
+    ]
+   },
+   "NOVEL": {
+    "call": "RECOVERED",
+    "margin": 32.68298218774232,
+    "margin_90": [
+     27.975358653010886,
+     40.83489009097692
+    ]
+   },
+   "PAIRED": {
+    "call": "RECOVERED",
+    "margin": 18.057491783230084,
+    "margin_90": [
+     14.22938990181666,
+     25.695255473882305
+    ]
+   },
+   "INTEG": {
+    "call": "RECOVERED",
+    "margin": 203.18653161418848,
+    "margin_90": [
+     196.49072452875615,
+     212.92534980007
+    ]
+   },
+   "PREPOST": {
+    "call": "RECOVERED",
+    "margin": 23.017322295032912,
+    "margin_90": [
+     19.090747223858543,
+     29.75161663425739
+    ]
+   },
+   "ORDER": {
+    "call": "NOT RECOVERED",
+    "margin": -9.520428947139253,
+    "margin_90": [
+     -9.520428947139253,
+     -9.520428947139253
+    ]
+   }
+  },
+  "PRE-GATE": {
+   "LOG": {
+    "call": "NOT RECOVERED",
+    "margin": -8.823731105734666,
+    "margin_90": [
+     -8.823731105734666,
+     -8.823731105734666
+    ]
+   },
+   "DELAY": {
+    "call": "RECOVERED",
+    "margin": 434.8534595223777,
+    "margin_90": [
+     354.4987931093442,
+     528.967068520149
+    ]
+   },
+   "NOVEL": {
+    "call": "RECOVERED",
+    "margin": 99.65767316230581,
+    "margin_90": [
+     87.82343593770194,
+     118.7182257914292
+    ]
+   },
+   "PAIRED": {
+    "call": "RECOVERED",
+    "margin": 73.02625289591859,
+    "margin_90": [
+     63.07505668407816,
+     92.28642003889749
+    ]
+   },
+   "INTEG": {
+    "call": "RECOVERED",
+    "margin": 193.28573854377578,
+    "margin_90": [
+     183.56739865985506,
+     205.56497582314546
+    ]
+   },
+   "PREPOST": {
+    "call": "RECOVERED",
+    "margin": 108.5381436092291,
+    "margin_90": [
+     94.99068849612132,
+     125.27770555700106
+    ]
+   },
+   "ORDER": {
+    "call": "NOT RECOVERED",
+    "margin": -9.520428947139253,
+    "margin_90": [
+     -9.520428947139253,
+     -9.520428947139253
+    ]
+   }
+  }
+ },
+ "targets": {
+  "DUR": {
+   "A": 0.4529484212398529,
+   "B": 0.3562120497226715,
+   "gap": 0.0967363715171814,
+   "margin": 0.05
+  },
+  "ROUTE": {
+   "A": 0.40962517261505127,
+   "B": 0.5480944514274597,
+   "gap": 0.13846927881240845,
+   "margin": 0.05
+  },
+  "XFER": {
+   "A": 0.09475574642419815,
+   "B": -0.0031532931607216597,
+   "gap": 0.09790903958491981,
+   "margin": 0.02
+  },
+  "PRE-DIR": {
+   "A": 1.0,
+   "B": 0.0,
+   "gap": 1.0,
+   "margin": 0.5
+  },
+  "PRE-GATE": {
+   "A": 1.0,
+   "B": 0.0,
+   "gap": 1.0,
+   "margin": 0.5
+  }
+ }
+}

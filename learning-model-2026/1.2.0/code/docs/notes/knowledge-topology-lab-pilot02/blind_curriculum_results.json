@@ -1,0 +1,20 @@
+[
+  {
+    "n": 4,
+    "word": "ABCDABCADBAC",
+    "length": 12,
+    "exhaustive_infeasible_length": 11,
+    "all_worlds": 485,
+    "worst": 12,
+    "mean": 5.808247422680412
+  },
+  {
+    "n": 5,
+    "word": "BDCAEBDCABECDBAECBD",
+    "length": 19,
+    "exhaustive_infeasible_length": 18,
+    "all_worlds": 59386,
+    "worst": 19,
+    "mean": 7.407890748661301
+  }
+]

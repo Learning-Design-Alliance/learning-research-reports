@@ -1,0 +1,83 @@
+[
+  {
+    "p": 1.0,
+    "d": 0.0,
+    "forgetting": "legal",
+    "n": 3,
+    "budget": 5,
+    "worlds": 22,
+    "oracle_state_and_topology": 1.0,
+    "unknown_topology_full_state_feedback": 0.9545454545454546,
+    "known_topology_noisy_target_feedback": 0.9999999999999999,
+    "unknown_topology_noisy_target_feedback": 0.9368181818181818,
+    "optimal_blind": 0.9090909090909088,
+    "blind_word": [
+      0,
+      1,
+      2,
+      0,
+      1
+    ],
+    "random_feedback_control": 0.9090909090909088,
+    "nodes": {
+      "full": 1807,
+      "noisy": 9331,
+      "known": 205282,
+      "uninformative": 9331
+    }
+  },
+  {
+    "p": 0.8,
+    "d": 0.0,
+    "forgetting": "legal",
+    "n": 3,
+    "budget": 5,
+    "worlds": 22,
+    "oracle_state_and_topology": 0.9420800000000003,
+    "unknown_topology_full_state_feedback": 0.705629090909091,
+    "known_topology_noisy_target_feedback": 0.8703628683636363,
+    "unknown_topology_noisy_target_feedback": 0.6383142749090911,
+    "optimal_blind": 0.5362036363636364,
+    "blind_word": [
+      0,
+      1,
+      2,
+      0,
+      1
+    ],
+    "random_feedback_control": 0.5362036363636364,
+    "nodes": {
+      "full": 4627,
+      "noisy": 9331,
+      "known": 205282,
+      "uninformative": 9331
+    }
+  },
+  {
+    "p": 0.8,
+    "d": 0.15,
+    "forgetting": "cascade",
+    "n": 3,
+    "budget": 5,
+    "worlds": 22,
+    "oracle_state_and_topology": 0.6350926120727272,
+    "unknown_topology_full_state_feedback": 0.4361972212363637,
+    "known_topology_noisy_target_feedback": 0.5414420506747871,
+    "unknown_topology_noisy_target_feedback": 0.36696342748224187,
+    "optimal_blind": 0.30376703825454554,
+    "blind_word": [
+      0,
+      2,
+      1,
+      0,
+      2
+    ],
+    "random_feedback_control": 0.30376703825454554,
+    "nodes": {
+      "full": 48409,
+      "noisy": 9331,
+      "known": 205282,
+      "uninformative": 9331
+    }
+  }
+]

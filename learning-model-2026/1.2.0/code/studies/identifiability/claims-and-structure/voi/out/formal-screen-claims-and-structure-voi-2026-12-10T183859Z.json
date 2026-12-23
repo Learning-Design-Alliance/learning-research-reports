@@ -1,0 +1,293 @@
+{
+ "schema": 1,
+ "search_id": "claims-and-structure-voi",
+ "question": "Do FAC and its reparameterised reversal share one law under a gated log (and not under a varying order); are the VoI verdict regions signed, disjoint and reachable; is the block simulation the pilot's row-counting model; does the derangement keep its family; is regret non-negative?",
+ "search_ref": "studies/identifiability/claims-and-structure/voi/voi.py",
+ "posthoc": false,
+ "inputs_matched": null,
+ "candidates": [
+  {
+   "candidate": "2b DIRECTION MATTERS in FAC2 (LOG-C)",
+   "setting": {
+    "bar": 0.01
+   },
+   "call": "DEPENDS",
+   "depends_on": [
+    "rev_lo [0.000, 0.080] straddles >= 0.01"
+   ],
+   "label": "ILLUSTRATIVE",
+   "predicted": {
+    "rev_lo": [
+     0.0,
+     0.08
+    ]
+   },
+   "err": {},
+   "invariants_pass": null,
+   "note": "hand estimates from the response model (one swap in ~8 adjacent pairs per learner at theta 0; a missed parent moves B's logit by up to 1.64); no world of this study run"
+  },
+  {
+   "candidate": "2b DIRECTION MATTERS in GATE (LOG-C)",
+   "setting": {
+    "bar": 0.01
+   },
+   "call": "DEPENDS",
+   "depends_on": [
+    "rev_lo [0.000, 0.100] straddles >= 0.01"
+   ],
+   "label": "ILLUSTRATIVE",
+   "predicted": {
+    "rev_lo": [
+     0.0,
+     0.1
+    ]
+   },
+   "err": {},
+   "invariants_pass": null,
+   "note": "hand estimates from the response model (one swap in ~8 adjacent pairs per learner at theta 0; a missed parent moves B's logit by up to 1.64); no world of this study run"
+  },
+  {
+   "candidate": "4 DIRECTION MATTERS in FAC2 (LOG-C)",
+   "setting": {
+    "bar": 0.01
+   },
+   "call": "DEPENDS",
+   "depends_on": [
+    "rev_lo [0.005, 0.100] straddles >= 0.01"
+   ],
+   "label": "ILLUSTRATIVE",
+   "predicted": {
+    "rev_lo": [
+     0.005,
+     0.1
+    ]
+   },
+   "err": {},
+   "invariants_pass": null,
+   "note": "hand estimates from the response model (one swap in ~8 adjacent pairs per learner at theta 0; a missed parent moves B's logit by up to 1.64); no world of this study run"
+  },
+  {
+   "candidate": "1 CO-VARIATION SUFFICES in FAC2 (LOG-C)",
+   "setting": {
+    "bar": 0.01
+   },
+   "call": "FEASIBLE",
+   "label": "ILLUSTRATIVE",
+   "predicted": {
+    "rev_lo": [
+     -0.002,
+     0.0
+    ],
+    "rev_hi": [
+     0.0,
+     0.008
+    ]
+   },
+   "err": {},
+   "invariants_pass": null,
+   "note": "hand estimates from the response model (one swap in ~8 adjacent pairs per learner at theta 0; a missed parent moves B's logit by up to 1.64); no world of this study run"
+  },
+  {
+   "candidate": "2a@SHIFT DIRECTION MATTERS in FAC2 (LOG-C)",
+   "setting": {
+    "bar": 0.01
+   },
+   "call": "DEPENDS",
+   "depends_on": [
+    "rev_lo [0.000, 0.060] straddles >= 0.01"
+   ],
+   "label": "ILLUSTRATIVE",
+   "predicted": {
+    "rev_lo": [
+     0.0,
+     0.06
+    ]
+   },
+   "err": {},
+   "invariants_pass": null,
+   "note": "hand estimates from the response model (one swap in ~8 adjacent pairs per learner at theta 0; a missed parent moves B's logit by up to 1.64); no world of this study run"
+  }
+ ],
+ "flags": [],
+ "invariants": {},
+ "base_readouts": {},
+ "lean": {
+  "run": false,
+  "reason": "not needed"
+ },
+ "notes": [
+  "Read before the screen: the methods review and README, prereq-by-grain's README and sim, and one timing world (FAC2, seed offset 999: seconds and optimiser iterations only; no loss or VoI printed)."
+ ],
+ "tiers": {
+  "sympy": {
+   "the gated same-law argument": {
+    "gated_B_same_eta": {
+     "difference": "0",
+     "pass": true,
+     "label": "SYMBOLIC",
+     "leaves_out": "modules with several parents (each parent's constant adds the same way)"
+    },
+    "gated_A_same_eta": {
+     "difference": "0",
+     "pass": true,
+     "label": "SYMBOLIC"
+    },
+    "varying_order_breaks_it": {
+     "difference_between_learners_with_c1_c2": "2**(-2*c1 - 2*c2)*gamma*(-3**c1*4**c2 + 3**c2*4**c1)",
+     "pass": true,
+     "label": "SYMBOLIC",
+     "note": "nonzero whenever gamma != 0 and c1 != c2: a log in which some learners meet B before A separates the two worlds"
+    }
+   }
+  },
+  "z3": {
+   "verdict regions": {
+    "matters_suffices_disjoint": {
+     "status": "PROVED",
+     "z3": "unsat",
+     "seconds": 0.0,
+     "box": {
+      "lo": [
+       -1,
+       1
+      ],
+      "hi": [
+       -1,
+       1
+      ],
+      "bar": [
+       1e-06,
+       0.1
+      ]
+     },
+     "assume": [
+      "lo <= hi"
+     ],
+     "claim": "Not(And(lo >= bar, And(lo > -bar, hi < bar)))",
+     "label": "SOLVER-PROVED"
+    },
+    "matters_beats_disjoint": {
+     "status": "PROVED",
+     "z3": "unsat",
+     "seconds": 0.0,
+     "box": {
+      "lo": [
+       -1,
+       1
+      ],
+      "hi": [
+       -1,
+       1
+      ],
+      "bar": [
+       1e-06,
+       0.1
+      ]
+     },
+     "assume": [
+      "lo <= hi"
+     ],
+     "claim": "Not(And(lo >= bar, hi <= -bar))",
+     "label": "SOLVER-PROVED"
+    },
+    "suffices_beats_disjoint": {
+     "status": "PROVED",
+     "z3": "unsat",
+     "seconds": 0.0,
+     "box": {
+      "lo": [
+       -1,
+       1
+      ],
+      "hi": [
+       -1,
+       1
+      ],
+      "bar": [
+       1e-06,
+       0.1
+      ]
+     },
+     "assume": [
+      "lo <= hi"
+     ],
+     "claim": "Not(And(And(lo > -bar, hi < bar), hi <= -bar))",
+     "label": "SOLVER-PROVED"
+    },
+    "matters_implies_positive": {
+     "status": "PROVED",
+     "z3": "unsat",
+     "seconds": 0.0,
+     "box": {
+      "lo": [
+       -1,
+       1
+      ],
+      "hi": [
+       -1,
+       1
+      ],
+      "bar": [
+       1e-06,
+       0.1
+      ]
+     },
+     "assume": [
+      "lo <= hi"
+     ],
+     "claim": "Implies(lo >= bar, lo > 0)",
+     "label": "SOLVER-PROVED"
+    },
+    "matters_reachable_at_bar": {
+     "status": "PROVED",
+     "witness": "[bar = 1/100, lo = 1/100, hi = 1/100]",
+     "label": "SOLVER-PROVED"
+    },
+    "suffices_reachable_at_bar": {
+     "status": "PROVED",
+     "witness": "[bar = 1/100, hi = 0, lo = 0]",
+     "label": "SOLVER-PROVED"
+    },
+    "beats_reachable_at_bar": {
+     "status": "PROVED",
+     "witness": "[bar = 1/100, hi = -1/100, lo = -1/100]",
+     "label": "SOLVER-PROVED"
+    }
+   }
+  },
+  "hypothesis": {
+   "simulation, derangement, regret": {
+    "block_sim_equals_row_loop": {
+     "pass": true,
+     "examples": 60,
+     "label": "CODE-VERIFIED"
+    },
+    "derangement_keeps_family": {
+     "pass": true,
+     "examples": 200,
+     "label": "CODE-VERIFIED"
+    },
+    "regret_non_negative": {
+     "pass": true,
+     "examples": 40,
+     "label": "CODE-VERIFIED"
+    },
+    "symmetric_graph_is_its_own_reversal": {
+     "pass": true,
+     "examples": 100,
+     "label": "CODE-VERIFIED"
+    }
+   }
+  },
+  "lean": {
+   "none": {
+    "run": false,
+    "reason": "no long argument chain"
+   }
+  }
+ },
+ "written_at": "2026-12-10T18:38:59+00:00",
+ "repo_head": "8c96e13aa791496f70f52ed4d0034ef5688ffac8",
+ "results_read": "none",
+ "calls_sha256": "923d9e37f4a2df3afcd8e0d76f1eff4cec1f535fd9d952b1c95a90bf76bdd649"
+}

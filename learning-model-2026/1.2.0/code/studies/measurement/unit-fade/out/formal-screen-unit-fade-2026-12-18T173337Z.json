@@ -1,0 +1,273 @@
+{
+ "schema": 1,
+ "search_id": "unit-fade",
+ "question": "Does the weight of a learner's own-unit state on first attempts at new items fall with the time since the unit was last practised?",
+ "search_ref": "studies/measurement/unit-fade/fade.py",
+ "posthoc": false,
+ "inputs_matched": true,
+ "candidates": [
+  {
+   "candidate": "FADE in NULL-G (no pass expected)",
+   "setting": {
+    "arm": "NULL-G"
+   },
+   "call": "INFEASIBLE",
+   "because": [
+    "beta_lo [-0.201, -0.120] outside >= 1e-12",
+    "delta_lo [-0.485, -0.432] outside >= 1e-12"
+   ],
+   "depends_on": [],
+   "label": "ILLUSTRATIVE",
+   "predicted": {
+    "beta_lo": [
+     -0.20054902853856776,
+     -0.11978768535751516
+    ],
+    "delta_lo": [
+     -0.48473235083184085,
+     -0.4318985518259807
+    ]
+   },
+   "err": {},
+   "invariants_pass": null,
+   "note": "pilot, 2 spent seeds"
+  },
+  {
+   "candidate": "FADE in NODECAY (no pass expected)",
+   "setting": {
+    "arm": "NODECAY"
+   },
+   "call": "INFEASIBLE",
+   "because": [
+    "delta_lo [-0.351, -0.258] outside >= 1e-12"
+   ],
+   "depends_on": [],
+   "label": "ILLUSTRATIVE",
+   "predicted": {
+    "beta_lo": [
+     0.517682980453751,
+     0.6011446108742649
+    ],
+    "delta_lo": [
+     -0.3509200648016162,
+     -0.2580504749361328
+    ]
+   },
+   "err": {},
+   "invariants_pass": null,
+   "note": "pilot, 2 spent seeds"
+  },
+  {
+   "candidate": "FADE in HET (no pass expected)",
+   "setting": {
+    "arm": "HET"
+   },
+   "call": "INFEASIBLE",
+   "because": [
+    "delta_lo [-0.313, -0.283] outside >= 1e-12"
+   ],
+   "depends_on": [],
+   "label": "ILLUSTRATIVE",
+   "predicted": {
+    "beta_lo": [
+     0.42044086468751274,
+     0.5353276307906475
+    ],
+    "delta_lo": [
+     -0.3125556685625241,
+     -0.28307741192145086
+    ]
+   },
+   "err": {},
+   "invariants_pass": null,
+   "note": "pilot, 2 spent seeds"
+  },
+  {
+   "candidate": "FADE in DECAY-7 (pass expected)",
+   "setting": {
+    "arm": "DECAY-7"
+   },
+   "call": "FEASIBLE",
+   "label": "ILLUSTRATIVE",
+   "predicted": {
+    "beta_lo": [
+     0.39670826193003184,
+     0.4540575327995624
+    ],
+    "delta_lo": [
+     0.7878866389275047,
+     0.8372855731266685
+    ]
+   },
+   "err": {},
+   "invariants_pass": null,
+   "note": "pilot, 2 spent seeds"
+  },
+  {
+   "candidate": "FADE in DECAY-15 (pass expected)",
+   "setting": {
+    "arm": "DECAY-15"
+   },
+   "call": "FEASIBLE",
+   "label": "ILLUSTRATIVE",
+   "predicted": {
+    "beta_lo": [
+     0.4347650638437438,
+     0.5076130504574665
+    ],
+    "delta_lo": [
+     0.6915031664701112,
+     0.7551261133498309
+    ]
+   },
+   "err": {},
+   "invariants_pass": null,
+   "note": "pilot, 2 spent seeds"
+  },
+  {
+   "candidate": "FADE in DECAY-30 (pass expected)",
+   "setting": {
+    "arm": "DECAY-30"
+   },
+   "call": "FEASIBLE",
+   "label": "ILLUSTRATIVE",
+   "predicted": {
+    "beta_lo": [
+     0.4435773395468522,
+     0.5305433970506508
+    ],
+    "delta_lo": [
+     0.6095702727686929,
+     0.6137946437401416
+    ]
+   },
+   "err": {},
+   "invariants_pass": null,
+   "note": "pilot, 2 spent seeds"
+  },
+  {
+   "candidate": "FADE in DECAY-60 (pass expected)",
+   "setting": {
+    "arm": "DECAY-60"
+   },
+   "call": "FEASIBLE",
+   "label": "ILLUSTRATIVE",
+   "predicted": {
+    "beta_lo": [
+     0.46866457020286034,
+     0.5476104354290187
+    ],
+    "delta_lo": [
+     0.2767725428225176,
+     0.4001701129824318
+    ]
+   },
+   "err": {},
+   "invariants_pass": null,
+   "note": "pilot, 2 spent seeds"
+  },
+  {
+   "candidate": "FADE in DECAY-120 (pass expected)",
+   "setting": {
+    "arm": "DECAY-120"
+   },
+   "call": "DEPENDS",
+   "depends_on": [
+    "delta_lo [-0.005, 0.134] straddles >= 1e-12"
+   ],
+   "label": "ILLUSTRATIVE",
+   "predicted": {
+    "beta_lo": [
+     0.4986531634312945,
+     0.5779284799114924
+    ],
+    "delta_lo": [
+     -0.004824506622063851,
+     0.13429055638029846
+    ]
+   },
+   "err": {},
+   "invariants_pass": null,
+   "note": "pilot, 2 spent seeds"
+  }
+ ],
+ "flags": [],
+ "invariants": {},
+ "base_readouts": {},
+ "lean": {
+  "dir": null,
+  "claims": {},
+  "lake_build": "not run",
+  "reason": "no Lean toolchain on PATH (optional: the screen runs without it)"
+ },
+ "notes": [
+  "No candidate mechanism: the calls are the study's own FADE predictions per floor arm, written before any real EVAL answer was parsed for this study."
+ ],
+ "tiers": {
+  "hypothesis": {
+   "H1 unit_age equals a brute-force loop": {
+    "pass": true,
+    "examples": 40,
+    "label": "CODE-VERIFIED"
+   },
+   "H2 durable_eta equals a brute-force loop; h infinite has no age dependence": {
+    "pass": true,
+    "examples": 8,
+    "label": "CODE-VERIFIED"
+   },
+   "H3 no leakage across the gap or from other EVAL learners": {
+    "pass": true,
+    "examples": 12,
+    "label": "CODE-VERIFIED"
+   },
+   "H4 the verdict rule is signed": {
+    "pass": true,
+    "examples": 200,
+    "label": "CODE-VERIFIED"
+   },
+   "H5 the fit reads the direction (fade, rise, flat)": {
+    "pass": true,
+    "examples": 6,
+    "label": "CODE-VERIFIED"
+   },
+   "H6 the clustered sandwich covers a planted coefficient": {
+    "pass": true,
+    "examples": 3,
+    "label": "CODE-VERIFIED"
+   },
+   "H7 _hash_normal is a keyed standard normal": {
+    "pass": true,
+    "examples": 10,
+    "label": "CODE-VERIFIED"
+   }
+  },
+  "z3": {
+   "verdict rule regions": {
+    "pass reachable": {
+     "check": "sat",
+     "pass": true,
+     "label": "SOLVER-PROVED"
+    },
+    "fail reachable": {
+     "check": "sat",
+     "pass": true,
+     "label": "SOLVER-PROVED"
+    },
+    "no pass with delta_lo <= 0": {
+     "check": "unsat",
+     "pass": true,
+     "label": "SOLVER-PROVED"
+    },
+    "no pass with beta_lo <= 0": {
+     "check": "unsat",
+     "pass": true,
+     "label": "SOLVER-PROVED"
+    }
+   }
+  }
+ },
+ "written_at": "2026-12-18T17:33:37+00:00",
+ "repo_head": "b60c29ae1e03f0c598e076760489949384d4fd1e",
+ "results_read": "none",
+ "calls_sha256": "20ea4ecd1ae58a94e538370a7058ab0c79aab134e3811122e243fd53339eaa78"
+}

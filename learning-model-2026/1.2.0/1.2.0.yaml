@@ -1,0 +1,1649 @@
+# ============================================================================
+# Research release learning-model-2026 1.2.0, a new version of 1.1.0
+# (https://doi.org/10.5281/zenodo.24987476). 1.1.0 stays as published;
+# `change_note` below says what this version changes. Its article is
+# research/article/an-open-learning-model-specification.md.
+#
+# `released_at` is the date this was written up. 1.2.0 is corrected in place
+# until its DOI is published.
+#
+# THE FIRST VERSION IN THE CARDS FORMAT. The results are study cards and the
+# claims they bear on: the article argues each claim and cites its cards by
+# id. The cards and the claim register are frozen for this version in the
+# cards snapshot (cards-snapshot.json in the version folder). Each card names
+# its study and the commit it was read at and, where recorded, its registered
+# prediction and its reading; each claim names its cards with the bearing of
+# each.
+#
+# THE SIMULATOR IS CITED BY REPOSITORY AND COMMIT. LearnerSim's code for
+# 1.2.0 is LearnerSim 320fc29, the head of its release branch (320fc29
+# merges LearnerSim #587 onto 7741750: comments reworded in model/world.py and
+# one Lean file, with the model explorer page and the component appendix's
+# hash of world.py rebuilt, and no line of code changed; 7741750
+# merges LearnerSim #558, which regenerates the component appendix after
+# D0079, onto 3ee7025 and changes no other file; 3ee7025
+# merges LearnerSim #556, D0079, onto cd94c79: the evaluator's delayed checks
+# and il_interleaving now end the last practice day before reading, through
+# world.end_of_day; cd94c79 merges LearnerSim #551, Lean files under formal/
+# and a changelog line, onto 254685d and changes no other file; code first
+# frozen at 8bef95a, the merge of LearnerSim #522; fbd6e02 added the
+# changelog, the Lean specification's cut-over and the regenerated component
+# appendix; ba917a6 merged dev at 8c8c713, so that every correction found
+# before the release ships in it; 254685d corrects only the text of decision
+# record D0076, so its code is ba917a6's). One of those corrections moves outputs: D0076 sets V8E_PHI_U to .976, the source's
+# .41^(1/36) = .97554 rounded once (it was .975, a double rounding). The
+# release base keeps 1.1.0's switch set (digest c6e49e9e1f3fa037, which covers
+# the switches only), and its outputs change with D0076; the analyses of
+# Section 5.1 that read it were rerun at ba917a6, and again at 3ee7025 for
+# D0079, which moves only readings taken after a delay (the known-answer
+# battery, the interleaving rows, the adult spacing studies); the 1.1.0 base's
+# delayed readings of Section 7.2 were read again on 1.1.0's code (e412139)
+# with the last day ended the same way (analysis consolidation-dayend). The
+# twelve cards behind the
+# four mastery-claim claims of Section 5.3 and the general-factor claim of
+# Section 5.2, first read at 2131b4a and e78b272 before D0076, were rerun at
+# 254685d on their registered seeds (LIM-0062, fixed; their earlier outputs
+# are kept in each card's out/pre-d0076/). The cited
+# LearnerSim files are copied, byte for byte, at 320fc29 in code/ under
+# studies/simulation/learnersim-v1/ (commit and SHA-256 of each copy in that
+# folder's FILES.tsv). Analyses whose outputs were written at earlier commits
+# name those commits; their outputs are unchanged at 320fc29 unless the
+# analysis says otherwise. Section and table numbers in the titles of the
+# analyses and datasets below are those of version 1.1.0's article, where
+# those results were printed.
+#
+# THE FLIGHTS ARE CITED BY THEIR AGGREGATE OUTPUTS AND THEIR SCRIPTS, as in
+# 1.1.0: the scripts at 0119d08 (model/flights/; model/flight2.py and
+# model/score_flight2.py), the aggregates in code/ under
+# studies/simulation/flight-aggregates/. Flight 2's reading is not rerun (its
+# held-out half was read once).
+#
+# NOT CARRIED FROM 1.1.0. The readings made on version 1's base (the held-out
+# read and fingerprints, the rival sort, the design advice and the world
+# ensemble) are not results of this version and their analyses are not
+# declared here; they stay in versions 1.0.0 and 1.1.0.
+# ============================================================================
+
+schema_version: 1
+
+release:
+  id: learning-model-2026
+  version: 1.2.0
+  supersedes: 1.1.0
+  change_note: >-
+    The first version in the cards format: the article's results section is
+    replaced by study cards and a claim register, and the article argues
+    nineteen claims, citing each claim and card by id. Cites LearnerSim at
+    320fc29, the head of its 1.2.0 release branch (first frozen at 8bef95a,
+    then fbd6e02 with the changelog, the Lean specification's cut-over and the
+    regenerated component appendix, then ba917a6 with dev merged at 8c8c713;
+    254685d corrects only the text of decision record D0076; cd94c79 adds the
+    Lean files of LearnerSim #551 under formal/ and a changelog line; 3ee7025
+    adds D0079, LearnerSim #556: the evaluator's delayed checks and the
+    interleaving pattern now end the last practice day before reading;
+    7741750 regenerates the component appendix after it, LearnerSim #558;
+    320fc29 rewords comments in model/world.py and one Lean file and rebuilds
+    the files made from them, LearnerSim #587, with no line of code changed).
+    Its
+    release base keeps 1.1.0's switch set (digest c6e49e9e1f3fa037), and one
+    correction changes its outputs: V8E_PHI_U is .976, the source's
+    .41^(1/36) = .97554 rounded once, where 1.1.0 read .975, a double
+    rounding (LearnerSim D0076); the analyses of the article's Section 5.1
+    that read the release base were rerun at ba917a6 and, for D0079, at
+    3ee7025 (see the article's changes section); the 1.1.0 base's delayed
+    readings (course retention, the dose-matched battery) were read again on
+    1.1.0's code with the last day ended the same way. The twelve cards
+    behind the four mastery-claim claims and the general factor's share, first
+    read at LearnerSim 2131b4a and e78b272 with the setting before D0076, were
+    rerun at 254685d on their registered seeds (LIM-0062, fixed). LAPSE-RLC (a lapse model with recency,
+    learner and component terms, window N = 45) becomes the simulator's
+    default reader of unannounced mastery claims (LearnerSim D0075); every
+    other simulator change since 1.1.0 is a switch or option that is off by
+    default, a record, a check or the Lean specification. The PISA 2022 affect
+    moderators that the simulator's records quote were rescored by the OECD
+    codebook (anxiety x item demand -0.011 [-0.016, -0.007], was -0.022;
+    self-efficacy x demand +0.005 [+0.000, +0.010], was +0.036), which changes
+    the shipped registry and process-model appendix but no setting and no
+    number the article prints. Read again on the 1.2.0 base after D0076, and
+    changed: the scored tuned findings inside their registered bands, 26 of 32
+    (1.1.0: 27 of 28; 24 of the same 28), and the known-answer battery, seven
+    of eight scored designs (1.1.0: six; spacing at equal dose, B2, g +0.036
+    [+0.018, +0.054], was +0.026 [-0.005, +0.058]). Carried from 1.1.0
+    unchanged, read on tutor logs: E3's retention result in flight 2 and its
+    EDM Cup 2023 ranking. New claims: spacing on adults is
+    not reproduced on the shipping base (B2 +0.006 to +0.024 against the
+    source's .617), and the precondition is not met under the release lesson;
+    a study-side lesson form meets it, raising first-set accuracy by +0.093
+    [+0.046, +0.139]; E3's scoped mastery claims at issuance over-promise (eps
+    +0.069 [+0.064, +0.072] against .05) while LAPSE-RLC's unannounced claims
+    hold premise P4 on fresh worlds (eps -0.054 [-0.071, -0.043] on FC-NB);
+    the claim policy; mixed practice S30 as an off-by-default switch, whose
+    gain in unannounced-claim coverage did not hold when its card was rerun
+    at 254685d (-0.0013 [-0.0034, +0.0005], no design recommended; the claim
+    is contradicted); E3's pairwise state can miss conjunctive structure;
+    decaying evidence before predicting does not separate from the lazy read;
+    whether g's share predicts faster early learning is unanswerable, its
+    floor failing at 254685d; and, in a development reading of XES3G5M (spent),
+    a learner's standing on a unit loses predictive weight with the time
+    since the unit was last practiced (fade term +0.739 [+0.451, +1.027];
+    half-life about 21 days, learner bootstrap 15 to 45, reported, not
+    registered; a drift in the learner's general level, as measured on this
+    corpus, can produce a fall of this size with no fading, so the reading is
+    not evidence of fading by itself). New for a fourth research question
+    (observability): in small stated worlds the records a tutor commonly
+    keeps tie gate forms under a gating curriculum, a lag-1 spillover with a
+    common factor and self-selected help's effect; a forecast gain is not a
+    transfer or mastery claim and per-context rates fix a joint claim only
+    within exact-law bounds; designs that change what is observed separate
+    them (exact results, several proved in Lean in LearnerSim formal/supports);
+    and in LearnerSim's observing-system simulation never-seen items and
+    pre/post probes are the cheapest designs, none recovering prerequisite
+    direction or gate form at 1,500 learners; and, in a development reading of
+    Bridge to Algebra 2008-09 half A (spent by an earlier flight), first
+    attempts at unseen skill sets do not follow the conjunctive product of
+    their parts: S2A +0.49 [+0.43, +0.55], whose lower end is above the
+    product world's +0.207 to +0.330 on the same layout, and slope +0.25
+    [+0.14, +0.36] against that world's 0.93 to 1.18; which law the corpus
+    follows is not shown. The readings made on version 1's
+    base (held-out read, fingerprints, rival sort, design advice, world
+    ensemble) are not carried; they stay in 1.0.0 and 1.1.0.
+  title: An Open, Bottom-Up Simulator of Learning
+  released_at: 2026-12-23
+  doi: 10.5281/zenodo.25579774
+  doi_registrar: zenodo
+  # The QUESTION, not the finding.
+  question: >-
+    On the release base LearnerSim 1.2.0 ships on, which published findings
+    does the jointly calibrated model reproduce and which does it miss; how
+    well does its knowledge-tracing model (E3) predict held-out learners'
+    answers and retention, and what structure of a learner's state can it
+    miss; and when may the model state that a learner has mastered a scope,
+    and do such claims keep their promise; and which distinctions about the
+    structure of what learners know can the program's observation channels
+    separate, what may be claimed from those they cannot, and which designs
+    separate them?
+
+no_study_reason: >-
+  No study plan object of the learning-wiki schema was written. Each analysis
+  below marked `prespecified: true` was registered in its own script's docstring
+  (or the registration file it names) and committed before its first run; the
+  others were not registered; the docstrings carry the rule,
+  the seeds, the detection floor and the verdict strings. The test flights were
+  registered in their scorers before the held-out corpus was opened.
+
+protocol:
+  ref: learnersim-simulation-and-public-corpora
+  version: 1.0.0
+
+research_design:
+  family: other
+  detail: >-
+    SIMULATION, WITH SECONDARY ANALYSIS OF PUBLIC TUTOR LOGS FOR THE TEST
+    FLIGHTS. A whole-learner simulator built from 29 process models, each with
+    a registry entry (claim, equation, sources, rivals, rung on a C0-C6 ladder)
+    and every setting classed as sourced, fitted, judgement or structural. The
+    version 1 base was fixed by a registered joint calibration (stages S, J and
+    C, history matching with a Gaussian-process emulator; spent development
+    seeds only) against tuned targets, most of them drawn from published findings and some
+    computed by the program from public corpora, with a
+    known-answer battery of published design contrasts. Held-out targets are
+    read once on the version 1 base, and every ablation arm's shift on them is reported in base
+    seed SDs (the fingerprints). Rival forms are sorted by a registered rule on
+    31 spent seeds; the design advice is re-read on the version 1 base under a registered
+    margin rule, and across an ensemble of eight configurations of rival forms
+    and unexcluded settings. The knowledge-tracing model (E3) was flown on
+    held-out learners of KDD Cup 2010 files against logistic and IRT baselines
+    and published knowledge-tracing models, under registered pass rules.
+    From version 1.2.0 the program's rule is that a further study is registered
+    with its own verdicts, detection floor and feasibility check. The studies
+    this version reports are recorded as study cards, with the exceptions that
+    the article names (Section 4.10), and not all of them were registered;
+    those that bear on a claim are assigned to it with a bearing (supports,
+    contradicts or qualifies); an agent with no part in the studies rates
+    each claim's certainty, GRADE-style, and independent agents audit each card that bears on a claim and reproduce
+    it, in full or in part. The rival sort, the design advice and the world
+    ensemble were read on version 1's base and are not results of 1.2.0.
+  preregistration:
+    registered: false
+    note: >-
+      Not registered with an outside registry. The rule of each
+      simulator analysis marked `prespecified: true` is its script's docstring,
+      committed before the first run (the commit of each registration is in
+      `analyses:`); amendments are dated in the
+      docstring and made before the statistic they touch was read. Some simulator
+      readings use spent development seeds and others fresh ones; each card or
+      analysis says which. The flights' pass rules,
+      corpora and learner splits were committed before any outcome column of
+      the held-out half was read.
+
+datasets:
+  - id: learnersim-target-registry
+    title: >-
+      LearnerSim's target registry: the findings the simulator is tuned to,
+      diagnosed with and held out against (published ones, and 27 the program
+      computed from public corpora), with their bands, roles, sources and
+      evidence grades (model/targets.yaml, targets-2.yaml,
+      targets-3.yaml)
+    grain: one target (a statistic with its band and source)
+    format: other   # YAML
+    size_bytes: 1857696
+    location:
+      kind: git
+      ref: "https://github.com/Learning-Design-Alliance/LearnerSim@320fc29bdbf0bfc01a2cec90c93145f18fc5c055"
+    # SHA-256 of the listing "<sha256>  <path>\n" of the three files, sorted by
+    # path, at that commit.
+    sha256: 29752ac091c93bbc3119f5c5d9db0243e9365923e4d1d4fcd27ed56c61d068f8
+    identifiability: aggregate
+    access: published
+    note: >-
+      A band is set from a published value with its source, except for 27 of
+      the 161 targets (8 tuned, 5 held out, 14 diagnostic), whose values the
+      program computed from the public corpora listed below (article, Section
+      4.3 and Table 1). The registry holds no learner record. From LearnerSim decision D0068 the held-out targets' bands and
+      literals are kept outside the public repository, so these files hold
+      none. Files with SHA-256:
+        d04fbd8c251e61fe3c491f35833a6f82701e136aace9cec281f17a910e942b7d  model/targets-2.yaml
+        4e93a7f0b600297ef147a2f0e3e55531e01765b83e997a714ad4dc83943b85f6  model/targets-3.yaml
+        ceeb207e56e8b97eb63170e2ebddef5f51ced049a1ab5c5b22346c074e83a444  model/targets.yaml
+      The copies at that commit (320fc29, the head of the 1.2.0 release
+      branch) ship in
+      code/studies/simulation/learnersim-v1/. They differ from LearnerSim
+      v1.1.1's (and from fbd6e02's) only in sources and references: pointers
+      to learning-wiki records (LearnerSim D0028) and the sourced-figure fixes
+      of LearnerSim #540 (P9_testing's band [.20, .90] kept, with Rowland 2014
+      and Adesope et al. 2017 added as its sources); no band, role or value
+      changed. Against 650ff54 (learnersim-target-registry-1-1-0)
+      they differ in the held-out targets' discriminating fields (LearnerSim
+      #483), in nine rows recorded as tuned (#494) and in two post-error
+      targets registered and not scored (#468). The counts of scored tuned
+      findings (28 in version 1.1.0, 32 in this version) read 650ff54's
+      registry.
+  - id: learnersim-target-registry-1-1-0
+    title: >-
+      LearnerSim's target registry as revised after version 1.0.0 of this
+      release, at the commit whose release base version 1.1.0 reads: the
+      bands, roles and age matches that Section 5.2's tuned counts and Tables
+      3b and 3c read (model/targets.yaml, targets-2.yaml, targets-3.yaml)
+    grain: one target (a statistic with its band and source)
+    format: other   # YAML
+    size_bytes: 1829507
+    location:
+      kind: git
+      ref: "https://github.com/Learning-Design-Alliance/LearnerSim@650ff54dfa67c250977b18bcda8c8f59339015c1"
+    # SHA-256 of the listing "<sha256>  <path>\n" of the three files, sorted by
+    # path, at that commit.
+    sha256: b72c183a550f14570a9a6b77a5a5460793d1edf074ea9df8dc2ab532ca78a731
+    identifiability: aggregate
+    access: published
+    note: >-
+      A band is set from a published value with its source, except for the
+      targets the program computed from public corpora (article, Section 4.3
+      and Table 1). The registry holds no learner record. From LearnerSim decision D0068 the held-out targets' bands and
+      literals are kept outside the public repository, so these files hold
+      none. Not copied into the code package: the analyses that read it
+      (table3b-rescore; pi-band-recount and the comparison read the same
+      files at e136119, before decision D0067) read it from a LearnerSim
+      clone with git. Two analyses run the simulator on the release base
+      this commit holds: release-1-1-0-reread (at e136119) and consolidation
+      (arm BASE, at e412139 with the repair's switch off). The release base at this commit is
+      c6e49e9e1f3fa037 (checks/fast_tier.py's read digest; reference
+      files checks/reference/release-base-n500-seed0.json SHA-256
+      3ece7e15370a2a6cd542460cce43144a8671339ab34f4c6f00a328284f52aea6 and
+      checks/reference/base.json SHA-256
+      30a10f88dc7e0e9e9a659e438b418e9a7b66286a3eef9d8cdd591e36f705f323).
+      Files with SHA-256:
+        33be2e052e13ff6d8ed36d023477bac2aee9055daf928f588ed7ddf5f65b82b1  model/targets-2.yaml
+        74d3682b747617aa2ff292672ff4b53c6dadd1b168e077c850a00bef2b8bb0c3  model/targets-3.yaml
+        4d33504a5fbf6b17a423d98ba441ab47a559f042122f2b817584b5cae6b1d923  model/targets.yaml
+  - id: kddcup2010-bridge06
+    title: >-
+      KDD Cup 2010, Bridge to Algebra 2006-07, development training file
+      (bridge_to_algebra_2006_2007_train.txt)
+    grain: one learner's step in a problem
+    format: other   # tab-separated text
+    size_bytes: 819909067
+    location:
+      kind: url
+      ref: "https://pslcdatashop.web.cmu.edu/KDDCup/"
+    sha256: b515555fc4e55a1dfba3af555416a88e256d4681399789472e2559520017272b
+    identifiability: deidentified
+    access: raw
+    note: >-
+      PSLC DataShop (Stamper et al., 2010); DataShop's terms: research use, no
+      redistribution, cite Stamper et al. MD5
+      ab7fcfe9cd131f82c468ffd26ab0152a. The first flight's corpus: 1,130
+      learners and 1,817,393 rows after the harness's exclusions. After that
+      flight E3's item pooling and gap term were developed on it, with
+      ASSISTments Longitudinal, and the re-flight's rehearsal and checks of
+      flight 2's detection floors ran on it. It is one of the two corpora of
+      the decaying read of E3's evidence (claim CLM-e3-lazy-read-long-gaps)
+      and of the reading of error shared within a session (LIM-0061). Also one
+      of the corpora of the accuracy ranges a fit aimed at (Disclosure 2), of
+      the retention band (retention-band-1d) and of a report-only target
+      (T2b_item_value_lrr).
+  - id: kddcup2010-algebra0607
+    title: >-
+      KDD Cup 2010, Algebra I 2006-07, development training file
+      (algebra_2006_2007_train.txt), split by learner into halves A and B
+    grain: one learner's step in a problem
+    format: other   # tab-separated text
+    size_bytes: 546631752
+    location:
+      kind: url
+      ref: "https://pslcdatashop.web.cmu.edu/KDDCup/"
+    sha256: a711eb7fce78774837939deae40f02f31fde556489874a9b8d8f36cdba8b1ee5
+    identifiability: deidentified
+    access: raw
+    note: >-
+      As above. MD5 0123660549c5cff5ebf351705d6c14e4. The file's learners were
+      split into two halves by a fixed rule (LearnerSim
+      model/reflight_split.py) before any outcome column was read. Half A (635
+      learners, 851,236 rows after the harness's exclusions) is the
+      re-flight's corpus; half B (675 learners, 957,236 rows) is flight 2's.
+      Between the two flights, flight 2 was rehearsed and its detection floors
+      were checked on half A. After flight 2 both halves were read for the
+      accuracy ranges a fit aimed at (Disclosure 2); half A is also behind a
+      report-only target (T2b_item_value_lrr).
+  - id: kddcup2010-bridge0809
+    title: >-
+      KDD Cup 2010, Bridge to Algebra 2008-09, challenge training file
+      (bridge_to_algebra_2008_2009_train.txt), split by learner into halves A
+      and B
+    grain: one learner's step in a problem
+    format: other   # tab-separated text
+    size_bytes: 5688376916
+    location:
+      kind: url
+      ref: "https://pslcdatashop.web.cmu.edu/KDDCup/"
+    sha256: ba0eedddd87b82f85791174953ee43c38c86762cdf4e2352421e8116da70c9da
+    identifiability: deidentified
+    access: raw
+    note: >-
+      As above. MD5 0ca37d1f46a483e14c37de068f5b9201. The file's learners were
+      split into two halves by a fixed rule before any outcome column was
+      read; half A was used in an earlier flight of the program. Half A is the
+      corpus of the study of first attempts at skill sets not met together
+      (claim CLM-unseen-skill-sets-compose): 1,106 learners with such an
+      attempt, 8,088 attempts. Half A also gives three tuned targets
+      (MF_longgap_drop, MF_longgap_vs_short, ES_day_carry_r; LearnerSim
+      decision D0072) and is behind a report-only one (T2b_item_value_lrr).
+      Half B is not read by this release.
+  - id: assistments-2012
+    title: >-
+      ASSISTments 2012-13 skill builders
+    grain: one student attempt at one problem
+    format: csv
+    size_bytes: 576365408
+    location:
+      kind: url
+      ref: "https://sites.google.com/site/assistmentsdata/"
+    sha256: 7bb18f932f97e63c2eb34bb869c44cd4f46f4adec4d7fe02298578dbba572445
+    identifiability: deidentified
+    access: raw
+    note: >-
+      The data site's WPI IRB-approved terms of use (no giving the data to
+      anyone else; cite Feng, Heffernan & Koedinger 2009). Not redistributed.
+      Hash of the deposited zip (MD5 049675fdba1f887fa7917c051e0e6c46). Sizes
+      the quitting curve (Disclosure 15) and is the second corpus for item
+      memory's short boost (Disclosure 12). The program also computed two
+      tuned targets, two held-out ones and a report-only one from it with
+      other corpora (article, Table 1); the studies behind a third held-out
+      one also read it. With XES3G5M and Eedi it is a corpus of the earlier
+      studies in which the code of E3's calibration and update was first
+      written. It is one of the corpora of the retention band. This package
+      ships the code of the quitting curve
+      (code/studies/learners/stopping-hazard/), of the check of item memory
+      (code/studies/measurement/exposure/) and of the study behind
+      P5_item_repeat (code/studies/measurement/variance-sources/); that behind
+      the other targets is public in learning-graph-budget-2026 1.0.1
+      (doi:10.5281/zenodo.23488368).
+  - id: xes3g5m
+    title: >-
+      XES3G5M: practice logs from a Chinese primary-school mathematics
+      platform
+    grain: one student response to one question
+    format: csv
+    size_bytes: 373235093
+    location:
+      kind: url
+      ref: "https://github.com/ai4ed/XES3G5M"
+    sha256: 62d145bd995248f78726a0b6ab69612cf418e3118d0fe01bfe6f4c61b5072f73
+    identifiability: deidentified
+    access: raw
+    note: >-
+      MIT license (Liu et al. 2023). Not redistributed all the same. Hash of
+      the deposited tar.gz (MD5 cb996e44842420a32967889292b7a6d0). Sizes item
+      memory's short boost (Disclosure 2). The program also computed two tuned
+      targets, five held-out ones and six report-only ones from it, alone or
+      with other corpora (article, Table 1), and it is one of the corpora of
+      the retention band. Its training learners are also the corpus of the
+      study of how long a unit's evidence stays informative (analysis
+      unit-fade; claim CLM-unit-evidence-half-life) and of the measurement of
+      a drifting general level that claim's reasons cite, of the learner-data
+      test of conjunctive structure (card learners/forest-and-trees/k3-corpus;
+      claim CLM-e3-pairwise-misses-and), and of the two forecast gains at
+      which the bounds of claim CLM-ktl-claim-scope are computed (card
+      measurement/transfer-battery; 7,341 learners, 253,453 first attempts).
+      With ASSISTments 2012-13 and Eedi it is a corpus of the earlier studies
+      in which the code of E3's calibration and update was first written, and
+      options of E3 that are off by default were developed on it. With Eedi it
+      gives estimates of guessing that one script of the observability study
+      reads.
+  - id: eedi-neurips2020
+    title: >-
+      Eedi, the NeurIPS 2020 Education Challenge data (data.zip): answers to
+      multiple-choice diagnostic questions in mathematics
+    grain: one student answer to one question
+    format: other   # CSV files inside a zip
+    size_bytes: 656787242
+    location:
+      kind: url
+      ref: "https://dqanonymousdata.blob.core.windows.net/neurips-public/data.zip"
+    sha256: c7f01672360f1adeb3cf9507d72455d7be035bf897e4a167293e8938049800e1
+    identifiability: deidentified
+    access: raw
+    note: >-
+      CC BY-NC-ND 4.0, as Eedi's challenge page states (Wang et al., 2020,
+      doi:10.48550/arXiv.2007.12061): non-commercial use, no distribution of
+      modified data. Not redistributed; this release holds aggregates the
+      program computed. MD5 68ac2703d65bc350cca37653917adacb. Learners roughly
+      7 to 18 years old, as the provider describes them. Behind four tuned
+      targets, three held-out ones and four report-only ones, alone or with
+      other corpora (article, Table 1); the three C4S targets use only the
+      answers given at ages 8.0 to 11.99 (12,984 learners, 1,026,541 answers).
+      A corpus of the earlier studies in which the code of E3's calibration
+      and update was first written; with XES3G5M it gives estimates of
+      guessing that one script of the observability study reads. Also gives
+      the accuracy range on diagnostic questions a fit aimed at (Disclosure
+      2).
+  - id: assistments-2015
+    title: >-
+      ASSISTments 2015 skill builders, the 100 most used sets
+      (2015_100_skill_builders_main_problems.csv)
+    grain: one student answer to one problem
+    format: csv
+    size_bytes: 18334729
+    location:
+      kind: url
+      ref: "https://sites.google.com/site/assistmentsdata/datasets/2015-assistments-skill-builder-data"
+    sha256: 75e1f46131d5897a388c82411bc3032279899cb1f1e66a9043354d41234407a0
+    identifiability: deidentified
+    access: raw
+    note: >-
+      The data site's terms of use, as for ASSISTments 2012-13 (cite Heffernan
+      & Heffernan, 2014, and the dataset's page). Not redistributed. MD5
+      6b2693018b53c2d896493c809b0d8396. One of the corpora of the accuracy
+      ranges a fit aimed at (Disclosure 2; code in
+      code/studies/simulation/practice-accuracy/pacc.py), and behind two
+      report-only targets (PS2_quit, PS2_share; counted by LearnerSim's
+      model/ps_shares.py).
+  - id: assistments-longitudinal
+    title: >-
+      ASSISTments Longitudinal, answers from September 2004 to May 2007, released
+      for the ASSISTments data mining competition of 2017
+      (anonymized_full_release_competition_dataset.csv)
+    grain: one student action on one problem
+    format: csv
+    size_bytes: 548528619
+    location:
+      kind: url
+      ref: "https://sites.google.com/view/assistmentsdatamining/dataset"
+    sha256: b5b366b11d9250af319f3117c5ccb39544fd72379026bfd33514e4bbd047bf73
+    identifiability: deidentified
+    access: raw
+    note: >-
+      The ASSISTments terms of use for its data (article, Section 7.5),
+      accepted at the competition page's sign-up. Not redistributed. MD5
+      c85fb06232c879e57d79b0f641466e48. Used in developing E3 before and
+      between the flights: the check that the harness reproduces the published
+      values of Gervet et al. (2020), the rehearsal of the first flight's
+      pipeline, the item pooling and the gap term adopted after that flight
+      failed, and checks of flight 2's detection floors (1,708 learners,
+      934,638 answers). One of the two corpora of the decaying read of E3's
+      evidence (claim CLM-e3-lazy-read-long-gaps) and of the reading of error
+      shared within a session (LIM-0061).
+  - id: ednet-kt1
+    title: >-
+      EdNet KT1 (EdNet-KT1.zip): question-answering logs of learners preparing
+      for an English test
+    grain: one student answer to one question
+    format: other   # CSV files inside a zip
+    size_bytes: 1201163816
+    location:
+      kind: url
+      ref: "https://github.com/riiid/ednet"
+    sha256: 0d13933f90201c5101c7fe8659e44474fa049e3fb93181a8ba6fb3e63267b535
+    identifiability: deidentified
+    access: raw
+    note: >-
+      CC BY-NC 4.0 (Choi et al., 2020). Not redistributed. MD5
+      6ffe7ec06bd793a6e0a6ec80b1e0e1b2. Behind two report-only targets
+      (TREP0_same_day_repeat_adv, TREP1_same_day_repeat_adv) and a second
+      reading of the quitting curve; no setting and no tuned or held-out
+      target.
+  - id: timss2023-longitudinal-g45
+    title: >-
+      TIMSS 2023 Longitudinal International Database, Grades 4-5, SPSS student
+      files (T23L_Data_SPSS_G4-5.zip)
+    grain: one student
+    format: other   # SPSS .sav inside a zip
+    size_bytes: 99249207
+    location:
+      kind: url
+      ref: "https://timss2023.org/wp-content/uploads/data/T23L_Data_SPSS_G4-5.zip"
+    sha256: a15df43c799d793e40c88bdca43cf10410eaa6d364614b8cc567701572b869ad
+    identifiability: deidentified
+    access: raw
+    note: >-
+      IEA: non-commercial, educational and research use; no redistribution
+      without IEA's written permission. MD5 6d5c561b5732ff52a2ab45040e3fffa8
+      (SHA-256 computed 2026-11-28 from a fresh download matching that MD5).
+      The second source for the band of the value and achievement target
+      (Disclosure 11).
+  - id: edmcup2023
+    title: >-
+      EDM Cup 2023 (ASSISTments): action_logs.csv, assignment_details.csv and
+      problem_details.csv
+    grain: one action in a problem log
+    format: csv
+    size_bytes: 2465013199
+    location:
+      kind: doi
+      ref: "10.17605/OSF.IO/YRWUH"
+    # SHA-256 of the listing below ("<sha256>  <file name>\n", sorted by name),
+    # so one hash covers every byte read (as in release
+    # knowledge-tracing-benchmark-2026, whose fits read these files).
+    sha256: a4fef36890ef61a2b3e9e195bc0066a79495bad56c5ed04f42f598d36f265313
+    identifiability: deidentified
+    access: raw
+    note: >-
+      OSF node yrwuh (Heffernan & Prihar, 2023), ASSISTments Data Terms of Use
+      (effective 2020-10-30; data/data-sources.json, edmcup2023): cite
+      ASSISTments and the dataset DOI in any public release; no commercial use;
+      outcomes public; no de-anonymisation; no redistribution of the data;
+      collaborators fetch from the original source. Read by the
+      knowledge-tracing benchmark's fits of E3 as flown in flight 2 (Tables 7
+      and 8) and as one of the corpora of the retention band. Two cards behind
+      claim CLM-scoped-mastery-claim (measurement/mastery-claim-tail and
+      measurement/mastery-claim-qualifiers) also read E3's mastery claims on it. Files with SHA-256:
+        db6b0cd4875488d0847d9d9ba2896552f4ad1015f3e2388995222dd4a178443d  action_logs.csv
+        2285c714b0e005526fb856876910b74378433fda147669b80ceca9bf59ee2ab0  assignment_details.csv
+        4f45daf2e010771c6b5e523dd4d583f3ac451f6ce8f2f35270fcb86b875cee4e  problem_details.csv
+  - id: e3v1-edmcup-aggregates
+    title: >-
+      Version 1's own form of E3 under the knowledge-tracing benchmark's
+      protocol on EDM Cup 2023: all-learner fits, thinning regimes and F1
+      floors (Tables 7 and 8)
+    grain: one regime (aggregates over five learner folds)
+    format: json
+    rows: 1
+    size_bytes: 9671
+    location:
+      kind: internal
+      ref: code/studies/models/state-estimator-benchmark/out/e3v1-edmcup/
+    # SHA-256 of the listing "<sha256>  <file>\n" of the one file.
+    sha256: 3aa66ca90e1100edf4deb782e7be34a5e9861a46f49f03954f567f8c5ce0fb73
+    identifiability: aggregate
+    access: published
+    derived_from:
+      - edmcup2023
+    note: >-
+      Written by the benchmark's harness for version 1's form of E3; it carries
+      no learner, row or prediction. Files with SHA-256:
+        8f44c6395f6209e095c8e0b2550f8db45393e992f7df2ad21c157fef4c42ebc1  summary.json
+  - id: e3-benchmark-aggregates
+    title: >-
+      E3 as flown in flight 2 (E3-A12) under the knowledge-tracing benchmark's
+      protocol: all-learner fits, thinning regimes and F1 floors on half A,
+      Bridge to Algebra 2006-07 and EDM Cup 2023 (Tables 7 and 8)
+    grain: one corpus and regime (aggregates over five learner folds)
+    format: json
+    rows: 1
+    size_bytes: 7265
+    location:
+      kind: internal
+      ref: code/studies/models/e3-benchmark-protocol/out/
+    # SHA-256 of the listing "<sha256>  <file>\n" of the one file.
+    sha256: b151d53dbf34e1ffa7149303986445fdef8f8bf5954b5d21e20190f9adb47134
+    identifiability: aggregate
+    access: published
+    derived_from:
+      - kddcup2010-algebra0607
+      - kddcup2010-bridge06
+      - edmcup2023
+    note: >-
+      Written by code/studies/models/e3-benchmark-protocol/e3_benchmark_protocol.py
+      from the benchmark's committed per-job aggregates, which only the research
+      repository holds; it carries no learner, row or prediction, and no row of
+      another model. Files with SHA-256:
+        12dc06268e5b3166a18a44d0587227cfaf0d5180c268e7590fcf630d4d93ccd3  e3a12-benchmark.json
+  - id: flight-aggregates
+    title: >-
+      The three test flights' aggregate outputs (per fold and per slice),
+      every arm of E3's model and every published rival included
+    grain: one fold or slice of a flight's scored answers (an aggregate)
+    format: json
+    rows: 5
+    size_bytes: 249054
+    location:
+      kind: internal
+      ref: code/studies/simulation/flight-aggregates/out/
+    # SHA-256 of the listing "<sha256>  <file>\n" of the five files, sorted by name.
+    sha256: e6c2bbaba7cb8722e86a38aa6513f4a9f50a9189f0aeac527eec61fb83d3ef42
+    identifiability: aggregate
+    access: published
+    derived_from:
+      - kddcup2010-bridge06
+      - kddcup2010-algebra0607
+    note: >-
+      Written by code/studies/simulation/flight-aggregates/flight_aggregates.py
+      from the flights' committed outputs; each file records its source's
+      SHA-256 and the paths removed (none, except flight 2's secondaries' keys
+      E0 and E5, two arms that are neither E3's nor a published model, left
+      out of this release; R0720). Files with SHA-256:
+        29c6e159fbb8b88f10ed8fc5ac19f438302bc0c4118ae8eb011f6440ab33a486  flight1-bridge06-harness.json
+        eb5c283b64a1d828067f03cc709c8053e1b2aab34078a28426e94d06ba9606ad  flight1-bridge06.json
+        e9ab8135a86ae05bced38279072e4201ed7789a53a2411fedab8730d102f838e  flight2-algebra0607-halfB-secondaries.json
+        d7312aea0cc1210a4c4e374e3d729e67f77903374e2f141d839d206bbc570592  flight2-algebra0607-halfB.json
+        327f69b8fa4ca6aa6b7232070a7ba563bcc248973ffb9a101679e39d2ba365d8  reflight-algebra0607-halfA.json
+  - id: ktl-map-outputs
+    title: >-
+      The observability study's committed outputs: the map's exact, symbolic
+      and solver results, one file per script (Section 5.4)
+    grain: one script's results (computed; no learner, real or simulated)
+    format: json
+    rows: 21
+    size_bytes: 2976210
+    location:
+      kind: internal
+      ref: code/studies/simulation/knowledge-topology-lab/
+    # SHA-256 of the listing "<sha256>  <path>\n" of the files, sorted by path.
+    sha256: 6db3b94e7c126917606d19c3164e68eefeb5a90c7bc3c21e17fd73a63d29bdde
+    identifiability: not-applicable
+    access: published
+    note: >-
+      Written by the study's own scripts from formulas and stated laws. The
+      rows on claims and on the route of a correct answer (out/claim/,
+      out/prov/) also used aggregates of two other studies of the program,
+      fitted on XES3G5M and Eedi, which the package does not include. The rerun
+      (regress.py) reads these files to compare its results with them,
+      calibration_feasibility.py reads two of them, and paper_values.py reads
+      the values the article prints. Files with SHA-256:
+        7b190894419e033173d3ac93070723ddbbcd4f99782146ee16b61761e8690dd3  dx/out/dx_bounds.json
+        1bab06399ad1d8b97ce1e16ad1fa02c8ff360f215378cc666e57e88f27dc010f  dx/out/dx_grid.json
+        a65f3b967a21bb0c74a7d6a872dfdfe38e7e8f9591ead69c417b64daad8266fc  dx/out/dx_screen.json
+        e7e52d3821d31f0355afc0cfffb277166df4666631c0c58cd218803583cfc969  fiber/out/fiber_lab.json
+        032447dbb09155d74f28149eed228ad99b1ab206126ee131505831f9705f29a9  fiber/out/fiber_symbolic.json
+        34787b4022e8931fc8cb34e923e6084fd0fe651ded3c31757ea8cd3954cee5b5  out/c2_noise_sparsity.json
+        e876f758b04c4460ec11944d83d3a6c2b0b7b4dd8c6e33811e9bf4cbfec4b49c  out/c3_paired_worlds.json
+        53e8658e97c4b03dfc37698345ddf3d435c630297a69528fa87d3f9b9872c51c  out/calibration.json
+        1d24a31650765a5f060f3cc4829d5af4cf192738d8602d287f125207c57f441e  out/claim/claim_record_issue.json
+        e58a063d46dd226221a33de8f67cc9e6667b970b2c40c0d11d443d0e369af4a0  out/claim/e3_transfer_check.json
+        c6c9f33472732521b780e9d6120c8165a9cbf111011ca60edcb0a77b44e3c2f9  out/claim/entail_selftest.json
+        0abd3371c2366316663ab6db3231f7b286fc997fe0badd77d3f7c1dc6b819882  out/claim/scoped_claim_selftest.json
+        053b1b84cc6a37caa6cdb764ff9c9a75d4e943fe233b73968bbcb3dc48fb2e34  out/feasibility-c2_noise_sparsity.json
+        8679458dba9f22122ef6d217d05b97e5eb457ec9d01e6f08c8dbc30e5dd5f1e8  out/feasibility-c3_paired_worlds.json
+        a61957bae8462998dace596d77cbc7c1fc815b69784f591df2b434e22eabe685  out/map/r1_arity.json
+        b1cead4edae4c177e5eb0a3c84bed4d2313984547741562434168ea4f2fbbeb2  out/map/r2_memory.json
+        3300a0296dd554172822419a41d6c2397772007262d14fe72c667c6729b88fa0  out/map/r3_attention.json
+        567ec9aedf5648f0def27ec041520867cb74e63dea13fc32ff5c8224cbbfcd98  out/map/r4_selfselect.json
+        b046c84a6347b6706dfec9b863a6aa1fcc5f0ce590848a654d7b56f251eae3be  out/map/r5_susceptibility.json
+        f3055ac8d8fb5ef9f08a5131765e76da0194a05b3c0766621587b37bfd21bad0  out/prov/bounds.json
+        a43d41b98c62706f48aa8e3fefe8d39e31a8f21681a4e42ff33beccbf1695d3b  out/regress-fixtures.json
+  - id: ktl-osse-outputs
+    title: >-
+      The observing-system simulation's committed outputs: its calibration on
+      spent seeds, its detection floors, its reading and the reading it
+      superseded (Section 5.4)
+    grain: one stage of the study (aggregates over simulated learners)
+    format: json
+    rows: 10
+    size_bytes: 256889
+    location:
+      kind: internal
+      ref: code/studies/simulation/knowledge-topology-lab/osse/out/
+    # SHA-256 of the listing "<sha256>  <path>\n" of the files, sorted by path
+    # (relative to the study's folder).
+    sha256: f947a08921a9a0183e091d9fb5ebfed2d06770290cd2a36ebbdae5744ee14094
+    identifiability: not-applicable
+    access: published
+    note: >-
+      Written by osse/osse.py and its formal screen from simulated learners;
+      no real learner's data is read. The script makes its worlds in LearnerSim
+      and reads its own earlier stages: the constants chosen on spent seeds
+      (calibration.json), the floor and the per-cell readings. Files with
+      SHA-256:
+        b7e24d0cfd1cb363c988ee76b24f08c7bb772c3a9622210bf6267766dab6916c  osse/out/calibration.json
+        ad1e6c5408f9c7de99acb45accdaa3e39a1f7ff076ce88988a68bfe91b12726a  osse/out/feasibility.json
+        b730ef7de8897acd1ba8c2c989ca6e808eae71aa418d63f2a6fe2f0ec79ff5b7  osse/out/fixture.json
+        a5612fd8a4352a51bb3d3f2a0373bc595bb2db89f27e383af54760965494fc80  osse/out/floor-r1.json
+        6e4880ae067cd806e726dff07333b559dd5966c1be65350f5fa03615b28bf678  osse/out/floor.json
+        b91059e172ed50c66e1d1e4e30976c57655ec93164339e82eea26dcb1d0cf32e  osse/out/formal-screen-ktl-osse-20261218T112622Z.json
+        3c51274fa894f60a0389e3f4bbe5c0cfb919cd4f3841332cee8ff2ccf5f9d7c7  osse/out/reading-cells-superseded-r0.json
+        21c671be1d1b925000b56d8124a94bc371a8ff8b2102ee9b5c3b33114b619027  osse/out/reading-cells.json
+        d4b49cc1ce80003bc0738a7cd0a668c7cc178bc1a1d09428def873842cc2a780  osse/out/reading-superseded-r0.json
+        9f6b6ff4d55e6e3340692f8038622d1a8d512545d6a32f168b0de025576c4d9e  osse/out/reading.json
+
+analyses:
+  - id: registries
+    title: >-
+      The component, settings and target registries and their checks: Table 2
+      (rungs, rivals, what the next rung needs), the settings counts (Section
+      5.1) and the target counts (Section 4.3)
+    prespecified: false
+    code:
+      repo: "https://github.com/Learning-Design-Alliance/LearnerSim"
+      path: model/mechanisms_registry.py
+      commit: 320fc29bdbf0bfc01a2cec90c93145f18fc5c055
+    environment:
+      kind: python
+      detail: >-
+        Python 3.13 with model/requirements.txt. From model/:
+        `python3 subsystems.py --export && python3 mechanisms_registry.py
+        --check` (0 problems) and `python3 constants_registry.py --summary`
+        (624 entries; judgement 310, structural 201, fitted 70, sourced 43;
+        G9_T1 is recorded as fitted from LearnerSim #540).
+        At this commit `target_registry.py --summary` stops with a KeyError,
+        because the held-out targets' bands are kept outside the public
+        repository (LearnerSim D0068); the target counts come from the
+        table3b-rescore analysis at 650ff54, and the three registry files are
+        identical in bands at 650ff54's successor v1.1.1 and at this commit
+        apart from nine roles recorded as tuned (LearnerSim #494); sources and
+        references differ (LearnerSim D0028, #540). Seconds each.
+      lockfile: model/requirements.txt
+    inputs:
+      - learnersim-target-registry
+    ai_processing: false
+  - id: fast-tier
+    title: >-
+      The release base's identity check: the fast world on world.py's defaults
+      carries the 1.1.0 release base's switch set (digest c6e49e9e1f3fa037),
+      which 1.2.0 ships on with V8E_PHI_U .976 (D0076), and reproduces its
+      reference statistics, regenerated for D0076
+      (checks/reference/release-base-n500-seed0.json SHA-256
+      538c55b3d2899e190690beb2f2cce46fbb660e50bf472820fa2970a59075a1f0,
+      regenerated again for D0079)
+    prespecified: true
+    code:
+      repo: "https://github.com/Learning-Design-Alliance/LearnerSim"
+      path: checks/fast_tier.py
+      commit: 320fc29bdbf0bfc01a2cec90c93145f18fc5c055
+    environment:
+      kind: python
+      detail: >-
+        Python 3.13 with model/requirements.txt, OMP_NUM_THREADS=1. From the
+        repository root: `python3 checks/fast_tier.py` (BASE, IDENTITY,
+        PLANTS, RULE and TARGETS must pass). Minutes on four cores.
+      lockfile: model/requirements.txt
+    inputs:
+      - learnersim-target-registry
+    ai_processing: false
+  - id: component-appendix
+    title: >-
+      The appendix of process-model entries: one table per entry, generated
+      from the registry
+    prespecified: false
+    code:
+      repo: "https://github.com/Learning-Design-Alliance/LearnerSim"
+      path: model/release/component_appendix.py
+      commit: 320fc29bdbf0bfc01a2cec90c93145f18fc5c055
+    environment:
+      kind: python
+      detail: >-
+        Python 3.13 with PyYAML. From the repository root, at the commit above:
+        `python3 model/release/component_appendix.py --check` (rebuilds
+        model/out/release/component-appendix.md and compares; deterministic).
+        At that commit the registry holds 31 records: the 29 process models of version 1 and two components behind switches that are off by default. The appendix was regenerated in LearnerSim #517 for the rescored PISA 2022 affect moderators, with every cell that names a held-out statistic withheld, and again in LearnerSim 5d3a266 (in fbd6e02, the release branch's state before dev was merged), because the code freeze 8bef95a carried an appendix older than its registry and its --check failed there (reproduction 9, F1), and once more at ba917a6 after dev was merged; 254685d and cd94c79 do not change it, and 7741750 (LearnerSim #558) regenerates it once more because D0079's end_of_day (3ee7025) moved the lines of model/world.py its Code rows cite; at 320fc29 (LearnerSim #587) only its record of world.py's hash changes, because a comment there was reworded.
+      lockfile: model/requirements.txt
+    inputs:
+      - learnersim-target-registry
+    ai_processing: false
+  - id: flight1
+    title: >-
+      Flight 1: E3 against the best logistic baseline and IRT on next answers
+      and retention, Bridge to Algebra 2006-07 (Section 5.4)
+    prespecified: true
+    code:
+      repo: "https://github.com/Learning-Design-Alliance/LearnerSim"
+      path: model/flights/flight1_bridge06.py
+      commit: 0119d088b9b604b673006324bdaa7539025006d8
+    environment:
+      kind: python
+      detail: >-
+        Python 3.13 with model/requirements.txt, OMP_NUM_THREADS=1. From
+        model/flights/, with KDD_BRIDGE06 set to the training file and
+        FLIGHT1_SCRATCH, FLIGHT1_OUT to scratch folders: `--rows`, `--counts`,
+        every job of run_harness.sh and run_rest.sh (`--job <job>`), then
+        `--harness`, `--floor --version 1`, `--floor --version 2` and
+        `--analyse --version 2` (model/flights/README.md). About 10
+        core-hours, about 1 GB a job. The flown run was the research
+        repository's study script (e8058c9), of which this is the port (E0,
+        the prior-only arm of E3's model, computed as it flew). The aggregate output ships as
+        code/studies/simulation/flight-aggregates/out/flight1-bridge06.json;
+        model/flights/compare_aggregate.py compares a rerun with it.
+      lockfile: model/requirements.txt
+    inputs:
+      - kddcup2010-bridge06
+    outputs:
+      - flight-aggregates
+    ai_processing: false
+  - id: reflight
+    title: >-
+      Flight 1 re-flown with E3's fix bundle on Algebra I 2006-07 half A
+      (Section 5.4)
+    prespecified: true
+    code:
+      repo: "https://github.com/Learning-Design-Alliance/LearnerSim"
+      path: model/flights/score_reflight.py
+      commit: 0119d088b9b604b673006324bdaa7539025006d8
+    environment:
+      kind: python
+      detail: >-
+        Python 3.13 with model/requirements.txt, OMP_NUM_THREADS=1. From
+        model/flights/, after flight 1 (its scratch in FLIGHT1_SCRATCH and
+        FLIGHT1_OUT), with KDD_ALGEBRA0607, KDD_BRIDGE06 and REFLIGHT_SCRATCH
+        set: `python3 reflight.py --reproduce --h0`, `python3 reflight.py
+        --reproduce --corpus algebra0607 --run`, then `python3
+        score_reflight.py --reproduce` (with four BLAS threads,
+        OMP_NUM_THREADS=4 and OPENBLAS_NUM_THREADS=4, as it flew: its
+        logistic recalibration then matches to the bit). The flown reading ran once in the
+        research repository (877970b) behind gates that read its git records;
+        `--reproduce` runs the spent half A without them (model/flights/README.md).
+        About 6 core-hours. The aggregate output ships as
+        code/studies/simulation/flight-aggregates/out/reflight-algebra0607-halfA.json.
+      lockfile: model/requirements.txt
+    inputs:
+      - kddcup2010-algebra0607
+    outputs:
+      - flight-aggregates
+    ai_processing: false
+  - id: flight2
+    title: >-
+      Flight 2: E3's retention and next answers on held-out half B of Algebra
+      I 2006-07, against the logistic and IRT baselines (Table 6)
+    prespecified: true
+    code:
+      repo: "https://github.com/Learning-Design-Alliance/LearnerSim"
+      path: model/score_flight2.py
+      commit: 0119d088b9b604b673006324bdaa7539025006d8
+    environment:
+      kind: python
+      detail: >-
+        Python 3.13. From model/: `python3 score_flight2.py --read` (read
+        once; its gates refuse a second read), with KDD_ALGEBRA0607 set. The
+        read ran on 2026-11-19 in the research repository, before the scorer
+        moved to the simulator's repository, where its comments and module layout
+        were rewritten. It is not rerun; `python3
+        score_flight2.py --selftest-flight1` and `--selftest-reflight` run its
+        path on the spent runs of flight 1 and the re-flight. The aggregate
+        output ships as
+        code/studies/simulation/flight-aggregates/out/flight2-algebra0607-halfB.json.
+      lockfile: model/requirements.txt
+    inputs:
+      - kddcup2010-algebra0607
+    outputs:
+      - flight-aggregates
+    ai_processing: false
+  - id: flight2-secondaries
+    title: >-
+      Flight 2's secondary rivals: published knowledge-tracing models scored on
+      the same answers (Table 6's rival rows)
+    prespecified: true
+    code:
+      repo: "https://github.com/Learning-Design-Alliance/LearnerSim"
+      path: model/flights/flight2_secondaries.py
+      commit: 0119d088b9b604b673006324bdaa7539025006d8
+    environment:
+      kind: python
+      detail: >-
+        The flown runner (research repository, 0be7164) trained the rivals with
+        the knowledge-tracing benchmark's code, in process and on rented
+        machines, and read them once with `--read-secondaries`. Only its
+        scoring is ported (score_rival, score_rivals and the registered
+        predictions of the rivals; `python3 flight2_secondaries.py
+        --selftest`); the rivals' predictions cannot be regenerated from
+        LearnerSim. Two further arms of its roster (E0 and E5), which
+        are neither E3's nor a published model, are left out of this release
+        and removed from its aggregate (R0720). The aggregate output ships as
+        code/studies/simulation/flight-aggregates/out/flight2-algebra0607-halfB-secondaries.json.
+      lockfile: none
+    inputs:
+      - kddcup2010-algebra0607
+    outputs:
+      - flight-aggregates
+    ai_processing: false
+  - id: flight-aggregates
+    title: >-
+      The published flight aggregates, built from the flights' committed outputs
+    prespecified: false
+    code:
+      repo: "https://github.com/Learning-Design-Alliance/Learning-engineering-research"
+      path: studies/simulation/flight-aggregates/flight_aggregates.py
+      commit: 2d621230c15bcda22e06bd65d298b6614bec32a7
+    environment:
+      kind: python
+      detail: >-
+        Python 3.11 or later, standard library. `python3
+        studies/simulation/flight-aggregates/flight_aggregates.py verify`
+        rebuilds the five files from the full outputs, which only the research
+        repository holds; a reader checks them against the hashes in
+        `datasets:`.
+      lockfile: none
+    inputs:
+      - kddcup2010-bridge06
+      - kddcup2010-algebra0607
+    outputs:
+      - flight-aggregates
+    ai_processing: false
+  - id: e3-benchmark-protocol
+    title: >-
+      E3 as flown in flight 2 under the knowledge-tracing benchmark's protocol:
+      its all-learner AUC and log loss, its thinning changes and its five F1
+      floors, computed from the benchmark's per-job aggregates (Tables 7 and 8)
+    prespecified: false
+    code:
+      repo: "https://github.com/Learning-Design-Alliance/Learning-engineering-research"
+      path: studies/models/e3-benchmark-protocol/e3_benchmark_protocol.py
+      commit: a484604acb9a8fc8058133fb8d29c05c1cbfe49b
+    environment:
+      kind: python
+      detail: >-
+        Python 3.11 or later, standard library, and git. `python3
+        studies/models/e3-benchmark-protocol/e3_benchmark_protocol.py verify`
+        rebuilds the output from the benchmark's per-job aggregates with the
+        benchmark's own collector
+        (studies/models/state-estimator-benchmark/rivals/collect.py) and
+        compares it byte for byte; only the research repository holds those
+        aggregates, so a reader checks the output against the hash in
+        `datasets:`. The fits themselves ran in the benchmark's harness (the
+        all-learner and thinning fits on 15 Nov 2026, the F1 floors on 28 Nov
+        2026 under the benchmark's Amendment 6), which is not in the code
+        package, so they cannot be rerun from it.
+      lockfile: none
+    inputs:
+      - kddcup2010-algebra0607
+      - kddcup2010-bridge06
+      - edmcup2023
+    outputs:
+      - e3-benchmark-aggregates
+    ai_processing: false
+  - id: e3v1-edmcup
+    title: >-
+      Version 1's own form of E3 (its default ACT-R discount of old evidence)
+      under the knowledge-tracing benchmark's protocol on EDM Cup 2023: its
+      all-learner AUC and log loss, its three thinning regimes and its two F1
+      floors (Tables 7 and 8, Figure 3)
+    prespecified: true
+    code:
+      repo: "https://github.com/Learning-Design-Alliance/Learning-engineering-research"
+      path: studies/models/state-estimator-benchmark/e3v1/collect.py
+      commit: b167693effaf5670131c91c30bb990c747605f52
+    environment:
+      kind: python
+      detail: >-
+        Registered before its first fit. The fits ran in the benchmark's
+        harness on a local computer (29-30 Nov 2026), which is not in the code
+        package, so they cannot be rerun from it. Its per-job records
+        (each fit's AUC, log loss and counts, each floor's reading) ship
+        under out/e3v1-edmcup/push/ with the run's job record (state.json),
+        and collect.py rebuilds the aggregate from them; a reader checks the
+        aggregate against the hash in `datasets:` and rebuilds it.
+      lockfile: none
+    inputs:
+      - edmcup2023
+    outputs:
+      - e3v1-edmcup-aggregates
+    ai_processing: false
+
+  - id: release-1-1-0-reread
+    title: >-
+      The final calibration's stage-C readouts for the tuned targets and the
+      known-answer battery run again on the release base, on the same spent
+      seeds: on the 1.1.0 base for version 1.1.0 and on the 1.2.0 base
+      (LearnerSim 3ee7025, D0076 and D0079) for this version (CLM-tuned-findings-1-1-0,
+      CLM-known-answer-battery-1-1-0)
+    prespecified: true
+    code:
+      repo: "https://github.com/Learning-Design-Alliance/Learning-engineering-research"
+      path: studies/simulation/release-1-1-0-reread/reread.py
+      commit: 99fb110f9cc67c1682db6171cfd5f0f3b8498c3a
+    environment:
+      kind: python
+      detail: >-
+        Python 3.13 with LearnerSim's model/requirements.txt, git,
+        OMP_NUM_THREADS=1. Its rule is its docstring, committed before any job.
+        From studies/simulation/release-1-1-0-reread/: `python3 reread.py run
+        --learnersim <LearnerSim at e136119901ab2b0780ded1c8fc1901f5fc07f480>
+        --scratch <dir>` (resumable; relaunch until done), then `report` with
+        the same arguments, which writes out/stage-c-b1-1.1.0.json with every
+        held-out and sealed key dropped. TGT and PAT on seeds 0-3 at N 1500,
+        W423 on 20 seeds, the battery on seeds 0-9 at N 400, all spent. It ran
+        at e136119, whose release base (digest c6e49e9e1f3fa037) is the one
+        650ff54 holds. This version's reading is the same command with
+        --learnersim <LearnerSim at 3ee7025ce0998f91657089e5c81e384aec34ff14>,
+        whose `report` takes --out out/stage-c-b1-1.2.0.json (467 statistics:
+        the readout there computes four tuned rows e136119's did not). About
+        35 minutes on four cores. reproduce.py's release-1-1-0-reread
+        step runs it on a copy of code/ and compares the JSON byte for byte.
+      lockfile: none
+    inputs:
+      - learnersim-target-registry-1-1-0
+    ai_processing: false
+
+  - id: pi-band-recount
+    title: >-
+      The scored tuned findings read against prediction-interval bands: the
+      count inside at a between-study variance of zero, at its estimate and at
+      twice it, and each finding that changes (Section 5.2, Table 3d)
+    prespecified: true
+    code:
+      repo: "https://github.com/Learning-Design-Alliance/Learning-engineering-research"
+      path: studies/simulation/pi-band-recount/pi_band_recount.py
+      commit: 9391805b6dc785a74019c1b9559f7b2ab8f2fbfa
+    environment:
+      kind: python
+      detail: >-
+        Python 3.11 or later with numpy, and git. Registered, with its
+        detection floor and verdicts, before it was run; Amendment 1 (the
+        1.1.0 base's readings) registered before its run. From
+        studies/simulation/pi-band-recount/: `python3 pi_band_recount.py
+        --learnersim <a LearnerSim clone> --stage-c
+        ../release-1-1-0-reread/out/stage-c-b1-1.1.0.json` scores the 1.1.0
+        base's readings against the registry at LearnerSim e136119 (before
+        decision D0067) and writes out/recount-1.1.0-base.json, which Table 3d
+        printed in version 1.1.0; with --stage-c
+        ../release-1-1-0-reread/out/stage-c-b1-1.2.0.json --ref 1.2.0-base
+        (Amendment 2, registered before its run) it scores this version's
+        readings on the same registry and writes out/recount-1.2.0-base.json,
+        which CLM-tuned-findings-1-1-0 cites. Without --stage-c it scores version 1's readings against the
+        registry at 0119d08 and 90fe484 (out/recount.json, which drafts of this
+        version printed). `--floor` reruns the detection floor (out/floor.json).
+        reproduce.py's pi-band-recount step runs both on a copy of code/ and
+        compares each JSON byte for byte.
+      lockfile: none
+    inputs:
+      - learnersim-target-registry
+      - learnersim-target-registry-1-1-0
+    ai_processing: false
+
+  - id: table3b-rescore
+    title: >-
+      The 1.1.0 base's tuned readings scored against the revised target
+      registry with the final calibration's own rule: Tables 3b and 3c, the
+      registry counts of Section 4.3, and the comparison of both bases'
+      readings on the registry before decision D0067
+    prespecified: false
+    code:
+      repo: "https://github.com/Learning-Design-Alliance/Learning-engineering-research"
+      path: studies/simulation/whole-model/out/release-next/rescore_3b3c.py
+      commit: 16341fa10eac396942d6e24f186414a5e3e5d752
+    environment:
+      kind: python
+      detail: >-
+        Python 3.11 or later with PyYAML, and git. From the code package's
+        root, with R=studies/simulation/release-1-1-0-reread/out:
+        `python3 studies/simulation/whole-model/out/release-next/rescore_3b3c.py
+        --learnersim <a LearnerSim clone> --new 650ff54dfa67c250977b18bcda8c8f59339015c1
+        --stage-c $R/stage-c-b1-1.1.0.json --json $R/rescore-3b3c-1.1.0-650ff54.json`
+        (Tables 3b and 3c and the registry counts; about fifteen minutes, most
+        of it attributing each changed tuned row to the merge that changed it);
+        `--new e136119901ab2b0780ded1c8fc1901f5fc07f480 --stage-c
+        $R/stage-c-b1-1.1.0.json --no-attribution --json
+        $R/rescore-3b3c-1.1.0.json` (the 1.1.0 base's readings before decision
+        D0067); and `--old 90fe484c492ef5228feb9fe6c229b5a47f91d97b --new
+        e136119901ab2b0780ded1c8fc1901f5fc07f480 --no-attribution --json
+        $R/rescore-3b3c-v1readings-e136119.json` (version 1's readings on the
+        same registry). This version's readings are scored by the first two
+        commands with --stage-c $R/stage-c-b1-1.2.0.json, writing
+        $R/rescore-3b3c-1.2.0-650ff54.json (the count CLM-tuned-findings-1-1-0
+        prints: 26 of 32) and $R/rescore-3b3c-1.2.0.json (22 of 28 before
+        D0067). It applies stage C's scoring rule (role tuned, an
+        interval or direction form, computed by the readout; inside when the
+        reading lies within the raw band) under the registry at each commit,
+        read with git, dropping every sealed key before anything leaves the
+        registry. From LearnerSim decision D0068 the held-out literals are not
+        in the public repository; the script then reads them as missing, which
+        only held-out rows use, and it computes no implausibility for a row
+        whose terms need them. Not registered before it was run: it re-applies
+        a registered rule to existing readings and reads no new simulator
+        output. reproduce.py's table3b-rescore step runs all three on a copy of
+        code/ and compares each JSON byte for byte.
+      lockfile: none
+    inputs:
+      - learnersim-target-registry
+      - learnersim-target-registry-1-1-0
+    ai_processing: false
+
+  - id: consolidation
+    title: >-
+      The 1.1.0 base's long-gap retention of a taught course, its known-answer
+      battery at matched doses, and its fall in accuracy from one-day to
+      seven- and fourteen-day gaps (Section 7.2; arm BASE, with the candidate
+      repair's switch off)
+    prespecified: true
+    code:
+      repo: "https://github.com/Learning-Design-Alliance/Learning-engineering-research"
+      path: studies/simulation/consolidation/consolidation.py
+      commit: f1e20e17e9682738d150621d587b8c2f2a89adc1
+    environment:
+      kind: python
+      detail: >-
+        Registered in its docstring before the fresh seeds 456-465 were read.
+        Ran on rented machines with LearnerSim's development branch
+        consolidation (commit e412139 for arm BASE, where the switch is off and
+        the base is the 1.1.0 release base) and helper studies of this
+        programme that are not packaged; `python3 consolidation.py report`
+        wrote out/consolidation.json. Not rerun by reproduce.py. Its other arms
+        were read before LearnerSim #445 fixed the switch's rules and are
+        superseded; the article reports none of them.
+      lockfile: none
+    inputs:
+      - learnersim-target-registry-1-1-0
+    ai_processing: false
+
+  - id: consolidation-dayend
+    title: >-
+      The consolidation study's arm BASE read again with the last day of
+      practice ended before each delayed check, as LearnerSim 1.2.0's
+      evaluator does (D0079): the 1.1.0 base's long-gap retention of a taught
+      course and its known-answer battery at matched doses (Section 7.2)
+    prespecified: false
+    code:
+      repo: "https://github.com/Learning-Design-Alliance/Learning-engineering-research"
+      path: studies/simulation/whole-model/diag/evaluator_dayend_1_2_0/run_cons.py
+      commit: 99fb110f9cc67c1682db6171cfd5f0f3b8498c3a
+    environment:
+      kind: python
+      detail: >-
+        The consolidation study's own jobs for arm BASE on its seeds 456-465,
+        on LearnerSim e412139 (the 1.1.0 base, whose code is not rewritten),
+        each run twice through the wrapper dayend_instr.py: in mode off, which
+        must equal the study's stored record on every value read (checked;
+        exit 1 otherwise), and in mode last, which ends the day of the last
+        practice before each delayed check exactly as LearnerSim's
+        world.end_of_day does. `python3 run_cons.py run --arms BASE --seeds
+        456-465 --modes off-full,last-full`, then `python3 run_cons.py base`,
+        which writes out/consolidation-base-dayend.json. Needs the study's lab
+        and helper studies that are not packaged, as the consolidation
+        analysis does; shipped as a record and not rerun by reproduce.py.
+      lockfile: none
+    inputs:
+      - learnersim-target-registry-1-1-0
+    ai_processing: false
+
+  - id: d0072-rows
+    title: >-
+      LearnerSim decision D0072's tables for the tuned targets from KDD Cup
+      2010 Bridge to Algebra 2008-09 (MF_longgap_drop's source estimate, band
+      and spent-seed mean; Section 7.2)
+    prespecified: false
+    code:
+      repo: "https://github.com/Learning-Design-Alliance/Learning-engineering-research"
+      path: studies/simulation/whole-model/out/release-next/d0072_rows.py
+      commit: 8e32eefa3d0d6b658ebd493fb538d8a66db5b3eb
+    environment:
+      kind: python
+      detail: >-
+        Python 3.11 or later, and git. From the code package's root:
+        `python3 studies/simulation/whole-model/out/release-next/d0072_rows.py
+        --learnersim <a LearnerSim clone> --commit
+        650ff54dfa67c250977b18bcda8c8f59339015c1 --json
+        studies/simulation/whole-model/out/release-next/d0072-rows.json`.
+        It reads D0072 at that commit with git and writes its two tables as
+        printed (the source estimate with its interval and the band; the
+        release base's mean, seed SD and per-seed values on spent seeds 0-3,
+        1,500 learners); it recomputes nothing and runs no simulation.
+        reproduce.py's d0072-rows step compares the JSON byte for byte.
+      lockfile: none
+    inputs:
+      - learnersim-target-registry
+    ai_processing: false
+  - id: retention-band-1d
+    title: >-
+      The pooled band, over four public tutor corpora, for how much accuracy on
+      a skill falls when the gap since it was last practiced grows from one day
+      to 3, 7, 14, 30 and 60 days (Section 7.2)
+    prespecified: true
+    code:
+      repo: "https://github.com/Learning-Design-Alliance/Learning-engineering-research"
+      path: studies/models/e3-gap-decomposition/retention_ref.py
+      commit: 70a6b6e54d877ee55d35438e2938e736803d4a12
+    environment:
+      kind: python
+      detail: >-
+        Python 3.11 or later with numpy. Its Amendment 1 (the one-day reference
+        taken inside each learner-bootstrap resample, 1,000 resamples, seed
+        20261206) was registered before it was run. From
+        studies/models/e3-gap-decomposition/: `python3 retention_ref.py prep
+        all`, `floor1d all`, `ref1d all`, then `band1d`, which writes
+        out/bands-1d.json (written at e57e307). Reads the four corpora named
+        below, which are not redistributed; not rerun by reproduce.py.
+      lockfile: none
+    inputs:
+      - edmcup2023
+      - assistments-2012
+      - kddcup2010-bridge06
+      - xes3g5m
+    ai_processing: false
+  - id: ktl-observability-map
+    title: >-
+      The observability map's exact rows: ties, bounds and separations between
+      pairs of small stated worlds on each observation channel (Section 5.4;
+      claims CLM-ktl-outcome-ties, CLM-ktl-claim-scope,
+      CLM-ktl-separating-designs)
+    prespecified: false
+    code:
+      repo: "https://github.com/Learning-Design-Alliance/Learning-engineering-research"
+      path: studies/simulation/knowledge-topology-lab/regress.py
+      commit: b6c1dc81e34373316fc8c80f89b635f96a4999a0
+    environment:
+      kind: python
+      detail: >-
+        Python 3.11 or later with numpy, scipy, sympy and z3-solver. From
+        studies/simulation/knowledge-topology-lab/: `python3 regress.py --only
+        map-rows c2-noise-sparsity c3-paired-worlds dx fiber` reruns each
+        row's scripts (map/, c2_noise_sparsity.py, c3_paired_worlds.py, dx/,
+        fiber/) in scratch folders and compares every
+        output with the committed one under the bundle's tolerance; exit 1 on
+        any difference. Exact, symbolic and solver results: no seeds, no data,
+        no simulator (c3_paired_worlds.py transcribes LearnerSim's update
+        rules, identical at cd94c79). The rows on claims and on the route of a
+        correct answer (claim/, prov/; bundle claim-prov) read aggregates of
+        two other studies of the program, fitted on XES3G5M and Eedi, which the
+        package does not include; their outputs ship as records, checked by
+        ktl-paper-values. The Lean theorems are in LearnerSim's
+        formal/supports/ at cd94c79. reproduce.py's ktl-regress step. The
+        study's registered verdicts: `python3 regress.py --only pilot01
+        pilot02 pilot03 pilot04 pilot05 labs-05-10 mastery-series
+        scope-followon` (KTL-FIXTURES; the bundles ship under docs/notes/)
+        and `python3 calibration_feasibility.py` (KTL-CALIBRATION, writing
+        out/calibration.json); reproduce.py's ktl-fixtures and
+        ktl-calibration steps.
+      lockfile: none
+    inputs:
+      - ktl-map-outputs
+    ai_processing: false
+  - id: ktl-paper-values
+    title: >-
+      The values Section 5.4 prints, read from the observability study's
+      outputs, rounded once and checked against the printed strings
+    prespecified: false
+    code:
+      repo: "https://github.com/Learning-Design-Alliance/Learning-engineering-research"
+      path: studies/simulation/knowledge-topology-lab/paper_values.py
+      commit: a4c9e0149cb77a836045c6ffc81c0bfc821671cc
+    environment:
+      kind: python
+      detail: >-
+        Python 3.11 or later. From studies/simulation/knowledge-topology-lab/:
+        `python3 paper_values.py` writes out/paper-values.json and exits 1 if
+        any value differs from its printed string. reproduce.py's
+        ktl-paper-values step compares the JSON byte for byte.
+      lockfile: none
+    inputs:
+      - ktl-map-outputs
+      - ktl-osse-outputs
+    ai_processing: false
+  - id: occasion-check
+    title: >-
+      The occasion check behind the clock disclosure (Section 7.4): on seed 0
+      at LearnerSim 3ee7025, IL1_d1, IL1_d30 and IL1_d30_minus_d1 with the
+      shared occasion draw as shipped and with twenty fresh draws per sitting
+    prespecified: false
+    code:
+      repo: "https://github.com/Learning-Design-Alliance/Learning-engineering-research"
+      path: studies/simulation/release-1-1-0-reread/occasion_check.py
+      commit: 99fb110f9cc67c1682db6171cfd5f0f3b8498c3a
+    environment:
+      kind: python
+      detail: >-
+        Python 3.11 or later with LearnerSim's model/requirements.txt, and git.
+        From studies/simulation/release-1-1-0-reread/: `python3
+        occasion_check.py --learnersim <LearnerSim at
+        3ee7025ce0998f91657089e5c81e384aec34ff14>`, which writes
+        out/occasion-check-seed0.json. It runs patterns.py's readout for seed
+        0 as shipped and, where that run calls il_interleaving, calls it
+        twenty more times with the delayed sittings' occasion drawn afresh
+        (the shipped call's result is what the run records). About 8 minutes
+        on one core. reproduce.py's occasion-check step runs it in a
+        temporary worktree and compares the JSON byte for byte.
+        The simulator reads no data. The input named is the target
+        registry, which holds the band for IL1_d1 that Section 7.4 sets the
+        twenty draws against.
+      lockfile: none
+    inputs:
+      - learnersim-target-registry-1-1-0
+    ai_processing: false
+  - id: ktl-osse
+    title: >-
+      The observing-system simulation: six observation designs against five
+      targets and their log-matched twins, and a seventh (an assigned order)
+      against the two prerequisite targets, 32 cells in all, in LearnerSim at
+      1,500 learners per world (Section 5.4; claim CLM-ktl-osse-designs)
+    prespecified: true
+    code:
+      repo: "https://github.com/Learning-Design-Alliance/Learning-engineering-research"
+      path: studies/simulation/knowledge-topology-lab/osse/osse.py
+      commit: b6c1dc81e34373316fc8c80f89b635f96a4999a0
+    environment:
+      kind: python
+      detail: >-
+        Python 3.11 or later with numpy and scipy, and a LearnerSim clone at
+        d8f9dce9d0c2115601ed06729a6a58fd74da0a66 (development branch; the
+        three files it imports, model/world.py, model/response.py and
+        model/release_base.py, are byte-identical at cd94c79) named by
+        LEARNERSIM_MODEL=<clone>/model. Registered at 47977bc825 with its
+        detection floor; repair R1 (the paired bootstrap) registered at
+        1aad97d870 before the re-read. Read on fresh seeds 2617-2628; the
+        reading is shipped as records (osse/out/reading.json) and not rerun by
+        reproduce.py. `python3 osse/osse.py fixture` reproduces the fixture.
+        The designs that read simulated learners after LearnerSim's delay
+        step (DELAY, NOVEL, PAIRED, INTEG and PREPOST's post-probes; LOG and
+        ORDER read the school days after practice, and PREPOST's pre-probes
+        come before it) follow a step that does not advance the simulated day
+        itself; the simulation advances the day before each such step, so
+        its delayed readings are not affected (the clock check of 18 Dec).
+      lockfile: none
+    inputs:
+      - ktl-osse-outputs
+    ai_processing: false
+  - id: unit-fade
+    title: >-
+      How long a unit's evidence about a learner stays informative: the weight
+      of a learner's standing on a unit on first attempts at its new items, by
+      the time since the unit was last practiced (Section 5.2; claim
+      CLM-unit-evidence-half-life)
+    prespecified: true
+    code:
+      repo: "https://github.com/Learning-Design-Alliance/Learning-engineering-research"
+      path: studies/measurement/unit-fade/fade.py
+      commit: a5e259280c8b854339d00c9d484dc1cedb773468
+    environment:
+      kind: python
+      detail: >-
+        Python 3.11 or later with numpy and scipy. Registered at
+        6468a7a43d5292cbd0e8f53d98b7451d58a713f6 with its detection floor
+        (90 worlds on fresh seeds, one precommitted rerun of one arm). From
+        studies/measurement/unit-fade/: `python3 fade.py read`, once, writes
+        out/result.json, reading XES3G5M's training learners through
+        transfer-future's prep (XES_DIR names the corpus folder); the corpus
+        is not redistributed, so the reading is not rerun by reproduce.py.
+        `python3 fade.py floor-summary` rebuilds out/floor.json from the
+        shipped per-world records (reproduce.py's unit-fade-floor step). Not
+        LearnerSim.
+      lockfile: none
+    inputs:
+      - xes3g5m
+    ai_processing: false
+  - id: structure-composition-bridge
+    title: >-
+      First attempts at skill sets not met together on KDD Cup 2010 Bridge to
+      Algebra 2008-09, half A, against the product of the component states
+      (Section 5.4; claim CLM-unseen-skill-sets-compose)
+    prespecified: true
+    code:
+      repo: "https://github.com/Learning-Design-Alliance/Learning-engineering-research"
+      path: studies/identifiability/structure-composition-bridge/sc_bridge.py
+      commit: 27b4c242fd01be19b4b722506ff3733b45137002
+    environment:
+      kind: python
+      detail: >-
+        Python 3.11 or later with numpy, scipy and numba. Registered with
+        Amendment 1 before any fresh seed or outcome; the floor (worlds
+        replayed on the corpus's own layout, fresh seeds 20261219001-040)
+        was committed before the outcome was read. From
+        studies/identifiability/structure-composition-bridge/: `python3
+        bridge_stream.py --read` (KDD_BRIDGE0809 names the corpus file), then
+        `python3 sc_bridge.py --read` and `python3 read_extras.py`, which
+        write out/reading.json; the corpus is not redistributed, so the
+        reading is not rerun by reproduce.py. The floor's worlds import
+        LearnerSim's development module model/composability.py (ede3e70, run
+        at f36689e), which 1.2.0 does not hold; `python3 floor_summary.py`
+        rebuilds out/floor.json from the shipped per-world records
+        (reproduce.py's composition-bridge-floor step).
+      lockfile: none
+    inputs:
+      - kddcup2010-bridge0809
+    ai_processing: false
+evidence: []
+
+artifacts:
+  - id: article
+    kind: preprint
+    title: >-
+      An Open, Bottom-Up Simulator of Learning (the article of this
+      release)
+    location:
+      kind: internal
+      ref: research/article/an-open-learning-model-specification.md
+  - id: simulator
+    kind: result
+    title: >-
+      LearnerSim, the simulator and its registries, decision records,
+      disclosures and Lean specification, at the head of its 1.2.0 release
+      branch (the v1.2.0 tag carries this code)
+    location:
+      kind: git
+      ref: "https://github.com/Learning-Design-Alliance/LearnerSim@320fc29bdbf0bfc01a2cec90c93145f18fc5c055"
+  - id: cards-snapshot
+    kind: result
+    title: >-
+      The study cards and the claim register as this version reads them: for
+      every card its digest, verdict class, decision and commit, and for every
+      claim its statement, status, estimate, certainty and cards
+    location:
+      kind: internal
+      ref: cards-snapshot.json
+  - id: simulator-1-1-0
+    kind: result
+    title: >-
+      LearnerSim at the commit whose 1.1.0 release base (digest
+      c6e49e9e1f3fa037) and target registry version 1.1.0 reads, with the
+      decision records D0063 to D0073 that define the changes
+    location:
+      kind: git
+      ref: "https://github.com/Learning-Design-Alliance/LearnerSim@650ff54dfa67c250977b18bcda8c8f59339015c1"
+  - id: learnersim-v1-copies
+    kind: result
+    title: >-
+      The cited LearnerSim files at their commit (registries, release
+      base, outputs and the scripts that wrote them)
+    location:
+      kind: internal
+      ref: code/studies/simulation/learnersim-v1/README.md
+  - id: flight-aggregates-readme
+    kind: result
+    title: The flights' published aggregates and what was removed from them
+    location:
+      kind: internal
+      ref: code/studies/simulation/flight-aggregates/README.md
+  - id: model-views
+    kind: result
+    title: >-
+      The data behind Figures 1 and 2 (how learning is modeled, in seven
+      steps with the process models behind each; the subsystems and the
+      parts of the school day their process models run in), generated from the data block of the
+      model explorer, site/explorer.html (built by tools/build_explorer.py), at
+      this commit; its data block is identical to that of site/index.html at
+      f95eea9, where the explorer was before it moved
+    location:
+      kind: git
+      ref: "https://github.com/Learning-Design-Alliance/LearnerSim@0119d088b9b604b673006324bdaa7539025006d8"
+  - id: inference-stance
+    kind: methods
+    title: >-
+      The inference stance this version's article follows: Bayes-linear
+      history matching checked by frequentist calibration, and the rules for
+      bands, reachability, shares and held-out targets
+    location:
+      kind: internal
+      ref: INFERENCE-STANCE.md
+  - id: reproduce
+    kind: result
+    title: The guide to rerunning and checking the analyses
+    location:
+      kind: internal
+      ref: REPRODUCE.md
+
+interpretation: >-
+  Read on the release base LearnerSim 1.2.0 ships on (1.1.0's, with D0076's
+  correction), the jointly calibrated model reproduces 26 of the 32 scored
+  tuned findings within their registered bands (a fit, not a prediction) and
+  the registered result of seven of the eight scored known-answer designs;
+  spacing at equal dose now gives its registered direction but falls short of
+  the source's size, productive failure is not reproduced, and the shape of
+  forgetting over weeks to months is not yet right. Spacing is not reproduced
+  on adults either, where no population the simulator builds meets the
+  source's precondition under the release lesson; a study-side lesson form
+  meets it and still does not reproduce spacing. E3's retention result in
+  flight 2 and its EDM Cup 2023 ranking are unchanged. Read again after
+  that correction, E3's own scoped mastery claims over-promise at issuance, and LAPSE-RLC, now the default reader of unannounced claims, holds
+  the premise those claims need on fresh simulated worlds, conservatively and
+  narrowly. Two development readings of spent tutor logs add that a learner's
+  standing on a unit loses predictive weight within weeks of its last
+  practice, though a drift in the learner's general level, as measured on that
+  corpus, can produce a fall of this size with no fading, so the reading is
+  not evidence of fading by itself, and that
+  first attempts at unseen skill sets do not follow the conjunctive product of
+  their parts. Each of the nineteen claims' certainty is rated on a GRADE-style ladder with its
+  reasons: none is rated high, six are moderate, ten low (one of them
+  contradicted) and three very low (one of them contradicted). In small stated
+  worlds, the records a tutor commonly keeps cannot separate several
+  structural distinctions a design depends on, and designs that change what
+  is observed can. Everything here is simulation or development evidence on
+  public tutor logs, not a validated prediction about learners.
+
+limitations:
+  - >-
+    In LearnerSim 1.2.0 a forgetting step on a branch does not move its
+    school day forward, so delayed tests (interleaving IL1/IL3, long retention
+    LB, ST3's third sitting, the evaluator's delayed checks, pruning-rules'
+    late snapshot) draw the occasion state of the branch day. Means and
+    same-sitting contrasts are unaffected in expectation. The one reported
+    difference between two such sittings, IL1_d30_minus_d1 (not scored),
+    pairs two sittings sharing the practice day's draw: in the pattern
+    readout on seed 0 at 3ee7025 it reads -0.140 with the shared draw and
+    -0.084 with a fresh draw per sitting (twenty fresh draws: mean -0.123,
+    standard deviation 0.023, none above zero; analysis occasion-check); its
+    pass clause (IL1_d30 above IL1_d1) fails either way on that seed, and its
+    printed standard error may be slightly understated. IL1_d1's miss below
+    its band by .005 is within occasion noise (over the same twenty draws on
+    seed 0, IL1_d1's standard deviation is .013). No verdict changes. Corrected in LearnerSim's development branch for the
+    next version.
+  - >-
+    The shape of forgetting over weeks to months is not yet right (limitations
+    register LIM-0017). On the 1.1.0 base, read on the 1.1.0 code with the
+    last day of practice ended before each delayed check (D0079), a taught
+    course keeps 0.39 and 0.22 of its gain after 180 and 365 days (version
+    1.1.0 printed 0.38 and 0.21), below published ranges; this reading was
+    made before D0076's correction and not repeated after it. On the 1.2.0
+    release base (1.1.0's, with D0076's correction), accuracy on a skill
+    already in review falls too little after a gap of 60 days or more (-0.049
+    against a band ending at -0.072), as it did on spent seeds of the 1.1.0
+    base.
+  - >-
+    On the 1.2.0 release base, spacing at equal dose gives its registered
+    direction but not the source's size, and productive failure gives the
+    wrong sign. On the 1.1.0 base neither was reproduced (limitations register
+    LIM-0018, which records the 1.1.0 base).
+  - >-
+    On the 1.1.0 base, accuracy on a skill falls by 0.084 when the gap since
+    it was last practiced grows from one day to seven, and by 0.090 when it
+    grows to fourteen. Both falls lie above the band pooled from four tutor
+    corpora (0.009 to 0.052 at seven days, 0.015 to 0.088 at fourteen); a
+    diagnostic places the cause in what the simulated curriculum practices.
+    This reading was made before D0076's correction and not repeated after it
+    (limitations register LIM-0019).
+  - >-
+    The claims about mastery claims, the lesson form, spacing on adults, the
+    conjunctive structure and the general factor are readings of the
+    simulator, whose truth is the simulator's own; premise P6 (that the
+    simulator's learners behave like real ones on these questions) is untested
+    (LIM-0021, LIM-0052). Adults lie outside the calibrated ages 8 to 11
+    (LIM-0050).
+  - >-
+    E3's claim layer is read mainly on the seeds it was developed on
+    (LIM-0060), and several readings rest on spent seeds (LIM-0054).
+  - >-
+    The targets the model is calibrated to come from the same literature its
+    process models are built from, so agreement with that literature is not
+    independent evidence.
+  - >-
+    The knowledge-tracing tests use one corpus for retention (LIM-0051);
+    flight 2's reading is not rerun (its held-out half was read once), and its
+    secondary rivals' predictions cannot be regenerated from public code.
+  - >-
+    The evidence grades of the targets are model-coded with no human reference
+    sample, and about half of the settings rest on judgement.
+  - >-
+    The code package holds the scripts and outputs of only some of the study
+    cards; each card names its study and the commit it was read at. Of the
+    167 cards, the 38 that bear on a claim were audited and reproduced, in
+    full or in part, by agents with no part in the study; flight 2's
+    reading was checked only from its published outputs. The other 129
+    cards were not independently audited or reproduced, and no claim rests
+    on them.
+
+ethics:
+  irb:
+    required: false
+    determination: >-
+      Simulation, and secondary analysis of de-identified public corpora; no
+      contact, no intervention, no re-identification.
+  data_sharing:
+    permitted: false
+    detail: >-
+      No corpus is redistributed. The release records each file's location
+      and hash; what it publishes from the corpora is aggregates only.
+
+licenses:
+  code:
+    id: MIT
+    ref: "https://opensource.org/licenses/MIT"
+    holder: Learning Design Alliance
+    notice: "Copyright (c) 2026 Learning Design Alliance"
+    covers: >-
+      The code in the code package (code/, whose LICENSE file carries the full
+      text) and reproduce.py.
+  content:
+    id: CC-BY-4.0
+    ref: "https://creativecommons.org/licenses/by/4.0/"
+    holder: Learning Design Alliance
+    covers: >-
+      The article, the HTML report and its notebooks, this release file and
+      the other release records (component, settings and target registries,
+      decision records, disclosures), the documentation, the flight aggregates
+      and the figures (code/LICENSE-CC-BY-4.0 carries the legal code).
+  inputs: >-
+    Not covered by either licence. Each corpus stays under its provider's
+    terms (DataShop for the KDD Cup 2010 files; the ASSISTments terms of use
+    for ASSISTments 2012-13; the ASSISTments Data Terms of Use for EDM Cup
+    2023; MIT for XES3G5M; IEA's terms for TIMSS 2023 Longitudinal) and none is
+    redistributed here.
+
+funding: >-
+  No external funding.
+
+conflicts: >-
+  The motivation for this research is to better model the systems that
+  underlie and connect the learning of mathematical concepts. The author works
+  with the Learning Design Alliance (LDA), an organization that, besides this
+  research, builds learning authoring software. The analyses were registered
+  before they were run, and the code and aggregate outputs are published.
+
+provenance:
+  source_type: research
+  created_at: 2026-11-28
+  authors:
+    - id: human:david-porcaro
+      name: David S. Porcaro
+      affiliation: Learning Design Alliance
+      role: >-
+        conceptualization, supervision, validation, writing (review and
+        editing), final approval; accountable for the work
+  contributors:
+    - id: agent:claude-code
+      name: Claude Code (Claude Opus 5.5, Anthropic)
+      role: >-
+        investigation, software, formal analysis, visualization, data curation,
+        writing (original draft)

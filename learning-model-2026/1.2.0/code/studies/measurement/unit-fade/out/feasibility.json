@@ -1,0 +1,338 @@
+{
+ "schema": 1,
+ "script": "fade.py",
+ "script_sha256": "d8d9cb79d713c08429193d1e65c2434486cf746a0f5cf770477052c1e7980000",
+ "registration_sha256": "9e0ca201f1c9461303dcfc9d893cbcfabe4076225693666edd6e3435184b3916",
+ "written_at": "2026-12-18T17:33:40+00:00",
+ "verdicts": [
+  {
+   "name": "FADE",
+   "pass": "FADE: THE WEIGHT OF A LEARNER'S OWN-UNIT STATE ON FIRST ATTEMPTS AT NEW ITEMS FALLS WITH THE TIME SINCE THE UNIT WAS LAST PRACTISED (A DELAYED PROBE: SEPARABLE AT SHORT HALF-LIVES ONLY; THE FLOOR DETECTS h <= {H} DAYS)",
+   "fail": "FADE NOT DETECTED: NO FALL IN THE OWN-UNIT WEIGHT WITH THE TIME SINCE PRACTICE; A HALF-LIFE ABOVE {H} DAYS IS NOT EXCLUDED (THE FLOOR DETECTS h <= {H} DAYS AT THIS n)",
+   "conditions": [
+    {
+     "statistic": "beta_lo",
+     "op": "ge",
+     "threshold": 1e-12
+    },
+    {
+     "statistic": "delta_lo",
+     "op": "ge",
+     "threshold": 1e-12
+    }
+   ],
+   "arms": [
+    {
+     "arm": "NULL-G",
+     "range": {
+      "beta_lo": [
+       -0.20054902853856776,
+       -0.11978768535751516
+      ],
+      "delta_lo": [
+       -0.48473235083184085,
+       -0.4318985518259807
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9720,
+       9721
+      ],
+      "setting": "NULL-G (pilot, two spent seeds; durable sd 0.000)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": "synthetic answers on XES3G5M TRAIN's real exposure"
+     },
+     "expected": null,
+     "reachable": "false"
+    },
+    {
+     "arm": "NODECAY",
+     "range": {
+      "beta_lo": [
+       0.517682980453751,
+       0.6011446108742649
+      ],
+      "delta_lo": [
+       -0.3509200648016162,
+       -0.2580504749361328
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9720,
+       9721
+      ],
+      "setting": "NODECAY (pilot, two spent seeds; durable sd 0.314)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": "synthetic answers on XES3G5M TRAIN's real exposure"
+     },
+     "expected": null,
+     "reachable": "false"
+    },
+    {
+     "arm": "HET",
+     "range": {
+      "beta_lo": [
+       0.42044086468751274,
+       0.5353276307906475
+      ],
+      "delta_lo": [
+       -0.3125556685625241,
+       -0.28307741192145086
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9720,
+       9721
+      ],
+      "setting": "HET (pilot, two spent seeds; durable sd 0.297)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": "synthetic answers on XES3G5M TRAIN's real exposure"
+     },
+     "expected": null,
+     "reachable": "false"
+    },
+    {
+     "arm": "DECAY-7",
+     "range": {
+      "beta_lo": [
+       0.39670826193003184,
+       0.4540575327995624
+      ],
+      "delta_lo": [
+       0.7878866389275047,
+       0.8372855731266685
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9720,
+       9721
+      ],
+      "setting": "DECAY-7 (pilot, two spent seeds; durable sd 0.644)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": "synthetic answers on XES3G5M TRAIN's real exposure"
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "DECAY-15",
+     "range": {
+      "beta_lo": [
+       0.4347650638437438,
+       0.5076130504574665
+      ],
+      "delta_lo": [
+       0.6915031664701112,
+       0.7551261133498309
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9720,
+       9721
+      ],
+      "setting": "DECAY-15 (pilot, two spent seeds; durable sd 0.484)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": "synthetic answers on XES3G5M TRAIN's real exposure"
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "DECAY-30",
+     "range": {
+      "beta_lo": [
+       0.4435773395468522,
+       0.5305433970506508
+      ],
+      "delta_lo": [
+       0.6095702727686929,
+       0.6137946437401416
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9720,
+       9721
+      ],
+      "setting": "DECAY-30 (pilot, two spent seeds; durable sd 0.417)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": "synthetic answers on XES3G5M TRAIN's real exposure"
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "DECAY-60",
+     "range": {
+      "beta_lo": [
+       0.46866457020286034,
+       0.5476104354290187
+      ],
+      "delta_lo": [
+       0.2767725428225176,
+       0.4001701129824318
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9720,
+       9721
+      ],
+      "setting": "DECAY-60 (pilot, two spent seeds; durable sd 0.377)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": "synthetic answers on XES3G5M TRAIN's real exposure"
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "DECAY-120",
+     "range": {
+      "beta_lo": [
+       0.4986531634312945,
+       0.5779284799114924
+      ],
+      "delta_lo": [
+       -0.004824506622063851,
+       0.13429055638029846
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9720,
+       9721
+      ],
+      "setting": "DECAY-120 (pilot, two spent seeds; durable sd 0.349)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": "synthetic answers on XES3G5M TRAIN's real exposure"
+     },
+     "expected": null,
+     "reachable": "partial"
+    }
+   ],
+   "floor_worlds": [
+    {
+     "kind": "pass",
+     "world": "DECAY-7",
+     "values": {
+      "beta_lo": 0.4253828973647971,
+      "delta_lo": 0.8125861060270866
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9720,
+       9721
+      ],
+      "setting": "DECAY-7 (pilot, two spent seeds; durable sd 0.644)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": "synthetic answers on XES3G5M TRAIN's real exposure"
+     },
+     "returns": "FADE: THE WEIGHT OF A LEARNER'S OWN-UNIT STATE ON FIRST ATTEMPTS AT NEW ITEMS FALLS WITH THE TIME SINCE THE UNIT WAS LAST PRACTISED (A DELAYED PROBE: SEPARABLE AT SHORT HALF-LIVES ONLY; THE FLOOR DETECTS h <= {H} DAYS)",
+     "ok": true
+    },
+    {
+     "kind": "null",
+     "world": "NODECAY",
+     "values": {
+      "beta_lo": 0.559413795664008,
+      "delta_lo": -0.3044852698688745
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9720,
+       9721
+      ],
+      "setting": "NODECAY (pilot, two spent seeds; durable sd 0.314)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": "synthetic answers on XES3G5M TRAIN's real exposure"
+     },
+     "returns": "FADE NOT DETECTED: NO FALL IN THE OWN-UNIT WEIGHT WITH THE TIME SINCE PRACTICE; A HALF-LIFE ABOVE {H} DAYS IS NOT EXCLUDED (THE FLOOR DETECTS h <= {H} DAYS AT THIS n)",
+     "ok": true
+    }
+   ],
+   "reachable": "true",
+   "status": "PRODUCIBLE"
+  }
+ ],
+ "floor_checks": [
+  {
+   "name": "FADE-FLOOR",
+   "what": "NULL-G, NODECAY and HET pass FADE in <= 1 of 10 (or 2, then <= 2 of 20 on the precommitted rerun); DECAY-7 passes in >= 8 of 10 (or 7, then >= 16 of 20)",
+   "mutations": [
+    {
+     "input": "all good",
+     "returned": true
+    },
+    {
+     "input": "HET passes 3 of 10",
+     "returned": false
+    },
+    {
+     "input": "DECAY-7 passes 6 of 10",
+     "returned": false
+    },
+    {
+     "input": "NODECAY 2 then 0 on rerun",
+     "returned": true
+    },
+    {
+     "input": "NODECAY 2 then 1 on rerun",
+     "returned": false
+    },
+    {
+     "input": "too few worlds",
+     "returned": false
+    }
+   ],
+   "can_fail": true
+  },
+  {
+   "name": "FADE-HSTAR",
+   "what": "H* is the largest ladder h whose arm and every shorter arm pass (all pass: 120)",
+   "mutations": [
+    {
+     "input": "all good",
+     "returned": true
+    },
+    {
+     "input": "DECAY-15 fails, H* 7",
+     "returned": false
+    },
+    {
+     "input": "nulls fail",
+     "returned": false
+    }
+   ],
+   "can_fail": true
+  }
+ ],
+ "formal_screen": {
+  "status": "run",
+  "file": "studies/measurement/unit-fade/out/formal-screen-unit-fade-2026-12-18T173337Z.json"
+ }
+}

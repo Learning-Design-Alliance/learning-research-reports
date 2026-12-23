@@ -1,0 +1,62 @@
+# study.yaml (schema study-card/1, shared/study_yaml.py). Registration values copied from decay_read.py's docstring and
+# out/feasibility.json; reading values from out/report.json (9 Dec 2026).
+schema: study-card/1
+id: models/e3-decay-read
+title: "e3-decay-read: decay E3's evidence to the answer's time before forecasting"
+question: >-
+  Does decaying E3's evidence to the answer's time before forecasting (decay_read=True, READ) predict held-out answers
+  better than the lazy read LearnerSim's spec specifies at the library defaults (LAZY), in log loss and calibration,
+  overall and after gaps of 7 days or more, on assist17 and bridge06?
+registration: {commit: d5e4abee96, date: 2026-12-09}
+prediction:
+  - verdict: ADOPT
+    pass: "ADOPT DECAY BEFORE PREDICTING: E3's calibrate and run_filter default to decay_read=True"
+    fail: "DECAY BEFORE PREDICTING NOT ADOPTED"
+    threshold: {statistic: D_G4_lo, op: ge, value: 1.0e-12}
+    when: ["D_all_lo ge 1e-12", "D_G4_lo ge 1e-12", "no_harm ge 1"]
+    sign: "+"          # D = LL(LAZY) - LL(READ), nats per answer; learner-bootstrap lower bounds above 0, every corpus
+  - verdict: OVERSTATE
+    pass: "LAZY OVERSTATES AFTER A LONG GAP"
+    fail: "NO OVERSTATEMENT AFTER A LONG GAP"
+    threshold: {statistic: citl_lazy_G4_lo, op: ge, value: 1.0e-12}
+    when: ["citl_lazy_G4_lo ge 1e-12", "dcitl_G4_lo ge 1e-12"]
+    sign: "+"
+methods: [M-feasibility@2, M-floor-plant@1, M-formal-screen@1, M-positivity@1, M-paired-unit-bootstrap@1, M-direction-check@1]
+deviations:
+  - method: M-floor-plant@1
+    what: "Amendment A1: the floor's pass world FD (OU decay of half the learner variance, tau 14 d) replaced by FD2 (the whole learner state decays, OU tau 1 d, SD sqrt 2, no persistent theta); FD still run and reported"
+    why: "The registered floor failed (READ tied LAZY in FD): E3's ACT-R law keeps 0.10 of the evidence after a day, so FD was not a world where decaying first should win. Committed 17a2a0020b before any real-corpus job ran"
+  - method: M-formal-screen@1
+    what: "Lean tier recorded as not run in the screen file; the lemmas were built and audited afterwards (LearnerSim PR #467)"
+    why: "No Lean toolchain on PATH when the screen ran"
+observed:
+  verdict: "DECAY BEFORE PREDICTING NOT ADOPTED: NO DECISION: held-out answers do not separate the two reads"
+  source: "out/report.json#/verdict/ADOPT"
+  estimate:
+    value: -0.0058
+    lo: -0.0076
+    hi: -0.0041
+    statistic: "D_G4 on assist17 = LL(LAZY) - LL(READ) after gaps of 7 days or more (bridge06: +0.0063 [+0.0037, +0.0088])"
+    unit: nats per answer
+    interval: 95% learner-cluster bootstrap
+    from: "out/report.json#/real/assist17/D/G4/est"
+    prediction: ADOPT
+verdict_class: not adopted
+decision:
+  action: "Keep the library default decay_read=False; rival (decay first, used by flown E3, better on bridge06, worse on assist17) disclosed; Lean lemmas and the Hypothesis test to LearnerSim PR #467 with no default change"
+  ledger: "item:e3-decay-read"
+  d_record: none
+  rival_taken: LAZY
+confidence:
+  coded_constructs: []
+  note: "No coded construct: outcomes are recorded answers. The OVERSTATE verdict (LAZY OVERSTATES AFTER A LONG GAP) has no planted pass world of its own; its null side holds in FN and FD2"
+data: [assist-longitudinal, kddcup2010-bridge06]
+terms: ["e3:E3-A12"]
+literature: []
+next:
+  - type: experiment
+    what: "Test a slower evidence decay, or one that spares the general factor, against both reads on assist17 and bridge06"
+    why: "Flown E3 uses decay_read=True, which loses on held-out assist17 answers after long gaps (-0.0058 nats per answer)"
+publication: {release: null, wiki: reference-only}
+bearing:
+  - {claim: CLM-e3-lazy-read-long-gaps, bearing: supports}

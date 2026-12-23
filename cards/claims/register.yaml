@@ -1,0 +1,725 @@
+# Claim register (docs/specs/RELEASE-REPORT-FORMAT.md, section 5; adopted 7 Dec 2026, R1185). The first two CLM-
+# claims below came from the prototype; their statements, expectations, card bearings, certainty and decisions were
+# written on 10 Dec 2026 for learning-model-2026 1.2.0 by an agent with no part in their studies (agent-proposed, R1191;
+# the scope audit checks them). CLM-scoped-mastery-claim (agent-proposed, 7 Dec 2026) is the one claim that rests on
+# LearnerSim's scoped-mastery-claim theorem; its `premises:` lists the premises P0-P6 it depends on, each with a status
+# and a pointer into docs/specs/claim-premises.md (checked by board/study_cards.py --lint). `expected` quotes the
+# registered band or verdict from the cited source verbatim, with its path; every number elsewhere is copied from the
+# cards' README or out/ JSON named.
+schema: claim-register/1
+claims:
+  - id: CLM-spacing-b2-adults
+    proposed_for: learning-model-2026@1.2.0
+    statement: >-
+      On the base 1.2.0 ships on, the model does not reproduce Rohrer & Taylor's (2007, Exp 1) spacing effect on
+      adults: on adults it builds by simulated schooling, with or without a prerequisite course it teaches itself, read
+      on the source's sets (B2SET), the one-week g is +0.006 to +0.024 (best, school-built adults under the release
+      lesson, +0.024 [-0.011, +0.059]; best on coursed adults, under the release lesson, +0.015 [-0.011, +0.040]) and
+      the four-week g +0.008 to +0.023, far below the source's .617 and B2's band [.4, 1.5]. First-set accuracy in these
+      populations is .652 (coursed) and .669 (school-built) under the release lesson and .714 and .723 under E5's lesson
+      changes; on coursed adults, where the precondition is read, the best is .714 [.694, .734], below spacing-b2-source's precondition (FIRST in [.789, .939] and FIRST_EFF >= .875), so B2 is not
+      read as the source's test in these populations.
+    estimand: >-
+      B2, the spaced minus heavy-massed g at the one-week check on the source's sets (B2SET; B2SRC read beside), with
+      its four-week companion B2w4, on simulated adults (age 19.5 after five school cycles; with and without the model's
+      own course in maths 0-4) in the cells INERT (the release lesson) and LES (E5's lesson changes), beside first-set
+      accuracy (FIRST, the first two unassisted attempts) against spacing-b2-source's precondition, read on the coursed
+      adults: FIRST in [.789, .939] and FIRST_EFF (FIRST on unguessed attempts) >= .875 (LearnerSim's 1.2.0 release
+      branch at 3ee7025, with the evaluator's day end (D0079), re-read under the study's Amendment R2; read before it at
+      ba917a6 under Amendment R1, and first on v1.1.1, 9f7a7b0;
+      studies/simulation/reread-b2-adults/out/reread_b2.json).
+    estimate: {value: 0.024092, lo: -0.010894, hi: 0.059077, statistic: "B2, one-week g on B2SET, the best cell (school-built adults, INERT)",
+               unit: g, from: "studies/simulation/reread-b2-adults/out/reread_b2.json#/table/adult0/cells/INERT/B2SET/B2/point"}
+    expected: >-
+      reread-b2-adults registered V1 (coursed adults) and V1A (school-built adults) as met when "B2 point in [.4, 1.5]
+      with lo > 0 and B2w4 point >= .4 with lo > 0, with B8 and C3 kept", and expected "PRECONDITION NOT MET" for PRE
+      and V1 and "NOT MET" for V1A in both cells (studies/simulation/reread-b2-adults/reread_b2.py, VERDICTS;
+      out/feasibility.json; 3588d8d468). History: spacing-e6 registered "B2 g in [.4, 1.5] at one week"
+      (studies/simulation/spacing-e6/README.md, 'Asked'), on v1.0.0.
+    expected_band: [0.4, 1.5]                 # the one-week band quoted in `expected`
+    statistic: B2                             # the estimate the forest plot reads from each card
+    mechanisms: [spacing]                     # literature strands (research/claims/literature.yaml) it rests on
+    certainty: moderate
+    certainty_reasons:
+      - "start high: reread-b2-adults (registered 3588d8d468, 11 Dec 2026) read on the shipping base, LearnerSim v1.1.1 (9f7a7b0, base digest c6e49e9e1f3fa037), and re-read on 16 Dec at the 1.2.0 release branch of LearnerSim at ba917a6 (same base digest; D0076 changes V8E_PHI_U .975 to .976) under Amendment R1, and again on 19 Dec at 3ee7025 (D0079, the evaluator's day end) under Amendment R2, on the same seeds; on unfitted seeds 2332-2339 (no fit used them; first read at v1.1.1) with its floor passed (FL0' reproduces the base's known-answer B2 and B3 exactly; FL4's source-size plant recovered)"
+      - "rule (scope-audit-1.2.0-cards-3 F8, first applied to CLM-scoped-mastery-claim in corrections-1.2.0-cards-3 F8; applied to this claim and CLM-lesson-encoding-form alike in corrections-1.2.0-cards-6 F4): a rung reflects how certain the evidence for the claim's own estimand is; a reading on another base is a different estimand, so the five earlier cards (read on v1.0.0 or the 2 Dec pin) keep their bearings as records and count neither for nor against the rung"
+      - "risk of bias 0: the one reading of the estimand was registered before its seeds were read, on seeds no fit had used (first read at v1.1.1), with a passing floor; the earlier cards' failed floors and spent seeds (LIM-0054) bear on their own readings, on another base, under the same rule"
+      - "not downgraded for inconsistency: one reading of the estimand; the earlier cards are different estimands"
+      - "indirectness -1: simulation only; no adult population this reading builds (school-built or coursed, under the release lesson or E5's changes) meets spacing-b2-source's precondition (best coursed FIRST .714 under E5's changes, .652 under the release lesson, against .789; 1.2.0 re-read), so B2 is not the source's test; CLM-lesson-encoding-form's mastered adults taught with SE (adultR's MASTERED subset; SE is a study-side lesson form, inventory X01, not in 1.2.0) are another population, read against round 2's precondition (FIRST_C >= .90): b2-se-mastered (registered 66ed981476, unfitted seeds 2359-2366, floor passed; re-read at LearnerSim 1.2.0, ba917a6, and at 3ee7025, D0079) read B2 there, with the precondition met under both tests (FIRST .900, FIRST_C .935, FIRST_EFF .931), and found B2 +0.005 [-0.021, +0.031] and B2w4 +0.006 [-0.021, +0.033], below B2's band, in the claim's direction; it is not the claim's own estimand (another population and lesson form) and does not move the rung; adults lie outside the simulator's calibrated ages 8 to 11 (LIM-0050)"
+      - "rung moderate: start high, one downgrade (indirectness)"
+      - "the statement was rewritten on 11 Dec to the shipping-base reading (reread-b2-adults/README.md); the v1.0.0 figures it quoted (M1 one-week g +0.17 to +0.27, FIRST .32 to .49) were a candidate's on another base and are not carried"
+    decision: >-
+      B2 on the release lesson's adults reports "precondition not met" and no memory constant is fitted to it (spacing-b2-source, "What it
+      means"); B2 stays a stated known limitation of 1.2.0 (LIM-0018; SCOPE-1.2.0 section B, R1209, R1210), its cause
+      not shown (the adults' low K, the ages outside calibration, the memory form; corrections-1.2.0-cards-11 N6) and its
+      repair waiting on that and on a lesson that teaches a short procedure to the source's level
+      (CLM-lesson-encoding-form). The lesson alone does not repair it: on SE's mastered adults, who meet the
+      precondition, B2 is +0.005 [-0.021, +0.031] (b2-se-mastered, 1.2.0 re-read at 3ee7025): the model does not reproduce B2 on adults even where a
+      precondition is met. Meeting it is not enough; which of the remaining differences keeps it (the adults' low K, the ages outside calibration, the memory form) is not shown (spacing-e4 has M1 meet B2 given the
+      source's learning; spacing-b2-source names the adults' low K first).
+    status: open
+    cards:
+      - {card: simulation/spacing-e4, bearing: qualifies}       # pinned to LearnerSim v1.0.0, not re-read for 1.2.0; battery design, not adults: given the source's learning set by hand (regime C), M1 alone meets B2 (+0.572, B2w4 +0.877)
+      - {card: simulation/spacing-e5, bearing: qualifies}       # pinned to v1.0.0; battery's children, amended floor: lesson changes with M1 reach no cell (best B2 +0.295, B2w4 +0.468)
+      - {card: simulation/spacing-adult-b2, bearing: supports}  # pinned to v1.0.0; adults not representable by the model's own means; no B2 computed
+      - {card: simulation/spacing-b2-source, bearing: supports} # pinned to v1.0.0
+      - {card: simulation/spacing-e6, bearing: supports}        # pinned to v1.0.0
+      - {card: simulation/reread-b2-adults, bearing: supports}  # re-read at LearnerSim 1.2.0 (3ee7025, D0079; before it ba917a6; first read on v1.1.1), B2SET: precondition not met (coursed adults' best FIRST .714, under E5's lesson changes; release lesson .652); best B2 +0.024 [-0.011, +0.059] (school-built, INERT; ba917a6 +0.030 [+0.008, +0.052], school-built, LES; v1.1.1 +0.034 [-0.007, +0.075], coursed, LES), B2w4 +0.023; the e4-e6 M1 question is moot (M1 is the base) and their M1 g +0.17 to +0.27 does not reappear
+      - {card: simulation/b2-se-mastered, bearing: supports}    # re-read at LearnerSim 1.2.0 (3ee7025, D0079; before it ba917a6: B2 +0.017 [-0.009, +0.043], B2w4 +0.049 [+0.024, +0.074]; first read on v1.1.1), SE's mastered adults (study-side lesson form, X01): precondition met under round 2's test (FIRST .900 [.883, .917], FIRST_C .935) and spacing-b2-source's (FIRST_EFF .931); B2 +0.005 [-0.021, +0.031], B2w4 +0.006 [-0.021, +0.033], DOES NOT MEET B2 (spaced not distinguished from heavy-massed at one week or four, far below .4; v1.1.1 +0.025 [+0.007, +0.043], spaced above)
+  - id: CLM-lesson-encoding-form
+    proposed_for: learning-model-2026@1.2.0
+    mechanisms: [lesson-attachment, cognitive-load, known-state]   # strands set by this agent, 10 Dec; the scope audit checks them
+    statement: >-
+      On the base 1.2.0 ships on, adults with the prerequisites mastered fall within the registered band around Rohrer & Taylor's (2007)
+      first-set accuracy once they know the procedure (FIRST .934 [.924, .944] at K = 1, read on the point against [.789, .939]); the release lesson brings them to FIRST
+      .820 [.773, .868] but misses the precondition as round 2 and answer-step registered it (FIRST in [.789, .939] and
+      FIRST_C >= .90: FIRST_C .871), and the lesson form adopted on the research side (a prerequisite-scoped gate without recency
+      and uncapped element interactivity, SE) meets it (FIRST .913 [.891, .936], FIRST_C .943), raising first-set
+      accuracy over the release lesson by +0.093 [+0.046, +0.139]. Under the novice band and TAUGHT definition the claim
+      registered (NOV in [.36, .60], one-lesson TAUGHT; both since superseded, R1071, R1072), no fitted pairing of a
+      worked example's yield and load cost gives the novice advantage and the expertise reversal together; under
+      R1072's prediction-interval band [-1.06, 2.02] two of the six fitted arms (MCT, EIT) meet all three of BALANCE's
+      conditions on the one-lesson TAUGHT, and the taught-as-unit TAUGHT of R1071 was not read.
+    estimand: >-
+      FIRST, the first two unassisted attempts after the two worked examples, on adults with the prerequisites mastered
+      (adultR's MASTERED learners), at each lesson form's own knowledge and at K = 1, against round 2's and answer-step's
+      precondition, FIRST in [.789, .939] and FIRST_C (accuracy among learners with at least one of the two right) >= .90;
+      GAIN, SE's FIRST minus the release lesson's; and, on expertise-reversal's B6 design, NOV in [.36, .60] with TAUGHT
+      (one lesson) below 0 and XO_2W above 0 (simulation; the 1.2.0 release branch of LearnerSim at ba917a6, re-read under the
+      study's Amendment R1; first read on v1.1.1, 9f7a7b0; studies/simulation/reread-lesson-form/out/reread_lesson.json).
+    expected: >-
+      reread-lesson-form registered, before its seeds were read (ed8d224519; studies/simulation/reread-lesson-form/
+      reread_lesson.py, REGISTERED VERDICTS; out/feasibility.json): GATE "MASTERED ADULTS AT K = 1 MEET | DO NOT MEET
+      PRE" with FIRST in [.789, .939] and FIRST_C >= .90, PARTIAL (each one-seed range straddles a pass edge); PRE[REL]
+      and PRE[SE] "<W>: PRECONDITION MET | NOT MET ON MASTERED ADULTS", the same test at each world's own K, PARTIAL; GAIN
+      "SE: RAISES | LOWERS | DOES NOT CHANGE FIRST ON MASTERED ADULTS", raising when lo > 0, expected sign +, PRODUCIBLE;
+      BALANCE[A] "<A>: DOES NOT BALANCE THE WORKED EXAMPLE (...): UNANSWERABLE BY THIS ARM" for all six arms (EXPECTED
+      UNANSWERABLE). History, on earlier bases: round 2 declared "<A>: PRECONDITION NOT MET ON MASTERED ADULTS:
+      UNANSWERABLE BY THIS ARM" for REL, WE, SE, FULL and WE0 (lesson_encoding_r2.py, FEASIBILITY; a7aac372e); round 3
+      declared "DOES NOT BALANCE" for every arm (lesson_encoding_r3.py, BALANCE[A]; 791310567); answer-step's gate is
+      K = 1 "FIRST in [.789, .939] and FIRST_C >= .90" (answer-step/README.md, Design in brief; 09fc961); round 1
+      registered a candidate rule, not an expected result (lesson_encoding.py).
+    estimate: {value: 0.092636, lo: 0.046308, hi: 0.138963, statistic: "GAIN, SE's FIRST minus the release lesson's on mastered adults",
+               from: "studies/simulation/reread-lesson-form/out/reread_lesson.json#/read/GAIN"}
+    certainty: moderate
+    certainty_reasons:
+      - "start high: reread-lesson-form (registered ed8d224519, 11 Dec 2026) read on the shipping base, LearnerSim v1.1.1 (9f7a7b0, base digest c6e49e9e1f3fa037), and re-read on 16 Dec at the 1.2.0 release branch of LearnerSim at ba917a6 (same base digest; D0076) under Amendment R1, on the same seeds; on unfitted seeds 2345-2356 (first read at v1.1.1) with its floor passed and feasibility declared; no construct model-coded"
+      - "rule (scope-audit-1.2.0-cards-3 F8, first applied to CLM-scoped-mastery-claim in corrections-1.2.0-cards-3 F8; applied to this claim and CLM-spacing-b2-adults alike in corrections-1.2.0-cards-6 F4): a rung reflects how certain the evidence for the claim's own estimand is; a reading on another base is a different estimand, so answer-step (v1.0.0), rounds 2 and 3 and round 1 (the 2 Dec pin) keep their bearings as records and count neither for nor against the rung"
+      - "risk of bias 0: each reading of the estimand (reread-lesson-form, b2-se-mastered) was registered before its seeds were read, on seeds no fit had used (first read at v1.1.1), with a passing floor; reread-lesson-form's two code fixes (a floor key name, TK50's computation) change no check, threshold or verdict (study.yaml deviations)"
+      - "not downgraded for inconsistency: two readings of PRE[SE] on the shipping base agree (at LearnerSim 1.2.0, ba917a6: reread-lesson-form FIRST .913 [.891, .936], FIRST_C .943; b2-se-mastered on unfitted seeds FIRST .900 [.883, .917], FIRST_C .935; each point lies inside the other's interval, and both meet PRE). On the earlier bases GATE (.922) and Q1 (no fitted pairing balances) agree in direction, while round 2 read SE below the range (.751) with GAIN +0.236; that is a different estimand (another base), carried by round 2's bearing (qualifies), not a disagreement with this one"
+      - "indirectness -1: simulation only; the forms are study-side hooks, not in LearnerSim (inventory X01 excluded from 1.2.0); adults lie outside the calibrated ages 8 to 11 (LIM-0050); BALANCE and Q1 are read under the one-lesson TAUGHT and the CI band the claim registered, both since superseded (R1071, R1072)"
+      - "rung moderate: start high, one downgrade (indirectness)"
+    decision: >-
+      SE with round 3's worked-example load (MCT, R188_RED_C 512 in round 3, refit to 576 on the shipping base:
+      reread-lesson-form/out/fit.json) and answer-step's BOTH is the study-side lesson form for the lesson lane; it is
+      not a LearnerSim or release-base change (inventory item X01, excluded from 1.2.0: a base change needs a band review
+      and the monthly validation), and ROOM's adoption (R1090) was withdrawn at its refit (R1093). The adoptions of SE,
+      MCT and BOTH rest on rounds 2 and 3 and answer-step's ADOPT, which were not re-read on the shipping base. On the
+      release lesson B2 on adults keeps reporting "precondition not met" (CLM-spacing-b2-adults); SE now meets the
+      precondition, and B2 on SE's mastered adults was registered and read on 11 Dec (b2-se-mastered): PRE replicates on
+      unfitted seeds (FIRST .900 [.883, .917], FIRST_C .935) and B2 does not meet its band (+0.005 [-0.021, +0.031]; 1.2.0
+      re-read at 3ee7025).
+    status: open
+    cards:
+      - {card: simulation/lesson-encoding, bearing: qualifies}     # pinned to v1.0.0; NO CANDIDATE relabelled UNANSWERABLE: the response model capped FIRST (PL90 .756 < .789)
+      - {card: simulation/lesson-encoding-r2, bearing: qualifies}  # the 2 Dec pin, another base (a different estimand, scope-audit-1.2.0-cards-3 F8): GATE .922 met, as here, but SE .751 [.719, .783] not met and GAIN +.236 [+.177, +.294]; SE's result depends on the base, so it qualifies the statement rather than contradicting it
+      - {card: simulation/lesson-encoding-r3, bearing: supports}   # the 2 Dec pin: no fitted pairing balances (under the definitions this claim registered)
+      - {card: simulation/answer-step, bearing: supports}          # pinned to v1.0.0; BOTH lifts FIRST at K = 1 to .832; at own K (.22) FIRST .33-.37: the lesson binds
+      - {card: simulation/reread-lesson-form, bearing: supports}   # re-read at LearnerSim 1.2.0 (ba917a6; first read on v1.1.1), the statement's own reading: GATE .934 met; SE meets PRE (FIRST .913, FIRST_C .943); GAIN +0.093 [+0.046, +0.139] (v1.1.1 +0.097 [+0.042, +0.153]); release lesson .820 (FIRST_C .871, not met); Q1 no fitted pairing balances under the registered NOV band and one-lesson TAUGHT
+      - {card: simulation/b2-se-mastered, bearing: supports}       # LearnerSim 1.2.0 (3ee7025; immediate readings as at ba917a6), unfitted seeds 2359-2366: SE meets PRE on mastered adults again (FIRST .900 [.883, .917], FIRST_C .935; K .44); its B2 bears on CLM-spacing-b2-adults, not here
+  - id: CLM-scoped-mastery-claim
+    proposed_for: learning-model-2026@1.2.0
+    mechanisms: [known-state, observation-measurement]   # strands set by this agent, 10 Dec; the scope audit checks them
+    statement: >-
+      Of the learners E3 issues a scoped mastery claim to (posterior mass at least .95 that the domain score on the
+      claim's scope reaches the cut .80), the share who meet the cut is at least the claims' mean posterior mass less
+      ε = .05 (premise P4 at the registered claim-tail calibration tolerance); the theorem licenses this only while its
+      premises hold.
+    estimand: >-
+      ε at issuance: the claims' mean posterior mass less the latent share of claimed learners who meet the cut (the
+      400-draw probe's pass rate corrected by the NoisyProbe identity), over E3-A12's claims under first-crossing reads
+      (each learner-component's first claim), pooled over eight simulated worlds (LearnerSim 254685d, spent seeds 0, 1,
+      39, 40 x OBS 0, 1), against the tolerance .05: the statement holds when ε's 95% interval lies at or below .05 and
+      fails when it lies above.
+    expected: >-
+      "P4 HOLDS ON <S> AT EPS .05 (...)" when hi <= .05 and "P4 FAILS ON <S> AT EPS .05 (...)" when lo > .05, with eps =
+      promised - pi, promised the claims' mean posterior mass and pi the noise-corrected latent share, S the
+      first-crossing (FC) and day-120 (FIX120) claim sets; prior P4 FAILS on FC .85
+      (studies/measurement/claim-tail-calibration/claimcal.py, THE STATISTICS and PRE-REGISTERED VERDICTS). The held-out
+      check's band |gap| <= .05 is for a different statistic, truth minus the expected 400-draw probe pass probability
+      under E3's predictive (studies/measurement/mastery-claim-heldout/heldout.py, THE STATISTICS).
+    estimate: {value: 0.0687, lo: 0.0644, hi: 0.0722, statistic: "eps at issuance under first-crossing reads", unit: share,
+               from: "measurement/claim-tail-calibration#observed.estimate"}
+    certainty: low
+    certainty_reasons:
+      - "start high: P4 was read as the theorem states it, with verdicts and a passing floor registered before any outcome (claim-tail-calibration, registered and read in one commit, 0d13940105, the order shown by its docstring and timestamps); every card that reads E3-A12's claims against the claim's own truth agrees in direction: they over-promise at issuance (eps +0.069 [+0.064, +0.072] against .05; held-out domain gap -.103 on 22,126 claims, a different statistic; both read again at 254685d)"
+      - "risk of bias -1: the claim's own estimand, eps at issuance against the domain truth as practice draws items (claim-tail-calibration), is read only on the spent seeds 0, 1, 39, 40 x OBS 0, 1 on which E3's claim layer was developed, as are the six other cards that read or re-read E3-A12's claims against that truth (mastery-claim-heldout, -qualifiers, -tail, claim-tail-vsource, mastery-claim-grid-fix, claim-day-miss); the EDM Cup readings are on real data, from a corpus that is spent as well; and claim-tail-calibration's floor was amended after its first run (before any outcome) (LIM-0060). The three fresh-seed cards do not lift it: they read E3-A12's claims against other truths, different estimands that qualify the claim, announced truth where P4 holds (claim-condition, seeds 548-549, FC -0.008 [-0.011, -0.005]) and unannounced truth where it fails (claim-condition +0.295 [+0.286, +0.305]; claim-lapse-recency, 550-551, +0.258 [+0.250, +0.266]; claim-mixed-practice, 553-554, +0.318 [+0.309, +0.326] under the status quo M0; all rerun at 254685d); with the claim's truth between the two (as corrections-1.2.0-cards-5 reads it; no card measures that), the fresh seeds bound eps at issuance only to [-0.011, +0.326] (the lowest lower and highest upper 95% bounds) on the same claims, which spans .05 and decides nothing"
+      - "indirectness -1: simulation only, truth is the simulator's (LearnerSim 254685d, E3-A12); premise P6 untested on real learners and P5 unsupported (transfer realised .549 against .976) (LIM-0021, LIM-0052)"
+      - "not downgraded for inconsistency: the claim sets that hold (a fixed read on day 120, eps -.008; DELAY, 177 claims) are different estimands from claims at issuance, not disagreeing results (claim-tail-calibration: calibration depends on when the claim is read); so are P4 holding on announced truth and failing on unannounced truth on fresh seeds, which bracket the claim's truth rather than disagree about it; the one real-data reading (EDM Cup, 643 claims at .683 against .899) has an unknown probe error, so it bounds neither"
+      - "not downgraded for the result: P4 failing at issuance is the finding, carried by the cards' bearings (contradicts) and the status, not a reason for less certainty"
+      - "rung low, unchanged at the 11 Dec re-rating over the ten cards (corrections-1.2.0-cards-5): start high, two downgrades (risk of bias, indirectness); no card reads the claim's own estimand on fresh seeds, so neither downgrade is lifted, and none is added"
+      - "not downgraded for LIM-0061 (E3 counts a session's answers as independent; models/e3-assimilation, 15 Dec, on real logs): it narrows the posterior mass claims are issued from on learners whose answers share error; the estimand is read against simulated truth, where session-shared error is not read, and transfer to real learners is already the indirectness downgrade"
+    decision: >-
+      The theorem does not yet license issuing claims at tau .95 (docs/specs/claim-premises.md, "Verdict"). P4 stays
+      "fails" in docs/specs/claim-premises.md, now measured at issuance (eps about .07), and NEED-0032 stays
+      open for the estimator fix (item e3-claim-tail-calibration); the claims 1.2.0 reports are read by LAPSE-RLC, which
+      holds P4 on unannounced truth (R1199, D0075; CLM-unannounced-claim-lapse-rlc), under the claim policy (R1182,
+      R1184, R1196, R1198); P5 and P6 stay open.
+    status: contradicted    # at issuance eps +0.069 [+0.064, +0.072] > .05 (rerun at 254685d, corrections-1.2.0-cards-19; was +0.068 [+0.065, +0.072], corrections-1.2.0-cards-3)
+    uncertainty_owner: {layer: V_post, item: e3-claim-tail-calibration}
+    premises:
+      - {premise: P0, status: holds, evidence: "docs/specs/claim-premises.md#P0", note: "a modelling choice of the Lean statement"}
+      - {premise: P1, status: holds, evidence: "docs/specs/claim-premises.md#P1"}
+      - {premise: P2, status: holds, evidence: "docs/specs/claim-premises.md#P2", note: "compensatory domains only"}
+      - {premise: P3, status: holds, evidence: "docs/specs/claim-premises.md#P3", note: "outside the reader's tie band"}
+      - {premise: P4, status: fails, evidence: "docs/specs/claim-premises.md#P4"}
+      - {premise: P5, status: unsupported, evidence: "docs/specs/claim-premises.md#P5"}
+      - {premise: P6, status: untested, evidence: "docs/specs/claim-premises.md#P6"}
+    cards:
+      # Every card below was rerun at LearnerSim 254685d, the 1.2.0 release base (17 Dec 2026, corrections-1.2.0-cards-19; LIM-0062 fixed); first read at 2131b4a, before D0076.
+      - {card: measurement/mastery-claim-heldout, bearing: contradicts}
+      - {card: measurement/mastery-claim-qualifiers, bearing: contradicts}
+      - {card: measurement/mastery-claim-tail, bearing: qualifies}
+      - {card: measurement/claim-tail-vsource, bearing: qualifies}
+      - {card: measurement/mastery-claim-grid-fix, bearing: qualifies}
+      - {card: measurement/claim-tail-calibration, bearing: contradicts}
+      # Four edges the cards' study.yaml declared and the register lacked, written here 11 Dec 2026 (corrections-1.2.0-cards-5).
+      # claim-condition, claim-lapse-recency and claim-mixed-practice read E3-A12's claims on fresh seeds against other truths
+      # than this claim's (every component announced or unannounced; its own is the domain truth as practice draws items).
+      - {card: measurement/claim-day-miss, bearing: qualifies}          # spent seeds: the curriculum switch carries E3-A12's claim-day miss (share_CUE +1.030)
+      - {card: measurement/claim-condition, bearing: qualifies}         # fresh 548-549: E3-A12 holds P4 on announced truth (FC -.008), fails on unannounced (+.295)
+      - {card: measurement/claim-lapse-recency, bearing: qualifies}     # fresh 550-551: E3-A12 fails P4 on unannounced truth (FC +.258); LAPSE-RLC holds
+      - {card: measurement/claim-mixed-practice, bearing: qualifies}    # fresh 553-554: E3-A12 fails P4 on unannounced truth under every arm (M0 FC +.318)
+
+  # ---------------------------------------------------------------------------------------------------------------
+  # learning-model-2026 1.2.0 (drafted 10 Dec 2026, R1209; the first release in the cards format, R1189). Each claim is
+  # one 1.1.0 headline statement that still holds on the 1.1.0 release base, or one ready item of section A of
+  # studies/simulation/whole-model/out/release-next/SCOPE-1.2.0.md. Agent-proposed: statements, card edges and
+  # bearings are checked by the scope audit. `certainty` was rated in a later, separate step by an agent with no
+  # part in the studies (10 Dec 2026, R1191), GRADE-style: each rung's start and downgrades are in `certainty_reasons`. Numbers are copied from the cards' study.yaml or out/ JSON named.
+  # Not carried from 1.1.0 because they were read on version 1's base, not the 1.1.0 base (SCOPE section B): the
+  # rival-stability statement (no rival reversed a design recommendation) and the held-out count (12 of 37 outside).
+  # ---------------------------------------------------------------------------------------------------------------
+  - id: CLM-tuned-findings-1-1-0
+    mechanisms: [transfer-span, peer-help-networks, familiarity-recognition, option-elimination, parental-help, known-state, task-class-rich-tasks, response-and-within-task-learning, summer-break, age-development, attribution-persistence, spacing, belonging-identity, discrimination, effort-state, goals-behaviour, misconceptions, help-seeking-gaming, self-concept-comparison, lesson-attachment, chunking, item-memory, cognitive-load, discussion-persuasion, value-achievement, observation-measurement]   # strands set by the main session 10 Dec; the scope audit checks them
+    proposed_for: learning-model-2026@1.2.0
+    statement: >-
+      On the release base 1.2.0 ships on (1.1.0's switch set with V8E_PHI_U .976, LearnerSim D0076), the calibrated
+      model reproduces 26 of the 32 tuned findings its calibration scores, each inside the band the pinned target
+      registry records; of the 28 that version 1.1.0 scored (27 inside there), 24 are inside. Outside: the
+      big-fish-little-pond ratio (as in 1.1.0), the correlations of effort and of maths value with achievement and the
+      performance-avoidance goal correlation (each by .007 or less), and two rows newly scored because the readout now
+      computes them (IL1_d1 by .005, MF_longgap_drop by .023). These are calibration targets, so a row inside its band
+      is a fit, not a prediction; the bands of seven of the 28 rows were set after 1.1.0's readings were committed and
+      before these were made, and two of the six rows outside under the earlier bands come inside only under the new
+      bands.
+    estimand: >-
+      The count of the calibration's scored tuned targets whose seed mean on the 1.2.0 release base (LearnerSim
+      3ee7025: digest c6e49e9e1f3fa037 with D0076, and the evaluator's day end, D0079; spent seeds) lies inside its registered band, at LearnerSim
+      650ff54's registry. Version 1.1.0 read the same count on the 1.1.0 base (LearnerSim e136119): 27 of 28.
+    estimate: {value: 26, statistic: "scored tuned targets inside their registered bands, of 32 scored (1.2.0 base, 650ff54's registry; 1.1.0: 27 of 28)",
+               unit: rows, from: "studies/simulation/release-1-1-0-reread/out/rescore-3b3c-1.2.0-650ff54.json#/table3b/new/total/inside"}
+    expected: >-
+      "the count rises under prediction-interval bands" (studies/simulation/pi-band-recount, registered verdict V1,
+      Amendment 1); no count was predicted for the re-read itself (studies/simulation/release-1-1-0-reread/README.md:
+      "The headline is whatever they return"). Each row is scored by stage C's registered rule, "<MOVED INTO | MOVED OUT
+      OF | STAYS IN | STAYS OUT OF> ITS BAND" (LearnerSim model/diag/final_calibration.py, registered 26 Nov 2026;
+      copied on card simulation/release-1-1-0-reread), against bands that for seven of the 28 scored rows (fourteen rows
+      of the whole registry) were set by D0067 after the re-read's readings were committed.
+    certainty: low
+    certainty_reasons:
+      - "start high; risk of bias -2: no count was registered, the rows are calibration targets the model was fitted to (a fit, not a prediction), and seven scored rows' bands were set after 1.1.0's readings were committed, two of 1.2.0's rows coming inside only under them (card release-1-1-0-reread, confidence)"
+      - "four spent seeds per tuned row (LIM-0054); nine fitted constants rest on hazy targets (LIM-0037)"
+    decision: >-
+      Ship as the headline count, read again on the 1.2.0 base after D0076 (1.1.0: 27 of 28; disclosed in the
+      article's changes section); the recount under prediction-interval bands is the inference stance's rule (R1111,
+      R1112).
+    status: open
+    cards:
+      - {card: simulation/release-1-1-0-reread, bearing: supports}
+      - {card: simulation/pi-band-recount, bearing: supports}
+  - id: CLM-known-answer-battery-1-1-0
+    mechanisms: [spacing, discrimination, cognitive-load, item-memory]   # strands set by the main session 10 Dec; the scope audit checks them
+    proposed_for: learning-model-2026@1.2.0
+    statement: >-
+      On the release base 1.2.0 ships on (1.1.0's switch set with V8E_PHI_U .976, LearnerSim D0076), the model
+      reproduces the registered expected result of seven of the eight scored known-answer designs (a direction for
+      five, B1, B2, B5, B6 and B7, and a null for B3 and B4); spacing at equal dose (B2) shows a small effect in its
+      direction, far below its band (on the 1.1.0 base it showed none), and productive failure (B8) turns into a small
+      benefit.
+    estimand: >-
+      For each scored design of the known-answer battery, whether the 1.2.0 base's mean contrast over spent seeds 0-9
+      (N 400; LearnerSim 3ee7025, with D0076 and the evaluator's day end, D0079) has the published direction, by stage
+      C's rule. Version 1.1.0 read it on the 1.1.0 base: six of eight.
+    expected: >-
+      Each design's registered expectation (B2: 'Contrast spaced - heavy massed at delayed 7: expected "+"'; B8:
+      'Contrast PS-I - I-PS at delayed 7: expected "-" or "0" (a "+" fails)'; B3 and B4 null, |g| <= .2;
+      studies/simulation/whole-model/diag/known_answers.py, PART 2, registered at fed18117f5 on 16 Nov 2026 before any
+      run; copied on card simulation/release-1-1-0-reread).
+    estimate: {value: 0.036, lo: 0.018, hi: 0.054, statistic: "B2 g (spacing, equal dose), 1.2.0 base, 95% interval over seeds (t, 9 df; 1.1.0 base: +0.026 [-0.005, +0.058])",
+               from: "studies/simulation/release-1-1-0-reread/out/stage-c-b1-1.2.0.json#/ka/B1/contrasts/B2/g"}
+    certainty: low
+    certainty_reasons:
+      - "start high: each design's expectation was registered (fed18117f5) before any run"
+      - "risk of bias -1: a diagnostic on spent seeds 0-9 of the development base; B1 sits above its size band and is scored on sign only (LIM-0054, LIM-0022)"
+      - "indirectness -1: the battery runs at a floor (test accuracy .12-.37 against .42-.81 in its sources), which compresses every contrast, so the B3 and B4 null passes and B2's small effect are weakly informative (LIM-0018)"
+    decision: >-
+      Ship as a stated result with B2 and B8 as known limitations (LIM-0018); the repair waits on the memory form
+      (SCOPE-1.2.0 section B).
+    status: open
+    cards:
+      - {card: simulation/release-1-1-0-reread, bearing: supports}
+  - id: CLM-e3-retention-after-break
+    mechanisms: [known-state, item-memory]   # strands set by the main session 10 Dec; the scope audit checks them
+    proposed_for: learning-model-2026@1.2.0
+    statement: >-
+      On held-out tutor logs, E3 in the form flown in flight 2 left no detected drop in accuracy after a break of a day
+      or more (T +0.003 [-0.003, +0.008]), where Best-LR missed it (T -0.063 [-0.068, -0.058]). In flight 1, on a
+      different corpus (Bridge06), the form flown before its fix missed it, so that contrast is not like for like.
+    estimand: >-
+      T, the learner-weighted mean gap-minus-same-session residual within strata on returns of one day or more, on
+      KDD Cup 2010 Algebra I 2006-07 half B (rows U), with a learner-bootstrap 95% interval.
+    expected: >-
+      "FLIGHT 2 RETENTION: PASS. On U and on all rows: E3's T has a CI covering 0, within [-.03, +.03]; E3 - Best-LR's
+      paired CI lies above 0; Best-LR reads MISSES SHORT-GAP FORGETTING, with T below -.03" (flight 2's registration of
+      record, studies/simulation/whole-model/reviews/2026-11-17-flight2-registration.md s5.1, 28ae28c2c2; copied on card
+      simulation/flight2-retention). Its priors put FLIGHT 2: RETENTION PASSED at .13.
+    estimate: {value: 0.0028, lo: -0.0028, hi: 0.0077, statistic: "T, E3, rows U",
+               from: "studies/simulation/flight2-retention/out/flight2-RESULT.json#/retention/U/E3/T"}
+    certainty: moderate
+    certainty_reasons:
+      - "start high: registered before half B was opened (28ae28c2c2, priors .13 for a pass), detection floor passed, real held-out answers read once, interval well inside the +/-.03 band"
+      - "indirectness -1: one corpus, one subject and tutor, no break past its longest gap (LIM-0051); rivals R1, R4, R7 excluded only as the whole drop (LIM-0057); rows U rest on a rule-coded help filter with no second-coder reference (all rows agree)"
+      - "not downgraded for LIM-0061 (E3 counts a session's answers as independent; models/e3-assimilation, 15 Dec): the claim reads E3's point forecasts, not its intervals, and T's interval resamples learners; its effect on the same-session residuals is not read"
+    decision: >-
+      Ship unchanged from 1.1.0 (it reads answer logs, not the simulated world); version 1's default form of
+      forgetting, adopted after the flights, has not flown.
+    status: open
+    cards:
+      - {card: simulation/flight2-retention, bearing: supports}
+      - {card: measurement/flight1-bridge06, bearing: qualifies}
+  - id: CLM-e3-edmcup-ranking
+    mechanisms: [known-state, response-and-within-task-learning]   # strands set by the main session 10 Dec; the scope audit checks them
+    proposed_for: learning-model-2026@1.2.0
+    statement: >-
+      On EDM Cup 2023, a tutor's logs not used to develop E3, E3 in version 1's default form scores a mean AUC of
+      0.8344, inside the range registered for it before any run. In single unpaired fits, with no difference between
+      models tested, that places it fourth of eight models, about .001 below the model above it (IEKT .8353) and .005
+      above the one below (DKT .8291), and above Best-LR. The form as flown (0.8320) had no registered prediction, and
+      its EDM Cup scores were known before the registration.
+    estimand: >-
+      Mean AUC over five learner folds of the all-learner fits under the knowledge-tracing benchmark's protocol,
+      ranked against the published benchmark rows; unpaired and descriptive, no difference tested.
+    expected: >-
+      "The ranking position among Table 7's EDM Cup rows: between DKT (.8291) and IEKT (.8353) (P .6)" and "All-learner
+      mean AUC in [.826, .836] (80%)" for version 1's default E3 (studies/models/state-estimator-benchmark/
+      REGISTRATION-E3V1-EDMCUP.md section 6, 04276278b1, before any job; copied on card models/state-estimator-benchmark).
+      No AUC or rank was registered for E3-A12 as flown, whose EDM Cup scores were known before that registration.
+    estimate: {value: 0.8344, lo: 0.8317, hi: 0.8379, statistic: "mean AUC [lowest, highest fold], E3 version 1's default form, EDM Cup 2023",
+               from: "studies/models/state-estimator-benchmark/out/e3v1-edmcup/summary.json#/main/auc_mean"}
+    certainty: low
+    certainty_reasons:
+      - "start high: version 1's band and rank were registered before any job (04276278b1)"
+      - "risk of bias -1: registered with E3-A12's EDM Cup score already known and predicted within +/-.005 of it; the as-flown 0.8320 had no registered prediction"
+      - "imprecision -1: single unpaired fits, no difference tested; the rank rests on a gap of about .001 to IEKT (.8353) above it, inside the fold range .8317-.8379; the benchmark trained its deep models for at most 20 epochs, stopping after two without improvement, and did not record where each fit stopped, so some of their scores may be floors and the rank holds under that protocol only (LIM-0063)"
+      - "not downgraded for LIM-0061 (E3 counts a session's answers as independent; models/e3-assimilation, 15 Dec): the rank rests on point forecasts; any shift in it is not read"
+    decision: Ship unchanged from 1.1.0 (answer logs, not the simulated world); R0722 records the version 1 form's row.
+    status: open
+    cards:
+      - {card: models/e3-benchmark-protocol, bearing: supports}
+      - {card: models/state-estimator-benchmark, bearing: supports}
+  - id: CLM-unannounced-claim-lapse-rlc
+    mechanisms: [known-state, item-memory, observation-measurement]   # strands set by the main session 10 Dec; the scope audit checks them
+    proposed_for: learning-model-2026@1.2.0
+    statement: >-
+      A lapse model with recency, learner and component terms (LAPSE-RLC) issues unannounced mastery claims that hold
+      premise P4 on unannounced truth on fresh simulated worlds, but conservatively and narrowly: 0.7% of
+      taught-neighbour learner-components get one.
+    estimand: >-
+      eps, the promised share less the latent share meeting the cut, on unannounced truth, at first crossing (FC),
+      first crossing with a taught neighbour (FC-NB) and a fixed day-120 read (FIX120), on fresh seeds 550, 551 x OBS
+      0, 1 (LearnerSim 254685d, E3-A12); and coverage (COV, NBCOV).
+    expected: >-
+      P4 holds at eps .05 on FC, FC-NB and FIX120 (registered predictions P4-*-LAPSE-RLC,
+      studies/measurement/claim-lapse-recency/study.yaml).
+    estimate: {value: -0.0535, lo: -0.0706, hi: -0.0426, statistic: "eps on FC-NB, LAPSE-RLC at N = 45, the registered rule's pick on the rerun at 254685d (first read at 2131b4a: N = 1, -0.0296 [-0.0454, -0.0138]; re-computed at N = 45, -0.0298 [-0.0459, -0.0086])",
+               from: "measurement/claim-lapse-recency#observed.estimate"}
+    certainty: moderate
+    certainty_reasons:
+      - "start high: registered (61414ab1e3), detection floor and positivity, fitted on training worlds and read on fresh seeds 550, 551"
+      - "indirectness -1: simulation only, truth is the simulator's (premise P6 untested; LIM-0021, LIM-0052); the pass is narrow (234 FC-NB claims, NBCOV .007, at N = 45; rerun at 254685d) and chosen among three registered lapse arms"
+      - "not downgraded for the N re-choice (11 Dec 2026, the card's deviation, out/N45.md) or for the rerun's refit (17 Dec 2026, corrections-1.2.0-cards-19): the first read used N = 1, picked from fits that had not converged, and David adopted N = 45 from the multi-start refit before anyone looked at its read-world claims (the earlier \"Go with N = 60\" rested on the LI-sign note, which had also shown N = 60's read-world readouts; out/pre-d0076/lisign/d7.json). On the rerun at 254685d the registered rule itself picks N = 45 on training likelihood, so the read is the registered one; the multi-start refit also finds N = 45 best (237.6 below N = 60) but withholds its pick because N = 90's optimum has a coefficient at its bound (check P), a window that is worse on likelihood"
+      - "not downgraded for LIM-0061 (E3 counts a session's answers as independent; models/e3-assimilation, 15 Dec, on real logs): it narrows the posterior mass claims are issued from on learners whose answers share error; the estimand is read against simulated truth, and transfer to real learners is already the indirectness downgrade"
+    decision: >-
+      Adopted as the estimator for unannounced mastery claims (R1199); ported to LearnerSim's estimator (LearnerSim
+      #485) and made its default claim reader on `dev` (#491, D0075), shipping in 1.2.0 (SCOPE-1.2.0 section A). Its recency window is N = 45 after the 11 Dec refit
+      (David: "Go with N = 45"; the card's deviation, D0075's note).
+    status: open
+    uncertainty_owner: {layer: V_post, item: e3-claim-tail-calibration}
+    cards:
+      # Every card below was rerun at LearnerSim 254685d, the 1.2.0 release base (17 Dec 2026, corrections-1.2.0-cards-19; LIM-0062 fixed); first read at 2131b4a, before D0076.
+      - {card: measurement/claim-lapse-recency, bearing: supports}
+      - {card: measurement/claim-condition, bearing: qualifies}
+  - id: CLM-mastery-claim-policy
+    mechanisms: [known-state, observation-measurement]   # strands set by the main session 10 Dec; the scope audit checks them
+    proposed_for: learning-model-2026@1.2.0
+    statement: >-
+      A scoped mastery claim states the learner's typical-day domain score with its central credible interval, read from
+      the continuous domain curve, and names the task condition it covers, unannounced by default, because E3's
+      claim-day miss comes from the cue change at a curriculum switch, not from forgetting, on claim days with no break
+      before them; forgetting over a long gap was not tested.
+    estimand: >-
+      Policy (R1182, R1184, R1196, R1198) and the evidence behind it: the share of E3-A12's claim-day miss removed by
+      announcing the component (share_CUE), the decisions the grid reader moves, and the typical-day truth's effect on
+      the claim's interval (simulation, LearnerSim 254685d).
+    expected: >-
+      No result is registered for the policy itself. Its evidence card measurement/claim-day-miss registered
+      (3cf80fa3c4, before any outcome) CUE: "THE CURRICULUM SWITCH CARRIES THE CLAIM-DAY MISS (...)" when share_CUE's
+      lower bound is at least .5, and MEM: "STATE LOSS CARRIES THE CLAIM-DAY MISS (...)" when share_MEM's lower bound is
+      at least .5 (copied on that card).
+    estimate: {value: 1.0304, lo: 1.0199, hi: 1.0388, statistic: "share_CUE, the part of the claim-day pattern removed by announcing the component",
+               from: "measurement/claim-day-miss#observed.estimate"}
+    certainty: low
+    certainty_reasons:
+      - "start high: claim-day-miss registered its verdicts and floor before any outcome (3cf80fa3c4) and read MEM as carrying none of the miss"
+      - "risk of bias -1: no expected result is registered for the policy itself; evidence on spent seeds. vstate-occasion, INVALID on its first read (a profile-grid bug, CC-PROFILE), is answered on the rerun at 254685d, but its knock-out raises V (dV_OFF -0.287 [-0.328, -0.247]), so the estimate-side term the policy's interval would carry is not isolated; the downgrade stands"
+      - "indirectness -1: simulation only; claim days 30-150 hold no break, so forgetting over a long gap was not tested (LIM-0017, LIM-0052)"
+      - "not downgraded for LIM-0061 (E3 counts a session's answers as independent; models/e3-assimilation, 15 Dec, on real logs): the credible interval the policy states is E3's and is too narrow where answers share error within a session; the policy's evidence is read in the simulator, and transfer to real learners is already the indirectness downgrade"
+    decision: >-
+      Set by David (R1182 typical day, R1184 credible interval, R1198 task condition) and adopted by an agent on
+      evidence (R1196 continuous reader).
+    status: open
+    cards:
+      # Every card below was rerun at LearnerSim 254685d, the 1.2.0 release base (17 Dec 2026, corrections-1.2.0-cards-19; LIM-0062 fixed); first read at 2131b4a, before D0076.
+      - {card: measurement/claim-day-miss, bearing: supports}
+      - {card: measurement/mastery-claim-grid-fix, bearing: supports}
+      - {card: measurement/vstate-occasion, bearing: qualifies}
+  - id: CLM-mixed-practice-s30
+    mechanisms: [discrimination, spacing]   # strands set by the main session 10 Dec; the scope audit checks them
+    proposed_for: learning-model-2026@1.2.0
+    statement: >-
+      In the simulated course, replacing 60% of practice on the 22 school days after each curriculum switch (30% over
+      each 45-day window) with unannounced items of earlier components (S30) raises unannounced-claim coverage with P4
+      holding and raises unannounced learning without lowering announced learning beyond the registered margin; it ships
+      as a switch that is off by default.
+    estimand: >-
+      NBCOV of LAPSE-RLC refitted under S30 against the status quo, P4 on unannounced truth, and the change in
+      unannounced and announced year-end truth, paired on fresh seeds 553, 554 x OBS 0, 1.
+    expected: >-
+      RECOMMEND's registered conditions: P4 holds on FC, FC-NB, FIX120 and FC-JU, NBCOV above the status quo and at
+      least .05, UNC-END, UNC-CL and ANN-END lower bounds at least -.01 (R1201's reason, from
+      studies/measurement/claim-mixed-practice).
+    estimate: {value: -0.0013, lo: -0.0034, hi: 0.0005, statistic: "NBCOV of LAPSE-RLC under S30 less the status quo's, paired, on the read worlds; rerun at 254685d: S30 .027 [.025, .029] against .029 [.027, .031], so NO DESIGN RECOMMENDED (first read at 2131b4a: .0651 [.0616, .0687] against .027, RECOMMEND S30)",
+               from: "measurement/claim-mixed-practice#observed.estimate"}
+    certainty: very low
+    certainty_reasons:
+      - "start high: registered (a2b902565d), fitted on spent seeds 0, 1, read on fresh 553, 554; rerun at LearnerSim 254685d on the same seeds (corrections-1.2.0-cards-19)"
+      - "risk of bias -1: the registered read at the corrected base rests on a reader that is not converged: S30's LAPSE-RLC, refitted on the corrected training worlds, has the learner and component coefficients at the registered bound of 12, and the multi-start refit converges at no N for S30 (out/n45/refits.json); the refit's recompute gives the same verdict, but from the same unconverged fit"
+      - "inconsistency -1: the two readings disagree: at 2131b4a S30 raised NBCOV to .065 with P4 holding, and that reader, applied to the corrected read worlds, still gives .065 [.062, .069] against .029 (post-hoc diagnostic, out/n45/diag-s30-oldfit.json), while the registered reader at the corrected base gives .027; the worlds agree, the fits do not"
+      - "indirectness -1: one simulated course, simulator truth only (LIM-0021); COST rests on unsourced constants"
+      - "not downgraded for the learning half of the statement: unannounced year-end learning rises under S30 (d UNC-END +0.051 [+0.046, +0.056]) and announced learning stays within the margin (ANN-END lower bound -.007) on both readings; it is the claim-coverage half that the corrected base contradicts"
+      - "not downgraded for LIM-0061 (E3 counts a session's answers as independent; models/e3-assimilation, 15 Dec, on real logs): coverage is read through E3's posterior against simulated truth, where session-shared error is not read; transfer to real learners is already the indirectness downgrade"
+    decision: >-
+      Was recommended as a curriculum design for the simulated course, not a change to LearnerSim or the release base
+      (R1201); in 1.2.0 a switch, off by default (SCOPE-1.2.0 section A). The registered read at the corrected base
+      recommends no design (corrections-1.2.0-cards-19). Withdrawn under the rule for broken readings (CLAUDE.md,
+      17 Dec 2026): the registered standard repair, a penalized LAPSE-RLC fit, did not converge on S30's training worlds
+      (measurement/claim-mixed-practice-repair, corrections-1.2.0-cards-21), so R1201's recommendation is withdrawn; a
+      lapse model that can hold S30's all-or-nothing lapses is queued as a separate study.
+    status: contradicted    # rerun at 254685d: NO DESIGN RECOMMENDED (S30 NBCOV .027 against .029), 17 Dec 2026
+    cards:
+      # Every card below was rerun at LearnerSim 254685d, the 1.2.0 release base (17 Dec 2026, corrections-1.2.0-cards-19; LIM-0062 fixed); first read at 2131b4a, before D0076.
+      - {card: measurement/claim-mixed-practice, bearing: contradicts}
+      - {card: measurement/claim-mixed-practice-repair, bearing: contradicts}
+  - id: CLM-e3-pairwise-misses-and
+    mechanisms: [known-state, transfer-span]   # strands set by the main session 10 Dec; the scope audit checks them
+    proposed_for: learning-model-2026@1.2.0
+    statement: >-
+      On LearnerSim's own generator, a latent-conditional three-way test finds conjunctive (AND) structure beyond the
+      pairwise model K16 at 20000 learners, so E3's pairwise state model can miss conjunctive prerequisites; this is
+      not yet shown in real learners.
+    estimand: >-
+      Mean excess of the log-linear three-way term over K16's parametric-bootstrap mean on the composite triples, in
+      synthetic worlds shaped like stage 1's (W1s, N 20000), beyond the same excess in matched worlds with no
+      conjunctive structure (the floor's W1s worlds, composites compensatory).
+    expected: >-
+      the registered verdict "K = 3 STRUCTURE BEYOND K16" with a conjunctive sign (studies/learners/forest-and-trees/
+      study.yaml, prediction K3).
+    # 20 Dec 2026 (corrections-1.2.0-cards-34, QUEUE K3-NULL-OFFSET): was 0.0857 [0.0637, 0.1077], the excess read
+    # against 0; the matched null world carries +0.0298 with no hyperedge.
+    estimate: {value: 0.0559, lo: 0.0148, hi: 0.0970, statistic: "three-way excess over K16 on the (0,1) composite triples, W1s, N 20000, minus the matched null world's (+0.0857 [+0.0637, +0.1077] against 0, null +0.0298 [-0.0116, +0.0712]; Welch 95% interval)",
+               from: "learners/forest-and-trees#observed.estimate"}
+    certainty: moderate
+    certainty_reasons:
+      - "start high: registered (d7af3fb12) with a detection floor and deranged controls, read on fresh worlds; the statement keeps to the generator and says the structure is not shown in real learners (k3-corpus, registered f17450be0, read it on XES3G5M TRAIN at module grain and found none: pooled -0.039 [-0.105, +0.026], 13 pairs, as registered; one pair, (7, 49), failed positivity and without it, post hoc, -0.051 [-0.127, +0.026] over 12, with no pair a hit and the interval still inside the margin M 0.130; a qualifying reading of the learner implication, not of the generator finding, so no rung changes; a second qualifying learner reading, identifiability/structure-composition-bridge, on spent Bridge to Algebra 2008-09 half A, found first attempts at unseen skill sets that do not follow a conjunctive product, also no rung change)"
+      - "imprecision -1: read only at N 20000 (NO at 6000, floor fails at 3000), in 4 of 5 worlds, with the WLAT strength check passing near its edge; W2 and W3 readings withheld where K16 misfits pairs; and the instrument's excess is offset above 0 in worlds with no hyperedge (+0.0298 in the matched W1s floor worlds), so the estimate is read against that null, +0.0559 [+0.0148, +0.0970], a third smaller than against 0 and with a wider interval (corrections-1.2.0-cards-34; the verdict, which counts familywise hits and drew none in those null worlds, stands, and so does the rung)"
+      - "where the hits fall: 6 of the 7 familywise hits are at the (1,2,3) composites' triples and 1 at a (0,1) site; in the generator both hyperedges answer at .5 min + .5 mean, so every hit is at conjunctive structure the generator holds (the floor's 'unplanted' label does not apply to the reading worlds)"
+    decision: >-
+      A known limit on E3's mechanism card (LearnerSim #480, closed by #481); a three-way term is considered only
+      after a learner-data study shows the structure.
+    status: open
+    cards:
+      - {card: learners/forest-and-trees, bearing: supports}
+      - {card: learners/forest-and-trees/k3-corpus, bearing: qualifies}   # added 15 Dec (corrections-26; card scope audit 10 F2)
+      - {card: identifiability/structure-composition-bridge, bearing: qualifies}   # added 18 Dec (corrections-1.2.0-cards-27): on one spent half of a tutor corpus, first attempts at unseen skill sets are not worse than the product of their parts (a qualifier of the learner implication only; the generator reading and the rung are unchanged)
+  - id: CLM-e3-lazy-read-long-gaps
+    mechanisms: [known-state, item-memory]   # strands set by the main session 10 Dec; the scope audit checks them
+    proposed_for: learning-model-2026@1.2.0
+    statement: >-
+      Decaying E3's evidence before predicting does not separate from the lazy read on held-out answers: after gaps of
+      7 days or more it helps on one corpus and hurts on the other, so the lazy default stays, with a long-gap caveat.
+    estimand: >-
+      D, the difference in log loss per answer, the lazy read's minus decay-first's (positive when decay-first does
+      better), overall and after gaps of 7 days or more, held out on assist17 and bridge06.
+    expected: >-
+      the registered ADOPT verdict for decay-first (studies/models/e3-decay-read/study.yaml, prediction ADOPT).
+    estimate: {value: -0.0058, lo: -0.0076, hi: -0.0041, statistic: "D after gaps of 7 days or more, assist17 (bridge06 +0.0063 [+0.0037, +0.0088])",
+               from: "models/e3-decay-read#observed.estimate"}
+    certainty: moderate
+    certainty_reasons:
+      - "start high: registered before any run (d5e4abee96), floor amended before any real-corpus job (17a2a0020b), real held-out answers on two corpora with tight learner-cluster intervals of opposite sign"
+      - "risk of bias -1: both corpora are spent and used in E3's development (assist17, bridge06); the registered floor failed and was replaced (before any real job)"
+      - "not downgraded for LIM-0061 (E3 counts a session's answers as independent; models/e3-assimilation, 15 Dec): both reads share it and D's intervals resample learners; its effect on D is not read"
+    decision: >-
+      Not adopted; the library default stays lazy (item e3-decay-read; LearnerSim #467); a known limit on E3's
+      mechanism card (LearnerSim #480, closed by #481).
+    status: open
+    cards:
+      - {card: models/e3-decay-read, bearing: supports}
+  - id: CLM-g-share-early-speed
+    mechanisms: [response-and-within-task-learning]   # strands set by the main session 10 Dec; the scope audit checks them
+    proposed_for: learning-model-2026@1.2.0
+    statement: >-
+      Across simulated worlds, the general factor's share of a late snapshot was not shown to predict faster early
+      learning, the direction registered in a one-sided test: read on the corrected release base, the test's detection
+      floor fails, so the question is unanswered, and descriptively the two run the other way. This is a reading of the
+      simulator only, not of learners.
+    estimand: >-
+      Mean within-arm Spearman correlation between g's share of the LATE snapshot and early learning speed, across 8
+      worlds per arm, 10 arms (LearnerSim 254685d, rerun for D0076; read under amendment 1; descriptive, because the
+      G-SPEED floor fails).
+    expected: >-
+      a positive correlation, the registered direction (studies/learners/forest-and-trees/pruning-rules/study.yaml,
+      prediction G-SPEED).
+    estimate: {value: -0.307, lo: -0.427, hi: -0.188, statistic: "Spearman, g share against early learning speed (descriptive: the G-SPEED floor fails)",
+               from: "learners/forest-and-trees/pruning-rules#observed.estimate"}
+    certainty: very low
+    certainty_reasons:
+      - "start high: registered (c3b575e0e5), synthetic worlds on fresh seeds, statement scoped to the simulator"
+      - "risk of bias -2: as registered every verdict is UNANSWERABLE (pooled positivity failed); the reading rests on amendment 1, decided after that floor was read, and the G-SPEED plant moves g in the snapshot, not through a world parameter; the opposite sign is read from a one-sided test of the other direction"
+      - "imprecision -1: rerun at the 1.2.0 release base (LearnerSim 254685d, D0076), the G-SPEED floor fails (the planted world reads rho +.524, p .099), so G-SPEED is UNANSWERABLE and the correlation (-0.307 [-0.427, -0.188]) is descriptive; at e78b272 the floor had passed (corrections-1.2.0-cards-19)"
+    decision: >-
+      Recorded on the mechanism cards (LearnerSim #481); no model change (item framework-agnostic-knowledge-model).
+    status: open
+    cards:
+      # Rerun at LearnerSim 254685d, the 1.2.0 release base (17 Dec 2026, corrections-1.2.0-cards-19; LIM-0062 resolved).
+      - {card: learners/forest-and-trees/pruning-rules, bearing: supports}
+  # Added 18 Dec 2026 for learning-model-2026 1.2.0 (corrections-1.2.0-cards-27) by an agent with no part in the study
+  # (agent-proposed, R1191; the scope audit checks it). Numbers from studies/measurement/unit-fade/out/result.json and
+  # out/floor.json.
+  - id: CLM-unit-evidence-half-life
+    mechanisms: [known-state, item-memory]   # strands set by this agent, 18 Dec; the scope audit checks them
+    proposed_for: learning-model-2026@1.2.0
+    statement: >-
+      On the training learners of one tutoring corpus (XES3G5M, already used in development), the weight a learner's
+      standing on a unit, relative to their own level, carries in predicting their first attempt at a new item of that
+      unit falls with the time since the unit was last practiced (fade term +0.739 [+0.451, +1.027], within learner).
+      Fitted as an exponential, its half-life is about 21 days (learner bootstrap 15 to 45 days); the study's
+      floor detects a planted fading up to a half-life of 60 days. The reading is about how long a unit's evidence stays informative, not about whether the learner's level
+      falls with absence. A drift in the learner's general level, as measured on this corpus, can produce a fall
+      of this size with no fading, so the reading is not evidence of fading by itself.
+    estimand: >-
+      delta, the weight of X0L x 2^(-age/30 days) in a logistic model of first attempts at new items of a unit after a
+      gap of 24 hours or more (X0L: the unit's deviation from the learner's running level before the gap; age: days
+      since the unit was last practiced), read within learner, with a learner-clustered 95% interval; beside it the
+      profiled exponential half-life h_hat on a grid, with a learner bootstrap (B 200). 274,811 targets, 7,340
+      learners.
+    expected: >-
+      the registered pass string "FADE: THE WEIGHT OF A LEARNER'S OWN-UNIT STATE ON FIRST ATTEMPTS AT NEW ITEMS FALLS
+      WITH THE TIME SINCE THE UNIT WAS LAST PRACTISED (A DELAYED PROBE: SEPARABLE AT SHORT HALF-LIVES ONLY; THE FLOOR
+      DETECTS h <= {H} DAYS)", when the lower ends of beta and delta are above zero (studies/measurement/unit-fade/
+      study.yaml, prediction FADE; registered 6468a7a43). No half-life was registered; h_hat is reported.
+    estimate: {value: 0.7388908143444128, lo: 0.45082371081518785, hi: 1.0269579178736379, statistic: "delta, the fade term's weight (within learner; fade when positive)",
+               unit: logit weight, from: "studies/measurement/unit-fade/out/result.json#/delta"}
+    certainty: very low
+    certainty_reasons:
+      - "start high: registered (6468a7a43) with a detection floor on fresh seeds (90 worlds; H* 60 days, the half-life of 120 days needing the precommitted rerun and failing it, 4 of 10), read once"
+      - "risk of bias -1: XES3G5M is spent (R0534), used in E3's and the transfer battery's development; a development reading"
+      - "risk of bias -1: the study's floor held no world in which a learner's general level drifts from day to day. In simulated worlds built since on another platform's practice record, with such a drift and no fading, a closely related model using the same measure of standing reported a fade, so some or all of the fall in weight may come from drift. The size of the drift in those worlds was chosen. A first measurement on this corpus finds that the general level does drift, less strongly and more slowly than in those worlds. In simulated worlds with the measured drift and no unit-specific state at all, a learner's recent standing on a unit carried at least as much weight after a short gap as it does in the corpus. In 40 simulated worlds laid on this corpus's own record of practice, with the measured drift, no unit-specific state and no fading, the study's own model reported a fade in every one, with a mean fade term of +0.96 against the +0.739 read on the corpus; a later version of the model, with one more term, put the half-life between 15 and 45 days in 17 of them. In 20 worlds without the drift and without fading it reported none. So drift alone can produce a fall in weight of this size, and the study's floor does not support reading the fall as fading. This version includes no reading that controls for drift. (studies/measurement/unit-fade-drift, step 2)"
+      - "indirectness -1: one corpus and one curriculum; age is clock time, not time off task; units left for more than a month may differ in the spread of their state, which the floor does not hold, so the drop after 30 days may partly be a difference between units (QUEUE 12f'(4e))."
+      - "not downgraded for imprecision: delta's interval is well above zero; the half-life's band (15 to 45 days) is reported, not a verdict, and the floor's estimator reads high at 30 days (median 45 over ten worlds) and at 60 days has median 60 with a middle half of 45 to 90 (out/floor.json)"
+      - "rung very low: start high, three downgrades"
+    decision: >-
+      No default changed. The 21 days are not to be used to set E3's decay of a unit's evidence toward the
+      learner's level (item framework-agnostic-knowledge-model): drift alone can produce a fall of this size,
+      and this version includes no reading that controls for it.
+    status: open
+    cards:
+      - {card: measurement/unit-fade, bearing: supports}
+  # The four claims below answer the article's RQ4 (observability), added 18 Dec 2026 for learning-model-2026 1.2.0 by
+  # an agent with no part in the lab's studies (agent-proposed, R1191; the scope audit checks them). Every number is
+  # the lab's out/paper-values.json (studies/simulation/knowledge-topology-lab/paper_values.py), read from its outputs.
+  - id: CLM-ktl-outcome-ties
+    mechanisms: [known-state, observation-measurement, help-seeking-gaming]   # strands set by this agent, 18 Dec; the scope audit checks them
+    proposed_for: learning-model-2026@1.2.0
+    statement: >-
+      In small stated worlds, the records a tutor commonly keeps tie several structural distinctions at every sample
+      size: gate forms (AND, OR, ADD, none) under a curriculum that unlocks a skill only after both prerequisites
+      (snapshot, log, all pairs); a pairwise read certifies only the AND clause; prerequisite direction under an order
+      the map fixes; a common factor and a lag-1 spillover twin (spillover 4/11 read where none exists); and, with
+      self-selected help, a true average effect +0.15 against a logged difference -0.29, bounded from the log only by
+      [-0.645, +0.355]; mastery patterns with unknown noise against a structure with no prerequisites. These are
+      exact results about stated worlds, not readings of learners.
+    estimand: >-
+      Equality of each pair of worlds' observation laws on the named channel (observability map rows R1a, R1d, C1,
+      R5b, R4a, R4b, C2), with the bounds or optima each row reports.
+    estimate: {value: -0.29, lo: -0.29, hi: -0.29, statistic: "R4: logged difference under self-selected help (the stated world's true average effect +0.15); exact, no sampling interval. The bound on the average effect from the log alone (R4b, Manski worst case) is [-0.645, +0.355], a separate quantity at out/map/r4_selfselect.json#/ate_bounds/manski_worst_case",
+               unit: difference, from: "studies/simulation/knowledge-topology-lab/out/map/r4_selfselect.json#/naive_logged_difference"}
+    expected: >-
+      none registered: the map's exact rows were computed, not predicted. The lab's registration
+      (studies/simulation/knowledge-topology-lab/study.yaml) registers only its fixtures and its calling rule's
+      calibration (prediction KTL-CALIBRATION, "CALIBRATION PASSES: SEPARABLE-CELL RULE IN EFFECT").
+    certainty: low
+    certainty_reasons:
+      - "start high: exact results (EXACT-FINITE, SYMBOLIC, solver optima; the R1a, R1d, R4a and R5b ties proved in Lean, LearnerSim formal/supports at cd94c79), which no seed or data choice shaped"
+      - "risk of bias -1: no prediction was registered before the rows were computed; the worlds and channels were chosen while the map was built (Section 4.10's first kind of concern)"
+      - "indirectness -1: small stated worlds, not learners and not fitted to a corpus; a tie shows what a channel cannot settle where the world's form holds, not that learners take that form"
+    decision: >-
+      Adopted as the observability map's rows (decision R1212); studies that read structure from logs screen their
+      channel against the map before registering.
+    status: open
+    cards:
+      - {card: simulation/knowledge-topology-lab, bearing: supports}
+  - id: CLM-ktl-claim-scope
+    mechanisms: [known-state, transfer-span, observation-measurement]   # strands set by this agent, 18 Dec; the scope audit checks them
+    proposed_for: learning-model-2026@1.2.0
+    statement: >-
+      In small stated worlds, four common readings license less than the claim drawn from them: a forecast gain of
+      the size a covariance term gave (+0.00119 nats over a learner's general level, +0.00040 nats over that level and
+      E3's own forecast) is not a transfer or mastery claim (average effect bounded only by
+      [-0.49, +0.52] over 4 base rates at each of 2 gains, 8 points); four per-context rates of .9 fix the share meeting all four only within
+      [0.60, 0.90] (within-context pairs [0.62, 0.81], all pairs [0.63, 0.66]), bounds at the exact law, not at a
+      finite sample; a routed success bounds independent success only within twice the routed share; and a skill or
+      module average is not a Markov state when coupling or forgetting is on (strongly lumpable in 0 of 27 cells;
+      component levels in 22 of 22 without forgetting).
+    estimand: >-
+      The bounds and lumpability verdicts of observability map rows R8, R7, R6a-b and G1-G3 (model variants without
+      the composability state only).
+    estimate: {value: 0, lo: 0, hi: 0, statistic: "G1-G3: skill or module averages strongly lumpable with coupling or forgetting on, of 27 cells (21 combinations of variant and menu); an exact count",
+               unit: cells, from: "studies/simulation/knowledge-topology-lab/out/paper-values.json#/values/g_avg_lumpable/value"}
+    expected: >-
+      none registered: the map's exact rows were computed, not predicted (studies/simulation/knowledge-topology-lab/
+      study.yaml registers its fixtures and calibration only).
+    certainty: low
+    certainty_reasons:
+      - "start high: exact results (solver optima, EXACT-FINITE, SYMBOLIC; R7's four-marginal bound, R6's bounds and G2's condition proved in Lean, LearnerSim formal/supports at cd94c79)"
+      - "risk of bias -1: no prediction registered before the rows were computed"
+      - "indirectness -1: small stated worlds; R7's bounds are exact-law bounds and no finite-sample bound is stated; the grains read only the variants without the composability state, which LearnerSim 1.2.0 does not hold"
+      - "the two gain sizes were read on XES3G5M, where forecasts could use answers sharing a timestamp; the bound is as wide at smaller gains, so no rung changes"
+    decision: >-
+      A forecast gain is not reported as transfer or mastery, and joint claims are not read from marginals (claim
+      contract, studies/simulation/knowledge-topology-lab/claim/entail.py); recorded on the map (R1212).
+    status: open
+    cards:
+      - {card: simulation/knowledge-topology-lab, bearing: supports}
+  - id: CLM-ktl-separating-designs
+    mechanisms: [observation-measurement, known-state, help-seeking-gaming, item-memory]   # strands set by this agent, 18 Dec; the scope audit checks them
+    proposed_for: learning-model-2026@1.2.0
+    statement: >-
+      In small stated worlds, a change in what is observed separates pairs the common records tie: an assigned order
+      separates gate forms and prerequisite direction; a second lag separates spillover from a common factor; assigned
+      help or a pretest identifies help's effect (n_alpha 76 and 15); known noise separates mastery patterns from no
+      structure (n 80 at eps .05, 131 at .10); the two static greedy probing rules (EVSI and EC2), which ignore what probes teach, lose up to 0.46 (claim)
+      and 0.53 (route) against the optimum, at most 0.11 (EVSI) and 0.16 (EC2) on the claim under the true dynamics; in LearnerSim's core a
+      learning curve ties half the durable gain with a stronger item trace at n 1500 (durable gap 0.095 against margin
+      0.08 for MEM_DUR 0.5-0.6), and delayed never-seen items separate them.
+    estimand: >-
+      The separations, sample sizes and regrets of observability map rows R1c, C1, R5b, R4c, C2, D1, C3 and C3s.
+    estimate: {value: 79.029225, lo: 79.029225, hi: 79.029225, statistic: "C2: bound on the learners needed to separate mastery patterns from no structure at a known error rate of .05, 80 when rounded up (130.81 at .10); exact",
+               unit: learners, from: "studies/simulation/knowledge-topology-lab/out/c2_noise_sparsity.json#/eps/0.05/n_upper_bound"}
+    expected: >-
+      none registered for the exact rows; C3's tie was the calibration row the lab registered, "CALIBRATION PASSES:
+      SEPARABLE-CELL RULE IN EFFECT" (studies/simulation/knowledge-topology-lab/study.yaml, prediction KTL-CALIBRATION).
+    certainty: low
+    certainty_reasons:
+      - "start high: exact results (EXACT-FINITE, SYMBOLIC; R5b's lag-2 separation proved in Lean for the stated covariances); C3 transcribes update rules identical at LearnerSim 1.2.0 (320fc29) and does not call the delay step under check"
+      - "risk of bias -1: no prediction registered before the exact rows were computed (C3 alone was a registered calibration row)"
+      - "indirectness -1: small stated worlds and a reduced core of the simulator, not learners"
+    decision: >-
+      The designs named (assigned order, second lag, assigned help or pretest, never-seen delayed items) are the
+      data and research requests filed for the tied distinctions (R1212).
+    status: open
+    cards:
+      - {card: simulation/knowledge-topology-lab, bearing: supports}
+  - id: CLM-ktl-osse-designs
+    mechanisms: [observation-measurement, item-memory, transfer-span, help-seeking-gaming]   # strands set by this agent, 18 Dec; the scope audit checks them
+    proposed_for: learning-model-2026@1.2.0
+    statement: >-
+      In LearnerSim at 1,500 learners per world and an equal budget, never-seen items (n* 228 [196, 259]) and paired
+      probes (269 [217, 311]) separate the durable level from an item trace, pre/post probes separate routed success
+      (94 [79, 105]) and are the only design that separates spillover from a common cause (41 [37, 45]), and no design
+      recovers prerequisite direction (pre/post about 4,195 [2,362, 6,542]; assigned order 21,523 [5,092, 64,232]) or
+      gate form; the map's calls hold for 23 of 27 cells. The paired designs assume no learning or carryover between
+      the paired probes beyond what the simulated world models.
+    estimand: >-
+      MAP_AGREE_SHARE and each cell's n* with its 90% paired-world bootstrap interval (osse/out/reading.json).
+    expected: >-
+      the registered pass string "THE MAP PREDICTS THE OSSE: <k> OF <m> CALLED CELLS AS CALLED" at a share of at least
+      0.8 (studies/simulation/knowledge-topology-lab/osse/study.yaml, prediction MAP).
+    estimate: {value: 0.8519, lo: 0.8519, hi: 0.8519, statistic: "MAP_AGREE_SHARE, 23 of 27 called cells (an exact count)",
+               from: "simulation/knowledge-topology-lab/osse#observed.estimate"}
+    certainty: low
+    certainty_reasons:
+      - "start high: registered (47977bc825) with a detection floor, read on fresh seeds 2617-2628; LearnerSim d8f9dce, whose imported files (model/world.py, response.py, release_base.py) are byte-identical at the 1.2.0 head cd94c79, and the fixture reproduces there"
+      - "risk of bias -1: the reading rests on repair R1 (paired bootstrap), registered in 1aad97d870 after the first reading (10 of 27, superseded) and checked on the spent floor"
+      - "indirectness -1: the simulator only, not learners; the LOG twins were matched on 2 spent seeds and did not match on 12 fresh ones; the paired designs (PAIRED, PREPOST) assume no unmodelled learning or carryover between paired probes, which the worlds meet only where LearnerSim's rules make them (probes teach: map row D1)"
+      - "clock check (18 Dec): W.decay_to does not advance the simulated day itself; the OSSE advances the day before each decay, so its delayed readings are unaffected and stand"
+    decision: >-
+      Adopted as the map's OSSE rows O1-O5 (R1212); the cheapest designs are the program's data and research requests
+      for these targets.
+    status: open
+    cards:
+      - {card: simulation/knowledge-topology-lab/osse, bearing: supports}
+      - {card: simulation/knowledge-topology-lab, bearing: supports}
+  # Added 18 Dec 2026 for learning-model-2026 1.2.0 (corrections-1.2.0-cards-27) by an agent with no part in the study
+  # (agent-proposed, R1191; the scope audit checks it). Numbers from
+  # studies/identifiability/structure-composition-bridge/out/reading.json and out/floor.json.
+  - id: CLM-unseen-skill-sets-compose
+    mechanisms: [known-state, transfer-span, observation-measurement]   # strands set by this agent, 18 Dec; the scope audit checks them
+    proposed_for: learning-model-2026@1.2.0
+    statement: >-
+      On one half of a tutor's logs already used in development (KDD Cup 2010 Bridge to Algebra 2008-09, half A), the
+      first attempts of 1,106 learners at sets of skills they had not met together, each skill answered alone before,
+      were not worse than their component states predict, the registered composable reading: their difference from the
+      product of the parts is S2A +0.49 logits [+0.43, +0.55], and their slope on it S1A +0.25 [+0.14, +0.36]. That
+      S2A is not by itself a departure from the product: the floor's world whose answers follow the conjunctive product,
+      laid on the same record, reads S2A +0.207 to +0.330 and S1A 0.93 to 1.18 over its 40 seeds. The corpus's S2A
+      lower end (+0.431) is above that world's highest and its slope far below that world's lowest, so the conjunctive
+      product is not this corpus's law for first attempts at unseen skill sets. The corpus lies above every floor world
+      on S2A, and outside the two composer worlds (W2, W8) on both statistics, though two other worlds' slopes (W7,
+      W3-40) span its S1A; what law it follows is not shown.
+    estimand: >-
+      S2A, the mean deficit of first attempts at an unseen skill set against the product of the component states each
+      skill's additive-factors model gives at the attempt (logits; 95% Wald interval clustered by learner), and S1A,
+      the slope of those first attempts on the composed prediction, on the 8,088 first attempts at unseen skill sets.
+    expected: >-
+      the registered verdict COMPOSES when S2A's lower end is at least -.40 (the registration's `ge`; the code,
+      sc_bridge.py, tests strictly above, immaterial at +0.43) and S1A is above 0
+      (studies/identifiability/structure-composition-bridge/study.yaml, prediction COMPOSES; registered at the commit
+      adding that file, 18 Dec; Amendment 1, the state at the attempt and first attempts only, made before any fresh
+      seed and any outcome).
+    estimate: {value: 0.48793981612086296, lo: 0.4308342638487816, hi: 0.5450453683929444, statistic: "S2A, first attempts at unseen skill sets against the product of the component states",
+               unit: logits, from: "studies/identifiability/structure-composition-bridge/out/reading.json#/primary/S2A"}
+    certainty: low
+    certainty_reasons:
+      - "start high: registered, with Amendment 1 made before any fresh seed or outcome; floor on fresh seeds 20261219001-040 replayed on the corpus's own layout, every world's primary verdict right in 40 of 40 seeds, no rerun; the outcome read once"
+      - "risk of bias -1: half A was spent by flight 3 (R1171); a development reading under R1173, not confirmatory"
+      - "indirectness -1: one half of one corpus and one tutor; the corpus sits above every floor world on S2A and outside the composer worlds W2 and W8 on both statistics, though W7's and W3-40's slopes span its S1A (S1A +0.25 against W2's 0.93 to 1.18; S2A's lower end +0.431 above W2's highest +0.330), so the floor shows the instrument separates the worlds it holds, not which law the corpus follows; the floor worlds transcribe LearnerSim development code (composability laws, ede3e70) that 1.2.0 does not hold, though nothing in the claim reads the simulator"
+      - "not downgraded for imprecision: both intervals are narrow against the verdict's margins; 169 learners with fewer than 4 unseen sets are individually unanswerable, and the 937 with 4 or more give the same reading"
+    decision: >-
+      Nothing in LearnerSim or E3 is set from it; recorded as a scoped finding (on unseen sets the corpus did not follow the
+      product of their parts, judged against the product world W2) and queued as a study of composition-law rivals on spent data; confirmation waits for Bridge
+      2008-09 half B or KDD Algebra 2008-09, where (h8d) is a declared secondary measure (item composition-laws).
+    status: open
+    cards:
+      - {card: identifiability/structure-composition-bridge, bearing: supports}
