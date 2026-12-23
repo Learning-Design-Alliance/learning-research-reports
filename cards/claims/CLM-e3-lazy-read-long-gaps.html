@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CLM-e3-lazy-read-long-gaps: claim</title><style>
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#5a5852;--line:#d8d5cc;--card:#ffffff;--accent:#1f5f8b;--focus:#c2410c;
+--adopt:#1c6b3a;--reject:#8a3b12;--unans:#6b4f00;--neutral:#4b5563;--chipbg:#eef2f6}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#141413;--fg:#ecebe6;--muted:#b3b0a6;
+--line:#3a3935;--card:#1d1d1b;--accent:#8cc4ee;--focus:#fb923c;--adopt:#7fd39b;--reject:#f2a37c;--unans:#e8c662;
+--neutral:#c4c8cf;--chipbg:#25292e}}
+:root[data-theme="dark"]{--bg:#141413;--fg:#ecebe6;--muted:#b3b0a6;--line:#3a3935;--card:#1d1d1b;--accent:#8cc4ee;
+--focus:#fb923c;--adopt:#7fd39b;--reject:#f2a37c;--unans:#e8c662;--neutral:#c4c8cf;--chipbg:#25292e}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:72rem;margin:0 auto;padding:1rem 16px 4rem}
+a{color:var(--accent)}a:focus-visible,summary:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:8px;background:var(--card);padding:.5rem;z-index:9}
+h1{font-size:1.6rem;line-height:1.25;margin:.5rem 0}h2{font-size:1.25rem;margin:2rem 0 .5rem;border-bottom:1px solid var(--line);padding-bottom:.25rem}
+h3{font-size:1.05rem;margin:0 0 .25rem;overflow-wrap:anywhere}
+.lede{color:var(--muted);max-width:60rem}
+.gx{color:var(--muted);font-size:.9em}a.gl{text-decoration-style:dotted}dl.gloss dt{font-weight:600;margin-top:1rem}dl.gloss dd{margin-left:0;overflow-wrap:anywhere}.lede,.lede code,.meta code{overflow-wrap:anywhere}dl.gloss dt code{overflow-wrap:anywhere}
+.tbl{width:100%;overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{border-bottom:1px solid var(--line);padding:.45rem .5rem;text-align:left;vertical-align:top}
+th{font-weight:600}caption{text-align:left;color:var(--muted);padding:.25rem 0}
+.filters{display:flex;flex-wrap:wrap;gap:.75rem;align-items:end;margin:.5rem 0 1rem}
+.filters label{display:flex;flex-direction:column;font-size:.85rem;color:var(--muted)}
+select,button{font:inherit;padding:.35rem .5rem;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg);min-height:2.5rem}
+.cards{list-style:none;padding:0;margin:0;display:grid;gap:.75rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,22rem),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.85rem;min-width:0}
+.card dl{margin:.5rem 0 0;display:grid;grid-template-columns:7.5rem 1fr;gap:.2rem .6rem;font-size:.9rem}
+.card dt{color:var(--muted)}.card dd{margin:0;overflow-wrap:anywhere}
+.chip{display:inline-block;font-size:.78rem;font-weight:600;padding:.05rem .45rem;border-radius:999px;background:var(--chipbg);border:1px solid var(--line)}
+.c-adopt{color:var(--adopt)}.c-reject{color:var(--reject)}.c-unans{color:var(--unans)}.c-neutral{color:var(--neutral)}
+.todo{color:var(--muted);font-style:italic}
+details{margin-top:.6rem;border-top:1px dashed var(--line);padding-top:.4rem}summary{cursor:pointer;font-weight:600;font-size:.9rem;min-height:1.5rem}
+details ul{padding-left:1.1rem;margin:.3rem 0}details li{font-size:.86rem;overflow-wrap:anywhere}
+code{font-size:.85em;overflow-wrap:anywhere}.meta{color:var(--muted);font-size:.82rem}
+.banner{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:.6rem .8rem;font-size:.9rem}
+.ptr{font-size:.8rem;color:var(--muted)}
+[hidden]{display:none!important}
+.figdata summary{font-size:.82rem}.figdata table{font-size:.82rem}
+.claimfig{max-width:40rem}.claimdl{display:grid;grid-template-columns:7.5rem 1fr;gap:.2rem .6rem}.claimdl dd{margin:0}
+@media (max-width:40rem){.sof table,.sof tbody,.sof tr,.sof th,.sof td{display:block;width:100%}
+.sof caption{display:block;width:100%}.sof thead{position:absolute;left:-9999px}.sof tr{border-bottom:2px solid var(--line);padding:.4rem 0}
+.sof td,.sof th{border:0;padding:.2rem 0}.sof td::before{content:attr(data-label);display:block;font-size:.8rem;color:var(--muted)}}
+
+:root{--f-s1:#3554dc;--f-s2:#e8682a;--f-s3:#14a38a;--f-s4:#c99a00;--f-s1l:#a7b4f2;--f-ink:#0e1240;--f-ink2:#353a6e;--f-muted:#676b93;--f-grid:#e6e2ef;--f-axis:#bdbad6;--f-surf:#fffbf5;--f-wash:#f3efe6}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--f-s1:#8fa2ff;--f-s2:#f59a63;--f-s3:#4fd1b5;--f-s4:#e6c14d;--f-s1l:#3a4a8c;--f-ink:#ecebe6;--f-ink2:#d0cfe6;--f-muted:#a9abc8;--f-grid:#33364d;--f-axis:#5a5d7a;--f-surf:#1d1d1b;--f-wash:#26263a}}
+:root[data-theme="dark"]{--f-s1:#8fa2ff;--f-s2:#f59a63;--f-s3:#4fd1b5;--f-s4:#e6c14d;--f-s1l:#3a4a8c;--f-ink:#ecebe6;--f-ink2:#d0cfe6;--f-muted:#a9abc8;--f-grid:#33364d;--f-axis:#5a5d7a;--f-surf:#1d1d1b;--f-wash:#26263a}
+.fig svg{display:block;width:100%;height:auto;max-width:36rem}.fig text{font:12px system-ui,sans-serif;fill:var(--f-ink2)}.fig .lbl{fill:var(--f-ink)}.fig figcaption{font-size:.82rem;color:var(--f-muted)}.fig{margin:.5rem 0}</style></head><body>
+<a class="skip" href="#main">Skip to the claim</a><div class="wrap">
+<header role="banner"><p class="meta"><a href="../index.html">All cards and claims</a> &middot; Published with learning-model-2026 1.2.0.</p>
+<h1><code>CLM-e3-lazy-read-long-gaps</code></h1><p class="lede">Decaying <a class="gl" href="../../glossary/e3.html#g-E3" title="the state estimation model">E3</a> <small class="gx">(the state estimation model)</small>&#x27;s evidence before predicting does not separate from the lazy read on held-out answers: after gaps of 7 days or more it helps on one corpus and hurts on the other, so the lazy default stays, with a long-gap caveat.</p></header>
+<main id="main"><dl class="claimdl">
+<dt>Expected</dt><dd>the registered ADOPT verdict for decay-first (studies/models/e3-decay-read/study.yaml, prediction ADOPT).</dd>
+<dt>Status</dt><dd>open</dd>
+<dt>Decision</dt><dd>Not adopted; the library default stays lazy (item e3-decay-read; LearnerSim #467); a known limit on <a class="gl" href="../../glossary/e3.html#g-E3" title="the state estimation model">E3</a>&#x27;s mechanism card (LearnerSim #480, closed by #481).</dd></dl>
+<section aria-labelledby="h-forest"><h2 id="h-forest">The cards bearing on it</h2>
+<h3>Statistic: D_G4 on assist17 = LL(LAZY) - LL(READ) after gaps of 7 days or more (bridge06: +0.0063 [+0.0037, +0.0088]) (the claim&#x27;s own statistic)</h3><p class="meta">Unit: nats per answer</p><div class="claimfig"><figure class="fig"><svg viewBox="0 0 380 72" role="img" aria-labelledby="t467 d468" focusable="false"><title id="t467">CLM-e3-lazy-read-long-gaps: card estimates of D_G4 on assist17 = LL(LAZY) - LL(READ) after gaps of 7 days or more (bridge06: +0.0063 [+0.0037, +0.0088]), unit: nats per answer</title><desc id="d468">1 card estimates bearing on this claim: models/e3-decay-read -0.006 [-0.008, -0.004] (supports).</desc><line x1="349.9" x2="349.9" y1="10" y2="46" stroke="var(--f-axis)"/><text x="126" y="36.0" text-anchor="end" class="lbl">e3-decay-read</text><line x1="148.1" x2="241.0" y1="32.0" y2="32.0" stroke="var(--f-ink)" stroke-width="2"/><circle cx="195.9" cy="32.0" r="4.5" fill="var(--f-s3)"/><text x="137.5" y="66" text-anchor="middle" fill="var(--f-muted)">-0.008</text><text x="190.6" y="66" text-anchor="middle" fill="var(--f-muted)">-0.006</text><text x="243.7" y="66" text-anchor="middle" fill="var(--f-muted)">-0.004</text><text x="296.8" y="66" text-anchor="middle" fill="var(--f-muted)">-0.002</text><text x="349.9" y="66" text-anchor="middle" fill="var(--f-muted)">0</text></svg><figcaption>1 card estimates bearing on this claim: models/e3-decay-read -0.006 [-0.008, -0.004] (supports).</figcaption></figure><details class="figdata"><summary>Data behind the chart</summary><div class="tbl"><table><caption>CLM-e3-lazy-read-long-gaps: card estimates of D_G4 on assist17 = LL(LAZY) - LL(READ) after gaps of 7 days or more (bridge06: +0.0063 [+0.0037, +0.0088]), unit: nats per answer</caption><thead><tr><th scope="col">card</th><th scope="col">estimate</th><th scope="col">low</th><th scope="col">high</th><th scope="col">bearing</th><th scope="col">verdict class</th></tr></thead><tbody><tr><td>models/e3-decay-read</td><td>-0.006</td><td>-0.008</td><td>-0.004</td><td>supports</td><td>not adopted</td></tr></tbody></table></div></details></div>
+<ul><li><a href="../index.html#card-models--e3-decay-read">models/e3-decay-read</a> <span class="chip c-reject">not adopted</span> (supports): DECAY BEFORE PREDICTING NOT ADOPTED: NO DECISION: held-out answers do not separate the two reads</li></ul></section>
+<section aria-labelledby="h-lit"><h2 id="h-lit">Prior research</h2>
+<h3><a class="gl" href="../../glossary/mechanism.html#g-known-state" title="A known state with a small slip">known-state</a> <small class="gx">(A known state with a small slip)</small></h3><p>6 papers: 2 challenges, 2 precedence, 2 suggests. Searched in learning-model-2026@1.1.0 (2026-11-12). Form matches the literature: partly.</p>
+<p class="meta">a known state with slip is the BKT form; the model&#x27;s smooth sigmoid entry and one SLIP for all learners and items are assumptions; no slip estimate at ages 8-11 was found</p>
+<details><summary>The papers</summary><div class="tbl"><table><thead><tr><th scope="col">Paper</th><th scope="col">Verdict</th><th scope="col">How it compares</th><th scope="col">Read</th><th scope="col">Added</th></tr></thead><tbody>
+<tr><th scope="row"><a href="https://doi.org/10.1007/BF01099821">Corbett &amp; Anderson (1994)</a></th><td>PRECEDENCE</td><td>knowledge tracing: a learned/unlearned state per skill with guess and slip (Crossref dates the issue 1995)</td><td>ABS</td><td>learning-model-2026@1.1.0</td></tr>
+<tr><th scope="row"><a href="https://doi.org/10.1007/978-3-540-69132-7_44">Baker, Corbett &amp; Aleven (2008)</a></th><td>CHALLENGES</td><td>slip and guess estimated contextually per action fit better than fixed per-skill values (against a single SLIP)</td><td>ABS</td><td>learning-model-2026@1.1.0</td></tr>
+<tr><th scope="row"><a href="https://doi.org/10.1007/s11257-017-9193-2">Pelánek (2017)</a></th><td>SUGGESTS</td><td>overview of BKT and logistic learner models; the logistic-only and BKT-slip rivals are both standard</td><td>ABS</td><td>learning-model-2026@1.1.0</td></tr>
+<tr><th scope="row">Khajah, Lindsey &amp; Mozer (2016)</th><td>SUGGESTS</td><td>BKT extended with recency, context, skill similarity and individual ability matches deep knowledge tracing</td><td>ABS</td><td>learning-model-2026@1.1.0</td></tr>
+<tr><th scope="row"><a href="https://doi.org/10.3233/978-1-60750-028-5-531">Pavlik, Cen &amp; Koedinger (2009)</a></th><td>PRECEDENCE</td><td>performance factors analysis, a logistic model with no discrete known state (the logistic-only rival in published form)</td><td>ABS</td><td>learning-model-2026@1.1.0</td></tr>
+<tr><th scope="row"><a href="https://doi.org/10.1037/0033-295X.95.4.492">Logan (1988)</a></th><td>CHALLENGES</td><td>automatization as gradual instance accumulation with power-law speed-up, not a threshold into a known state</td><td>ABS</td><td>learning-model-2026@1.1.0</td></tr>
+</tbody></table></div></details>
+<h3><a class="gl" href="../../glossary/mechanism.html#g-item-memory" title="Item memory: a fast trace and a stability">item-memory</a> <small class="gx">(Item memory: a fast trace and a stability)</small></h3><p>3 papers: 1 supports, 2 precedence. Searched in learning-model-2026@1.1.0 (2026-11-12). Form matches the literature: not judged.</p>
+<details><summary>The papers</summary><div class="tbl"><table><thead><tr><th scope="col">Paper</th><th scope="col">Verdict</th><th scope="col">How it compares</th><th scope="col">Read</th><th scope="col">Added</th></tr></thead><tbody>
+<tr><th scope="row"><a href="https://doi.org/10.1145/3534678.3539081">Ye, Su &amp; Cao (2022)</a></th><td>PRECEDENCE</td><td>a Markov memory model behind the scheduler from which FSRS descends</td><td>ABS</td><td>learning-model-2026@1.1.0</td></tr>
+<tr><th scope="row"><a href="https://doi.org/10.1109/TKDE.2023.3251721">Su, Ye, Nie, Cao &amp; Chen (2023)</a></th><td>PRECEDENCE</td><td>journal version of the memory-dynamics scheduler</td><td>REC</td><td>learning-model-2026@1.1.0</td></tr>
+<tr><th scope="row"><a href="https://doi.org/10.1016/j.jml.2009.01.004">Pyc &amp; Rawson (2009)</a></th><td>SUPPORTS</td><td>as for spacing</td><td>NOTE</td><td>learning-model-2026@1.1.0</td></tr>
+</tbody></table></div></details>
+<h3>From the cards</h3><p class="meta">No card bearing on this claim records a literature comparison yet.</p>
+</section>
+<section aria-labelledby="h-cert"><h2 id="h-cert">Certainty and limitations</h2>
+<p>Certainty: <strong>moderate</strong> (GRADE; rated by an agent, checked by the scope audit).</p>
+<ul><li>start high: registered before any run (d5e4abee96), floor amended before any real-corpus job (17a2a0020b), real held-out answers on two corpora with tight learner-cluster intervals of opposite sign</li><li>risk of bias -1: both corpora are spent and used in <a class="gl" href="../../glossary/e3.html#g-E3" title="the state estimation model">E3</a>&#x27;s development (assist17, bridge06); the registered floor failed and was replaced (before any real job)</li><li>not downgraded for <a href="../../limitations/index.html#lim-0061" title="E3 counts a learner&#x27;s answers within a session as independent.">LIM-0061</a> (<a class="gl" href="../../glossary/e3.html#g-E3" title="the state estimation model">E3</a> counts a session&#x27;s answers as independent; models/e3-assimilation, 15 Dec): both reads share it and D&#x27;s intervals resample learners; its effect on D is not read</li></ul>
+<p>Limitations that bear on this claim:</p><ul><li><a href="../../limitations/index.html#lim-0061">LIM-0061</a> <a class="gl" href="../../glossary/e3.html#g-E3" title="the state estimation model">E3</a> counts a learner&#x27;s answers within a session as independent.</li></ul>
+</section>
+</main><footer class="meta"><p>Generated by <code>board/study_cards.py</code> from <code>research/claims/register.yaml</code>.</p></footer></div></body></html>

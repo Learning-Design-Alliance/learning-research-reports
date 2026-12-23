@@ -1,0 +1,381 @@
+{
+ "search": "ktl-osse",
+ "question": "which observation designs recover which targets at n 1500 per world",
+ "written_at": "2026-12-18T11:26:22Z",
+ "posthoc": false,
+ "read_before": [
+  "out/calibration.json (LOG channel only, spent seeds 0, 1)"
+ ],
+ "sympy_version": "1.14.0",
+ "calls": {
+  "DUR": {
+   "LOG": {
+    "call": "TIE",
+    "basis": "C3: the learning curve on repeated items ties durable gain with item trace at n 1500 (EXACT-FINITE, LS-core)",
+    "label": "map row (see basis); structural beside it",
+    "structural": "IDENTIFIED"
+   },
+   "DELAY": {
+    "call": "DEPENDS",
+    "basis": "no row: a repeated item a week later still carries m R (C3's eta), at a new R",
+    "label": "map row (see basis); structural beside it",
+    "structural": "IDENTIFIED"
+   },
+   "NOVEL": {
+    "call": "SEP",
+    "basis": "C3s: never-seen items read theta alone (dp/dm = 0), lambda 303-305",
+    "label": "map row (see basis); structural beside it",
+    "structural": "IDENTIFIED"
+   },
+   "PAIRED": {
+    "call": "SEP",
+    "basis": "C3s on the unaided half (6 never-seen items)",
+    "label": "map row (see basis); structural beside it",
+    "structural": "IDENTIFIED"
+   },
+   "INTEG": {
+    "call": "SEP",
+    "basis": "C3s: a composite item carries no item trace of the practised items",
+    "label": "map row (see basis); structural beside it",
+    "structural": "IDENTIFIED"
+   },
+   "PREPOST": {
+    "call": "SEP",
+    "basis": "C3s on the post half (6 never-seen items)",
+    "label": "map row (see basis); structural beside it",
+    "structural": "IDENTIFIED"
+   }
+  },
+  "ROUTE": {
+   "LOG": {
+    "call": "TIE",
+    "basis": "plan section 12 E (KTL-PROV): correctness alone bounds independent success, the route share unknown",
+    "label": "map row (see basis); structural beside it",
+    "structural": "IDENTIFIED"
+   },
+   "DELAY": {
+    "call": "SEP",
+    "basis": "12 E: a controlled unaided probe reads independent success",
+    "label": "map row (see basis); structural beside it",
+    "structural": "IDENTIFIED"
+   },
+   "NOVEL": {
+    "call": "SEP",
+    "basis": "12 E",
+    "label": "map row (see basis); structural beside it",
+    "structural": "IDENTIFIED"
+   },
+   "PAIRED": {
+    "call": "SEP",
+    "basis": "12 E (the unaided half)",
+    "label": "map row (see basis); structural beside it",
+    "structural": "IDENTIFIED"
+   },
+   "INTEG": {
+    "call": "SEP",
+    "basis": "12 E (unaided composites)",
+    "label": "map row (see basis); structural beside it",
+    "structural": "IDENTIFIED"
+   },
+   "PREPOST": {
+    "call": "SEP",
+    "basis": "12 E (the post half)",
+    "label": "map row (see basis); structural beside it",
+    "structural": "IDENTIFIED"
+   }
+  },
+  "XFER": {
+   "LOG": {
+    "call": "TIE",
+    "basis": "R5a: c1's log says nothing of c2; the twin matches every post-practice state",
+    "label": "map row (see basis); structural beside it",
+    "structural": "TIE-STRUCTURAL"
+   },
+   "DELAY": {
+    "call": "TIE",
+    "basis": "R5a: a snapshot ties influence with a common cause (LEAN-PROVED snapshot_twin)",
+    "label": "map row (see basis); structural beside it",
+    "structural": "TIE-STRUCTURAL"
+   },
+   "NOVEL": {
+    "call": "TIE",
+    "basis": "R5a",
+    "label": "map row (see basis); structural beside it",
+    "structural": "TIE-STRUCTURAL"
+   },
+   "PAIRED": {
+    "call": "TIE",
+    "basis": "R5a",
+    "label": "map row (see basis); structural beside it",
+    "structural": "TIE-STRUCTURAL"
+   },
+   "INTEG": {
+    "call": "TIE",
+    "basis": "R5a",
+    "label": "map row (see basis); structural beside it",
+    "structural": "TIE-STRUCTURAL"
+   },
+   "PREPOST": {
+    "call": "SEP",
+    "basis": "R5b/R5c: a measure of c2 before and after c1's practice reads the spillover",
+    "label": "map row (see basis); structural beside it",
+    "structural": "IDENTIFIED"
+   }
+  },
+  "PRE-DIR": {
+   "LOG": {
+    "call": "TIE",
+    "basis": "C1: a gated log ties a prerequisite and its reversal (SYMBOLIC); R1a",
+    "label": "map row (see basis); structural beside it",
+    "structural": "IDENTIFIED"
+   },
+   "DELAY": {
+    "call": "TIE",
+    "basis": "R1a: under a gated design no channel separates (LEAN-PROVED for designs gated on mastery)",
+    "label": "map row (see basis); structural beside it",
+    "structural": "IDENTIFIED"
+   },
+   "NOVEL": {
+    "call": "TIE",
+    "basis": "R1a",
+    "label": "map row (see basis); structural beside it",
+    "structural": "IDENTIFIED"
+   },
+   "PAIRED": {
+    "call": "TIE",
+    "basis": "R1a",
+    "label": "map row (see basis); structural beside it",
+    "structural": "IDENTIFIED"
+   },
+   "INTEG": {
+    "call": "DEPENDS",
+    "basis": "R1a says tie; the reduction identifies it (composites are not on the twin's shift)",
+    "label": "map row (see basis); structural beside it",
+    "structural": "IDENTIFIED"
+   },
+   "PREPOST": {
+    "call": "DEPENDS",
+    "basis": "R1a says tie; the pre half reads states before teaching",
+    "label": "map row (see basis); structural beside it",
+    "structural": "IDENTIFIED"
+   },
+   "ORDER": {
+    "call": "SEP",
+    "basis": "R1c: assigned order separates every pair",
+    "label": "map row (see basis); structural beside it",
+    "structural": "IDENTIFIED"
+   }
+  },
+  "PRE-GATE": {
+   "LOG": {
+    "call": "TIE",
+    "basis": "R1a: under a gated design gate forms tie on every channel",
+    "label": "map row (see basis); structural beside it",
+    "structural": "IDENTIFIED"
+   },
+   "DELAY": {
+    "call": "TIE",
+    "basis": "R1a",
+    "label": "map row (see basis); structural beside it",
+    "structural": "IDENTIFIED"
+   },
+   "NOVEL": {
+    "call": "TIE",
+    "basis": "R1a",
+    "label": "map row (see basis); structural beside it",
+    "structural": "IDENTIFIED"
+   },
+   "PAIRED": {
+    "call": "TIE",
+    "basis": "R1a",
+    "label": "map row (see basis); structural beside it",
+    "structural": "IDENTIFIED"
+   },
+   "INTEG": {
+    "call": "DEPENDS",
+    "basis": "R1a says tie; the reduction identifies it",
+    "label": "map row (see basis); structural beside it",
+    "structural": "IDENTIFIED"
+   },
+   "PREPOST": {
+    "call": "DEPENDS",
+    "basis": "R1a says tie; no row for a pre-teaching measure of the dependant",
+    "label": "map row (see basis); structural beside it",
+    "structural": "IDENTIFIED"
+   },
+   "ORDER": {
+    "call": "SEP",
+    "basis": "R1c: assigned order separates AND from compensatory gates",
+    "label": "map row (see basis); structural beside it",
+    "structural": "IDENTIFIED"
+   }
+  }
+ },
+ "structural": {
+  "DUR": {
+   "LOG": {
+    "structural": "IDENTIFIED",
+    "max_abs_diff_at_generic_point": 0.17735638268074683
+   },
+   "DELAY": {
+    "structural": "IDENTIFIED",
+    "max_abs_diff_at_generic_point": 0.1695235834098526
+   },
+   "NOVEL": {
+    "structural": "IDENTIFIED",
+    "max_abs_diff_at_generic_point": 0.1695235834098526
+   },
+   "PAIRED": {
+    "structural": "IDENTIFIED",
+    "max_abs_diff_at_generic_point": 0.1695235834098526
+   },
+   "INTEG": {
+    "structural": "IDENTIFIED",
+    "max_abs_diff_at_generic_point": 0.1695235834098526
+   },
+   "PREPOST": {
+    "structural": "IDENTIFIED",
+    "max_abs_diff_at_generic_point": 0.1695235834098526
+   }
+  },
+  "ROUTE": {
+   "LOG": {
+    "structural": "IDENTIFIED",
+    "max_abs_diff_at_generic_point": 0.061386393519847184
+   },
+   "DELAY": {
+    "structural": "IDENTIFIED",
+    "max_abs_diff_at_generic_point": 0.19013569409975214
+   },
+   "NOVEL": {
+    "structural": "IDENTIFIED",
+    "max_abs_diff_at_generic_point": 0.2012609397963311
+   },
+   "PAIRED": {
+    "structural": "IDENTIFIED",
+    "max_abs_diff_at_generic_point": 0.26247856453872687
+   },
+   "INTEG": {
+    "structural": "IDENTIFIED",
+    "max_abs_diff_at_generic_point": 0.1830410522326955
+   },
+   "PREPOST": {
+    "structural": "IDENTIFIED",
+    "max_abs_diff_at_generic_point": 0.34751719175441176
+   }
+  },
+  "XFER": {
+   "LOG": {
+    "structural": "TIE-STRUCTURAL",
+    "max_abs_diff_at_generic_point": 0.0
+   },
+   "DELAY": {
+    "structural": "TIE-STRUCTURAL",
+    "max_abs_diff_at_generic_point": 0.0
+   },
+   "NOVEL": {
+    "structural": "TIE-STRUCTURAL",
+    "max_abs_diff_at_generic_point": 0.0
+   },
+   "PAIRED": {
+    "structural": "TIE-STRUCTURAL",
+    "max_abs_diff_at_generic_point": 0.0
+   },
+   "INTEG": {
+    "structural": "TIE-STRUCTURAL",
+    "max_abs_diff_at_generic_point": 0.0
+   },
+   "PREPOST": {
+    "structural": "IDENTIFIED",
+    "max_abs_diff_at_generic_point": 0.23129223928516954
+   }
+  },
+  "PRE-DIR": {
+   "LOG": {
+    "structural": "IDENTIFIED",
+    "max_abs_diff_at_generic_point": 0.04326812339702441
+   },
+   "DELAY": {
+    "structural": "IDENTIFIED",
+    "max_abs_diff_at_generic_point": 0.04690703680344569
+   },
+   "NOVEL": {
+    "structural": "IDENTIFIED",
+    "max_abs_diff_at_generic_point": 0.048847521950606695
+   },
+   "PAIRED": {
+    "structural": "IDENTIFIED",
+    "max_abs_diff_at_generic_point": 0.048847521950606695
+   },
+   "INTEG": {
+    "structural": "IDENTIFIED",
+    "max_abs_diff_at_generic_point": 0.03169765754424283
+   },
+   "PREPOST": {
+    "structural": "IDENTIFIED",
+    "max_abs_diff_at_generic_point": 0.09116947131005096
+   },
+   "ORDER": {
+    "structural": "IDENTIFIED",
+    "max_abs_diff_at_generic_point": 0.09597450110424197
+   }
+  },
+  "PRE-GATE": {
+   "LOG": {
+    "structural": "IDENTIFIED",
+    "max_abs_diff_at_generic_point": 0.04326812339702441
+   },
+   "DELAY": {
+    "structural": "IDENTIFIED",
+    "max_abs_diff_at_generic_point": 0.04690703680344569
+   },
+   "NOVEL": {
+    "structural": "IDENTIFIED",
+    "max_abs_diff_at_generic_point": 0.048847521950606695
+   },
+   "PAIRED": {
+    "structural": "IDENTIFIED",
+    "max_abs_diff_at_generic_point": 0.048847521950606695
+   },
+   "INTEG": {
+    "structural": "IDENTIFIED",
+    "max_abs_diff_at_generic_point": 0.03169765754424283
+   },
+   "PREPOST": {
+    "structural": "IDENTIFIED",
+    "max_abs_diff_at_generic_point": 0.09116947131005096
+   },
+   "ORDER": {
+    "structural": "IDENTIFIED",
+    "max_abs_diff_at_generic_point": 0.09597450110424197
+   }
+  }
+ },
+ "twin_solution": {
+  "DUR": {
+   "mB": 0.74
+  },
+  "ROUTE": {
+   "f": 2.5175195316871775
+  },
+  "XFER": {},
+  "PRE-DIR": {
+   "delta2": -0.415065435617813,
+   "delta3": 0.4054644310235486
+  },
+  "PRE-GATE": {
+   "delta2": -0.415065435617813,
+   "delta3": 0.4054644310235486
+  }
+ },
+ "z3": {
+  "Z1_monotone_in_n": "PROVED",
+  "Z2_outcomes": {
+   "RECOVERED": "PRODUCIBLE",
+   "NOT RECOVERED": "PRODUCIBLE",
+   "UNSETTLED": "PRODUCIBLE"
+  },
+  "z3_version": "5.5.0"
+ },
+ "counted_calls": 27
+}

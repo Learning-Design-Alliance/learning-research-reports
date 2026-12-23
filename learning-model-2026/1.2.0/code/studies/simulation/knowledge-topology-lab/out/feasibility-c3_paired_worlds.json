@@ -1,0 +1,110 @@
+{
+ "schema": 1,
+ "script": "c3_paired_worlds.py",
+ "script_sha256": "aaae758d7d9c699904a4e926c70fe594ca5ad6f2f866d4ccb6248f702535d1b4",
+ "registration_sha256": "ec42dc5409fb462dec88bd2e22e91f2c8e6dcbb8c395d87cd41741996e314df4",
+ "written_at": "2026-12-18T10:09:51+00:00",
+ "verdicts": [
+  {
+   "name": "C3",
+   "pass": "NOT SEPARABLE AT n 1500",
+   "fail": "SEPARABLE AT n 1500",
+   "conditions": [
+    {
+     "statistic": "P1_LAMBDA",
+     "op": "le",
+     "threshold": 11.935285837704741
+    },
+    {
+     "statistic": "TARGET_GAP",
+     "op": "ge",
+     "threshold": 0.08
+    }
+   ],
+   "arms": [
+    {
+     "arm": "c .5, m 0-4",
+     "range": {
+      "P1_LAMBDA": [
+       3.45319736810498,
+       2441.3763416278052
+      ],
+      "TARGET_GAP": [
+       0.09317458229441966,
+       0.09973687044371204
+      ]
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "LS-core exact enumeration over all 2^24 paths per type, out/c3_paired_worlds.json c_half_grid",
+      "inputs": {}
+     },
+     "expected": null,
+     "reachable": "true"
+    }
+   ],
+   "floor_worlds": [
+    {
+     "kind": "pass",
+     "world": "c .5, m .6",
+     "values": {
+      "P1_LAMBDA": 3.45319736810498,
+      "TARGET_GAP": 0.09482863929585827
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "exact, c_half_grid 0.6",
+      "inputs": {}
+     },
+     "returns": "NOT SEPARABLE AT n 1500",
+     "ok": true
+    },
+    {
+     "kind": "null",
+     "world": "c .5, m .3 (base trace)",
+     "values": {
+      "P1_LAMBDA": 85.18793507288733,
+      "TARGET_GAP": 0.0939832117607351
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "exact, c_half_grid 0.3",
+      "inputs": {}
+     },
+     "returns": "SEPARABLE AT n 1500",
+     "ok": true
+    }
+   ],
+   "reachable": "true",
+   "status": "PRODUCIBLE"
+  }
+ ],
+ "floor_checks": [
+  {
+   "name": "TIE-RULE",
+   "what": "the screen's tie rule (channel_tie v1, exact laws) ties equal laws and separates unequal ones",
+   "mutations": [
+    {
+     "input": "null pair (A against A)",
+     "returned": true,
+     "basis": "null_pair"
+    },
+    {
+     "input": "extreme pair c 0, m 2.0",
+     "returned": false,
+     "basis": "paired_worlds_pairs"
+    },
+    {
+     "input": "c .5, m 2.0 (the simulator's named pair)",
+     "returned": false,
+     "basis": "paired_worlds_pairs"
+    }
+   ],
+   "can_fail": true
+  }
+ ],
+ "formal_screen": {
+  "status": "run",
+  "file": "studies/simulation/knowledge-topology-lab/out/c3_paired_worlds.json"
+ }
+}

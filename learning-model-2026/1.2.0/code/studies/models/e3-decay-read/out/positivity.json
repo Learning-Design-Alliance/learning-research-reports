@@ -1,0 +1,50 @@
+{
+ "assist17": {
+  "G0": {
+   "rows": 71189,
+   "learners": 1708
+  },
+  "G1": {
+   "rows": 797019,
+   "learners": 1708
+  },
+  "G2": {
+   "rows": 1451,
+   "learners": 282
+  },
+  "G3": {
+   "rows": 3377,
+   "learners": 570
+  },
+  "G4": {
+   "rows": 61602,
+   "learners": 1699
+  },
+  "answerable": true,
+  "rows": 934638
+ },
+ "bridge06": {
+  "G0": {
+   "rows": 90914,
+   "learners": 1130
+  },
+  "G1": {
+   "rows": 1607152,
+   "learners": 1130
+  },
+  "G2": {
+   "rows": 30753,
+   "learners": 725
+  },
+  "G3": {
+   "rows": 63863,
+   "learners": 1074
+  },
+  "G4": {
+   "rows": 24711,
+   "learners": 1024
+  },
+  "answerable": true,
+  "rows": 1817393
+ }
+}

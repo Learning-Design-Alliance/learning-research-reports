@@ -1,0 +1,112 @@
+{
+ "read": "2026-12-18, once, after out/floor.json (FLOOR PASSES: core and mimics) was committed (3a3cf5f64); Correct First Attempt of KDD Bridge 2008-09 half A, traced skills; development evidence only (R1171, R1173)",
+ "stream": {
+  "checks": {
+   "md5": true,
+   "bytes": true,
+   "A_learners": true,
+   "A_rows": true,
+   "B_learners": true,
+   "B_rows": true,
+   "A_ids": true,
+   "all_ids": true
+  },
+  "rows_streamed": {
+   "A": 10104065,
+   "B": 9908433
+  },
+  "rows_kept": 5677512,
+  "learners": 2956,
+  "skills": 804,
+  "skill_sets": 958,
+  "layout_sha256": "49fa881c4c27f68b65a3c512821f39b13da743875bffd0dc7cbab9f2f1a9252b",
+  "seconds": 144
+ },
+ "verdicts": {
+  "primary_amendment_1": "COMPOSES",
+  "rival_static": "COMPOSES",
+  "seen_only": "UNANSWERABLE: seen-item channel ties associative and compositional worlds"
+ },
+ "primary": {
+  "AFM_gamma": 0.30600383774627604,
+  "n_probes_A": 8088,
+  "S1A": 0.24878934868350103,
+  "S1A_LO": 0.14234996141234332,
+  "S1A_HI": 0.35522873595465876,
+  "S2A": 0.48793981612086296,
+  "S2A_LO": 0.4308342638487816,
+  "S2A_HI": 0.5450453683929444,
+  "LR3A": 64.9686278919462,
+  "n_hatA": 100,
+  "JUMP_A": -0.8916671193391492,
+  "CONT_A": null,
+  "verdict_A": "COMPOSES"
+ },
+ "rival_static": {
+  "n_probes": 8088,
+  "S1": 0.26876782659313886,
+  "S1_LO": 0.19549475679780787,
+  "S1_HI": 0.34204089638846985,
+  "S2": 0.005686483048362585,
+  "S2_LO": -0.05281437633931396,
+  "S2_HI": 0.06418734243603913,
+  "S2_bx": 0.33666070659013536,
+  "n_qual": 46370,
+  "LR3": 55.3556795802815,
+  "n_hat": 48,
+  "POST": 0.7242467767924037,
+  "POST_LO": 0.549833854283255,
+  "PRE": 0.18261237244280637,
+  "JUMP": 1.200453363409675,
+  "JUMP_LO": 0.5064670084515823,
+  "CONT": null,
+  "CONT_SE": null,
+  "verdict": "COMPOSES"
+ },
+ "scoped_finding_composition_offset": {
+  "statistic": "S2A, first attempts against the AFM composed (product) prediction, logits; learner-clustered 95% Wald",
+  "value": 0.48793981612086296,
+  "lo": 0.4308342638487816,
+  "hi": 0.5450453683929444,
+  "direction": "positive: first attempts on unseen sets are answered better than the product of the components' states predicts"
+ },
+ "decision_relevance": {
+  "probes": 8088,
+  "S2A_used": 0.48793981612086296,
+  "claim_P>=.5_differs": {
+   "count": 1721,
+   "share": 0.21278437190900099
+  },
+  "readiness_P>=.8_differs": {
+   "count": 997,
+   "share": 0.12326904055390703
+  },
+  "abs_dP>.05": {
+   "count": 8004,
+   "share": 0.9896142433234422
+  },
+  "mean_abs_dP": 0.10464893812155485,
+  "learners": 1106,
+  "learners_with_a_flipped_readiness_claim": 424
+ },
+ "below_m": {
+  "m": 4,
+  "analysis_learners": 1106,
+  "learners_ge_m": 937,
+  "learners_below_m_UNANSWERABLE": 169
+ },
+ "sensitivity_ge_m": {
+  "S1A": 0.272200446401601,
+  "S1A_LO": 0.16455436715656513,
+  "S1A_HI": 0.3798465256466369,
+  "S2A": 0.48486241872004626,
+  "S2A_LO": 0.4265425407669628,
+  "S2A_HI": 0.5431822966731298,
+  "LR3A": 66.61781426767448,
+  "n_hatA": 100,
+  "JUMP_A": -0.8804390240633254,
+  "CONT_A": null,
+  "verdict_A": "COMPOSES",
+  "n_probes_A": 7767
+ }
+}

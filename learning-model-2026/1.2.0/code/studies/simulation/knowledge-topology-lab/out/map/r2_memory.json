@@ -1,0 +1,29 @@
+{
+ "impulse_responses_equal": true,
+ "labels": {
+  "1-2,3,5": "SYMBOLIC",
+  "4": "SOLVER-PROVED (nonlinear real arithmetic, no bound on values)"
+ },
+ "literature": "zhang-1991, bellman-1970 (compartmental indistinguishability); LITERATURE.md 5.2 item 1",
+ "outcome_only_channels": "not separable (every log, snapshot or delayed probe is a function of y = h * u)",
+ "physical_twin_z3": {
+  "lf_ge_ls_lacks_twin": "unsat",
+  "lf_lt_ls_has_twin_with_w_in_0_1": "unsat",
+  "reading": "unsat/unsat: a nonnegative parallel twin exists iff lf >= ls",
+  "z3": "5.5.0"
+ },
+ "row": "R2 serial vs parallel memory",
+ "selective_fast_store_disruption": {
+  "difference_at_tau_plus_d": "-c*q*exp(-c*tau - d*ls - lf*tau)/(c + lf - ls)",
+  "equals_-q*w*exp(-a*tau-b*d)": true,
+  "verdict": "separable (nonzero for q, w > 0)"
+ },
+ "slow_store_specific_readout": {
+  "equal": false,
+  "transfer_parallel": "c/((ls + z)*(c + lf - ls))",
+  "transfer_serial": "c/((ls + z)*(c + lf + z))"
+ },
+ "transfer_functions_equal": true,
+ "transfer_parallel": "(c + ls + z)/((ls + z)*(c + lf + z))",
+ "transfer_serial": "(c + ls + z)/((ls + z)*(c + lf + z))"
+}

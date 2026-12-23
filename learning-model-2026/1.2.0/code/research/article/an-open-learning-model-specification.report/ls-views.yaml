@@ -1,0 +1,3267 @@
+{
+ "commit": "0119d088b9b604b673006324bdaa7539025006d8",
+ "diagram": {
+  "parts": {
+   "body": {
+    "records": [
+     "age-development"
+    ],
+    "tier": "insufficient"
+   },
+   "claims": {
+    "records": [],
+    "tier": "none"
+   },
+   "context": {
+    "records": [
+     "peer-help-networks",
+     "discussion-persuasion",
+     "attendance",
+     "carry-over",
+     "summer-break"
+    ],
+    "tier": "inferred"
+   },
+   "estimate": {
+    "records": [
+     "state-estimation"
+    ],
+    "tier": "insufficient"
+   },
+   "instrument": {
+    "records": [
+     "observation-measurement",
+     "familiarity-recognition",
+     "option-elimination"
+    ],
+    "tier": "inferred"
+   },
+   "plane-belief": {
+    "records": [
+     "self-concept-comparison",
+     "value-achievement",
+     "belonging-identity",
+     "goals-behaviour",
+     "attribution-persistence"
+    ],
+    "tier": "inferred"
+   },
+   "plane-know": {
+    "records": [
+     "coupling",
+     "known-state",
+     "misconceptions",
+     "memory-forgetting",
+     "spacing",
+     "item-memory",
+     "lesson-attachment",
+     "transfer-span",
+     "discrimination",
+     "chunking"
+    ],
+    "tier": "inferred"
+   },
+   "plane-today": {
+    "records": [
+     "effort-state"
+    ],
+    "tier": "insufficient"
+   },
+   "task": {
+    "records": [
+     "task-class-rich-tasks",
+     "cognitive-load",
+     "response-and-within-task-learning",
+     "help-seeking-gaming"
+    ],
+    "tier": "insufficient"
+   },
+   "traits": {
+    "records": [
+     "parental-help"
+    ],
+    "tier": "inferred"
+   }
+  },
+  "rule": "Each part is shaded and patterned by the weakest support among the process models it stands for that run by default (a switch off by default is listed, not counted). Support comes from each process model's entry in model/mechanisms.yaml: direct, a test on data; inferred, from the literature and judgement; or not yet established. A part no process model models is grey with a dashed edge.",
+  "steps": [
+   {
+    "body": "Three layers sit over the same knowledge components: what the learner knows, what they believe about themselves and value in each domain, and their state that day. Beneath them are traits, home, and the body's capacities, which develop with age but are not learned. A knowledge component can belong to several domains at once.",
+    "defs": [
+     [
+      "S<sub>i</sub>(t)",
+      "Everything the model holds about learner i on day t: the list that follows."
+     ],
+     [
+      "b<sub>i</sub>",
+      "Capacity: working memory and speed. One number per learner, drawn once from a standard normal distribution (mean 0, SD 1) and never learned. Working-memory capacity is 3 + 0.8 b<sub>i</sub> task elements, rising by 0.25 every 180 school days with age; b<sub>i</sub> also raises the learner's ceilings and learning rate."
+     ],
+     [
+      "s<sub>i</sub>",
+      "Senses (sight, hearing). Not modelled in version 1: no part of the code holds them."
+     ],
+     [
+      "&pi;<sub>i</sub>",
+      "Traits. In the code, conscientiousness only: one number per learner (standard normal, fixed). It raises the day's effort (by 0.4 &pi;<sub>i</sub>), optional practice and persistence after errors. Open-mindedness, shown in the picture, is not modelled in version 1."
+     ],
+     [
+      "h<sub>i</sub>",
+      "Home: family resources. One number per learner (standard normal, fixed). It sorts learners into classes, raises their ceilings and starting levels, and makes help from a parent with homework more likely."
+     ],
+     [
+      "&theta;<sub>i</sub>(t)",
+      "Knowledge: the learner's level on each of 48 knowledge components (six domains of eight; maths, science, verbal and history are taught). A positive number with no units that grows towards a ceiling set by the learner's own limit and the levels of related knowledge components; in an answer it counts as 1.6 log(&theta;/0.6) logits."
+     ],
+     [
+      "&Pscr;<sub>i</sub>(t)",
+      "The learner's grain: which groups of knowledge components the learner has fused into a chunk, so that a task meets them as one element. In the code, for each group of knowledge components a task binds together, whether the learner has discovered the chunked way of doing it and the probability (0 to 1) of using it on an attempt."
+     ],
+     [
+      "&beta;<sub>i</sub>(t)",
+      "Self-concept: how able the learner believes they are in each of the six domains. A number with no units, centred near 0 (SD about 0.6 at the start), updated each week from the learner's standing in class."
+     ],
+     [
+      "v<sub>i</sub>(t)",
+      "Value: how much the learner values each domain, on a scale with no units. It starts equal to self-concept and is recomputed each week from parts that include self-concept, achievement and the teacher's support; it sets the motivational part of effort."
+     ],
+     [
+      "&tau;<sub>it</sub>",
+      "State that day: the learner's effort on day t, in logits (log odds of a correct answer). Step 2 says what makes it up."
+     ]
+    ],
+    "eq": "S<sub>i</sub>(t) = (b<sub>i</sub>, s<sub>i</sub>, &pi;<sub>i</sub>, h<sub>i</sub>, &theta;<sub>i</sub>(t), &Pscr;<sub>i</sub>(t), &beta;<sub>i</sub>(t), v<sub>i</sub>(t), &tau;<sub>it</sub>)",
+    "flows": [],
+    "index": "i: one learner (a simulated cohort of 1,500 in classes of 25); t: time, in school days (two school years of 180 days with a summer break between).",
+    "parts": [
+     "learner",
+     "plane-know",
+     "plane-belief",
+     "plane-today",
+     "inter",
+     "traits",
+     "body"
+    ],
+    "records": [
+     "age-development",
+     "coupling",
+     "known-state",
+     "misconceptions",
+     "item-memory"
+    ],
+    "title": "The learner arrives"
+   },
+   {
+    "body": "Motivation is learner state, set against what the context rewards: relevance, stakes, recognition. With fatigue and any threat the setting carries, it shapes the learner's state that day. The context also holds what was taught before, who is in the class, friends and help at home, and the school calendar: days missed and the summer break.",
+    "defs": [
+     [
+      "&tau;<sub>it</sub>",
+      "The learner's effort on day t, in logits, entering every answer that day."
+     ],
+     [
+      "g",
+      "How the parts combine. In the code a sum: 0.35 &times; value (per SD across the cohort) + 0.4 &times; conscientiousness + the class's incentive + a state carried from day to day + an engagement episode lasting weeks + goals (0.3 &times; a weighted sum of four achievement goals) + 0.4 &times; identity with the domain &times; yesterday's difficulty &minus; helplessness after failures put down to ability + fresh noise each day (SD 0.45)."
+     ],
+     [
+      "v<sub>i,d(j)</sub>",
+      "Learner i's value for the task's domain (step 1)."
+     ],
+     [
+      "&iota;<sub>c</sub>",
+      "The class's incentive: one number per class (drawn once, SD 0.3), added to every member's effort. It stands for relevance, stakes and recognition together; the code does not separate them."
+     ],
+     [
+      "f<sub>it</sub>",
+      "Fatigue. In practice, effort falls by 0.05 logits with each earlier practice attempt in the same subject that day; in a test, it falls with the item's position in the sitting (test stamina). The day-to-day state in g is separate: a carried state (SD 0.45, about a fifth of it carried to the next school day) and an engagement episode (SD 0.3, half-life 8 weeks)."
+     ],
+     [
+      "&chi;<sub>ic</sub>",
+      "Schematic: threat the setting carries. No threat term enters effort in version 1. The nearest is stereotype exposure: in maths and science, 30% of learners are exposed, and for them low standing in class costs more belonging; low belonging lowers effort only by making skipped work more likely."
+     ]
+    ],
+    "eq": "&tau;<sub>it</sub> = g(v<sub>i,d(j)</sub>, &iota;<sub>c</sub>, f<sub>it</sub>, &chi;<sub>ic</sub>)",
+    "flows": [
+     "f-incent"
+    ],
+    "index": "i: a learner; t: a school day; j: a task; d(j): the domain task j belongs to; c: the learner's class (the context).",
+    "parts": [
+     "context",
+     "plane-belief",
+     "plane-today",
+     "learner",
+     "f-incent"
+    ],
+    "records": [
+     "effort-state",
+     "value-achievement",
+     "goals-behaviour",
+     "belonging-identity",
+     "peer-help-networks",
+     "parental-help",
+     "attendance",
+     "carry-over"
+    ],
+    "title": "The context sets incentives"
+   },
+   {
+    "body": "A task binds a set of knowledge components (a hyperedge) under conditions and criteria. A learner who has chunked some of them meets fewer elements, so the same task is easier for them in a way difficulty alone does not capture; elements beyond working-memory capacity cost accuracy and learning.",
+    "defs": [
+     [
+      "&Dscr;<sub>j</sub>",
+      "The knowledge components task j needs: one, for a short item; two or three, for a composite item on a group of knowledge components a task binds together (five such groups in each taught domain)."
+     ],
+     [
+      "&Pscr;<sub>i</sub>(t)",
+      "Learner i's grain on day t (step 1): which knowledge components they have fused into chunks."
+     ],
+     [
+      "&Dscr;<sub>j</sub><sup>(i)</sup>",
+      "The same knowledge components as this learner meets them: a group the learner has fused into a chunk counts as one element (in the code, on an attempt where the learner takes the chunked way, with the probability given in step 1)."
+     ],
+     [
+      "n<sub>ij</sub>",
+      "Schematic: the number of elements task j poses to learner i. The code does not count one per knowledge component: a knowledge component not yet automated (below 0.75 of its limit) poses 1 + 3 (1 &minus; &theta;/L) elements, an automated one counts 0.3, a chunk counts as one automated element, and the item adds 0, 1 or 2 elements of its own that are not needed for the task (probabilities 0.6, 0.3, 0.1). Help that works steps out removes two."
+     ]
+    ],
+    "eq": "&Dscr;<sub>j</sub><sup>(i)</sup> = &Dscr;<sub>j</sub> / &Pscr;<sub>i</sub>(t), &nbsp; n<sub>ij</sub> = |&Dscr;<sub>j</sub><sup>(i)</sup>|",
+    "flows": [
+     "f-cond"
+    ],
+    "index": "i: a learner; j: a task (one item); t: a school day.",
+    "parts": [
+     "task",
+     "context",
+     "f-cond",
+     "plane-know",
+     "learner"
+    ],
+    "records": [
+     "task-class-rich-tasks",
+     "cognitive-load",
+     "chunking",
+     "transfer-span",
+     "discrimination"
+    ],
+    "title": "A task makes demands"
+   },
+   {
+    "body": "Knowledge, state that day, task and context combine in one response. The instrument then adds the only noise: which items were sampled, the rater, a guess that lands, an option recognised or eliminated.",
+    "defs": [
+     [
+      "&eta;",
+      "The answer's strength, in logits (log odds of producing the right answer) before the instrument acts. In the code it also carries item memory (a short boost after a recent attempt and a lasting trace), a fixed learner-by-item term, and any help received."
+     ],
+     [
+      "&Sigma;<sub>e</sub> &lambda;<sub>je</sub>",
+      "Schematic: a weight for each element of the item. The code has no per-item weights: every item combines its elements' levels by one fixed rule, half the lowest plus half the mean (on the chunked way, the mean times the learner's proficiency with it), and converts the result to logits once."
+     ],
+     [
+      "C<sub>e</sub>(&theta;<sub>i</sub>)",
+      "Learner i's level on element e, on the logit scale: 1.6 log(&theta;/0.6)."
+     ],
+     [
+      "&delta;<sub>j</sub>",
+      "Item j's difficulty, in logits, drawn once: a knowledge component's offset (SD 0.3) plus the item's own (SD 0.6; for a composite item, SD 0.5)."
+     ],
+     [
+      "&gamma;",
+      "The cost of overload: 0.5 logits per element beyond capacity."
+     ],
+     [
+      "(n<sub>ij</sub> &minus; b<sub>i</sub>)<sub>+</sub>",
+      "Overload: elements beyond working-memory capacity, zero when the task fits. Schematic in one respect: the code subtracts capacity, 3 + 0.8 b<sub>i</sub> plus growth with age (step 1), not b<sub>i</sub> itself."
+     ],
+     [
+      "&zeta;",
+      "How much effort counts: 0.4 logits per unit of &tau;."
+     ],
+     [
+      "&tau;<sub>it</sub>",
+      "The learner's effort that day (step 2)."
+     ],
+     [
+      "Y",
+      "What is observed: whether the answer is right, with its response time."
+     ],
+     [
+      "h",
+      "The instrument: the chance of a right answer given &eta;. In the code, a learner in the known state for the knowledge component (near or above 0.75 of its limit) answers right but for a 5% slip; otherwise the logistic chance of &eta;; either is multiplied by the chance of noticing that the knowledge component applies when the item is set away from the taught context. On multiple choice a failed recall can still be recognised, or a guess lands (1 in 4)."
+     ],
+     [
+      "&epsilon;",
+      "Noise: the logistic draw of each answer. A second part, fixed for each learner and item (SD 0.35), is drawn once and sits inside &eta;."
+     ]
+    ],
+    "eq": "&eta; = &Sigma;<sub>e</sub> &lambda;<sub>je</sub> C<sub>e</sub>(&theta;<sub>i</sub>) &minus; &delta;<sub>j</sub> &minus; &gamma;(n<sub>ij</sub> &minus; b<sub>i</sub>)<sub>+</sub> + &zeta;&tau;<sub>it</sub>, &nbsp; Y = h(&eta; + &epsilon;)",
+    "flows": [
+     "f-meet",
+     "f-today",
+     "f-perf"
+    ],
+    "index": "i: a learner; j: an item; e: one element of the item as this learner meets it (step 3); t: a school day.",
+    "parts": [
+     "task",
+     "instrument",
+     "plane-know",
+     "plane-today",
+     "learner",
+     "f-meet",
+     "f-today",
+     "f-perf"
+    ],
+    "records": [
+     "response-and-within-task-learning",
+     "help-seeking-gaming",
+     "observation-measurement",
+     "familiarity-recognition",
+     "option-elimination"
+    ],
+    "title": "Performance meets the instrument"
+   },
+   {
+    "body": "The estimator forecasts, observes and updates its belief about the learner's state, as weather forecasting does. One answer moves the estimate along every direction the task overlaps.",
+    "defs": [
+     [
+      "S<sub>t</sub>",
+      "The learner's state as the estimator represents it: for each knowledge component a success level on the logit scale, made of a general level shared by all knowledge components, a part specific to the knowledge component, and a term that grows with the number of earlier attempts on it. It is not the simulator's &theta;."
+     ],
+     [
+      "Y<sub>t</sub>",
+      "The t-th answer: right or wrong."
+     ],
+     [
+      "p(S<sub>t</sub> | Y<sub>1:t</sub>)",
+      "The estimator's belief about the state after t answers: a normal distribution, updated answer by answer."
+     ],
+     [
+      "p(Y<sub>t</sub> | S<sub>t</sub>)",
+      "The chance of the observed answer given the state: each item has a difficulty, a discrimination, a guessing floor and a ceiling below 1 (the floor and ceiling set per format)."
+     ],
+     [
+      "p(S<sub>t</sub> | S<sub>t&minus;1</sub>, u<sub>t</sub>)",
+      "Schematic: how the state moves between answers. E3 has no model of that change: between answers it discounts each knowledge component's earlier evidence for the time since the last answer on it (ACT-R's forgetting law by default) and counts the attempts."
+     ],
+     [
+      "u<sub>t</sub>",
+      "Schematic: what happened to the learner between answers (the task or lesson given). E3 reads it only as the count of earlier attempts on the knowledge component."
+     ]
+    ],
+    "eq": "p(S<sub>t</sub> | Y<sub>1:t</sub>) &prop; p(Y<sub>t</sub> | S<sub>t</sub>) &int; p(S<sub>t</sub> | S<sub>t&minus;1</sub>, u<sub>t</sub>) p(S<sub>t&minus;1</sub> | Y<sub>1:t&minus;1</sub>) dS<sub>t&minus;1</sub>",
+    "flows": [
+     "f-obs"
+    ],
+    "index": "t: the learner's t-th answer; 1:t: every answer up to and including it. The estimator is E3 (model/estimator.py): it reads only the answer log (item, knowledge-component tag, format, time, correctness, help code), never the simulator's own state.",
+    "parts": [
+     "instrument",
+     "estimate",
+     "f-obs"
+    ],
+    "records": [
+     "state-estimation"
+    ],
+    "title": "The estimate updates"
+   },
+   {
+    "body": "Practice and lessons raise knowledge components; coupling spreads gains to related ones, slowly; unused gains fade, more slowly after spaced practice; knowledge components used together fuse into a chunk; beliefs follow success. The estimate chooses the next task, so measuring changes what the learner meets.",
+    "defs": [
+     [
+      "&theta;<sub>ik</sub>",
+      "Learner i's level on knowledge component k (step 1)."
+     ],
+     [
+      "a<sub>i</sub>",
+      "Schematic: a growth rate for each learner. In the code growth without practice has one rate for everyone (0.002 per school day); the learner's own rate, exp(0.3 b<sub>i</sub> + engagement), scales what lessons and practice add instead."
+     ],
+     [
+      "K<sub>ik</sub>",
+      "Learner i's own limit on knowledge component k: exp(0.25 b<sub>i</sub> + 0.15 h<sub>i</sub> + a part specific to the knowledge component with SD 0.2), fixed. Schematic in form: the code slows growth as &theta; nears L = K + &Sigma;<sub>l</sub> M<sub>kl</sub>&theta;<sub>il</sub> (the limit raised by related knowledge components), writing growth as r&theta;(1 &minus; &theta;/L); both forms come to rest at the same level."
+     ],
+     [
+      "M<sub>kl</sub>",
+      "How strongly knowledge component l supports growth in knowledge component k: the same for every learner, zero for a knowledge component with itself, larger for knowledge components that share a domain, with a weak link (0.08 before scaling) between every pair; the whole matrix is scaled so its largest eigenvalue is 0.8."
+     ],
+     [
+      "u<sub>ik</sub>",
+      "What practice and lessons add to knowledge component k. An attempt adds 0.04 &times; the learner's rate &times; an effort term &times; exp(&minus;0.6 &times; overload) &times; (1 &minus; &theta;/L), more after an effortful success and half as much after a failure; a lesson adds 0.35 &times; the rate &times; (1 &minus; &theta;/L), scaled by how well related knowledge prepares it."
+     ],
+     [
+      "&phi;<sub>k</sub>&theta;<sub>ik</sub>",
+      "Schematic: forgetting. The code has no constant rate. While a knowledge component is unused, its gain above a floor (the starting level, or half the highest level reached, whichever is higher) shrinks with calendar days since it was last practised, losing half in a half-life that starts at 195 days for each learner and knowledge component and grows with spaced practice (up to 2,000 days); a short-lived trace of each study fades as well."
+     ]
+    ],
+    "eq": "&theta;&#775;<sub>ik</sub> = a<sub>i</sub>&theta;<sub>ik</sub>(1 &minus; &theta;<sub>ik</sub>/K<sub>ik</sub>) + (a<sub>i</sub>&theta;<sub>ik</sub>/K<sub>ik</sub>) &Sigma;<sub>l</sub> M<sub>kl</sub>&theta;<sub>il</sub> + u<sub>ik</sub> &minus; &phi;<sub>k</sub>&theta;<sub>ik</sub>",
+    "flows": [
+     "f-practice",
+     "f-choose"
+    ],
+    "index": "i: a learner; k and l: knowledge components; the dot over &theta; is change per school day.",
+    "parts": [
+     "task",
+     "learner",
+     "plane-know",
+     "plane-belief",
+     "f-practice",
+     "estimate",
+     "f-choose"
+    ],
+    "records": [
+     "lesson-attachment",
+     "memory-forgetting",
+     "spacing",
+     "summer-break",
+     "chunking",
+     "self-concept-comparison",
+     "attribution-persistence",
+     "discussion-persuasion"
+    ],
+    "title": "Practice changes the learner"
+   },
+   {
+    "body": "A claim is a probability about a domain level under stated conditions: with or without support, typical or best performance. No process model covers claims yet, and whether such claims predict later courses or work is not known.",
+    "defs": [
+     [
+      "Pr(&middot;)",
+      "The probability a claim states. Not modelled in version 1: no part of the model makes claims about a domain."
+     ],
+     [
+      "&theta;&#772;<sub>iD</sub>",
+      "Learner i's level in domain D as a whole. Not modelled in version 1: the code holds no domain level; a domain is a set of knowledge components, and a test samples items across them."
+     ],
+     [
+      "c",
+      "The level a claim asserts. Not modelled in version 1 for a domain. The estimator (step 5) gives the related probability for one knowledge component: that its success level exceeds a threshold, given the answers."
+     ],
+     [
+      "Y",
+      "Every answer observed."
+     ],
+     [
+      "conditions",
+      "Not modelled in version 1: whether performance is with or without support, typical or best."
+     ]
+    ],
+    "eq": "Pr(&theta;&#772;<sub>iD</sub> &ge; c | Y, conditions)",
+    "flows": [
+     "f-claim"
+    ],
+    "index": "i: a learner; D: a domain.",
+    "parts": [
+     "estimate",
+     "claims",
+     "f-claim"
+    ],
+    "records": [],
+    "title": "Claims are made"
+   }
+  ]
+ },
+ "generated_by": "tools/build_explorer.py",
+ "mechanisms": {
+  "age-development": {
+   "block": "motivation, beliefs and behaviour",
+   "off": false,
+   "rung": "C1",
+   "tier": "insufficient",
+   "title": "Age, capacity growth and adolescence"
+  },
+  "attendance": {
+   "block": "misconceptions and transfer",
+   "off": true,
+   "rung": "none",
+   "tier": "insufficient",
+   "title": ""
+  },
+  "attribution-persistence": {
+   "block": "motivation, beliefs and behaviour",
+   "off": false,
+   "rung": "C1",
+   "tier": "inferred",
+   "title": "Attribution and persistence after errors"
+  },
+  "belonging-identity": {
+   "block": "motivation, beliefs and behaviour",
+   "off": false,
+   "rung": "C1",
+   "tier": "inferred",
+   "title": "Belonging, identity and agency"
+  },
+  "carry-over": {
+   "block": "attempt and response",
+   "off": true,
+   "rung": "none",
+   "tier": "insufficient",
+   "title": ""
+  },
+  "chunking": {
+   "block": "attempt and response",
+   "off": false,
+   "rung": "C0",
+   "tier": "inferred",
+   "title": "Chunks: hyperedges become one element"
+  },
+  "cognitive-load": {
+   "block": "attempt and response",
+   "off": false,
+   "rung": "C1",
+   "tier": "inferred",
+   "title": ""
+  },
+  "coupling": {
+   "block": "knowledge growth and retention",
+   "off": false,
+   "rung": "C2",
+   "tier": "inferred",
+   "title": ""
+  },
+  "discrimination": {
+   "block": "attempt and response",
+   "off": false,
+   "rung": "C1",
+   "tier": "inferred",
+   "title": "Discrimination between neighbouring components"
+  },
+  "discussion-persuasion": {
+   "block": "knowledge growth and retention",
+   "off": false,
+   "rung": "C1",
+   "tier": "inferred",
+   "title": "Discussion: confidence and reasons"
+  },
+  "effort-state": {
+   "block": "attempt and response",
+   "off": false,
+   "rung": "none",
+   "tier": "insufficient",
+   "title": ""
+  },
+  "familiarity-recognition": {
+   "block": "knowledge growth and retention",
+   "off": false,
+   "rung": "C1",
+   "tier": "inferred",
+   "title": "Recognition by familiarity"
+  },
+  "goals-behaviour": {
+   "block": "motivation, beliefs and behaviour",
+   "off": false,
+   "rung": "C1",
+   "tier": "inferred",
+   "title": "Achievement goals act through behaviour"
+  },
+  "help-seeking-gaming": {
+   "block": "motivation, beliefs and behaviour",
+   "off": false,
+   "rung": "C2",
+   "tier": "inferred",
+   "title": "Help-seeking and gaming"
+  },
+  "item-memory": {
+   "block": "motivation, beliefs and behaviour",
+   "off": false,
+   "rung": "C1",
+   "tier": "inferred",
+   "title": "Item memory: a fast trace and a stability"
+  },
+  "known-state": {
+   "block": "misconceptions and transfer",
+   "off": false,
+   "rung": "C1",
+   "tier": "inferred",
+   "title": "A known state with a small slip"
+  },
+  "lesson-attachment": {
+   "block": "misconceptions and transfer",
+   "off": false,
+   "rung": "C1",
+   "tier": "inferred",
+   "title": "Lessons attach to prior knowledge"
+  },
+  "memory-forgetting": {
+   "block": "knowledge growth and retention",
+   "off": false,
+   "rung": "C1",
+   "tier": "inferred",
+   "title": ""
+  },
+  "misconceptions": {
+   "block": "misconceptions + option-elimination",
+   "off": false,
+   "rung": "C1",
+   "tier": "inferred",
+   "title": "Misconceptions as intuitive fragments, and conceptual change"
+  },
+  "observation-measurement": {
+   "block": "attempt and response",
+   "off": false,
+   "rung": "C2",
+   "tier": "inferred",
+   "title": ""
+  },
+  "option-elimination": {
+   "block": "misconceptions + option-elimination",
+   "off": false,
+   "rung": "C1",
+   "tier": "inferred",
+   "title": "Choosing among options by elimination"
+  },
+  "parental-help": {
+   "block": "motivation, beliefs and behaviour",
+   "off": false,
+   "rung": "C2",
+   "tier": "inferred",
+   "title": "Parental help with homework"
+  },
+  "peer-help-networks": {
+   "block": "motivation, beliefs and behaviour",
+   "off": false,
+   "rung": "C1",
+   "tier": "inferred",
+   "title": "Peers, friendship and help networks"
+  },
+  "response-and-within-task-learning": {
+   "block": "attempt and response",
+   "off": false,
+   "rung": "none",
+   "tier": "insufficient",
+   "title": ""
+  },
+  "self-concept-comparison": {
+   "block": "motivation, beliefs and behaviour",
+   "off": false,
+   "rung": "C1",
+   "tier": "inferred",
+   "title": ""
+  },
+  "spacing": {
+   "block": "knowledge growth and retention",
+   "off": false,
+   "rung": "C1",
+   "tier": "inferred",
+   "title": "Spacing changes a component's half-life"
+  },
+  "state-estimation": {
+   "block": "state-estimation (alone)",
+   "off": false,
+   "rung": "C1",
+   "tier": "insufficient",
+   "title": ""
+  },
+  "summer-break": {
+   "block": "knowledge growth and retention",
+   "off": false,
+   "rung": "C0",
+   "tier": "inferred",
+   "title": "The summer break"
+  },
+  "task-class-rich-tasks": {
+   "block": "attempt and response",
+   "off": false,
+   "rung": "C1",
+   "tier": "inferred",
+   "title": "Rich tasks, settings and task-class knowledge"
+  },
+  "transfer-span": {
+   "block": "misconceptions and transfer",
+   "off": false,
+   "rung": "C2",
+   "tier": "inferred",
+   "title": "Transfer span and noticing"
+  },
+  "value-achievement": {
+   "block": "motivation, beliefs and behaviour",
+   "off": false,
+   "rung": "C2",
+   "tier": "direct",
+   "title": ""
+  }
+ },
+ "source": "site/explorer.html",
+ "source_sha256": "2a862649c888fed052e8182e4938c6d71af01abc83ce2ec5a81c0433f73f5ee2",
+ "subsystems": {
+  "groups": [
+   {
+    "does": "Turns what a learner knows, how hard they are trying and how loaded their working memory is into one answer per attempt, and sets how much each attempt teaches. Includes overload, the automation of practised items and the \"known, but for a slip\" state.",
+    "id": "answering",
+    "members": [
+     "response-and-within-task-learning",
+     "cognitive-load",
+     "item-memory",
+     "known-state"
+    ],
+    "name": "Answering and practice gains"
+   },
+   {
+    "does": "How an answer becomes the score we see: item difficulty, guessing and recognising the right option on multiple choice, picking the misconception option on a trap item, and noise from the test occasion and the rater.",
+    "id": "observation",
+    "members": [
+     "observation-measurement",
+     "familiarity-recognition",
+     "option-elimination"
+    ],
+    "name": "Observation and scoring"
+   },
+   {
+    "does": "Reads a learner's answers and keeps a running belief about what they know (forecast, observe, update), so that a claim about a learner is a probability with its width.",
+    "id": "estimation",
+    "members": [
+     "state-estimation"
+    ],
+    "name": "State estimation"
+   },
+   {
+    "does": "Stores a lesson's gain (more when it attaches to what the learner already knows), then lets it fade while it is not used: more slowly after spaced retrieval, and across the summer break.",
+    "id": "memory",
+    "members": [
+     "lesson-attachment",
+     "memory-forgetting",
+     "spacing",
+     "summer-break"
+    ],
+    "name": "Encoding and forgetting"
+   },
+   {
+    "does": "How pieces of knowledge help each other grow, combine into chunks, get noticed as relevant outside the taught context, get confused with similar neighbours, and come together on a rich task.",
+    "id": "structure",
+    "members": [
+     "coupling",
+     "chunking",
+     "transfer-span",
+     "discrimination",
+     "task-class-rich-tasks"
+    ],
+    "name": "Knowledge structure and transfer"
+   },
+   {
+    "does": "Wrong ideas that compete with the right one and answer trap items, and how teaching, refutation and discussion with a partner who disagrees correct them.",
+    "id": "misconceptions",
+    "members": [
+     "misconceptions",
+     "discussion-persuasion"
+    ],
+    "name": "Misconceptions and correction"
+   },
+   {
+    "does": "How much effort and focus a learner brings to each attempt, how they explain success and failure and whether they quit, and how friends shape both.",
+    "id": "effort",
+    "members": [
+     "effort-state",
+     "attribution-persistence",
+     "peer-help-networks"
+    ],
+    "name": "Effort, persistence and peers"
+   },
+   {
+    "does": "When a learner asks for a hint, a friend or the teacher, when they game the system instead, and when a parent helps with homework (supportively or by giving answers).",
+    "id": "help",
+    "members": [
+     "help-seeking-gaming",
+     "parental-help"
+    ],
+    "name": "Help and gaming"
+   },
+   {
+    "does": "What a learner believes about their own ability (compared with classmates and with other subjects), how much they value maths, which goals they pursue, and whether they feel they belong.",
+    "id": "motivation",
+    "members": [
+     "value-achievement",
+     "goals-behaviour",
+     "belonging-identity",
+     "self-concept-comparison"
+    ],
+    "name": "Motivation and self-beliefs"
+   },
+   {
+    "does": "Capacity growing with age, and the changes of adolescence: puberty, stage-environment fit, the pull of peers and the move to middle school.",
+    "id": "development",
+    "members": [
+     "age-development"
+    ],
+    "name": "Growing up"
+   },
+   {
+    "does": "Records model/flight.yaml does not yet assign to a subsystem. 2 of the 2 are switches off by default in V1: the code is in place and screened, but the default world does not apply it.",
+    "id": "unassigned",
+    "members": [
+     "carry-over",
+     "attendance"
+    ],
+    "name": "Not yet in a subsystem"
+   }
+  ],
+  "links": [
+   {
+    "from": "age-development",
+    "timing": [
+     "lagged"
+    ],
+    "to": "attendance",
+    "vars": [
+     "w.fam"
+    ]
+   },
+   {
+    "from": "age-development",
+    "timing": [
+     "lagged"
+    ],
+    "to": "attribution-persistence",
+    "vars": [
+     "quit_chance:slot",
+     "ret:goals",
+     "w.climate",
+     "w.goal_state",
+     "weekly_beliefs:clim"
+    ]
+   },
+   {
+    "from": "age-development",
+    "timing": [
+     "lagged"
+    ],
+    "to": "belonging-identity",
+    "vars": [
+     "w.ae",
+     "w.climate",
+     "w.goal_state",
+     "w.tsup",
+     "w.warmth",
+     "weekly_beliefs:clim",
+     "weekly_belonging:ae_now",
+     "weekly_belonging:g_map",
+     "weekly_belonging:g_term",
+     "weekly_belonging:m",
+     "weekly_belonging:slope"
+    ]
+   },
+   {
+    "from": "age-development",
+    "timing": [
+     "lagged"
+    ],
+    "to": "coupling",
+    "vars": [
+     "ret:goals",
+     "w.climate",
+     "w.goal_state",
+     "weekly_beliefs:clim"
+    ]
+   },
+   {
+    "from": "age-development",
+    "timing": [
+     "lagged"
+    ],
+    "to": "discussion-persuasion",
+    "vars": [
+     "reason:frac",
+     "ret:reason",
+     "revise:own"
+    ]
+   },
+   {
+    "from": "age-development",
+    "timing": [
+     "lagged"
+    ],
+    "to": "effort-state",
+    "vars": [
+     "ret:goals",
+     "w.climate",
+     "w.goal_state",
+     "weekly_beliefs:clim"
+    ]
+   },
+   {
+    "from": "age-development",
+    "timing": [
+     "lagged"
+    ],
+    "to": "familiarity-recognition",
+    "vars": [
+     "w.fam"
+    ]
+   },
+   {
+    "from": "age-development",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "goals-behaviour",
+    "vars": [
+     "ret:goals",
+     "ret:peer_weight",
+     "ret:skip_form_terms",
+     "ret:value_units",
+     "value_units:raw",
+     "value_units:v",
+     "w.climate",
+     "w.goal_state",
+     "weekly_beliefs:clim"
+    ]
+   },
+   {
+    "from": "age-development",
+    "timing": [
+     "lagged"
+    ],
+    "to": "help-seeking-gaming",
+    "vars": [
+     "ret:goals",
+     "ret:value_units",
+     "value_units:raw",
+     "value_units:v",
+     "w.climate",
+     "w.goal_state",
+     "weekly_beliefs:clim"
+    ]
+   },
+   {
+    "from": "age-development",
+    "timing": [
+     "lagged"
+    ],
+    "to": "known-state",
+    "vars": [
+     "_r188_known:frac",
+     "known:frac",
+     "respond:kn"
+    ]
+   },
+   {
+    "from": "age-development",
+    "timing": [
+     "lagged"
+    ],
+    "to": "lesson-attachment",
+    "vars": [
+     "w.fam"
+    ]
+   },
+   {
+    "from": "age-development",
+    "timing": [
+     "lagged"
+    ],
+    "to": "memory-forgetting",
+    "vars": [
+     "w.fam",
+     "w.fam_peak",
+     "w.peak"
+    ]
+   },
+   {
+    "from": "age-development",
+    "timing": [
+     "lagged"
+    ],
+    "to": "misconceptions",
+    "vars": [
+     "fires:frac",
+     "weekly_teaching:frac"
+    ]
+   },
+   {
+    "from": "age-development",
+    "timing": [
+     "lagged"
+    ],
+    "to": "peer-help-networks",
+    "vars": [
+     "ret:goals",
+     "w.climate",
+     "w.goal_state",
+     "weekly_beliefs:clim"
+    ]
+   },
+   {
+    "from": "age-development",
+    "timing": [
+     "lagged"
+    ],
+    "to": "response-and-within-task-learning",
+    "vars": [
+     "respond:kn"
+    ]
+   },
+   {
+    "from": "age-development",
+    "timing": [
+     "same-step"
+    ],
+    "to": "self-concept-comparison",
+    "vars": [
+     "weekly_beliefs:own"
+    ]
+   },
+   {
+    "from": "age-development",
+    "timing": [
+     "lagged"
+    ],
+    "to": "spacing",
+    "vars": [
+     "ret:goals",
+     "space:g",
+     "w.climate",
+     "w.goal_state",
+     "weekly_beliefs:clim"
+    ]
+   },
+   {
+    "from": "age-development",
+    "timing": [
+     "lagged"
+    ],
+    "to": "value-achievement",
+    "vars": [
+     "w.tsup",
+     "w.warmth"
+    ]
+   },
+   {
+    "from": "attendance",
+    "timing": [
+     "lagged"
+    ],
+    "to": "age-development",
+    "vars": [
+     "new_cycle:att",
+     "new_cycle:zt",
+     "w.theta_start"
+    ]
+   },
+   {
+    "from": "attendance",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "coupling",
+    "vars": [
+     "_lesson_targeted:L",
+     "anchor_strength:L",
+     "lessons:L",
+     "lessons:prep",
+     "w.last_prac"
+    ]
+   },
+   {
+    "from": "attendance",
+    "timing": [
+     "lagged"
+    ],
+    "to": "discussion-persuasion",
+    "vars": [
+     "reason:frac",
+     "ret:reason",
+     "revise:own"
+    ]
+   },
+   {
+    "from": "attendance",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "familiarity-recognition",
+    "vars": [
+     "w.fam"
+    ]
+   },
+   {
+    "from": "attendance",
+    "timing": [
+     "same-step"
+    ],
+    "to": "known-state",
+    "vars": [
+     "_r188_known:frac",
+     "known:frac",
+     "respond:kn"
+    ]
+   },
+   {
+    "from": "attendance",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "lesson-attachment",
+    "vars": [
+     "_lesson_targeted:A",
+     "_lesson_targeted:Li",
+     "_lesson_targeted:prep",
+     "_lesson_targeted:th",
+     "w.fam",
+     "w.last_prac",
+     "w.wd_t"
+    ]
+   },
+   {
+    "from": "attendance",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "memory-forgetting",
+    "vars": [
+     "_lesson_targeted:A",
+     "lessons:A",
+     "lessons:gain",
+     "lessons:hybrid",
+     "w.fam",
+     "w.fam_peak",
+     "w.half",
+     "w.last_prac",
+     "w.peak"
+    ]
+   },
+   {
+    "from": "attendance",
+    "timing": [
+     "same-step"
+    ],
+    "to": "misconceptions",
+    "vars": [
+     "_lesson_targeted:h",
+     "_lesson_targeted:k",
+     "_lesson_targeted:mu",
+     "fires:frac",
+     "lessons:mu",
+     "weekly_teaching:frac"
+    ]
+   },
+   {
+    "from": "attendance",
+    "timing": [
+     "same-step"
+    ],
+    "to": "response-and-within-task-learning",
+    "vars": [
+     "respond:kn"
+    ]
+   },
+   {
+    "from": "attendance",
+    "timing": [
+     "same-step"
+    ],
+    "to": "spacing",
+    "vars": [
+     "w.half",
+     "w.last_prac"
+    ]
+   },
+   {
+    "from": "attendance",
+    "timing": [
+     "same-step"
+    ],
+    "to": "transfer-span",
+    "vars": [
+     "w.span"
+    ]
+   },
+   {
+    "from": "attribution-persistence",
+    "timing": [
+     "lagged"
+    ],
+    "to": "belonging-identity",
+    "vars": [
+     "w.ae",
+     "w.goal_state",
+     "weekly_belonging:ae_now",
+     "weekly_belonging:g_map",
+     "weekly_belonging:g_term",
+     "weekly_belonging:m",
+     "weekly_belonging:slope"
+    ]
+   },
+   {
+    "from": "attribution-persistence",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "coupling",
+    "vars": [
+     "ret:goals",
+     "w.goal_state"
+    ]
+   },
+   {
+    "from": "attribution-persistence",
+    "timing": [
+     "lagged"
+    ],
+    "to": "effort-state",
+    "vars": [
+     "ret:goals",
+     "w.goal_state",
+     "w.helpless"
+    ]
+   },
+   {
+    "from": "attribution-persistence",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "goals-behaviour",
+    "vars": [
+     "quit_chance:g",
+     "quit_chance:run",
+     "ret:goals",
+     "w.goal_state",
+     "w.helpless",
+     "w.last_attr"
+    ]
+   },
+   {
+    "from": "attribution-persistence",
+    "timing": [
+     "lagged"
+    ],
+    "to": "help-seeking-gaming",
+    "vars": [
+     "ret:goals",
+     "w.goal_state"
+    ]
+   },
+   {
+    "from": "attribution-persistence",
+    "timing": [
+     "lagged"
+    ],
+    "to": "peer-help-networks",
+    "vars": [
+     "ret:goals",
+     "w.goal_state"
+    ]
+   },
+   {
+    "from": "attribution-persistence",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "spacing",
+    "vars": [
+     "ret:goals",
+     "space:g",
+     "w.goal_state"
+    ]
+   },
+   {
+    "from": "belonging-identity",
+    "timing": [
+     "lagged"
+    ],
+    "to": "attendance",
+    "vars": [
+     "w.wd_t"
+    ]
+   },
+   {
+    "from": "belonging-identity",
+    "timing": [
+     "same-step"
+    ],
+    "to": "attribution-persistence",
+    "vars": [
+     "attribute:y"
+    ]
+   },
+   {
+    "from": "belonging-identity",
+    "timing": [
+     "lagged"
+    ],
+    "to": "chunking",
+    "vars": [
+     "w.last_fail"
+    ]
+   },
+   {
+    "from": "belonging-identity",
+    "timing": [
+     "lagged"
+    ],
+    "to": "effort-state",
+    "vars": [
+     "w.ident"
+    ]
+   },
+   {
+    "from": "belonging-identity",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "goals-behaviour",
+    "vars": [
+     "ret:belonging",
+     "w.ident"
+    ]
+   },
+   {
+    "from": "belonging-identity",
+    "timing": [
+     "same-step"
+    ],
+    "to": "item-memory",
+    "vars": [
+     "update_stability:success"
+    ]
+   },
+   {
+    "from": "belonging-identity",
+    "timing": [
+     "lagged"
+    ],
+    "to": "lesson-attachment",
+    "vars": [
+     "w.wd_t"
+    ]
+   },
+   {
+    "from": "belonging-identity",
+    "timing": [
+     "same-step"
+    ],
+    "to": "self-concept-comparison",
+    "vars": [
+     "w.week_correct"
+    ]
+   },
+   {
+    "from": "belonging-identity",
+    "timing": [
+     "same-step"
+    ],
+    "to": "spacing",
+    "vars": [
+     "space:y"
+    ]
+   },
+   {
+    "from": "belonging-identity",
+    "timing": [
+     "lagged"
+    ],
+    "to": "value-achievement",
+    "vars": [
+     "w.tsup"
+    ]
+   },
+   {
+    "from": "carry-over",
+    "timing": [
+     "same-step"
+    ],
+    "to": "attendance",
+    "vars": [
+     "ret:rate"
+    ]
+   },
+   {
+    "from": "carry-over",
+    "timing": [
+     "same-step"
+    ],
+    "to": "cognitive-load",
+    "vars": [
+     "ret:rate"
+    ]
+   },
+   {
+    "from": "carry-over",
+    "timing": [
+     "same-step"
+    ],
+    "to": "coupling",
+    "vars": [
+     "ret:rate"
+    ]
+   },
+   {
+    "from": "carry-over",
+    "timing": [
+     "same-step"
+    ],
+    "to": "lesson-attachment",
+    "vars": [
+     "ret:rate"
+    ]
+   },
+   {
+    "from": "carry-over",
+    "timing": [
+     "same-step"
+    ],
+    "to": "response-and-within-task-learning",
+    "vars": [
+     "ret:rate"
+    ]
+   },
+   {
+    "from": "carry-over",
+    "timing": [
+     "same-step"
+    ],
+    "to": "task-class-rich-tasks",
+    "vars": [
+     "ret:rate"
+    ]
+   },
+   {
+    "from": "chunking",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "cognitive-load",
+    "vars": [
+     "elements:alt",
+     "w.disc",
+     "w.pK",
+     "w.prof"
+    ]
+   },
+   {
+    "from": "chunking",
+    "timing": [
+     "same-step"
+    ],
+    "to": "observation-measurement",
+    "vars": [
+     "item_eta_v:A"
+    ]
+   },
+   {
+    "from": "chunking",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "response-and-within-task-learning",
+    "vars": [
+     "_r407_route_time:alt",
+     "ability:theta",
+     "w.prof"
+    ]
+   },
+   {
+    "from": "cognitive-load",
+    "timing": [
+     "same-step"
+    ],
+    "to": "age-development",
+    "vars": [
+     "ret:age"
+    ]
+   },
+   {
+    "from": "cognitive-load",
+    "timing": [
+     "same-step"
+    ],
+    "to": "chunking",
+    "vars": [
+     "_r407_route_time:route",
+     "ret:elements"
+    ]
+   },
+   {
+    "from": "cognitive-load",
+    "timing": [
+     "same-step"
+    ],
+    "to": "effort-state",
+    "vars": [
+     "ret:elements"
+    ]
+   },
+   {
+    "from": "cognitive-load",
+    "timing": [
+     "lagged"
+    ],
+    "to": "item-memory",
+    "vars": [
+     "_sleep_window:a",
+     "ret:age",
+     "w.wd_bd"
+    ]
+   },
+   {
+    "from": "cognitive-load",
+    "timing": [
+     "same-step"
+    ],
+    "to": "known-state",
+    "vars": [
+     "respond:q"
+    ]
+   },
+   {
+    "from": "cognitive-load",
+    "timing": [
+     "same-step"
+    ],
+    "to": "misconceptions",
+    "vars": [
+     "correct_error:conf"
+    ]
+   },
+   {
+    "from": "cognitive-load",
+    "timing": [
+     "same-step"
+    ],
+    "to": "observation-measurement",
+    "vars": [
+     "item_eta_v:A",
+     "logistic_resp:eta",
+     "ret:elements"
+    ]
+   },
+   {
+    "from": "cognitive-load",
+    "timing": [
+     "same-step"
+    ],
+    "to": "response-and-within-task-learning",
+    "vars": [
+     "ability:theta",
+     "elements:ch",
+     "elements:th",
+     "respond:q",
+     "ret:elements"
+    ]
+   },
+   {
+    "from": "cognitive-load",
+    "timing": [
+     "same-step"
+    ],
+    "to": "self-concept-comparison",
+    "vars": [
+     "ret:age"
+    ]
+   },
+   {
+    "from": "cognitive-load",
+    "timing": [
+     "same-step"
+    ],
+    "to": "spacing",
+    "vars": [
+     "space:g"
+    ]
+   },
+   {
+    "from": "coupling",
+    "timing": [
+     "lagged"
+    ],
+    "to": "age-development",
+    "vars": [
+     "new_cycle:att",
+     "new_cycle:zt",
+     "w.theta_start"
+    ]
+   },
+   {
+    "from": "coupling",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "attendance",
+    "vars": [
+     "lessons:gain",
+     "ret:anchor_strength",
+     "w.fam"
+    ]
+   },
+   {
+    "from": "coupling",
+    "timing": [
+     "lagged"
+    ],
+    "to": "discussion-persuasion",
+    "vars": [
+     "reason:frac",
+     "ret:reason",
+     "revise:own"
+    ]
+   },
+   {
+    "from": "coupling",
+    "timing": [
+     "lagged"
+    ],
+    "to": "familiarity-recognition",
+    "vars": [
+     "w.fam"
+    ]
+   },
+   {
+    "from": "coupling",
+    "timing": [
+     "lagged"
+    ],
+    "to": "known-state",
+    "vars": [
+     "_r188_known:frac",
+     "known:frac",
+     "respond:kn"
+    ]
+   },
+   {
+    "from": "coupling",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "lesson-attachment",
+    "vars": [
+     "anchor_strength:cal",
+     "lessons:gain",
+     "ret:anchor_strength",
+     "w.fam"
+    ]
+   },
+   {
+    "from": "coupling",
+    "timing": [
+     "lagged"
+    ],
+    "to": "memory-forgetting",
+    "vars": [
+     "w.fam",
+     "w.fam_peak",
+     "w.peak"
+    ]
+   },
+   {
+    "from": "coupling",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "misconceptions",
+    "vars": [
+     "fires:frac",
+     "weekly_teaching:frac"
+    ]
+   },
+   {
+    "from": "coupling",
+    "timing": [
+     "lagged"
+    ],
+    "to": "response-and-within-task-learning",
+    "vars": [
+     "respond:kn"
+    ]
+   },
+   {
+    "from": "discrimination",
+    "timing": [
+     "same-step"
+    ],
+    "to": "attribution-persistence",
+    "vars": [
+     "attribute:p"
+    ]
+   },
+   {
+    "from": "discrimination",
+    "timing": [
+     "lagged"
+    ],
+    "to": "chunking",
+    "vars": [
+     "w.last_fail"
+    ]
+   },
+   {
+    "from": "discrimination",
+    "timing": [
+     "same-step"
+    ],
+    "to": "item-memory",
+    "vars": [
+     "update_stability:p",
+     "update_stability:success"
+    ]
+   },
+   {
+    "from": "discrimination",
+    "timing": [
+     "same-step"
+    ],
+    "to": "self-concept-comparison",
+    "vars": [
+     "w.week_correct"
+    ]
+   },
+   {
+    "from": "discrimination",
+    "timing": [
+     "same-step"
+    ],
+    "to": "spacing",
+    "vars": [
+     "space:y"
+    ]
+   },
+   {
+    "from": "discussion-persuasion",
+    "timing": [
+     "lagged"
+    ],
+    "to": "age-development",
+    "vars": [
+     "new_cycle:att",
+     "new_cycle:zt",
+     "w.theta_start"
+    ]
+   },
+   {
+    "from": "discussion-persuasion",
+    "timing": [
+     "lagged"
+    ],
+    "to": "attendance",
+    "vars": [
+     "w.fam"
+    ]
+   },
+   {
+    "from": "discussion-persuasion",
+    "timing": [
+     "lagged"
+    ],
+    "to": "familiarity-recognition",
+    "vars": [
+     "w.fam"
+    ]
+   },
+   {
+    "from": "discussion-persuasion",
+    "timing": [
+     "lagged"
+    ],
+    "to": "known-state",
+    "vars": [
+     "_r188_known:frac",
+     "known:frac",
+     "respond:kn"
+    ]
+   },
+   {
+    "from": "discussion-persuasion",
+    "timing": [
+     "lagged"
+    ],
+    "to": "lesson-attachment",
+    "vars": [
+     "w.fam"
+    ]
+   },
+   {
+    "from": "discussion-persuasion",
+    "timing": [
+     "lagged"
+    ],
+    "to": "memory-forgetting",
+    "vars": [
+     "w.fam",
+     "w.fam_peak",
+     "w.peak"
+    ]
+   },
+   {
+    "from": "discussion-persuasion",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "misconceptions",
+    "vars": [
+     "_discussion_learning:cur",
+     "_discussion_learning:frac",
+     "fires:frac",
+     "weekly_teaching:frac"
+    ]
+   },
+   {
+    "from": "discussion-persuasion",
+    "timing": [
+     "same-step"
+    ],
+    "to": "peer-help-networks",
+    "vars": [
+     "_discussion_learning:frac"
+    ]
+   },
+   {
+    "from": "discussion-persuasion",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "response-and-within-task-learning",
+    "vars": [
+     "_discussion_learning:frac",
+     "respond:kn"
+    ]
+   },
+   {
+    "from": "effort-state",
+    "timing": [
+     "lagged"
+    ],
+    "to": "carry-over",
+    "vars": [
+     "w.engage"
+    ]
+   },
+   {
+    "from": "effort-state",
+    "timing": [
+     "same-step"
+    ],
+    "to": "cognitive-load",
+    "vars": [
+     "ret:effort"
+    ]
+   },
+   {
+    "from": "effort-state",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "goals-behaviour",
+    "vars": [
+     "effort:g",
+     "effort:mot",
+     "ret:skip_form_terms",
+     "w.engage",
+     "w.state"
+    ]
+   },
+   {
+    "from": "effort-state",
+    "timing": [
+     "same-step"
+    ],
+    "to": "known-state",
+    "vars": [
+     "respond:q"
+    ]
+   },
+   {
+    "from": "effort-state",
+    "timing": [
+     "same-step"
+    ],
+    "to": "observation-measurement",
+    "vars": [
+     "logistic_resp:eta"
+    ]
+   },
+   {
+    "from": "effort-state",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "response-and-within-task-learning",
+    "vars": [
+     "respond:q",
+     "ret:effort",
+     "w.engage"
+    ]
+   },
+   {
+    "from": "familiarity-recognition",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "attendance",
+    "vars": [
+     "w.fam"
+    ]
+   },
+   {
+    "from": "familiarity-recognition",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "lesson-attachment",
+    "vars": [
+     "w.fam"
+    ]
+   },
+   {
+    "from": "familiarity-recognition",
+    "timing": [
+     "lagged"
+    ],
+    "to": "memory-forgetting",
+    "vars": [
+     "w.fam",
+     "w.fam_peak"
+    ]
+   },
+   {
+    "from": "goals-behaviour",
+    "timing": [
+     "lagged"
+    ],
+    "to": "attendance",
+    "vars": [
+     "w.wd_t"
+    ]
+   },
+   {
+    "from": "goals-behaviour",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "attribution-persistence",
+    "vars": [
+     "attribute:y",
+     "quit_chance:logit",
+     "quit_chance:slot",
+     "ret:goals",
+     "w.goal_state",
+     "weekly_beliefs:gs",
+     "weekly_beliefs:pull",
+     "weekly_beliefs:total"
+    ]
+   },
+   {
+    "from": "goals-behaviour",
+    "timing": [
+     "lagged"
+    ],
+    "to": "belonging-identity",
+    "vars": [
+     "w.ae",
+     "w.goal_state",
+     "weekly_beliefs:gs",
+     "weekly_beliefs:pull",
+     "weekly_beliefs:total",
+     "weekly_belonging:ae_now",
+     "weekly_belonging:g_map",
+     "weekly_belonging:g_term",
+     "weekly_belonging:m",
+     "weekly_belonging:slope"
+    ]
+   },
+   {
+    "from": "goals-behaviour",
+    "timing": [
+     "lagged"
+    ],
+    "to": "chunking",
+    "vars": [
+     "w.last_fail"
+    ]
+   },
+   {
+    "from": "goals-behaviour",
+    "timing": [
+     "lagged"
+    ],
+    "to": "coupling",
+    "vars": [
+     "ret:goals",
+     "w.goal_state",
+     "weekly_beliefs:gs",
+     "weekly_beliefs:pull",
+     "weekly_beliefs:total"
+    ]
+   },
+   {
+    "from": "goals-behaviour",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "effort-state",
+    "vars": [
+     "effort:tau",
+     "ret:goals",
+     "w.goal_state",
+     "weekly_beliefs:gs",
+     "weekly_beliefs:pull",
+     "weekly_beliefs:total"
+    ]
+   },
+   {
+    "from": "goals-behaviour",
+    "timing": [
+     "lagged"
+    ],
+    "to": "help-seeking-gaming",
+    "vars": [
+     "ret:goals",
+     "w.goal_state",
+     "weekly_beliefs:gs",
+     "weekly_beliefs:pull",
+     "weekly_beliefs:total"
+    ]
+   },
+   {
+    "from": "goals-behaviour",
+    "timing": [
+     "same-step"
+    ],
+    "to": "item-memory",
+    "vars": [
+     "update_stability:success"
+    ]
+   },
+   {
+    "from": "goals-behaviour",
+    "timing": [
+     "lagged"
+    ],
+    "to": "lesson-attachment",
+    "vars": [
+     "w.wd_t"
+    ]
+   },
+   {
+    "from": "goals-behaviour",
+    "timing": [
+     "lagged"
+    ],
+    "to": "peer-help-networks",
+    "vars": [
+     "ret:goals",
+     "w.goal_state",
+     "weekly_beliefs:gs",
+     "weekly_beliefs:pull",
+     "weekly_beliefs:total"
+    ]
+   },
+   {
+    "from": "goals-behaviour",
+    "timing": [
+     "same-step"
+    ],
+    "to": "self-concept-comparison",
+    "vars": [
+     "w.week_correct"
+    ]
+   },
+   {
+    "from": "goals-behaviour",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "spacing",
+    "vars": [
+     "ret:goals",
+     "space:g",
+     "space:y",
+     "w.goal_state",
+     "weekly_beliefs:gs",
+     "weekly_beliefs:pull",
+     "weekly_beliefs:total"
+    ]
+   },
+   {
+    "from": "help-seeking-gaming",
+    "timing": [
+     "lagged"
+    ],
+    "to": "attendance",
+    "vars": [
+     "w.wd_t"
+    ]
+   },
+   {
+    "from": "help-seeking-gaming",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "attribution-persistence",
+    "vars": [
+     "attribute:y"
+    ]
+   },
+   {
+    "from": "help-seeking-gaming",
+    "timing": [
+     "lagged"
+    ],
+    "to": "chunking",
+    "vars": [
+     "w.last_fail"
+    ]
+   },
+   {
+    "from": "help-seeking-gaming",
+    "timing": [
+     "same-step"
+    ],
+    "to": "effort-state",
+    "vars": [
+     "judged:m",
+     "ret:judged",
+     "ret:prior_z"
+    ]
+   },
+   {
+    "from": "help-seeking-gaming",
+    "timing": [
+     "same-step"
+    ],
+    "to": "goals-behaviour",
+    "vars": [
+     "ret:prior_z"
+    ]
+   },
+   {
+    "from": "help-seeking-gaming",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "item-memory",
+    "vars": [
+     "update_stability:success"
+    ]
+   },
+   {
+    "from": "help-seeking-gaming",
+    "timing": [
+     "lagged"
+    ],
+    "to": "lesson-attachment",
+    "vars": [
+     "w.wd_t"
+    ]
+   },
+   {
+    "from": "help-seeking-gaming",
+    "timing": [
+     "same-step"
+    ],
+    "to": "misconceptions",
+    "vars": [
+     "correct_error:conf",
+     "judged:m",
+     "ret:judged",
+     "ret:prior_z"
+    ]
+   },
+   {
+    "from": "help-seeking-gaming",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "self-concept-comparison",
+    "vars": [
+     "w.week_correct"
+    ]
+   },
+   {
+    "from": "help-seeking-gaming",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "spacing",
+    "vars": [
+     "space:y"
+    ]
+   },
+   {
+    "from": "known-state",
+    "timing": [
+     "same-step"
+    ],
+    "to": "response-and-within-task-learning",
+    "vars": [
+     "respond:kn",
+     "ret:known",
+     "ret:respond"
+    ]
+   },
+   {
+    "from": "lesson-attachment",
+    "timing": [
+     "lagged"
+    ],
+    "to": "age-development",
+    "vars": [
+     "new_cycle:att",
+     "new_cycle:zt",
+     "w.theta_start"
+    ]
+   },
+   {
+    "from": "lesson-attachment",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "attendance",
+    "vars": [
+     "_lesson_targeted:gain",
+     "w.fam"
+    ]
+   },
+   {
+    "from": "lesson-attachment",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "coupling",
+    "vars": [
+     "anchor_strength:L",
+     "anchor_strength:act",
+     "lessons:L",
+     "lessons:prep",
+     "w.last_prac"
+    ]
+   },
+   {
+    "from": "lesson-attachment",
+    "timing": [
+     "lagged"
+    ],
+    "to": "discussion-persuasion",
+    "vars": [
+     "reason:frac",
+     "ret:reason",
+     "revise:own"
+    ]
+   },
+   {
+    "from": "lesson-attachment",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "familiarity-recognition",
+    "vars": [
+     "w.fam"
+    ]
+   },
+   {
+    "from": "lesson-attachment",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "known-state",
+    "vars": [
+     "_r188_known:frac",
+     "known:frac",
+     "respond:kn"
+    ]
+   },
+   {
+    "from": "lesson-attachment",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "memory-forgetting",
+    "vars": [
+     "lessons:A",
+     "lessons:gain",
+     "lessons:hybrid",
+     "w.fam",
+     "w.fam_peak",
+     "w.half",
+     "w.last_prac",
+     "w.peak"
+    ]
+   },
+   {
+    "from": "lesson-attachment",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "misconceptions",
+    "vars": [
+     "fires:frac",
+     "lessons:mu",
+     "weekly_teaching:frac"
+    ]
+   },
+   {
+    "from": "lesson-attachment",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "response-and-within-task-learning",
+    "vars": [
+     "respond:kn"
+    ]
+   },
+   {
+    "from": "lesson-attachment",
+    "timing": [
+     "same-step"
+    ],
+    "to": "spacing",
+    "vars": [
+     "w.half",
+     "w.last_prac"
+    ]
+   },
+   {
+    "from": "lesson-attachment",
+    "timing": [
+     "same-step"
+    ],
+    "to": "transfer-span",
+    "vars": [
+     "w.span"
+    ]
+   },
+   {
+    "from": "memory-forgetting",
+    "timing": [
+     "lagged"
+    ],
+    "to": "age-development",
+    "vars": [
+     "new_cycle:att",
+     "new_cycle:zt",
+     "w.theta_start"
+    ]
+   },
+   {
+    "from": "memory-forgetting",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "attendance",
+    "vars": [
+     "w.fam"
+    ]
+   },
+   {
+    "from": "memory-forgetting",
+    "timing": [
+     "lagged"
+    ],
+    "to": "discussion-persuasion",
+    "vars": [
+     "reason:frac",
+     "ret:reason",
+     "revise:own"
+    ]
+   },
+   {
+    "from": "memory-forgetting",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "familiarity-recognition",
+    "vars": [
+     "w.fam"
+    ]
+   },
+   {
+    "from": "memory-forgetting",
+    "timing": [
+     "same-step"
+    ],
+    "to": "known-state",
+    "vars": [
+     "_r188_known:frac",
+     "known:frac",
+     "respond:kn"
+    ]
+   },
+   {
+    "from": "memory-forgetting",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "lesson-attachment",
+    "vars": [
+     "w.fam"
+    ]
+   },
+   {
+    "from": "memory-forgetting",
+    "timing": [
+     "same-step"
+    ],
+    "to": "misconceptions",
+    "vars": [
+     "fires:frac",
+     "weekly_teaching:frac"
+    ]
+   },
+   {
+    "from": "memory-forgetting",
+    "timing": [
+     "same-step"
+    ],
+    "to": "response-and-within-task-learning",
+    "vars": [
+     "respond:kn"
+    ]
+   },
+   {
+    "from": "memory-forgetting",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "spacing",
+    "vars": [
+     "space:sat",
+     "w.half"
+    ]
+   },
+   {
+    "from": "misconceptions",
+    "timing": [
+     "same-step"
+    ],
+    "to": "peer-help-networks",
+    "vars": [
+     "ret:fires"
+    ]
+   },
+   {
+    "from": "observation-measurement",
+    "timing": [
+     "same-step"
+    ],
+    "to": "cognitive-load",
+    "vars": [
+     "ret:item_eta",
+     "ret:item_eta_v"
+    ]
+   },
+   {
+    "from": "observation-measurement",
+    "timing": [
+     "same-step"
+    ],
+    "to": "effort-state",
+    "vars": [
+     "ret:item_eta",
+     "ret:item_eta_v"
+    ]
+   },
+   {
+    "from": "observation-measurement",
+    "timing": [
+     "same-step"
+    ],
+    "to": "response-and-within-task-learning",
+    "vars": [
+     "ret:item_eta",
+     "ret:item_eta_v",
+     "ret:logistic_resp"
+    ]
+   },
+   {
+    "from": "peer-help-networks",
+    "timing": [
+     "lagged"
+    ],
+    "to": "age-development",
+    "vars": [
+     "make_friends:f",
+     "new_cycle:att",
+     "new_cycle:zt",
+     "w.friends",
+     "w.theta_start",
+     "weekly_adolescence:fr",
+     "weekly_adolescence:fv",
+     "weekly_adolescence:has"
+    ]
+   },
+   {
+    "from": "peer-help-networks",
+    "timing": [
+     "lagged"
+    ],
+    "to": "attendance",
+    "vars": [
+     "w.fam"
+    ]
+   },
+   {
+    "from": "peer-help-networks",
+    "timing": [
+     "same-step"
+    ],
+    "to": "attribution-persistence",
+    "vars": [
+     "quit_chance:slot"
+    ]
+   },
+   {
+    "from": "peer-help-networks",
+    "timing": [
+     "lagged"
+    ],
+    "to": "belonging-identity",
+    "vars": [
+     "make_friends:f",
+     "w.friends",
+     "w.help_given",
+     "weekly_belonging:given",
+     "weekly_belonging:nf",
+     "weekly_belonging:peer"
+    ]
+   },
+   {
+    "from": "peer-help-networks",
+    "timing": [
+     "lagged"
+    ],
+    "to": "discussion-persuasion",
+    "vars": [
+     "reason:frac",
+     "ret:reason",
+     "revise:own"
+    ]
+   },
+   {
+    "from": "peer-help-networks",
+    "timing": [
+     "lagged"
+    ],
+    "to": "familiarity-recognition",
+    "vars": [
+     "w.fam"
+    ]
+   },
+   {
+    "from": "peer-help-networks",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "goals-behaviour",
+    "vars": [
+     "board_chance:cut",
+     "ret:board_chance",
+     "w.cls",
+     "weekly_beliefs:class_wa"
+    ]
+   },
+   {
+    "from": "peer-help-networks",
+    "timing": [
+     "lagged"
+    ],
+    "to": "known-state",
+    "vars": [
+     "_r188_known:frac",
+     "known:frac",
+     "respond:kn"
+    ]
+   },
+   {
+    "from": "peer-help-networks",
+    "timing": [
+     "lagged"
+    ],
+    "to": "lesson-attachment",
+    "vars": [
+     "w.fam"
+    ]
+   },
+   {
+    "from": "peer-help-networks",
+    "timing": [
+     "lagged"
+    ],
+    "to": "memory-forgetting",
+    "vars": [
+     "w.fam",
+     "w.fam_peak",
+     "w.peak"
+    ]
+   },
+   {
+    "from": "peer-help-networks",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "misconceptions",
+    "vars": [
+     "fires:frac",
+     "fires:i",
+     "make_friends:f",
+     "w.friends",
+     "weekly_teaching:frac"
+    ]
+   },
+   {
+    "from": "peer-help-networks",
+    "timing": [
+     "lagged"
+    ],
+    "to": "response-and-within-task-learning",
+    "vars": [
+     "make_friends:f",
+     "respond:kn",
+     "w.friends"
+    ]
+   },
+   {
+    "from": "peer-help-networks",
+    "timing": [
+     "lagged"
+    ],
+    "to": "summer-break",
+    "vars": [
+     "make_friends:f",
+     "w.friends"
+    ]
+   },
+   {
+    "from": "response-and-within-task-learning",
+    "timing": [
+     "lagged"
+    ],
+    "to": "age-development",
+    "vars": [
+     "new_cycle:att",
+     "new_cycle:zt",
+     "w.theta_start"
+    ]
+   },
+   {
+    "from": "response-and-within-task-learning",
+    "timing": [
+     "lagged"
+    ],
+    "to": "attendance",
+    "vars": [
+     "w.fam"
+    ]
+   },
+   {
+    "from": "response-and-within-task-learning",
+    "timing": [
+     "same-step"
+    ],
+    "to": "carry-over",
+    "vars": [
+     "rate:r"
+    ]
+   },
+   {
+    "from": "response-and-within-task-learning",
+    "timing": [
+     "same-step"
+    ],
+    "to": "chunking",
+    "vars": [
+     "_r407_route_time:t_alg",
+     "_r407_route_time:t_old"
+    ]
+   },
+   {
+    "from": "response-and-within-task-learning",
+    "timing": [
+     "same-step"
+    ],
+    "to": "cognitive-load",
+    "vars": [
+     "ret:ability"
+    ]
+   },
+   {
+    "from": "response-and-within-task-learning",
+    "timing": [
+     "lagged"
+    ],
+    "to": "discussion-persuasion",
+    "vars": [
+     "reason:frac",
+     "ret:reason",
+     "revise:own"
+    ]
+   },
+   {
+    "from": "response-and-within-task-learning",
+    "timing": [
+     "same-step"
+    ],
+    "to": "effort-state",
+    "vars": [
+     "ret:ability"
+    ]
+   },
+   {
+    "from": "response-and-within-task-learning",
+    "timing": [
+     "lagged"
+    ],
+    "to": "familiarity-recognition",
+    "vars": [
+     "w.fam"
+    ]
+   },
+   {
+    "from": "response-and-within-task-learning",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "known-state",
+    "vars": [
+     "_r188_known:frac",
+     "known:frac",
+     "respond:kn",
+     "respond:q"
+    ]
+   },
+   {
+    "from": "response-and-within-task-learning",
+    "timing": [
+     "lagged"
+    ],
+    "to": "lesson-attachment",
+    "vars": [
+     "w.fam"
+    ]
+   },
+   {
+    "from": "response-and-within-task-learning",
+    "timing": [
+     "lagged"
+    ],
+    "to": "memory-forgetting",
+    "vars": [
+     "w.fam",
+     "w.fam_peak",
+     "w.peak"
+    ]
+   },
+   {
+    "from": "response-and-within-task-learning",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "misconceptions",
+    "vars": [
+     "correct_error:conf",
+     "fires:frac",
+     "weekly_teaching:frac"
+    ]
+   },
+   {
+    "from": "response-and-within-task-learning",
+    "timing": [
+     "same-step"
+    ],
+    "to": "observation-measurement",
+    "vars": [
+     "logistic_resp:eta"
+    ]
+   },
+   {
+    "from": "response-and-within-task-learning",
+    "timing": [
+     "same-step"
+    ],
+    "to": "spacing",
+    "vars": [
+     "space:g"
+    ]
+   },
+   {
+    "from": "self-concept-comparison",
+    "timing": [
+     "same-step"
+    ],
+    "to": "age-development",
+    "vars": [
+     "weekly_beliefs:own"
+    ]
+   },
+   {
+    "from": "self-concept-comparison",
+    "timing": [
+     "lagged"
+    ],
+    "to": "attribution-persistence",
+    "vars": [
+     "attribute:conf",
+     "quit_chance:slot"
+    ]
+   },
+   {
+    "from": "self-concept-comparison",
+    "timing": [
+     "same-step"
+    ],
+    "to": "belonging-identity",
+    "vars": [
+     "weekly_beliefs:z",
+     "weekly_belonging:z"
+    ]
+   },
+   {
+    "from": "self-concept-comparison",
+    "timing": [
+     "same-step"
+    ],
+    "to": "goals-behaviour",
+    "vars": [
+     "weekly_beliefs:fail",
+     "weekly_beliefs:z",
+     "weekly_beliefs:zz"
+    ]
+   },
+   {
+    "from": "spacing",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "memory-forgetting",
+    "vars": [
+     "w.half"
+    ]
+   },
+   {
+    "from": "summer-break",
+    "timing": [
+     "lagged"
+    ],
+    "to": "coupling",
+    "vars": [
+     "w.last_prac"
+    ]
+   },
+   {
+    "from": "summer-break",
+    "timing": [
+     "same-step"
+    ],
+    "to": "item-memory",
+    "vars": [
+     "restudy:cal",
+     "update_stability:cal"
+    ]
+   },
+   {
+    "from": "summer-break",
+    "timing": [
+     "lagged"
+    ],
+    "to": "lesson-attachment",
+    "vars": [
+     "w.last_prac"
+    ]
+   },
+   {
+    "from": "summer-break",
+    "timing": [
+     "lagged"
+    ],
+    "to": "memory-forgetting",
+    "vars": [
+     "w.last_prac"
+    ]
+   },
+   {
+    "from": "summer-break",
+    "timing": [
+     "lagged",
+     "same-step"
+    ],
+    "to": "spacing",
+    "vars": [
+     "space:cal",
+     "w.last_prac"
+    ]
+   },
+   {
+    "from": "value-achievement",
+    "timing": [
+     "same-step"
+    ],
+    "to": "age-development",
+    "vars": [
+     "weekly_adolescence:fv",
+     "weekly_adolescence:sup"
+    ]
+   },
+   {
+    "from": "value-achievement",
+    "timing": [
+     "lagged"
+    ],
+    "to": "attribution-persistence",
+    "vars": [
+     "quit_chance:slot"
+    ]
+   },
+   {
+    "from": "value-achievement",
+    "timing": [
+     "lagged"
+    ],
+    "to": "goals-behaviour",
+    "vars": [
+     "ret:skip_form_terms",
+     "ret:value_units",
+     "value_units:raw",
+     "value_units:v"
+    ]
+   },
+   {
+    "from": "value-achievement",
+    "timing": [
+     "lagged"
+    ],
+    "to": "help-seeking-gaming",
+    "vars": [
+     "ret:value_units",
+     "value_units:raw",
+     "value_units:v"
+    ]
+   }
+  ],
+  "loops": [
+   {
+    "fewest_cut": 8,
+    "id": "B01",
+    "mechanisms": [
+     "cognitive-load",
+     "effort-state",
+     "goals-behaviour",
+     "known-state",
+     "observation-measurement",
+     "response-and-within-task-learning"
+    ],
+    "phases": [
+     "P3 attempt: response"
+    ],
+    "within_edges": 18
+   },
+   {
+    "fewest_cut": 3,
+    "id": "B02",
+    "mechanisms": [
+     "attendance",
+     "coupling",
+     "lesson-attachment"
+    ],
+    "phases": [
+     "P1 lesson"
+    ],
+    "within_edges": 6
+   },
+   {
+    "fewest_cut": 1,
+    "id": "B03",
+    "mechanisms": [
+     "carry-over",
+     "response-and-within-task-learning"
+    ],
+    "phases": [
+     "H restudy"
+    ],
+    "within_edges": 2
+   },
+   {
+    "fewest_cut": 1,
+    "id": "B04",
+    "mechanisms": [
+     "effort-state",
+     "goals-behaviour"
+    ],
+    "phases": [
+     "P2 domain set-up"
+    ],
+    "within_edges": 2
+   },
+   {
+    "fewest_cut": 1,
+    "id": "B05",
+    "mechanisms": [
+     "attribution-persistence",
+     "goals-behaviour"
+    ],
+    "phases": [
+     "P4 attempt: learning"
+    ],
+    "within_edges": 2
+   },
+   {
+    "fewest_cut": 1,
+    "id": "B06",
+    "mechanisms": [
+     "carry-over",
+     "response-and-within-task-learning"
+    ],
+    "phases": [
+     "P4 attempt: learning"
+    ],
+    "within_edges": 2
+   },
+   {
+    "fewest_cut": 1,
+    "id": "B07",
+    "mechanisms": [
+     "memory-forgetting",
+     "spacing"
+    ],
+    "phases": [
+     "P4 attempt: learning"
+    ],
+    "within_edges": 2
+   },
+   {
+    "fewest_cut": 1,
+    "id": "B08",
+    "mechanisms": [
+     "attribution-persistence",
+     "goals-behaviour"
+    ],
+    "phases": [
+     "P5 day close"
+    ],
+    "within_edges": 2
+   },
+   {
+    "fewest_cut": 1,
+    "id": "B09",
+    "mechanisms": [
+     "age-development",
+     "self-concept-comparison"
+    ],
+    "phases": [
+     "P6 weekly"
+    ],
+    "within_edges": 2
+   }
+  ],
+  "phase_labels": {
+   "H _g9_wrap": "After any lesson, case lesson or restudy: the knowledge component's short-lived memory trace records the study",
+   "H _r56_wrap": "After any lesson, case lesson or restudy: a failed attempt on the knowledge component earlier that day makes the study's gain larger",
+   "H discuss_pairs": "Outside the school day: two learners discuss an item and settle on one answer",
+   "H fact_recall_p": "Outside the school day: the chance of recalling a learned fact, in a fact-recall test",
+   "H new_cycle": "Outside the school day: the next two grades begin, with a new curriculum",
+   "H refutation_lesson": "Outside the school day: a lesson that states a misconception and refutes it",
+   "H restudy": "Outside the school day: a knowledge component restudied without retrieval",
+   "H revise": "Outside the school day: a learner meets someone else's bare answer to an item and keeps or takes it",
+   "H to_middle_school": "Outside the school day: the move to a middle school (new classes, friends and teachers)",
+   "P0 forgetting": "Start of the school day: forgetting since the last practice is applied",
+   "P1 lesson": "The day's lesson",
+   "P2 domain set-up": "Setting up each subject for the day: how many tasks are set, skipped or added, and the day's effort",
+   "P3 attempt: response": "While a learner answers a task, up to the outcome",
+   "P4 attempt: learning": "What the learner takes from an answer, after the outcome",
+   "P5 day close": "End of the school day: the day's accuracy, the state carried to the next day, growth without practice, chunks formed",
+   "P6 weekly": "End of the week (every fifth school day): beliefs, teaching, the week's whole task, engagement"
+  },
+  "phases": [
+   "P0 forgetting",
+   "P1 lesson",
+   "P2 domain set-up",
+   "P3 attempt: response",
+   "P4 attempt: learning",
+   "P5 day close",
+   "P6 weekly",
+   "H _g9_wrap",
+   "H _r56_wrap",
+   "H discuss_pairs",
+   "H fact_recall_p",
+   "H new_cycle",
+   "H refutation_lesson",
+   "H restudy",
+   "H revise",
+   "H to_middle_school"
+  ],
+  "summary": {
+   "blocks": 70,
+   "lagged_edges": 294,
+   "mechanism_links": 185,
+   "no_units": [
+    "state-estimation",
+    "option-elimination",
+    "parental-help"
+   ],
+   "same_step_edges": 158,
+   "units": 84
+  },
+  "units": {
+   "age-development": {
+    "H new_cycle": null,
+    "H to_middle_school": null,
+    "P6 weekly": "B09"
+   },
+   "attendance": {
+    "P1 lesson": "B02"
+   },
+   "attribution-persistence": {
+    "P4 attempt: learning": "B05",
+    "P5 day close": "B08"
+   },
+   "belonging-identity": {
+    "P2 domain set-up": null,
+    "P4 attempt: learning": null,
+    "P6 weekly": null
+   },
+   "carry-over": {
+    "H refutation_lesson": null,
+    "H restudy": "B03",
+    "P1 lesson": null,
+    "P4 attempt: learning": "B06",
+    "P6 weekly": null
+   },
+   "chunking": {
+    "P3 attempt: response": null,
+    "P4 attempt: learning": null
+   },
+   "cognitive-load": {
+    "H new_cycle": null,
+    "P3 attempt: response": "B01",
+    "P4 attempt: learning": null,
+    "P6 weekly": null
+   },
+   "coupling": {
+    "P1 lesson": "B02",
+    "P4 attempt: learning": null,
+    "P5 day close": null
+   },
+   "discrimination": {
+    "P3 attempt: response": null
+   },
+   "discussion-persuasion": {
+    "H discuss_pairs": null,
+    "H revise": null
+   },
+   "effort-state": {
+    "P2 domain set-up": "B04",
+    "P3 attempt: response": "B01",
+    "P5 day close": null,
+    "P6 weekly": null
+   },
+   "familiarity-recognition": {
+    "H refutation_lesson": null,
+    "H restudy": null,
+    "P1 lesson": null,
+    "P3 attempt: response": null,
+    "P4 attempt: learning": null
+   },
+   "goals-behaviour": {
+    "P2 domain set-up": "B04",
+    "P3 attempt: response": "B01",
+    "P4 attempt: learning": "B05",
+    "P5 day close": "B08",
+    "P6 weekly": null
+   },
+   "help-seeking-gaming": {
+    "P3 attempt: response": null,
+    "P4 attempt: learning": null
+   },
+   "item-memory": {
+    "H fact_recall_p": null,
+    "H restudy": null,
+    "P4 attempt: learning": null
+   },
+   "known-state": {
+    "P3 attempt: response": "B01"
+   },
+   "lesson-attachment": {
+    "H refutation_lesson": null,
+    "P1 lesson": "B02"
+   },
+   "memory-forgetting": {
+    "H new_cycle": null,
+    "P0 forgetting": null,
+    "P1 lesson": null,
+    "P4 attempt: learning": "B07"
+   },
+   "misconceptions": {
+    "H discuss_pairs": null,
+    "H revise": null,
+    "P1 lesson": null,
+    "P3 attempt: response": null,
+    "P4 attempt: learning": null,
+    "P6 weekly": null
+   },
+   "observation-measurement": {
+    "P3 attempt: response": "B01"
+   },
+   "peer-help-networks": {
+    "H discuss_pairs": null,
+    "H revise": null,
+    "H to_middle_school": null,
+    "P2 domain set-up": null,
+    "P3 attempt: response": null
+   },
+   "response-and-within-task-learning": {
+    "H discuss_pairs": null,
+    "H refutation_lesson": null,
+    "H restudy": "B03",
+    "H revise": null,
+    "P1 lesson": null,
+    "P3 attempt: response": "B01",
+    "P4 attempt: learning": "B06",
+    "P6 weekly": null
+   },
+   "self-concept-comparison": {
+    "P6 weekly": "B09"
+   },
+   "spacing": {
+    "P4 attempt: learning": "B07"
+   },
+   "summer-break": {
+    "H _g9_wrap": null,
+    "H _r56_wrap": null,
+    "H refutation_lesson": null,
+    "H restudy": null,
+    "P0 forgetting": null,
+    "P1 lesson": null,
+    "P3 attempt: response": null
+   },
+   "task-class-rich-tasks": {
+    "P6 weekly": null
+   },
+   "transfer-span": {
+    "P3 attempt: response": null
+   },
+   "value-achievement": {
+    "P6 weekly": null
+   }
+  }
+ }
+}

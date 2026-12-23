@@ -1,0 +1,180 @@
+{
+  "n": 5,
+  "unlabeled_worlds": 672,
+  "results": [
+    {
+      "arity": 1,
+      "raw_nonaccessible": 0,
+      "exact_state_family": 1,
+      "all_initial_goal_costs_exact": 1,
+      "all_state_goal_costs_exact": 1,
+      "initial_gap_histogram": {
+        "0": 1611,
+        "1": 983,
+        "2": 551,
+        "3": 181,
+        "4": 34
+      },
+      "all_state_gap_histogram": {
+        "0": 20275,
+        "1": 5077,
+        "2": 1358,
+        "3": 276,
+        "4": 34
+      },
+      "shape_max_initial_gap": {
+        "4": 34,
+        "3": 169,
+        "2": 363,
+        "1": 105,
+        "0": 1
+      },
+      "extra_states_histogram": {
+        "26": 1,
+        "25": 4,
+        "24": 6,
+        "23": 9,
+        "22": 17,
+        "21": 23,
+        "20": 33,
+        "19": 43,
+        "18": 55,
+        "17": 62,
+        "16": 66,
+        "15": 64,
+        "14": 57,
+        "13": 50,
+        "12": 43,
+        "11": 35,
+        "10": 29,
+        "9": 23,
+        "8": 18,
+        "7": 13,
+        "6": 8,
+        "5": 5,
+        "4": 3,
+        "3": 2,
+        "2": 1,
+        "1": 1,
+        "0": 1
+      }
+    },
+    {
+      "arity": 2,
+      "raw_nonaccessible": 0,
+      "exact_state_family": 63,
+      "all_initial_goal_costs_exact": 63,
+      "all_state_goal_costs_exact": 63,
+      "initial_gap_histogram": {
+        "0": 2118,
+        "1": 995,
+        "2": 238,
+        "3": 9
+      },
+      "all_state_gap_histogram": {
+        "0": 23577,
+        "1": 3109,
+        "2": 325,
+        "3": 9
+      },
+      "shape_max_initial_gap": {
+        "0": 63,
+        "1": 383,
+        "2": 217,
+        "3": 9
+      },
+      "extra_states_histogram": {
+        "0": 63,
+        "1": 63,
+        "2": 63,
+        "5": 60,
+        "4": 60,
+        "3": 58,
+        "6": 52,
+        "9": 35,
+        "8": 41,
+        "7": 41,
+        "16": 6,
+        "15": 13,
+        "14": 18,
+        "13": 24,
+        "12": 25,
+        "11": 26,
+        "10": 24
+      }
+    },
+    {
+      "arity": 3,
+      "raw_nonaccessible": 0,
+      "exact_state_family": 565,
+      "all_initial_goal_costs_exact": 583,
+      "all_state_goal_costs_exact": 565,
+      "initial_gap_histogram": {
+        "0": 3256,
+        "1": 102,
+        "2": 2
+      },
+      "all_state_gap_histogram": {
+        "0": 26827,
+        "1": 191,
+        "2": 2
+      },
+      "shape_max_initial_gap": {
+        "0": 583,
+        "1": 87,
+        "2": 2
+      },
+      "extra_states_histogram": {
+        "0": 565,
+        "1": 73,
+        "2": 20,
+        "3": 7,
+        "6": 2,
+        "5": 3,
+        "4": 2
+      }
+    },
+    {
+      "arity": 4,
+      "raw_nonaccessible": 0,
+      "exact_state_family": 671,
+      "all_initial_goal_costs_exact": 671,
+      "all_state_goal_costs_exact": 671,
+      "initial_gap_histogram": {
+        "0": 3359,
+        "1": 1
+      },
+      "all_state_gap_histogram": {
+        "0": 27019,
+        "1": 1
+      },
+      "shape_max_initial_gap": {
+        "0": 671,
+        "1": 1
+      },
+      "extra_states_histogram": {
+        "0": 671,
+        "1": 1
+      }
+    },
+    {
+      "arity": 5,
+      "raw_nonaccessible": 0,
+      "exact_state_family": 672,
+      "all_initial_goal_costs_exact": 672,
+      "all_state_goal_costs_exact": 672,
+      "initial_gap_histogram": {
+        "0": 3360
+      },
+      "all_state_gap_histogram": {
+        "0": 27020
+      },
+      "shape_max_initial_gap": {
+        "0": 672
+      },
+      "extra_states_histogram": {
+        "0": 672
+      }
+    }
+  ]
+}

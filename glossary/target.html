@@ -1,0 +1,1153 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Glossary: Targets</title><style>
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#5a5852;--line:#d8d5cc;--card:#ffffff;--accent:#1f5f8b;--focus:#c2410c;
+--adopt:#1c6b3a;--reject:#8a3b12;--unans:#6b4f00;--neutral:#4b5563;--chipbg:#eef2f6}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#141413;--fg:#ecebe6;--muted:#b3b0a6;
+--line:#3a3935;--card:#1d1d1b;--accent:#8cc4ee;--focus:#fb923c;--adopt:#7fd39b;--reject:#f2a37c;--unans:#e8c662;
+--neutral:#c4c8cf;--chipbg:#25292e}}
+:root[data-theme="dark"]{--bg:#141413;--fg:#ecebe6;--muted:#b3b0a6;--line:#3a3935;--card:#1d1d1b;--accent:#8cc4ee;
+--focus:#fb923c;--adopt:#7fd39b;--reject:#f2a37c;--unans:#e8c662;--neutral:#c4c8cf;--chipbg:#25292e}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:72rem;margin:0 auto;padding:1rem 16px 4rem}
+a{color:var(--accent)}a:focus-visible,summary:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:8px;background:var(--card);padding:.5rem;z-index:9}
+h1{font-size:1.6rem;line-height:1.25;margin:.5rem 0}h2{font-size:1.25rem;margin:2rem 0 .5rem;border-bottom:1px solid var(--line);padding-bottom:.25rem}
+h3{font-size:1.05rem;margin:0 0 .25rem;overflow-wrap:anywhere}
+.lede{color:var(--muted);max-width:60rem}
+.gx{color:var(--muted);font-size:.9em}a.gl{text-decoration-style:dotted}dl.gloss dt{font-weight:600;margin-top:1rem}dl.gloss dd{margin-left:0;overflow-wrap:anywhere}.lede,.lede code,.meta code{overflow-wrap:anywhere}dl.gloss dt code{overflow-wrap:anywhere}
+.tbl{width:100%;overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{border-bottom:1px solid var(--line);padding:.45rem .5rem;text-align:left;vertical-align:top}
+th{font-weight:600}caption{text-align:left;color:var(--muted);padding:.25rem 0}
+.filters{display:flex;flex-wrap:wrap;gap:.75rem;align-items:end;margin:.5rem 0 1rem}
+.filters label{display:flex;flex-direction:column;font-size:.85rem;color:var(--muted)}
+select,button{font:inherit;padding:.35rem .5rem;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg);min-height:2.5rem}
+.cards{list-style:none;padding:0;margin:0;display:grid;gap:.75rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,22rem),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.85rem;min-width:0}
+.card dl{margin:.5rem 0 0;display:grid;grid-template-columns:7.5rem 1fr;gap:.2rem .6rem;font-size:.9rem}
+.card dt{color:var(--muted)}.card dd{margin:0;overflow-wrap:anywhere}
+.chip{display:inline-block;font-size:.78rem;font-weight:600;padding:.05rem .45rem;border-radius:999px;background:var(--chipbg);border:1px solid var(--line)}
+.c-adopt{color:var(--adopt)}.c-reject{color:var(--reject)}.c-unans{color:var(--unans)}.c-neutral{color:var(--neutral)}
+.todo{color:var(--muted);font-style:italic}
+details{margin-top:.6rem;border-top:1px dashed var(--line);padding-top:.4rem}summary{cursor:pointer;font-weight:600;font-size:.9rem;min-height:1.5rem}
+details ul{padding-left:1.1rem;margin:.3rem 0}details li{font-size:.86rem;overflow-wrap:anywhere}
+code{font-size:.85em;overflow-wrap:anywhere}.meta{color:var(--muted);font-size:.82rem}
+.banner{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:.6rem .8rem;font-size:.9rem}
+.ptr{font-size:.8rem;color:var(--muted)}
+[hidden]{display:none!important}
+.figdata summary{font-size:.82rem}.figdata table{font-size:.82rem}
+.claimfig{max-width:40rem}.claimdl{display:grid;grid-template-columns:7.5rem 1fr;gap:.2rem .6rem}.claimdl dd{margin:0}
+@media (max-width:40rem){.sof table,.sof tbody,.sof tr,.sof th,.sof td{display:block;width:100%}
+.sof caption{display:block;width:100%}.sof thead{position:absolute;left:-9999px}.sof tr{border-bottom:2px solid var(--line);padding:.4rem 0}
+.sof td,.sof th{border:0;padding:.2rem 0}.sof td::before{content:attr(data-label);display:block;font-size:.8rem;color:var(--muted)}}
+
+:root{--f-s1:#3554dc;--f-s2:#e8682a;--f-s3:#14a38a;--f-s4:#c99a00;--f-s1l:#a7b4f2;--f-ink:#0e1240;--f-ink2:#353a6e;--f-muted:#676b93;--f-grid:#e6e2ef;--f-axis:#bdbad6;--f-surf:#fffbf5;--f-wash:#f3efe6}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--f-s1:#8fa2ff;--f-s2:#f59a63;--f-s3:#4fd1b5;--f-s4:#e6c14d;--f-s1l:#3a4a8c;--f-ink:#ecebe6;--f-ink2:#d0cfe6;--f-muted:#a9abc8;--f-grid:#33364d;--f-axis:#5a5d7a;--f-surf:#1d1d1b;--f-wash:#26263a}}
+:root[data-theme="dark"]{--f-s1:#8fa2ff;--f-s2:#f59a63;--f-s3:#4fd1b5;--f-s4:#e6c14d;--f-s1l:#3a4a8c;--f-ink:#ecebe6;--f-ink2:#d0cfe6;--f-muted:#a9abc8;--f-grid:#33364d;--f-axis:#5a5d7a;--f-surf:#1d1d1b;--f-wash:#26263a}
+.fig svg{display:block;width:100%;height:auto;max-width:36rem}.fig text{font:12px system-ui,sans-serif;fill:var(--f-ink2)}.fig .lbl{fill:var(--f-ink)}.fig figcaption{font-size:.82rem;color:var(--f-muted)}.fig{margin:.5rem 0}</style></head><body>
+<a class="skip" href="#main">Skip to the entries</a><div class="wrap">
+<header role="banner"><p class="meta"><a href="../cards/index.html">All cards and claims</a> &middot; <a href="index.html">Glossary</a> &middot; Published with learning-model-2026 1.2.0.</p>
+<h1>Targets</h1><p class="lede">151 entries, generated by <code>board/card_glossary.py</code> from studies/simulation/whole-model/targets.yaml. LearnerSim read at origin/main unavailable.</p></header><main id="main"><dl class="gloss">
+<dt id="g-AT1_d"><code>AT1_d</code>: held-out target of pattern AT1</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key AT1_d).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-AT2_r"><code>AT2_r</code>: Unknown</dt><dd>
+<p>Unknown; Role: diagnostic.</p>
+<p class="meta">Band: [-inf, 0.35]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Goetz, T., Frenzel, A. C., Pekrun, R., Hall, N. C., &amp; Ludtke, O. (2007). Between- and within-domain relations of students&#x27; academic emotions. Journal of Educational Psychology, 99(4), 715-733.
+<br>DOI: <a href="https://doi.org/10.1037/0022-0663.76.1.3">10.1037/0022-0663.76.1.3</a>, <a href="https://doi.org/10.1037/0022-0663.76.6.1291">10.1037/0022-0663.76.6.1291</a>, <a href="https://doi.org/10.1037/0022-0663.99.4.715">10.1037/0022-0663.99.4.715</a>, <a href="https://doi.org/10.1037/0022-3514.47.5.1043">10.1037/0022-3514.47.5.1043</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key AT2_r).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-AT3_beta"><code>AT3_beta</code>: held-out target of pattern AT3</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key AT3_beta).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-AT3_quit"><code>AT3_quit</code>: held-out target of pattern AT3</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key AT3_quit).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-AT4_r"><code>AT4_r</code>: held-out target of pattern AT4</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key AT4_r).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-AT5_d"><code>AT5_d</code>: held-out target of pattern AT5</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key AT5_d).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-B1_test"><code>B1_test</code>: held-out target of pattern B1</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key B1_test).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-BF1_context"><code>BF1_context</code>: Given own achievement, a higher class-mean achievement…</dt><dd>
+<p>Given own achievement, a higher class-mean achievement lowers domain self-concept (BFLPE coefficient negative). Role: tuned.</p>
+<p class="meta">Band: [-0.35, -0.1]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Fang et al. 2018; Marsh &amp; Hau 2003 (Lit `K14…md:298`)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key BF1_context).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-BF2_ratio"><code>BF2_ratio</code>: The contextual (class-mean) coefficient is opposite in sign…</dt><dd>
+<p>The contextual (class-mean) coefficient is opposite in sign to the individual coefficient in the same model. Role: tuned.</p>
+<p class="meta">Band: [-0.7, -0.25]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Derived from two sources: Fang, J., Huang, X., Zhang, M., Huang, F., Li, Z., &amp; Yuan, Q. (2018). The big-fish-little-pond effect on academic self-concept: A meta-analysis. Frontiers in Psychology, 9, 1569; and the matching achievement -&gt; self-concept paths of the I/E meta-analyses: Moller, J., Pohlmann, B., Koller, O., &amp; Marsh, H. W. (2009). A meta-analytic path analysis of the internal/external f…
+<br>DOI: <a href="https://doi.org/10.1037/0003-066X.58.5.364">10.1037/0003-066X.58.5.364</a>, <a href="https://doi.org/10.3102/0034654309337522">10.3102/0034654309337522</a>, <a href="https://doi.org/10.3389/fpsyg.2018.01569">10.3389/fpsyg.2018.01569</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key BF2_ratio).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-C4_bottom"><code>C4_bottom</code>: The lowest attainment third&#x27;s share of systematic wrong…</dt><dd>
+<p>The lowest attainment third&#x27;s share of systematic wrong answers is low (most errors unsystematic); Role: diagnostic.</p>
+<p class="meta">Band: [0.2, 0.4]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Internal: this programme&#x27;s analysis studies/measurement/difficulty-sources/eedi_errors.py, result M4 (&quot;who makes which error&quot;), on the Eedi NeurIPS 2020 Education Challenge data. Dataset: Wang, Z., Lamb, A., Saveliev, E., et al. (2020). Instructions and guide for diagnostic questions: The NeurIPS 2020 Education Challenge. arXiv:2007.12061.
+<br>DOI: <a href="https://doi.org/10.48550/arXiv.2007.12061">10.48550/arXiv.2007.12061</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key C4_bottom).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-C4_gap"><code>C4_gap</code>: The systematic share of wrong answers rises from the bottom…</dt><dd>
+<p>The systematic share of wrong answers rises from the bottom to the top attainment third; Role: diagnostic.</p>
+<p class="meta">Band: [0.15, inf]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Internal, as C4_bottom (Eedi M4).
+<br>DOI: <a href="https://doi.org/10.48550/arXiv.2007.12061">10.48550/arXiv.2007.12061</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key C4_gap).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-C4_top"><code>C4_top</code>: The top attainment third&#x27;s wrong answers are mostly…</dt><dd>
+<p>The top attainment third&#x27;s wrong answers are mostly systematic; Role: diagnostic.</p>
+<p class="meta">Band: [0.5, 0.75]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Internal, as C4_bottom (Eedi M4, studies/measurement/difficulty-sources/eedi_errors.py).
+<br>DOI: <a href="https://doi.org/10.48550/arXiv.2007.12061">10.48550/arXiv.2007.12061</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key C4_top).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-C4S_bottom"><code>C4S_bottom</code>: On Eedi diagnostic multiple-choice items most of the lowest…</dt><dd>
+<p>On Eedi diagnostic multiple-choice items most of the lowest attainment third&#x27;s wrong answers are unsystematic (systematic share well below the top third&#x27;s). Role: diagnostic.</p>
+<p class="meta">Band: [0.15, 0.41]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Internal: Eedi M4 (eedi_errors.py) as for C4_bottom, recentred by the programme&#x27;s even/odd holdout (studies/simulation/whole-model/eedi_m4_holdout.py, out/EEDI-M4-HOLDOUT.md) on the same Eedi data.
+<br>DOI: <a href="https://doi.org/10.48550/arXiv.2007.12061">10.48550/arXiv.2007.12061</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key C4S_bottom).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-C4S_gap"><code>C4S_gap</code>: The systematic share of wrong answers rises with attainment…</dt><dd>
+<p>The systematic share of wrong answers rises with attainment (top third minus bottom third positive). Role: diagnostic.</p>
+<p class="meta">Band: [0.15, inf]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Internal, as C4S_bottom.
+<br>DOI: <a href="https://doi.org/10.48550/arXiv.2007.12061">10.48550/arXiv.2007.12061</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key C4S_gap).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-C4S_top"><code>C4S_top</code>: On Eedi diagnostic items the top attainment third&#x27;s wrong…</dt><dd>
+<p>On Eedi diagnostic items the top attainment third&#x27;s wrong answers are mostly systematic (concentrated on one distractor). Role: diagnostic.</p>
+<p class="meta">Band: [0.45, 0.77]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Internal, as C4S_bottom.
+<br>DOI: <a href="https://doi.org/10.48550/arXiv.2007.12061">10.48550/arXiv.2007.12061</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key C4S_top).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-D1_interactivity"><code>D1_interactivity</code>: held-out target of pattern D1</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key D1_interactivity).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-D1_trap"><code>D1_trap</code>: held-out target of pattern D1</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key D1_trap).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-DC1_near"><code>DC1_near</code>: In a multi-domain regression, a near domain&#x27;s achievement…</dt><dd>
+<p>In a multi-domain regression, a near domain&#x27;s achievement has a small non-negative effect (assimilation) on self-concept. Role: tuned.</p>
+<p class="meta">Band: [-0.06, 0.08]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Marsh et al. 2015 (+ Möller 2020, Jansen 2015 direction) (K14 row, Lit `K14…md:293`)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key DC1_near).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-DC2_far"><code>DC2_far</code>: A far domain&#x27;s achievement has a negative (contrast) effect…</dt><dd>
+<p>A far domain&#x27;s achievement has a negative (contrast) effect on self-concept in the multi-domain regression (contested at ages 8-10, on-age sources disagree in sign, R0681). Role: tuned.</p>
+<p class="meta">Band: [-0.15, 0.1]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Marsh et al. 2015 (Lit `K14…md:294`)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key DC2_far).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-DC2_gap"><code>DC2_gap</code>: The near cross path exceeds the far cross path (near minus…</dt><dd>
+<p>The near cross path exceeds the far cross path (near minus far positive). Role: tuned.</p>
+<p class="meta">Band: [0.04, 0.22]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Marsh et al. 2015 (Lit `K14…md:294`)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key DC2_gap).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-DC3_far_ratio"><code>DC3_far_ratio</code>: The far cross path is negative relative to the matching…</dt><dd>
+<p>The far cross path is negative relative to the matching path (far/matching ratio negative). Role: tuned.</p>
+<p class="meta">Band: [-0.25, -0.05]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Marsh et al. 2015, derived (Lit `K14…md:295`)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key DC3_far_ratio).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-DC3_near_ratio"><code>DC3_near_ratio</code>: The near/matching ratio is about zero to small positive</dt><dd>
+<p>The near/matching ratio is about zero to small positive. Role: tuned.</p>
+<p class="meta">Band: [-0.05, 0.15]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Marsh et al. 2015, derived (Lit `K14…md:295`)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key DC3_near_ratio).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-DC4_near_minus_far"><code>DC4_near_minus_far</code>: Self-concepts of near domain pairs correlate more highly…</dt><dd>
+<p>Self-concepts of near domain pairs correlate more highly than those of far pairs. Role: tuned.</p>
+<p class="meta">Band: [-0.05, 0.15]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Marsh et al. 2015 (Lit `K14…md:296`: &quot;Age 14–15: at age 10 expect the low end&quot;)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key DC4_near_minus_far).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-DV1_r_maths_verbal"><code>DV1_r_maths_verbal</code>: Maths and verbal self-concepts correlate positively at ages…</dt><dd>
+<p>Maths and verbal self-concepts correlate positively at ages 9.5-10.5. Role: tuned.</p>
+<p class="meta">Band: [0.15, 0.35]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Wan et al. 2021; Möller 2009, 2020 (Lit `K14…md:305`)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key DV1_r_maths_verbal).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-G1_map"><code>G1_map</code>: held-out target of pattern G1</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: diagnostic.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key G1_map).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-G1_pap"><code>G1_pap</code>: The G1 &#x27;pap&#x27; statistic (by its name, performance-approach…</dt><dd>
+<p>The G1 &#x27;pap&#x27; statistic (by its name, performance-approach goals) is positive; Role: diagnostic.</p>
+<p class="meta">Band: [0.02, 0.18]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Van Yperen, Blaga &amp; Postmes 2014 (as G1_map).
+<br>DOI: <a href="https://doi.org/10.1371/journal.pone.0093594">10.1371/journal.pone.0093594</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key G1_pap).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-G1_pav"><code>G1_pav</code>: The G1 &#x27;pav&#x27; statistic (by its name, performance-avoidance…</dt><dd>
+<p>The G1 &#x27;pav&#x27; statistic (by its name, performance-avoidance goals) is negative; Role: diagnostic.</p>
+<p class="meta">Band: [-0.22, -0.06]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Van Yperen, Blaga &amp; Postmes 2014 (as G1_map).
+<br>DOI: <a href="https://doi.org/10.1371/journal.pone.0093594">10.1371/journal.pone.0093594</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key G1_pav).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-G1R_map"><code>G1R_map</code>: Mastery-approach goal scores correlate positively with…</dt><dd>
+<p>Mastery-approach goal scores correlate positively with achievement. Role: tuned.</p>
+<p class="meta">Band: [0.05, 0.21]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Van Yperen et al. 2014 meta (PR l.99, restated l.2064)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key G1R_map).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-G1R_pap"><code>G1R_pap</code>: Performance-approach goal scores correlate positively with…</dt><dd>
+<p>Performance-approach goal scores correlate positively with achievement. Role: tuned.</p>
+<p class="meta">Band: [0.02, 0.18]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Van Yperen et al. 2014 meta (PR l.99, restated l.2064)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key G1R_pap).</p>
+<p>Cards: <a href="../cards/index.html#card-simulation--lesson-encoding-r2">simulation/lesson-encoding-r2</a> (mentioned)</p></details></dd>
+<dt id="g-G1R_pav"><code>G1R_pav</code>: Performance-avoidance goal scores correlate negatively with…</dt><dd>
+<p>Performance-avoidance goal scores correlate negatively with achievement. Role: tuned.</p>
+<p class="meta">Band: [-0.22, -0.06]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Van Yperen et al. 2014 meta (PR l.99, restated l.2064)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key G1R_pav).</p>
+<p>Cards: <a href="../cards/index.html#card-simulation--gapdrop-adopt">simulation/gapdrop-adopt</a> (declared)</p></details></dd>
+<dt id="g-G2_heavy"><code>G2_heavy</code>: The G2 &#x27;heavy&#x27; statistic is positive</dt><dd>
+<p>The G2 &#x27;heavy&#x27; statistic is positive; Role: diagnostic.</p>
+<p class="meta">Band: [0.05, 0.2]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Baker, R. S., Corbett, A. T., Koedinger, K. R., &amp; Wagner, A. Z. (2004). Off-task behavior in the Cognitive Tutor classroom: When students &quot;game the system&quot;. Proceedings of CHI 2004, 383-390.
+<br>DOI: <a href="https://doi.org/10.1145/985692.985741">10.1145/985692.985741</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key G2_heavy).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-G2_partial"><code>G2_partial</code>: held-out target of pattern G2</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key G2_partial).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-G2_share"><code>G2_share</code>: Gaming the system occurs in a small but non-zero share of…</dt><dd>
+<p>Gaming the system occurs in a small but non-zero share of tutor attempts. Role: tuned.</p>
+<p class="meta">Band: [0.01, 0.06]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Baker et al. 2004 (PR l.100)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key G2_share).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-G3_pap"><code>G3_pap</code>: held-out target of pattern G3</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key G3_pap).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-G3_value"><code>G3_value</code>: Students who like maths less game the system more (gaming…</dt><dd>
+<p>Students who like maths less game the system more (gaming correlates negatively with liking maths). Role: diagnostic.</p>
+<p class="meta">Band: [-0.35, -0.12]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Baker et al. 2008 (PR l.101)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key G3_value).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-G4_map"><code>G4_map</code>: held-out target of pattern G4</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key G4_map).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-G4_skip"><code>G4_skip</code>: held-out target of pattern G4</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key G4_skip).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-G4_wa"><code>G4_wa</code>: held-out target of pattern G4</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key G4_wa).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-H1_bottom"><code>H1_bottom</code>: Low-prior-knowledge pupils seek help after an error less…</dt><dd>
+<p>Low-prior-knowledge pupils seek help after an error less often than high-prior pupils. Role: tuned.</p>
+<p class="meta">Band: [0.05, 0.2]</p>
+<details><summary>Source and cards</summary>
+<p>Source: J2 1.5, Wood &amp; Wood 1999 (PR l.103)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key H1_bottom).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-H1_bottom_1101b"><code>H1_bottom_1101b</code>: held-out target of pattern H1</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key H1_bottom_1101b).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-H1_top"><code>H1_top</code>: High-prior-knowledge pupils seek help after an error more…</dt><dd>
+<p>High-prior-knowledge pupils seek help after an error more often than low-prior pupils. Role: tuned.</p>
+<p class="meta">Band: [0.18, 0.4]</p>
+<details><summary>Source and cards</summary>
+<p>Source: J2 1.5, Wood &amp; Wood 1999 (PR l.103)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key H1_top).</p>
+<p>Cards: <a href="../cards/index.html#card-simulation--untrusted-redefinitions">simulation/untrusted-redefinitions</a> (mentioned)</p></details></dd>
+<dt id="g-H1_top_1101b"><code>H1_top_1101b</code>: held-out target of pattern H1</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key H1_top_1101b).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-IAFM_delta"><code>IAFM_delta</code>: held-out target of pattern IAFM</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key IAFM_delta).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-IAFM_delta_positive"><code>IAFM_delta_positive</code>: held-out target of pattern IAFM</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key IAFM_delta_positive).</p>
+<p>Cards: <a href="../cards/index.html#card-simulation--whole-model">simulation/whole-model</a> (mentioned)</p></details></dd>
+<dt id="g-IAFM_theta"><code>IAFM_theta</code>: held-out target of pattern IAFM</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key IAFM_theta).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-IAFM_theta_below_mastery"><code>IAFM_theta_below_mastery</code>: held-out target of pattern IAFM</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key IAFM_theta_below_mastery).</p>
+<p>Cards: <a href="../cards/index.html#card-simulation--whole-model">simulation/whole-model</a> (mentioned)</p></details></dd>
+<dt id="g-IL1_d1"><code>IL1_d1</code>: interleaved practice beats blocked practice on a later test</dt><dd>
+<p>interleaved practice beats blocked practice on a later test Role: held-out.</p>
+<p class="meta">Band: [0.51, 1.91]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Taylor, K., &amp; Rohrer, D. (2010). The effects of interleaved practice. Applied Cognitive Psychology, 24(6), 837-848. https://doi.org/10.1002/acp.1598 (the dir and size clauses; R0526); with Rohrer, D., Dedrick, R. F., &amp; Stershic, S. (2015). Interleaved practice improves mathematics learning. Journal of Educational Psychology, 107(3), 900-908. https://doi.org/10.1037/edu0000001 (the dir and interac…
+<br>DOI: <a href="https://doi.org/10.1002/acp.1598">10.1002/acp.1598</a>, <a href="https://doi.org/10.1037/bul0000209">10.1037/bul0000209</a>, <a href="https://doi.org/10.1037/edu0000001">10.1037/edu0000001</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key IL1_d1).</p>
+<p>Cards: <a href="../cards/index.html#card-models--context-forgetting">models/context-forgetting</a> (mentioned)</p></details></dd>
+<dt id="g-K55a_near_d"><code>K55a_near_d</code>: teaching number combinations alone, with no direct work on…</dt><dd>
+<p>teaching number combinations alone, with no direct work on procedural calculation, raises third graders&#x27; procedural-calculation scores above a no-tutoring control Role: diagnostic.</p>
+<p class="meta">Band: [-0.15, 0.68]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Fuchs, L. S., Powell, S. R., Seethaler, P. M., Cirino, P. T., Fletcher, J. M., Fuchs, D., Hamlett, C. L., &amp; Zumeta, R. O. (2009). Remediating number combination and word problem deficits among students with mathematics difficulties: A randomized control trial. Journal of Educational Psychology, 101(3), 561-576. https://doi.org/10.1037/a0014701
+<br>DOI: <a href="https://doi.org/10.1037/a0014701">10.1037/a0014701</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key K55a_near_d).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-K55a_near_ratio_dm"><code>K55a_near_ratio_dm</code>: teaching one domain&#x27;s text-structure intervention raises…</dt><dd>
+<p>teaching one domain&#x27;s text-structure intervention raises the other, untaught domain above control (reading comprehension and word-problem solving, in both directions) Role: diagnostic.</p>
+<p class="meta">Band: [0.25, 0.78]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Fuchs, L. S., Seethaler, P. M., Sterba, S. K., Fuchs, D., Cutting, L. E., Mancilla-Martinez, J., Martin, B. N., &amp; Espinas, D. (2024). Transfer between reading comprehension and word-problem solving among children with learning difficulty in both domains. Journal of Educational Psychology, 116(7), 1093-1111. https://doi.org/10.1037/edu0000911
+<br>DOI: <a href="https://doi.org/10.1037/edu0000911">10.1037/edu0000911</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key K55a_near_ratio_dm).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-KPa_diff"><code>KPa_diff</code>: The KP-a difference is positive</dt><dd>
+<p>The KP-a difference is positive; Role: diagnostic.</p>
+<p class="meta">Band: [0.2, 0.45]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Steinberg, R. N., &amp; Sabella, M. S. (1997). Performance on multiple-choice diagnostics and complementary exam problems. The Physics Teacher, 35(3), 150-155.
+<br>DOI: <a href="https://doi.org/10.1103/PhysRevSTPER.3.010102">10.1103/PhysRevSTPER.3.010102</a>, <a href="https://doi.org/10.1119/1.2344625">10.1119/1.2344625</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key KPa_diff).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-KPa_intuitive"><code>KPa_intuitive</code>: held-out target of pattern KP-a</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key KPa_intuitive).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-KPb_before"><code>KPb_before</code>: Before instruction most learners use the intuitive (naive)…</dt><dd>
+<p>Before instruction most learners use the intuitive (naive) model consistently (intuitive weight well above expert weight). Role: diagnostic.</p>
+<p class="meta">Band: [0.6, 0.8]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Bao &amp; Redish 2006 (PR l.241, restated l.2080–2120)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key KPb_before).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-KPb_strong"><code>KPb_strong</code>: At year end, in classes whose teacher knows the…</dt><dd>
+<p>At year end, in classes whose teacher knows the misconception, the expert model dominates (expert weight above the pre-test value and above the intuitive weight). Role: diagnostic.</p>
+<p class="meta">Band: [0.55, 0.75]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Bao, L., &amp; Redish, E. F. (2006). Model analysis: Representing and assessing the dynamics of student learning. Physical Review Special Topics - Physics Education Research, 2(1), 010103.
+<br>DOI: <a href="https://doi.org/10.1103/PhysRevSTPER.2.010103">10.1103/PhysRevSTPER.2.010103</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key KPb_strong).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-KPb_weak_e"><code>KPb_weak_e</code>: At year end, in classes whose teacher does not know the…</dt><dd>
+<p>At year end, in classes whose teacher does not know the misconception, the expert weight rises but the class stays mixed. Role: diagnostic.</p>
+<p class="meta">Band: [0.4, 0.6]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Bao &amp; Redish 2006 (as KPb_strong).
+<br>DOI: <a href="https://doi.org/10.1103/PhysRevSTPER.2.010103">10.1103/PhysRevSTPER.2.010103</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key KPb_weak_e).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-KPb_weak_n"><code>KPb_weak_n</code>: held-out target of pattern KP-b</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: diagnostic.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key KPb_weak_n).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-KPbT_strong"><code>KPbT_strong</code>: In a course strong on the misconception, the expert model…</dt><dd>
+<p>In a course strong on the misconception, the expert model dominates at the post-test (expert weight above the pre-test value and above the intuitive weight). Role: diagnostic.</p>
+<p class="meta">Band: [0.55, 0.75]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Bao &amp; Redish 2006 (PR l.241, restated l.2080–2120)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key KPbT_strong).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-KPbT_weak_e"><code>KPbT_weak_e</code>: In a course weak on the misconception, the post-test expert…</dt><dd>
+<p>In a course weak on the misconception, the post-test expert weight rises from its pre-test value but leaves a mixed state, not an expert one. Role: diagnostic.</p>
+<p class="meta">Band: [0.4, 0.6]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Bao &amp; Redish 2006 (PR l.241, restated l.2080–2120)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key KPbT_weak_e).</p>
+<p>Cards: <a href="../cards/index.html#card-simulation--carry-prereq">simulation/carry-prereq</a> (mentioned)</p></details></dd>
+<dt id="g-KPbT_weak_n"><code>KPbT_weak_n</code>: held-out target of pattern KP-b</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: diagnostic.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key KPbT_weak_n).</p>
+<p>Cards: <a href="../cards/index.html#card-simulation--carry-prereq">simulation/carry-prereq</a> (mentioned)</p></details></dd>
+<dt id="g-KPc_l1"><code>KPc_l1</code>: One class model state dominates the class density (the…</dt><dd>
+<p>One class model state dominates the class density (the largest eigenvalue is far above the others and above an even split). Role: diagnostic.</p>
+<p class="meta">Band: [0.7, 0.85]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Bao &amp; Redish 2006 (PR l.242)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key KPc_l1).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-KPc_ratio"><code>KPc_ratio</code>: The primary class state&#x27;s eigenvalue is several times the…</dt><dd>
+<p>The primary class state&#x27;s eigenvalue is several times the second largest. Role: diagnostic.</p>
+<p class="meta">Band: [3, 5]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Bao &amp; Redish 2006 (PR l.242)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key KPc_ratio).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-KPg_gap"><code>KPg_gap</code>: held-out target of pattern KP-g</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key KPg_gap).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-LA_diff"><code>LA_diff</code>: held-out target of pattern LA</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key LA_diff).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-LA_r"><code>LA_r</code>: held-out target of pattern LA</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key LA_r).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-LB_ratio"><code>LB_ratio</code>: Years after a course, recognition of its material exceeds…</dt><dd>
+<p>Years after a course, recognition of its material exceeds recall of it. Role: diagnostic.</p>
+<p class="meta">Band: [2.0, inf]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Conway, M. A., Cohen, G., &amp; Stanhope, N. (1991). On the very long-term retention of knowledge acquired through formal education: Twelve years of cognitive psychology. Journal of Experimental Psychology: General, 120(4), 395-409.
+<br>DOI: <a href="https://doi.org/10.1037/0096-3445.120.4.395">10.1037/0096-3445.120.4.395</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key LB_ratio).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-LB_ratio_k"><code>LB_ratio_k</code>: Years after a course, guess-corrected recognition exceeds…</dt><dd>
+<p>Years after a course, guess-corrected recognition exceeds recall. Role: diagnostic.</p>
+<p class="meta">Band: [1.69, inf]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Conway et al. 1991 (PR l.181, l.2122)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key LB_ratio_k).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-LC_rho"><code>LC_rho</code>: held-out target of pattern LC</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key LC_rho).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-LD_high"><code>LD_high</code>: When recall practice mostly succeeds, recall (short-answer)…</dt><dd>
+<p>When recall practice mostly succeeds, recall (short-answer) practice beats recognition (multiple-choice) practice on a final test a week later. Role: diagnostic.</p>
+<p class="meta">Band: [1e-09, inf]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Smith, M. A., &amp; Karpicke, J. D. (2014). Retrieval practice with short-answer, multiple-choice, and hybrid tests. Memory, 22(7), 784-802.
+<br>DOI: <a href="https://doi.org/10.1080/09658211.2013.831454">10.1080/09658211.2013.831454</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key LD_high).</p>
+<p>Cards: <a href="../cards/index.html#card-simulation--carry-prereq">simulation/carry-prereq</a> (mentioned)</p></details></dd>
+<dt id="g-LD_low"><code>LD_low</code>: In a low-success regime, recall practice shows no reliable…</dt><dd>
+<p>In a low-success regime, recall practice shows no reliable advantage over recognition practice. Role: diagnostic.</p>
+<p class="meta">Band: [-0.1, 0.1]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Smith &amp; Karpicke 2014 (as LD_high).
+<br>DOI: <a href="https://doi.org/10.1080/09658211.2013.831454">10.1080/09658211.2013.831454</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key LD_low).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-LE_d"><code>LE_d</code>: held-out target of pattern LE</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: diagnostic.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key LE_d).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-LF_rt"><code>LF_rt</code>: held-out target of pattern LF</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key LF_rt).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-M1_asymmetry"><code>M1_asymmetry</code>: During peer discussion of concept questions, wrong-to-right…</dt><dd>
+<p>During peer discussion of concept questions, wrong-to-right answer switches far outnumber right-to-wrong switches. Role: diagnostic.</p>
+<p class="meta">Band: [5, inf]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Crouch, C. H., &amp; Mazur, E. (2001). Peer Instruction: Ten years of experience and results. American Journal of Physics, 69(9), 970-977.
+<br>DOI: <a href="https://doi.org/10.1119/1.1374249">10.1119/1.1374249</a>, <a href="https://doi.org/10.1186/s41235-020-00218-5">10.1186/s41235-020-00218-5</a>, <a href="https://doi.org/10.2307/1128411">10.2307/1128411</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key M1_asymmetry).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-M1_neither_gain"><code>M1_neither_gain</code>: held-out target of pattern M1</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: diagnostic.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key M1_neither_gain).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-M1_switch_rw"><code>M1_switch_rw</code>: Right-to-wrong switches during peer discussion are rare but…</dt><dd>
+<p>Right-to-wrong switches during peer discussion are rare but not absent. Role: diagnostic.</p>
+<p class="meta">Band: [0.02, 0.12]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Crouch &amp; Mazur 2001 (as M1_asymmetry).
+<br>DOI: <a href="https://doi.org/10.1119/1.1374249">10.1119/1.1374249</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key M1_switch_rw).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-M2_ratio"><code>M2_ratio</code>: Without feedback, pairs of similar level regress as well as…</dt><dd>
+<p>Without feedback, pairs of similar level regress as well as improve; Role: diagnostic.</p>
+<p class="meta">Band: [0.6, 1.6]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Tudge, J. R. H. (1992). Processes and consequences of peer collaboration: A Vygotskian analysis. Child Development, 63(6), 1364-1379.
+<br>DOI: <a href="https://doi.org/10.2307/1131562">10.2307/1131562</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key M2_ratio).</p>
+<p>Cards: <a href="../cards/index.html#card-simulation--lesson-room">simulation/lesson-room</a> (mentioned)</p></details></dd>
+<dt id="g-M3_pairs"><code>M3_pairs</code>: In decentralised exchange (pairs or peers, no central…</dt><dd>
+<p>In decentralised exchange (pairs or peers, no central source), revision lowers the group&#x27;s error. Role: diagnostic.</p>
+<p class="meta">Band: [-0.3, -0.03]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Becker, J., Brackbill, D., &amp; Centola, D. (2017). Network dynamics of social influence in the wisdom of crowds. Proceedings of the National Academy of Sciences, 114(26).
+<br>DOI: <a href="https://doi.org/10.1073/pnas.1615978114">10.1073/pnas.1615978114</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key M3_pairs).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-M3_right_hub"><code>M3_right_hub</code>: When the central source is right, revision lowers group…</dt><dd>
+<p>When the central source is right, revision lowers group error. Role: diagnostic.</p>
+<p class="meta">Band: [-inf, -1e-09]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Becker, Brackbill &amp; Centola 2017 (as M3_pairs).
+<br>DOI: <a href="https://doi.org/10.1073/pnas.1615978114">10.1073/pnas.1615978114</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key M3_right_hub).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-M3_wrong_hub"><code>M3_wrong_hub</code>: held-out target of pattern M3</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: diagnostic.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key M3_wrong_hub).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-M4_density"><code>M4_density</code>: held-out target of pattern M4</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key M4_density).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-M4_downhill"><code>M4_downhill</code>: held-out target of pattern M4</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: diagnostic.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key M4_downhill).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-M4_isolates"><code>M4_isolates</code>: A few learners in a class are isolates in the help network…</dt><dd>
+<p>A few learners in a class are isolates in the help network, and many classes have none. Role: diagnostic.</p>
+<p class="meta">Band: [0.02, 0.1]</p>
+<details><summary>Source and cards</summary>
+<p>Source: van Rijsewijk et al. 2016, 2018 (PR l.123)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key M4_isolates).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-M4_reciprocity"><code>M4_reciprocity</code>: Help ties in classes tend to be reciprocated</dt><dd>
+<p>Help ties in classes tend to be reciprocated. Role: diagnostic.</p>
+<p class="meta">Band: [0.3, 0.6]</p>
+<details><summary>Source and cards</summary>
+<p>Source: van Rijsewijk, L., Dijkstra, J. K., Pattiselanno, K., Steglich, C., &amp; Veenstra, R. (2016). Who helps whom? Investigating the development of adolescent prosocial relationships. Developmental Psychology, 52(6), 894-908. Replication: van Rijsewijk, L. G. M., Snijders, T. A. B., Dijkstra, J. K., Steglich, C., &amp; Veenstra, R. (2020). The interplay between adolescents&#x27; friendships and the exchange of he…
+<br>DOI: <a href="https://doi.org/10.1037/dev0000106">10.1037/dev0000106</a>, <a href="https://doi.org/10.1111/jora.12501">10.1111/jora.12501</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key M4_reciprocity).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-N1_high"><code>N1_high</code>: A committed minority above a critical size overturns an…</dt><dd>
+<p>A committed minority above a critical size overturns an established convention among the rest. Role: diagnostic.</p>
+<p class="meta">Band: [0.6, inf]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Centola et al. 2018 (PR l.147)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key N1_high).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-N1_low"><code>N1_low</code>: A committed minority below about 25% of the group fails to…</dt><dd>
+<p>A committed minority below about 25% of the group fails to overturn an established naming convention. Role: diagnostic.</p>
+<p class="meta">Band: [-inf, 0.2]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Centola et al. 2018 (PR l.147)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key N1_low).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-N2_bottom"><code>N2_bottom</code>: held-out target of pattern N2</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key N2_bottom).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-N2_overall"><code>N2_overall</code>: held-out target of pattern N2</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: diagnostic.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key N2_overall).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-NWa_r"><code>NWa_r</code>: held-out target of pattern NW-a</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key NWa_r).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-NWc_gap_sd"><code>NWc_gap_sd</code>: A familiar but non-optimal solution lowers chess experts&#x27;…</dt><dd>
+<p>A familiar but non-optimal solution lowers chess experts&#x27; ability to find the optimal one (Einstellung). Role: diagnostic.</p>
+<p class="meta">Band: [2, 4]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Bilalić et al. 2008 (PR l.272)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key NWc_gap_sd).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-NWi_wicked"><code>NWi_wicked</code>: A single lay rater of divergent-thinking responses does not…</dt><dd>
+<p>A single lay rater of divergent-thinking responses does not give relative G of .80; Role: diagnostic.</p>
+<p class="meta">Band: [1.0, 3.0]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Hass, Rivera &amp; Silvia 2018 (derived in K54); Silvia et al. 2008 (abstract)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key NWi_wicked).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-P10_spurt"><code>P10_spurt</code>: held-out target of pattern P10</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key P10_spurt).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-P10_var_ratio"><code>P10_var_ratio</code>: held-out target of pattern P10</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key P10_var_ratio).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-P13_summer_loss"><code>P13_summer_loss</code>: Grades 3-5 maths scores fall over the summer break…</dt><dd>
+<p>Grades 3-5 maths scores fall over the summer break (projected from the last to the first day of school). Role: tuned.</p>
+<p class="meta">Band: [0.05, 0.35]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Atteberry, A., &amp; McEachin, A. (2021). School&#x27;s out: The role of summers in understanding achievement disparities. American Educational Research Journal, 58(2), 239-282. Workman, J., von Hippel, P. T., &amp; Merry, J. (2023). Findings on summer learning loss often fail to replicate, even in recent data. Sociological Science, 10, 251-285. Context: Cooper, H., Nye, B., Charlton, K., Lindsay, J., &amp; Great…
+<br>DOI: <a href="https://doi.org/10.15195/v10.a8">10.15195/v10.a8</a>, <a href="https://doi.org/10.3102/0002831220937285">10.3102/0002831220937285</a>, <a href="https://doi.org/10.3102/00346543066003227">10.3102/00346543066003227</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key P13_summer_loss).</p>
+<p>Cards: <a href="../cards/index.html#card-simulation--gapdrop-adopt">simulation/gapdrop-adopt</a> (declared), <a href="../cards/index.html#card-simulation--gapdrop-longgap">simulation/gapdrop-longgap</a> (declared), <a href="../cards/index.html#card-simulation--w6-memory-screen">simulation/w6-memory-screen</a> (declared)</p></details></dd>
+<dt id="g-P1_gain"><code>P1_gain</code>: A coupled (correlated-skill) state forecasts a learner&#x27;s…</dt><dd>
+<p>A coupled (correlated-skill) state forecasts a learner&#x27;s first attempt at a skill better than independent per-skill beliefs. Role: diagnostic.</p>
+<p class="meta">Band: [0.02, 0.1]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Internal, as P1_share.
+<br>DOI: <a href="https://doi.org/10.1007/s11257-009-9063-7">10.1007/s11257-009-9063-7</a>, <a href="https://doi.org/10.48550/arXiv.2007.12061">10.48550/arXiv.2007.12061</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key P1_gain).</p>
+<p>Cards: <a href="../cards/index.html#card-measurement--graph-state">measurement/graph-state</a> (mentioned)</p></details></dd>
+<dt id="g-P1_gain_1101b"><code>P1_gain_1101b</code>: held-out target of pattern P1</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key P1_gain_1101b).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-P1_share"><code>P1_share</code>: held-out target of pattern P1</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: diagnostic.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key P1_share).</p>
+<p>Cards: <a href="../cards/index.html#card-measurement--graph-state">measurement/graph-state</a> (mentioned)</p></details></dd>
+<dt id="g-P1_share_1101b"><code>P1_share_1101b</code>: held-out target of pattern P1</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key P1_share_1101b).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-P2-SC"><code>P2-SC</code>: Maths and verbal self-concepts correlate positively and…</dt><dd>
+<p>Maths and verbal self-concepts correlate positively and moderately despite highly correlated achievements (R0681 for the band). Role: tuned.</p>
+<p class="meta">Band: [0.15, 0.6]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Möller 2009 (as P2_self_concept)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key P2-SC).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-P2_achievement"><code>P2_achievement</code>: Achievement in a domain positively predicts self-concept in…</dt><dd>
+<p>Achievement in a domain positively predicts self-concept in the same domain. Role: diagnostic.</p>
+<p class="meta">Band: [0.55, 0.8]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Möller et al. 2009 meta (PR l.16)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key P2_achievement).</p>
+<p>Cards: <a href="../cards/index.html#card-simulation--rival-targets">simulation/rival-targets</a> (mentioned)</p></details></dd>
+<dt id="g-P2_self_concept"><code>P2_self_concept</code>: Maths and verbal self-concepts correlate positively and…</dt><dd>
+<p>Maths and verbal self-concepts correlate positively and moderately (about .4) at ages 8-10, despite highly correlated achievements. Role: tuned.</p>
+<p class="meta">Band: [0.15, 0.6]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Möller 2009 (PR l.16); calibration target (`targets.py` SETTLED_AS_CALIBRATION)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key P2_self_concept).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-P3_d10"><code>P3_d10</code>: held-out target of pattern P3</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key P3_d10).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-P4_expert"><code>P4_expert</code>: held-out target of pattern P4</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key P4_expert).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-P4_novice"><code>P4_novice</code>: held-out target of pattern P4</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key P4_novice).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-P5_item_repeat"><code>P5_item_repeat</code>: A practice-history (repeat) facet carries a small, nonzero…</dt><dd>
+<p>A practice-history (repeat) facet carries a small, nonzero share of the latent variance in single answers. Role: diagnostic.</p>
+<p class="meta">Band: [0.02, 0.12]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Internal: studies/measurement/variance-sources/ (variance.py) on XES3G5M and ASSISTments 2012-13 (and Eedi).
+<br>DOI: <a href="https://doi.org/10.1007/s11257-009-9063-7">10.1007/s11257-009-9063-7</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key P5_item_repeat).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-P5_rich_pt"><code>P5_rich_pt</code>: held-out target of pattern P5</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: diagnostic.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key P5_rich_pt).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-P6_support"><code>P6_support</code>: Performance on matched rich tasks is higher with contextual…</dt><dd>
+<p>Performance on matched rich tasks is higher with contextual support than without, in the same learners. Role: diagnostic.</p>
+<p class="meta">Band: [0.2, 1.2]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Kitchener, K. S., Lynch, C. L., Fischer, K. W., &amp; Wood, P. K. (1993). Developmental range of reflective judgment: The effect of contextual support and practice on developmental stage. Developmental Psychology, 29(5), 893-906.
+<br>DOI: <a href="https://doi.org/10.1037/0012-1649.29.5.893">10.1037/0012-1649.29.5.893</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key P6_support).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-P7_item_ratio"><code>P7_item_ratio</code>: The repeated-item advantage fades within days</dt><dd>
+<p>The repeated-item advantage fades within days. Role: diagnostic.</p>
+<p class="meta">Band: [-inf, 0.2]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Internal: studies/measurement/exposure/ (exposure.py) on XES3G5M (https://github.com/ai4ed/XES3G5M).</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key P7_item_ratio).</p>
+<p>Cards: <a href="../cards/index.html#card-simulation--untrusted-redefinitions">simulation/untrusted-redefinitions</a> (mentioned)</p></details></dd>
+<dt id="g-P7_level_ratio"><code>P7_level_ratio</code>: held-out target of pattern P7</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key P7_level_ratio).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-P8_pre_gain"><code>P8_pre_gain</code>: held-out target of pattern P8</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key P8_pre_gain).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-P8_pre_post"><code>P8_pre_post</code>: held-out target of pattern P8</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key P8_pre_post).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-P9_testing"><code>P9_testing</code>: Retrieval practice beats restudy on a final test 7 days…</dt><dd>
+<p>Retrieval practice beats restudy on a final test 7 days later. Role: diagnostic.</p>
+<p class="meta">Band: [0.2, 0.9]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Roediger, H. L., III, &amp; Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. Psychological Science, 17(3), 249-255.
+<br>DOI: <a href="https://doi.org/10.1111/j.1467-9280.2006.01693.x">10.1111/j.1467-9280.2006.01693.x</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key P9_testing).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-PH_intrusive"><code>PH_intrusive</code>: Intrusive or controlling parental homework involvement is…</dt><dd>
+<p>Intrusive or controlling parental homework involvement is associated with lower achievement. Role: diagnostic.</p>
+<p class="meta">Band: [-inf, -1e-09]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Patall et al. 2008; Pomerantz et al. 2007 (PR l.125)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key PH_intrusive).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-PH_supportive"><code>PH_supportive</code>: Autonomy-supportive parental homework involvement is…</dt><dd>
+<p>Autonomy-supportive parental homework involvement is associated with higher achievement. Role: diagnostic.</p>
+<p class="meta">Band: [1e-09, inf]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Patall et al. 2008; Pomerantz et al. 2007 (PR l.125)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key PH_supportive).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-PS1_spin"><code>PS1_spin</code>: Wheel-spinning (ten attempts without three right in a row)…</dt><dd>
+<p>Wheel-spinning (ten attempts without three right in a row) is uncommon among learner-component pairs. Role: diagnostic.</p>
+<p class="meta">Band: [0.005, 0.12]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Zhang, C., Huang, Y., Wang, J., Lu, D., Fang, W., Stamper, J., Fancsali, S., Holstein, K., &amp; Aleven, V. (2019). Early detection of wheel spinning: Comparison across tutors, models, features, and operationalizations. Proceedings of the 12th International Conference on Educational Data Mining (ERIC ED594575). And Kai, S., Almeda, M. V., Baker, R. S., Heffernan, C., &amp; Heffernan, N. (2018). Decision…
+<br>DOI: <a href="https://doi.org/10.5281/zenodo.3344810">10.5281/zenodo.3344810</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key PS1_spin).</p>
+<p>Cards: <a href="../cards/index.html#card-learners--ps-shares">learners/ps-shares</a> (mentioned)</p></details></dd>
+<dt id="g-PS2_quit"><code>PS2_quit</code>: A material share of learner-component pairs quit without…</dt><dd>
+<p>A material share of learner-component pairs quit without mastery before the tenth attempt. Role: diagnostic.</p>
+<p class="meta">Band: [0.04, 0.2]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Kai, Almeda, Baker, Heffernan &amp; Heffernan 2018 (as PS1_spin).
+<br>DOI: <a href="https://doi.org/10.5281/zenodo.3344810">10.5281/zenodo.3344810</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key PS2_quit).</p>
+<p>Cards: <a href="../cards/index.html#card-learners--ps-shares">learners/ps-shares</a> (mentioned)</p></details></dd>
+<dt id="g-PS2_share"><code>PS2_share</code>: Among pairs that stop before the tenth attempt, a large…</dt><dd>
+<p>Among pairs that stop before the tenth attempt, a large minority quit rather than mastered. Role: diagnostic.</p>
+<p class="meta">Band: [0.3, 0.6]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Kai et al. 2018 (as PS1_spin).
+<br>DOI: <a href="https://doi.org/10.5281/zenodo.3344810">10.5281/zenodo.3344810</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key PS2_share).</p>
+<p>Cards: <a href="../cards/index.html#card-learners--ps-shares">learners/ps-shares</a> (mentioned)</p></details></dd>
+<dt id="g-RE1"><code>RE1</code>: Prior achievement positively predicts later same-domain…</dt><dd>
+<p>Prior achievement positively predicts later same-domain self-concept, controlling prior self-concept (CLPM). Role: tuned.</p>
+<p class="meta">Band: [0.08, 0.2]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Wu et al. 2021 meta; Marsh et al. 2024 (Lit `K14…md:300`)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key RE1).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-RE2"><code>RE2</code>: Prior self-concept positively predicts later same-domain…</dt><dd>
+<p>Prior self-concept positively predicts later same-domain achievement, controlling prior achievement (CLPM statistic). Role: tuned.</p>
+<p class="meta">Band: [0.03, 0.13]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Wu 2021; Valentine et al. 2004; Marsh 2024 (Lit `K14…md:301`)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key RE2).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-RE4_coef"><code>RE4_coef</code>: Prior self-concept predicts later self-concept beyond…</dt><dd>
+<p>Prior self-concept predicts later self-concept beyond current and prior achievement (a trait-like stable component). Role: tuned.</p>
+<p class="meta">Band: [0.35, 0.65]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Marsh et al. 2024 Table 2 (Lit `K14…md:303`)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key RE4_coef).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-RE4_r"><code>RE4_r</code>: Self-concept is stable from year to year (lag-1 correlation…</dt><dd>
+<p>Self-concept is stable from year to year (lag-1 correlation positive and substantial). Role: tuned.</p>
+<p class="meta">Band: [0.55, 0.8]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Marsh et al. 2024 Table 2 (Lit `K14…md:303`)
+<br>DOI: <a href="https://doi.org/10.1007/s10648-024-09887-w">10.1007/s10648-024-09887-w</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key RE4_r).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-RF1_d"><code>RF1_d</code>: held-out target of pattern RF1</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key RF1_d).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-S1_harvesters"><code>S1_harvesters</code>: A small minority of learners harvest answers (copying via…</dt><dd>
+<p>A small minority of learners harvest answers (copying via multiple accounts). Role: tuned.</p>
+<p class="meta">Band: [0.01, 0.06]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Alexandron 2017; Northcutt 2016 (PR l.104)
+<br>DOI: <a href="https://doi.org/10.1016/j.compedu.2016.04.008">10.1016/j.compedu.2016.04.008</a>, <a href="https://doi.org/10.1016/j.compedu.2017.01.015">10.1016/j.compedu.2017.01.015</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key S1_harvesters).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-SL1_err"><code>SL1_err</code>: held-out target of pattern SL1</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: diagnostic.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key SL1_err).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-SS1_session_carry_r"><code>SS1_session_carry_r</code>: DRAFT, not built</dt><dd>
+<p>DRAFT, not built. Role: diagnostic.</p>
+<p class="meta">Band: [0.0279, 0.0452]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Internal: studies/measurement/residual-structure (residuals.py, pre-registered at ebbe646, real runs 98bd332c, 27 Sep 2026): the programme&#x27;s own analysis of XES3G5M (TAL Education; data/data-sources.json xes3g5m), learners with sha256 hash % 4 == 0 (variance-sources&#x27; subsample: 1,351,915 answers, 4,438 learners, 7,350 items).</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key SS1_session_carry_r).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-SS2_momentary_lag1_r"><code>SS2_momentary_lag1_r</code>: DRAFT, not built</dt><dd>
+<p>DRAFT, not built. Role: diagnostic.</p>
+<p class="meta">Band: [0.0403, 0.0488]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Internal: studies/measurement/residual-structure (residuals.py, pre-registered at ebbe646, real runs 98bd332c, 27 Sep 2026): the programme&#x27;s own analysis of XES3G5M (TAL Education; data/data-sources.json xes3g5m), learners with sha256 hash % 4 == 0 (variance-sources&#x27; subsample: 1,351,915 answers, 4,438 learners, 7,350 items).</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key SS2_momentary_lag1_r).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-SS3_item_stability_r"><code>SS3_item_stability_r</code>: DRAFT, not built</dt><dd>
+<p>DRAFT, not built. Role: diagnostic.</p>
+<p class="meta">Band: [0.0104, 0.045]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Internal: studies/measurement/residual-structure (residuals.py, pre-registered at ebbe646, real runs 98bd332c, 27 Sep 2026): the programme&#x27;s own analysis of XES3G5M (TAL Education; data/data-sources.json xes3g5m), learners with sha256 hash % 4 == 0 (variance-sources&#x27; subsample: 1,351,915 answers, 4,438 learners, 7,350 items).</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key SS3_item_stability_r).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-SS5_residual_dll_excess"><code>SS5_residual_dll_excess</code>: DRAFT, not built</dt><dd>
+<p>DRAFT, not built. Role: diagnostic.</p>
+<p class="meta">Band: [-0.002, 0.0032]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Internal: studies/measurement/residual-structure (residuals.py, pre-registered at ebbe646, real runs 98bd332c, 27 Sep 2026): the programme&#x27;s own analysis of XES3G5M (TAL Education; data/data-sources.json xes3g5m), learners with sha256 hash % 4 == 0 (variance-sources&#x27; subsample: 1,351,915 answers, 4,438 learners, 7,350 items).</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key SS5_residual_dll_excess).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-T1_dip_share"><code>T1_dip_share</code>: Most strategy transitions in individual learning curves are…</dt><dd>
+<p>Most strategy transitions in individual learning curves are followed by an immediate performance drop. Role: diagnostic.</p>
+<p class="meta">Band: [0.6, 0.9]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Donner &amp; Hardy 2015 (PR l.82)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key T1_dip_share).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-T1_pass_share"><code>T1_pass_share</code>: held-out target of pattern T1</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: diagnostic.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key T1_pass_share).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-T2b_item_value_lrr"><code>T2b_item_value_lrr</code>: diag/row35_sim.t2b_family T2b_lrr on the simulator&#x27;s maths…</dt><dd>
+<p>diag/row35_sim.t2b_family T2b_lrr on the simulator&#x27;s maths log through day 541 (the same functions: followup.history, design, lrr_fit, folds2; Role: diagnostic.</p>
+<p class="meta">Band: [0.087, 0.323]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Internal, unpublished: studies/models/kt-mechanism-triage (PREREG.md check 2 follow-up; followup.py; commits 41f6b4ebd to f4e428be8), on kddcup2010-bridge06 and kddcup2010-algebra0607 half A</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key T2b_item_value_lrr).</p>
+<p>Cards: <a href="../cards/index.html#card-simulation--bridge-halfA-targets">simulation/bridge-halfA-targets</a> (mentioned)</p></details></dd>
+<dt id="g-TF_ratio"><code>TF_ratio</code>: held-out target of pattern TF</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key TF_ratio).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-TG_ratio"><code>TG_ratio</code>: Inventing with contrasting cases before being told yields…</dt><dd>
+<p>Inventing with contrasting cases before being told yields more transfer to ratio-structure problems than tell-and-practice. Role: diagnostic.</p>
+<p class="meta">Band: [1.8, inf]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Schwartz et al. 2011 (PR l.187)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key TG_ratio).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-TG_routine"><code>TG_routine</code>: held-out target of pattern TG</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key TG_routine).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-TK_trap"><code>TK_trap</code>: held-out target of pattern TK</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key TK_trap).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-TREP0_same_day_repeat_adv"><code>TREP0_same_day_repeat_adv</code>: diag/row28_data.trep on the simulator&#x27;s maths log, trep.&quot;0&quot;</dt><dd>
+<p>diag/row28_data.trep on the simulator&#x27;s maths log, trep.&quot;0&quot; Role: diagnostic.</p>
+<p class="meta">Band: [0.3264, 0.3354]</p>
+<details><summary>Source and cards</summary>
+<p>Source: as TREP1_same_day_repeat_adv</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key TREP0_same_day_repeat_adv).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-TREP1_same_day_repeat_adv"><code>TREP1_same_day_repeat_adv</code>: diag/row28_data.trep on the simulator&#x27;s maths log…</dt><dd>
+<p>diag/row28_data.trep on the simulator&#x27;s maths log (diag/row35_sim.lab_readout, trep.&quot;1&quot;): same school day, component in place of part, no bundles Role: diagnostic.</p>
+<p class="meta">Band: [0.2323, 0.2448]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Internal: diag/row28_data.py (fix-queue row 28, pre-registered 91b8c161e, read 20 Nov 2026): the programme&#x27;s own analysis of EdNet KT1 (Riiid; Choi et al. 2020, arXiv:1912.03072; data/data-sources.json ednet-kt1)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key TREP1_same_day_repeat_adv).</p>
+<p>Cards: <a href="../cards/index.html#card-simulation--bridge-halfA-targets">simulation/bridge-halfA-targets</a> (mentioned)</p></details></dd>
+<dt id="g-V8E2_r_sc_pre"><code>V8E2_r_sc_pre</code>: Maths self-concept correlates positively with concurrent or…</dt><dd>
+<p>Maths self-concept correlates positively with concurrent or prior maths achievement at about age 10. Role: tuned.</p>
+<p class="meta">Band: [0.27, 0.44]</p>
+<details><summary>Source and cards</summary>
+<p>Source: TIMSS 2015/2011 Grade 4; Putwain 2019 Year 6 (PR l.3209, l.3250)
+<br>DOI: <a href="https://doi.org/10.1016/j.learninstruc.2018.11.005">10.1016/j.learninstruc.2018.11.005</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key V8E2_r_sc_pre).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-V8E4_PF2_value_direct"><code>V8E4_PF2_value_direct</code>: The direct value coefficient is not clearly positive…</dt><dd>
+<p>The direct value coefficient is not clearly positive (between -.10 and +.06). Role: tuned.</p>
+<p class="meta">Band: [-0.1, 0.06]</p>
+<details><summary>Source and cards</summary>
+<p>Source: K35 PF2: Putwain 2019; Penk &amp; Richter 2017; Guo 2016 (PR l.2890)
+<br>DOI: <a href="https://doi.org/10.1007/s11092-016-9248-7">10.1007/s11092-016-9248-7</a>, <a href="https://doi.org/10.1177/2332858415626884">10.1177/2332858415626884</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key V8E4_PF2_value_direct).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-V8E5_effort_on_value_given_sc"><code>V8E5_effort_on_value_given_sc</code>: Maths task value predicts self-reported maths effort…</dt><dd>
+<p>Maths task value predicts self-reported maths effort positively when self-concept is controlled. Role: tuned.</p>
+<p class="meta">Band: [0.25, 0.45]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Guo 2016, single study (PR l.2927; `RV/2026-11-01-v8e4-draft-registration.md:73`)
+<br>DOI: <a href="https://doi.org/10.1177/2332858415626884">10.1177/2332858415626884</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key V8E5_effort_on_value_given_sc).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-V8E6_VS6_within_ar"><code>V8E6_VS6_within_ar</code>: Within-person deviations of maths intrinsic value carry…</dt><dd>
+<p>Within-person deviations of maths intrinsic value carry over positively across 4-month lags at ages 8-10. Role: tuned.</p>
+<p class="meta">Band: [0.17, 0.76]</p>
+<details><summary>Source and cards</summary>
+<p>Source: K40 VS6: Paschke 2025
+<br>DOI: <a href="https://doi.org/10.1111/cdev.70028">10.1111/cdev.70028</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key V8E6_VS6_within_ar).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-V8E_ach_to_value"><code>V8E_ach_to_value</code>: Prior maths achievement predicts later maths intrinsic…</dt><dd>
+<p>Prior maths achievement predicts later maths intrinsic motivation positively, controlling earlier motivation. Role: tuned.</p>
+<p class="meta">Band: [0.09, 0.14]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Garon-Carrier et al. 2016, Child Development 87(1), 165-175, doi 10.1111/cdev.12458; Vu 2024 (abstract)
+<br>DOI: <a href="https://doi.org/10.1111/cdev.12458">10.1111/cdev.12458</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key V8E_ach_to_value).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-V8E_C2_class_support"><code>V8E_C2_class_support</code>: Higher class-mean perceived teacher support in Grade 5…</dt><dd>
+<p>Higher class-mean perceived teacher support in Grade 5 predicts a smaller decline (more positive change) in class-mean maths interest to Grade 6. Role: tuned.</p>
+<p class="meta">Band: [0.16, 0.76]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Lazarides 2019 Table 5 (PR l.2507)
+<br>DOI: <a href="https://doi.org/10.1016/j.learninstruc.2018.01.012">10.1016/j.learninstruc.2018.01.012</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key V8E_C2_class_support).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-V8E_r_effort_pre"><code>V8E_r_effort_pre</code>: Students&#x27; behavioural engagement or effort correlates…</dt><dd>
+<p>Students&#x27; behavioural engagement or effort correlates positively with their achievement. Role: tuned.</p>
+<p class="meta">Band: [0.25, 0.35]</p>
+<details><summary>Source and cards</summary>
+<p>Source: K25: Lei 2018 meta
+<br>DOI: <a href="https://doi.org/10.2224/sbp.7054">10.2224/sbp.7054</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key V8E_r_effort_pre).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-V8E_r_P_value_within_a70"><code>V8E_r_P_value_within_a70</code>: Within classes, students&#x27; perceived teacher support…</dt><dd>
+<p>Within classes, students&#x27; perceived teacher support correlates positively with their maths interest at the same wave. Role: tuned.</p>
+<p class="meta">Band: [0.18, 0.29]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Lazarides 2019 (PR l.2471 &quot;w_P&quot;)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key V8E_r_P_value_within_a70).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-V8E_r_value_beta"><code>V8E_r_value_beta</code>: Latent maths self-concept and maths intrinsic value…</dt><dd>
+<p>Latent maths self-concept and maths intrinsic value correlate positively at ages 8-11. Role: tuned.</p>
+<p class="meta">Band: [0.59, 0.85]</p>
+<details><summary>Source and cards</summary>
+<p>Source: K39 EY1: Paschke 2025; Arens 2019</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key V8E_r_value_beta).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-V8E_r_value_pre"><code>V8E_r_value_pre</code>: Maths intrinsic value correlates positively with a…</dt><dd>
+<p>Maths intrinsic value correlates positively with a concurrent maths test at about age 9-10. Role: tuned.</p>
+<p class="meta">Band: [0.168, 0.271]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Garon-Carrier et al. 2016, Child Development 87(1), 165-175, doi 10.1111/cdev.12458; Lepper, Corpus &amp; Iyengar 2005, JEP 97(2), 184-196, doi 10.1037/0022-0663.97.2.184; TIMSS 2019 Grade 4
+<br>DOI: <a href="https://doi.org/10.1037/0022-0663.97.2.184">10.1037/0022-0663.97.2.184</a>, <a href="https://doi.org/10.1111/cdev.12458">10.1111/cdev.12458</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key V8E_r_value_pre).</p>
+<p>Cards: <a href="../cards/index.html#card-simulation--gapdrop-adopt">simulation/gapdrop-adopt</a> (declared)</p></details></dd>
+<dt id="g-V8E_stab_value"><code>V8E_stab_value</code>: Maths intrinsic value is positively stable from one school…</dt><dd>
+<p>Maths intrinsic value is positively stable from one school year to the next at ages 8-12. Role: tuned.</p>
+<p class="meta">Band: [0.43, 0.8]</p>
+<details><summary>Source and cards</summary>
+<p>Source: K40 VS9, four sources: Paschke, P., Steinmayr, R., Mertens, A., Neubauer, A. B., &amp; Spinath, B. (2025). Re-examination of the reciprocal relation between intrinsic motivation and competence beliefs in math using the random-intercept cross-lagged panel framework. Child Development, 96(6), 2201-2220. Lichtenfeld, S., Pekrun, R., Marsh, H. W., Nett, U. E., &amp; Reiss, K. (2023). Achievement emotions and…
+<br>DOI: <a href="https://doi.org/10.1016/j.learninstruc.2018.01.012">10.1016/j.learninstruc.2018.01.012</a>, <a href="https://doi.org/10.1037/edu0000313">10.1037/edu0000313</a>, <a href="https://doi.org/10.1037/edu0000748">10.1037/edu0000748</a>, <a href="https://doi.org/10.1111/cdev.70028">10.1111/cdev.70028</a></p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key V8E_stab_value).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-V8F_EY4_within_r"><code>V8F_EY4_within_r</code>: Within a learner, occasions of higher-than-usual…</dt><dd>
+<p>Within a learner, occasions of higher-than-usual self-concept are occasions of higher-than-usual intrinsic value (positive within-person correlation). Role: tuned.</p>
+<p class="meta">Band: [0.33, 0.77]</p>
+<details><summary>Source and cards</summary>
+<p>Source: K39 EY4: Paschke 2025</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key V8F_EY4_within_r).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-V8F_TE1_r_effort_score"><code>V8F_TE1_r_effort_score</code>: Self-reported test-taking effort correlates positively with…</dt><dd>
+<p>Self-reported test-taking effort correlates positively with the score on that test. Role: tuned.</p>
+<p class="meta">Band: [0.05, 0.3]</p>
+<details><summary>Source and cards</summary>
+<p>Source: K42 TE1: Eklöf 2008; Butler &amp; Adams 2007; O&#x27;Neil 2004</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key V8F_TE1_r_effort_score).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-V8F_TE3_effort_given_sc"><code>V8F_TE3_effort_given_sc</code>: Given maths self-concept, self-reported test-taking effort…</dt><dd>
+<p>Given maths self-concept, self-reported test-taking effort still predicts the test score positively. Role: tuned.</p>
+<p class="meta">Band: [0.015, 0.21]</p>
+<details><summary>Source and cards</summary>
+<p>Source: K42 TE3: Penk 2014; Eklöf 2008</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key V8F_TE3_effort_given_sc).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-Z1_answer_test"><code>Z1_answer_test</code>: held-out target of pattern Z1</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: diagnostic.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key Z1_answer_test).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-Z1_hint_test"><code>Z1_hint_test</code>: Access to a guarded GPT tutor (teacher hints, no direct…</dt><dd>
+<p>Access to a guarded GPT tutor (teacher hints, no direct answers) does not lower later unassisted exam performance. Role: diagnostic.</p>
+<p class="meta">Band: [-0.03, 0.03]</p>
+<details><summary>Source and cards</summary>
+<p>Source: Bastani et al. 2025 (PR l.85)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key Z1_hint_test).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-Z3_increase"><code>Z3_increase</code>: held-out target of pattern Z3</dt><dd>
+<p>Sealed: its statement, band and source are read only by the stage-5 scorer. Role: held-out.</p>
+<p class="meta">Band: withheld (sealed)</p>
+<details><summary>Source and cards</summary>
+<p>Source: withheld (sealed)</p>
+<p class="meta">From studies/simulation/whole-model/targets.yaml (key Z3_increase).</p>
+<p>Cards: none yet</p></details></dd>
+</dl></main></div></body></html>

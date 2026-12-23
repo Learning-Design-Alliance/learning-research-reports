@@ -1,0 +1,37 @@
+{
+ "learners_ge10_rows": 1135,
+ "rows": 3679199,
+ "rows_with_opp": 1817476,
+ "units": 89250,
+ "opp_cells": {
+  "1-1": {
+   "learners": 1146,
+   "rows": 86849
+  },
+  "2-2": {
+   "learners": 1138,
+   "rows": 84435
+  },
+  "3-3": {
+   "learners": 1133,
+   "rows": 81474
+  },
+  "4-5": {
+   "learners": 1128,
+   "rows": 140924
+  },
+  "6-10": {
+   "learners": 1123,
+   "rows": 271239
+  },
+  "11-20": {
+   "learners": 1110,
+   "rows": 295955
+  },
+  "21-1000000000": {
+   "learners": 1085,
+   "rows": 856600
+  }
+ },
+ "passes": true
+}

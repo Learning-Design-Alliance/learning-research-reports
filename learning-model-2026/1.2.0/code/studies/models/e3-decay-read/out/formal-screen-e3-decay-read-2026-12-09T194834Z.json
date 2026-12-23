@@ -1,0 +1,175 @@
+{
+ "schema": 1,
+ "search_id": "e3-decay-read",
+ "question": "Does decaying E3's evidence to the answer's time before forecasting (decay_read) predict held-out answers better than the lazy read, overall and after long gaps?",
+ "search_ref": "studies/models/e3-decay-read/decay_read.py",
+ "posthoc": false,
+ "inputs_matched": null,
+ "candidates": [
+  {
+   "candidate": "READ over LAZY on assist17 (real)",
+   "setting": {
+    "arms": "LAZY, READ",
+    "engine": "own",
+    "first_encounter": "3",
+    "ref_cr_only": "True",
+    "item_pool": "('eb', 1.0)"
+   },
+   "call": "DEPENDS",
+   "depends_on": [
+    "D_all_lo: not predicted by the screen",
+    "D_G4_lo: not predicted by the screen"
+   ],
+   "label": "ILLUSTRATIVE",
+   "predicted": {},
+   "err": {},
+   "invariants_pass": null,
+   "note": "the screen predicts no held-out number: DEPENDS"
+  },
+  {
+   "candidate": "READ over LAZY on bridge06 (real)",
+   "setting": {
+    "arms": "LAZY, READ",
+    "engine": "own",
+    "first_encounter": "3",
+    "ref_cr_only": "True",
+    "item_pool": "('eb', 1.0)"
+   },
+   "call": "DEPENDS",
+   "depends_on": [
+    "D_all_lo: not predicted by the screen",
+    "D_G4_lo: not predicted by the screen"
+   ],
+   "label": "ILLUSTRATIVE",
+   "predicted": {},
+   "err": {},
+   "invariants_pass": null,
+   "note": "the screen predicts no held-out number: DEPENDS"
+  },
+  {
+   "candidate": "READ over LAZY in floor world FD",
+   "setting": {
+    "world": {
+     "tau_days": 14.0,
+     "sd": 1.0,
+     "seed": 41
+    }
+   },
+   "call": "FEASIBLE",
+   "label": "ILLUSTRATIVE",
+   "predicted": {
+    "D_G4_lo": "> 0 expected"
+   },
+   "err": {},
+   "invariants_pass": null,
+   "note": "planted evidence decay toward the learner mean; expected ADOPT clauses met"
+  },
+  {
+   "candidate": "READ over LAZY in floor world FN",
+   "setting": {
+    "world": {
+     "tau_days": Infinity,
+     "sd": 1.0,
+     "seed": 42
+    }
+   },
+   "call": "INFEASIBLE",
+   "because": [
+    "no decay in the world: READ discards valid evidence"
+   ],
+   "label": "ILLUSTRATIVE",
+   "predicted": {
+    "D_G4_hi": "< 0 expected"
+   },
+   "err": {},
+   "invariants_pass": null,
+   "note": "expected ADOPT clauses not met"
+  }
+ ],
+ "flags": [
+  {
+   "flag": "S1 as called",
+   "what": "called pass; got pass",
+   "label": "CODE-VERIFIED",
+   "call": "right",
+   "evidence": {}
+  },
+  {
+   "flag": "S3 as called",
+   "what": "called pass; got pass",
+   "label": "CODE-VERIFIED",
+   "call": "right",
+   "evidence": {}
+  },
+  {
+   "flag": "S4 as called",
+   "what": "called REFUTED; got REFUTED",
+   "label": "CODE-VERIFIED",
+   "call": "right",
+   "evidence": {}
+  },
+  {
+   "flag": "S5 as called",
+   "what": "called REFUTED; got pass",
+   "label": "CODE-VERIFIED",
+   "call": "wrong",
+   "evidence": {}
+  }
+ ],
+ "invariants": {},
+ "base_readouts": {},
+ "lean": {
+  "dir": null,
+  "claims": {
+   "K = 1: decayed predictive mean <= lazy when s >= mu q": "LearnerSimSpec.E3.predictive_mean_decay_le",
+   "zero gap: equal": "LearnerSimSpec.E3.predictive_mean_decay_one"
+  },
+  "lake_build": "not run",
+  "reason": "no Lean toolchain on PATH (optional: the screen runs without it)"
+ },
+ "notes": [
+  "S2-S3 give the sign condition: one component, evidence value at or above the prior mean (s >= mu q), and for P also the decayed linear predictor at or above the item's b. S4-S5 test that neither condition can be dropped."
+ ],
+ "tiers": {
+  "sympy": {
+   "S2: one component, E3's predictive is the Gaussian posterior; dm/dr has the sign of s - mu q": {
+    "mk_equals_closed_form": true,
+    "vk_equals_closed_form": true,
+    "dm_dr": "-(D + W**2)*(mu*q - s)/(q*r*(D + W**2) + 1)**2",
+    "dm_dr_equals_S_e_over_square": true,
+    "dv_dr": "-q*(D + W**2)**2/(q*r*(D + W**2) + 1)**2",
+    "leaves_out": "the clip of v at 1e-12 and of P at 1e-9; several components (S5)",
+    "label": "SYMBOLIC"
+   }
+  },
+  "hypothesis": {
+   "run_filter on LearnerSim's code, one learner, decay_read True vs False": {
+    "S1 zero gap: decayed forecast equals lazy bit for bit (expected pass)": {
+     "pass": true,
+     "examples": 150,
+     "label": "CODE-VERIFIED"
+    },
+    "S3 one component, e >= 0: mean never above; P never above when m_read + beta x >= b (expected pass)": {
+     "pass": true,
+     "examples": 400,
+     "label": "CODE-VERIFIED"
+    },
+    "S4 one component, e >= 0, P without the b condition (expected REFUTED)": {
+     "pass": false,
+     "examples": 593,
+     "minimal_counterexample": "(-1.5, 1.0, 1.0, [(1.0, -2.5, 0.25, 1.0), (1.0, 0.0, 0.0, 1.0)], [(0, 0), (0, 1), (0, 1), (0, 1), (0, 1)], 1.0, 'actr')",
+     "label": "CODE-VERIFIED"
+    },
+    "S5 three components, W >= 0, every e_j >= 0: mean never above (expected REFUTED)": {
+     "pass": true,
+     "examples": 400,
+     "label": "CODE-VERIFIED"
+    }
+   }
+  }
+ },
+ "written_at": "2026-12-09T19:48:34+00:00",
+ "repo_head": "59eb98515675f22816a2d6d01f4f371dd3f7438d",
+ "results_read": "none of this study's floor or real runs; probes timed one calibration per corpus (seconds, memory, gap counts) and read no prediction",
+ "calls_sha256": "035c5a0885df78f1682dd54eb880f79bdfdc72ffc055b1f475440ae22329e506"
+}

@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Glossary: Mechanisms</title><style>
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#5a5852;--line:#d8d5cc;--card:#ffffff;--accent:#1f5f8b;--focus:#c2410c;
+--adopt:#1c6b3a;--reject:#8a3b12;--unans:#6b4f00;--neutral:#4b5563;--chipbg:#eef2f6}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#141413;--fg:#ecebe6;--muted:#b3b0a6;
+--line:#3a3935;--card:#1d1d1b;--accent:#8cc4ee;--focus:#fb923c;--adopt:#7fd39b;--reject:#f2a37c;--unans:#e8c662;
+--neutral:#c4c8cf;--chipbg:#25292e}}
+:root[data-theme="dark"]{--bg:#141413;--fg:#ecebe6;--muted:#b3b0a6;--line:#3a3935;--card:#1d1d1b;--accent:#8cc4ee;
+--focus:#fb923c;--adopt:#7fd39b;--reject:#f2a37c;--unans:#e8c662;--neutral:#c4c8cf;--chipbg:#25292e}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:72rem;margin:0 auto;padding:1rem 16px 4rem}
+a{color:var(--accent)}a:focus-visible,summary:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:8px;background:var(--card);padding:.5rem;z-index:9}
+h1{font-size:1.6rem;line-height:1.25;margin:.5rem 0}h2{font-size:1.25rem;margin:2rem 0 .5rem;border-bottom:1px solid var(--line);padding-bottom:.25rem}
+h3{font-size:1.05rem;margin:0 0 .25rem;overflow-wrap:anywhere}
+.lede{color:var(--muted);max-width:60rem}
+.gx{color:var(--muted);font-size:.9em}a.gl{text-decoration-style:dotted}dl.gloss dt{font-weight:600;margin-top:1rem}dl.gloss dd{margin-left:0;overflow-wrap:anywhere}.lede,.lede code,.meta code{overflow-wrap:anywhere}dl.gloss dt code{overflow-wrap:anywhere}
+.tbl{width:100%;overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{border-bottom:1px solid var(--line);padding:.45rem .5rem;text-align:left;vertical-align:top}
+th{font-weight:600}caption{text-align:left;color:var(--muted);padding:.25rem 0}
+.filters{display:flex;flex-wrap:wrap;gap:.75rem;align-items:end;margin:.5rem 0 1rem}
+.filters label{display:flex;flex-direction:column;font-size:.85rem;color:var(--muted)}
+select,button{font:inherit;padding:.35rem .5rem;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg);min-height:2.5rem}
+.cards{list-style:none;padding:0;margin:0;display:grid;gap:.75rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,22rem),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.85rem;min-width:0}
+.card dl{margin:.5rem 0 0;display:grid;grid-template-columns:7.5rem 1fr;gap:.2rem .6rem;font-size:.9rem}
+.card dt{color:var(--muted)}.card dd{margin:0;overflow-wrap:anywhere}
+.chip{display:inline-block;font-size:.78rem;font-weight:600;padding:.05rem .45rem;border-radius:999px;background:var(--chipbg);border:1px solid var(--line)}
+.c-adopt{color:var(--adopt)}.c-reject{color:var(--reject)}.c-unans{color:var(--unans)}.c-neutral{color:var(--neutral)}
+.todo{color:var(--muted);font-style:italic}
+details{margin-top:.6rem;border-top:1px dashed var(--line);padding-top:.4rem}summary{cursor:pointer;font-weight:600;font-size:.9rem;min-height:1.5rem}
+details ul{padding-left:1.1rem;margin:.3rem 0}details li{font-size:.86rem;overflow-wrap:anywhere}
+code{font-size:.85em;overflow-wrap:anywhere}.meta{color:var(--muted);font-size:.82rem}
+.banner{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:.6rem .8rem;font-size:.9rem}
+.ptr{font-size:.8rem;color:var(--muted)}
+[hidden]{display:none!important}
+.figdata summary{font-size:.82rem}.figdata table{font-size:.82rem}
+.claimfig{max-width:40rem}.claimdl{display:grid;grid-template-columns:7.5rem 1fr;gap:.2rem .6rem}.claimdl dd{margin:0}
+@media (max-width:40rem){.sof table,.sof tbody,.sof tr,.sof th,.sof td{display:block;width:100%}
+.sof caption{display:block;width:100%}.sof thead{position:absolute;left:-9999px}.sof tr{border-bottom:2px solid var(--line);padding:.4rem 0}
+.sof td,.sof th{border:0;padding:.2rem 0}.sof td::before{content:attr(data-label);display:block;font-size:.8rem;color:var(--muted)}}
+
+:root{--f-s1:#3554dc;--f-s2:#e8682a;--f-s3:#14a38a;--f-s4:#c99a00;--f-s1l:#a7b4f2;--f-ink:#0e1240;--f-ink2:#353a6e;--f-muted:#676b93;--f-grid:#e6e2ef;--f-axis:#bdbad6;--f-surf:#fffbf5;--f-wash:#f3efe6}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--f-s1:#8fa2ff;--f-s2:#f59a63;--f-s3:#4fd1b5;--f-s4:#e6c14d;--f-s1l:#3a4a8c;--f-ink:#ecebe6;--f-ink2:#d0cfe6;--f-muted:#a9abc8;--f-grid:#33364d;--f-axis:#5a5d7a;--f-surf:#1d1d1b;--f-wash:#26263a}}
+:root[data-theme="dark"]{--f-s1:#8fa2ff;--f-s2:#f59a63;--f-s3:#4fd1b5;--f-s4:#e6c14d;--f-s1l:#3a4a8c;--f-ink:#ecebe6;--f-ink2:#d0cfe6;--f-muted:#a9abc8;--f-grid:#33364d;--f-axis:#5a5d7a;--f-surf:#1d1d1b;--f-wash:#26263a}
+.fig svg{display:block;width:100%;height:auto;max-width:36rem}.fig text{font:12px system-ui,sans-serif;fill:var(--f-ink2)}.fig .lbl{fill:var(--f-ink)}.fig figcaption{font-size:.82rem;color:var(--f-muted)}.fig{margin:.5rem 0}</style></head><body>
+<a class="skip" href="#main">Skip to the entries</a><div class="wrap">
+<header role="banner"><p class="meta"><a href="../cards/index.html">All cards and claims</a> &middot; <a href="index.html">Glossary</a> &middot; Published with learning-model-2026 1.2.0.</p>
+<h1>Mechanisms</h1><p class="lede">29 entries, generated by <code>board/card_glossary.py</code> from studies/simulation/whole-model/mechanisms.yaml. LearnerSim read at origin/main unavailable.</p></header><main id="main"><dl class="gloss">
+<dt id="g-age-development"><code>age-development</code>: Age, capacity growth and adolescence</dt><dd>
+<p>Capacity grows with age;</p>
+<p class="meta">Band: certainty rung C0</p>
+<details><summary>Source and cards</summary>
+<p>Source: none recorded</p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id age-development).</p>
+<p>Cards: <a href="../cards/index.html#card-simulation--no-age-input">simulation/no-age-input</a> (declared)</p></details></dd>
+<dt id="g-attribution-persistence"><code>attribution-persistence</code>: Attribution and persistence after errors</dt><dd>
+<p>Outcomes are explained by ability, effort or external causes;</p>
+<p class="meta">Band: certainty rung C1</p>
+<details><summary>Source and cards</summary>
+<p>Source: none recorded</p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id attribution-persistence).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-belonging-identity"><code>belonging-identity</code>: Belonging, identity and agency</dt><dd>
+<p>Belonging = affordance x sigmoid(appraisal);</p>
+<p class="meta">Band: certainty rung C1</p>
+<details><summary>Source and cards</summary>
+<p>Source: none recorded</p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id belonging-identity).</p>
+<p>Cards: <a href="../cards/index.html#card-learners--belonging-g4g5">learners/belonging-g4g5</a> (mentioned)</p></details></dd>
+<dt id="g-chunking"><code>chunking</code>: Chunks: hyperedges become one element</dt><dd>
+<p>When a hyperedge&#x27;s components are ready and practised together, a discovery event opens a chunked route that takes over logistically;</p>
+<p class="meta">Band: certainty rung C0</p>
+<details><summary>Source and cards</summary>
+<p>Source: none recorded</p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id chunking).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-cognitive-load"><code>cognitive-load</code>: cognitive load</dt><dd>
+<p>Overload = unautomated elements + .3 x automated elements - capacity lowers accuracy and learning gain (exp(-GAMMA_L overload));</p>
+<p class="meta">Band: certainty rung C1</p>
+<details><summary>Source and cards</summary>
+<p>Source: none recorded</p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id cognitive-load).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-coupling"><code>coupling</code>: coupling</dt><dd>
+<p>Mutualism: components boost one another&#x27;s growth, so (1) achievement correlates across components and subjects (P2_achievement, the general factor), (2) a sustained difference in one domain&#x27;s level raises the later growth of the others, at year lags and scaled by the source&#x27;s level (K55-c;</p>
+<p class="meta">Band: certainty rung C2</p>
+<details><summary>Source and cards</summary>
+<p>Source: [&#x27;van der Maas, Dolan, Grasman, Wicherts, Huizenga &amp; Raijmakers (2006). A dynamical model of general intelligence: the positive manifold of intelligence by mutualism. Psychological Review 113(4), 842-861. https://doi.org/10.1037/0033-295X.113.4.842 (docs/literature/learning-theory/F1-general-factor.md 1.1; FULL). The product form is faithful; the source says mutualism and a one-factor model can be statistically equivalent.&#x27;, &quot;Kievit et al. (2017), Psychological Science 28(10), 1419-1431, and Ki…
+<br>DOI: <a href="https://doi.org/10.1037/0033-295X.113.4.842">10.1037/0033-295X.113.4.842</a>, <a href="https://doi.org/10.1037/amp0000146">10.1037/amp0000146</a>, <a href="https://doi.org/10.1037/dev0000902">10.1037/dev0000902</a>, <a href="https://doi.org/10.1111/desc.13004">10.1111/desc.13004</a>, <a href="https://doi.org/10.1177/0956797619841265">10.1177/0956797619841265</a></p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id coupling).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-discrimination"><code>discrimination</code>: Discrimination between neighbouring components</dt><dd>
+<p>When an item does not announce its component, the learner may pick a similar neighbour and answer wrong;</p>
+<p class="meta">Band: certainty rung C1</p>
+<details><summary>Source and cards</summary>
+<p>Source: none recorded</p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id discrimination).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-discussion-persuasion"><code>discussion-persuasion</code>: Discussion: confidence and reasons</dt><dd>
+<p>Partners who disagree end on one answer, moved by confidence and by reasons the listener can follow (v5c, v5c2, v5c3).</p>
+<p class="meta">Band: certainty rung C1</p>
+<details><summary>Source and cards</summary>
+<p>Source: none recorded</p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id discussion-persuasion).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-effort-state"><code>effort-state</code>: effort state</dt><dd>
+<p>One scalar per attempt (tau) carries effort and focus and drives accuracy, rapid guessing, response time and learning (world.effort;</p>
+<p class="meta">Band: certainty rung none</p>
+<details><summary>Source and cards</summary>
+<p>Source: none recorded</p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id effort-state).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-familiarity-recognition"><code>familiarity-recognition</code>: Recognition by familiarity</dt><dd>
+<p>Exposure raises familiarity;</p>
+<p class="meta">Band: certainty rung C1</p>
+<details><summary>Source and cards</summary>
+<p>Source: none recorded</p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id familiarity-recognition).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-goals-behaviour"><code>goals-behaviour</code>: Achievement goals act through behaviour</dt><dd>
+<p>Four goals (trait + weekly state) move effort, skipping, careless errors and harvesting;</p>
+<p class="meta">Band: certainty rung C1</p>
+<details><summary>Source and cards</summary>
+<p>Source: none recorded</p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id goals-behaviour).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-help-seeking-gaming"><code>help-seeking-gaming</code>: Help-seeking and gaming</dt><dd>
+<p>Learners ask for hints when success looks unlikely (monitoring), ask friends or the teacher;</p>
+<p class="meta">Band: certainty rung C2</p>
+<details><summary>Source and cards</summary>
+<p>Source: none recorded</p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id help-seeking-gaming).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-item-memory"><code>item-memory</code>: Item memory: a fast trace and a stability</dt><dd>
+<p>Each item has a short boost (days) and an FSRS-form stability built by effortful success (v4, v7k);</p>
+<p class="meta">Band: certainty rung C1</p>
+<details><summary>Source and cards</summary>
+<p>Source: none recorded</p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id item-memory).</p>
+<p>Cards: <a href="../cards/index.html#card-simulation--generation-effect">simulation/generation-effect</a> (mentioned)</p></details></dd>
+<dt id="g-known-state"><code>known-state</code>: A known state with a small slip</dt><dd>
+<p>Past the automation threshold a learner is in a known state answered right but for a slip (v7d).</p>
+<p class="meta">Band: certainty rung C1</p>
+<details><summary>Source and cards</summary>
+<p>Source: none recorded</p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id known-state).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-lesson-attachment"><code>lesson-attachment</code>: Lessons attach to prior knowledge</dt><dd>
+<p>A lesson&#x27;s gain scales with coupled prior knowledge (prep) and is encoded with a chance rising with anchor strength;</p>
+<p class="meta">Band: certainty rung C1</p>
+<details><summary>Source and cards</summary>
+<p>Source: none recorded</p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id lesson-attachment).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-memory-forgetting"><code>memory-forgetting</code>: memory forgetting</dt><dd>
+<p>A component&#x27;s learned gain is forgotten while unused down to a floor that is a share f of the GAIN, with f set by the number and spacing of sessions (and separately for recall and recognition);</p>
+<p class="meta">Band: certainty rung C1</p>
+<details><summary>Source and cards</summary>
+<p>Source: [&#x27;Bahrick &amp; Phelps (1987), https://doi.org/10.1037/0278-7393.13.2.344, Tables 2-4 (K57 1.2; FULL): 8-year recall share of gain .05/.07/.14 at 0/1/30-day spacing, recognition .27/.51/.62 (derived).&#x27;, &#x27;Bahrick, Bahrick, Bahrick &amp; Bahrick (1993), https://doi.org/10.1111/j.1467-9280.1993.tb00571.x, Table 4 (K57 1.3; FULL): 43-76% recall over 1-5 years; sessions and spacing additive, no interaction.&#x27;, &#x27;Bahrick &amp; Hall (1991), https://doi.org/10.1037/0096-3445.120.1.20 (K57 1.4; ABSTRACT): later use m…
+<br>DOI: <a href="https://doi.org/10.1007/s10459-008-9101-y">10.1007/s10459-008-9101-y</a>, <a href="https://doi.org/10.1037/0096-3445.120.1.20">10.1037/0096-3445.120.1.20</a>, <a href="https://doi.org/10.1037/0096-3445.120.4.395">10.1037/0096-3445.120.4.395</a>, <a href="https://doi.org/10.1037/0278-7393.13.2.344">10.1037/0278-7393.13.2.344</a>, <a href="https://doi.org/10.1037/bul0000481">10.1037/bul0000481</a>, <a href="https://doi.org/10.1111/j.1467-9280.1993.tb00571.x">10.1111/j.1467-9280.1993.tb00571.x</a>, <a href="https://doi.org/10.3102/00346543064002253">10.3102/00346543064002253</a></p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id memory-forgetting).</p>
+<p>Cards: <a href="../cards/index.html#card-identifiability--composition-decay-bridge">identifiability/composition-decay-bridge</a> (declared), <a href="../cards/index.html#card-learners--agency-exposure">learners/agency-exposure</a> (declared), <a href="../cards/index.html#card-learners--agency-scheduling">learners/agency-scheduling</a> (declared), <a href="../cards/index.html#card-learners--forest-and-trees--pruning-rules">learners/forest-and-trees/pruning-rules</a> (declared), <a href="../cards/index.html#card-measurement--claim-day-miss">measurement/claim-day-miss</a> (declared), <a href="../cards/index.html#card-measurement--e3-claim-cal0-cause">measurement/e3-claim-cal0-cause</a> (declared), <a href="../cards/index.html#card-measurement--unit-fade">measurement/unit-fade</a> (declared), <a href="../cards/index.html#card-models--difficulty-rate">models/difficulty-rate</a> (declared), <a href="../cards/index.html#card-models--e3-day-split-read">models/e3-day-split-read</a> (declared), <a href="../cards/index.html#card-models--e3-read-w-adopt">models/e3-read-w-adopt</a> (declared), <a href="../cards/index.html#card-models--e3-two-floor">models/e3-two-floor</a> (declared), <a href="../cards/index.html#card-models--e3-unit-decay-xes">models/e3-unit-decay-xes</a> (declared), <a href="../cards/index.html#card-models--forgetting-duolingo">models/forgetting-duolingo</a> (declared), <a href="../cards/index.html#card-models--forgetting-form-maimemo">models/forgetting-form-maimemo</a> (declared), <a href="../cards/index.html#card-models--forgetting-junyi15">models/forgetting-junyi15</a> (declared), <a href="../cards/index.html#card-models--forgetting-timescales">models/forgetting-timescales</a> (declared), <a href="../cards/index.html#card-models--forgetting-uneven">models/forgetting-uneven</a> (declared), <a href="../cards/index.html#card-models--memory-recovery">models/memory-recovery</a> (mentioned), <a href="../cards/index.html#card-models--memory-recovery-junyi15">models/memory-recovery-junyi15</a> (declared), <a href="../cards/index.html#card-models--misconception-carry-long">models/misconception-carry-long</a> (declared), <a href="../cards/index.html#card-models--misremembering">models/misremembering</a> (declared), <a href="../cards/index.html#card-models--multistep-permastore">models/multistep-permastore</a> (declared), <a href="../cards/index.html#card-models--practice-spacing">models/practice-spacing</a> (declared), <a href="../cards/index.html#card-models--practice-spacing-resid">models/practice-spacing-resid</a> (declared), <a href="../cards/index.html#card-models--practice-spacing-xes">models/practice-spacing-xes</a> (declared), <a href="../cards/index.html#card-planning--order-fade">planning/order-fade</a> (declared), <a href="../cards/index.html#card-simulation--gapdrop-adopt">simulation/gapdrop-adopt</a> (declared), <a href="../cards/index.html#card-simulation--gapdrop-longgap">simulation/gapdrop-longgap</a> (declared), <a href="../cards/index.html#card-simulation--m1-error-gap">simulation/m1-error-gap</a> (declared), <a href="../cards/index.html#card-simulation--mechanism-recovery">simulation/mechanism-recovery</a> (declared), <a href="../cards/index.html#card-simulation--mechanism-recovery-pysr">simulation/mechanism-recovery-pysr</a> (declared), <a href="../cards/index.html#card-simulation--mechanism-recovery-resid-bin">simulation/mechanism-recovery-resid-bin</a> (declared), <a href="../cards/index.html#card-simulation--mechanism-recovery-residual">simulation/mechanism-recovery-residual</a> (declared), <a href="../cards/index.html#card-simulation--mechanism-recovery-sr">simulation/mechanism-recovery-sr</a> (declared), <a href="../cards/index.html#card-simulation--w6-memory-screen">simulation/w6-memory-screen</a> (declared), <a href="../cards/index.html#card-models--e3-day-sel">models/e3-day-sel</a> (declared), <a href="../cards/index.html#card-models--e3-general-rate">models/e3-general-rate</a> (declared), <a href="../cards/index.html#card-models--memory-recovery-junyi15-2m">models/memory-recovery-junyi15-2m</a> (declared)</p></details></dd>
+<dt id="g-misconceptions"><code>misconceptions</code>: Misconceptions as intuitive fragments, and conceptual change</dt><dd>
+<p>Fragments cued by components answer trap items when their priority beats the schema&#x27;s cue;</p>
+<p class="meta">Band: certainty rung C1</p>
+<details><summary>Source and cards</summary>
+<p>Source: none recorded</p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id misconceptions).</p>
+<p>Cards: <a href="../cards/index.html#card-models--misconception-carry-long">models/misconception-carry-long</a> (declared), <a href="../cards/index.html#card-models--misremembering">models/misremembering</a> (declared)</p></details></dd>
+<dt id="g-observation-measurement"><code>observation-measurement</code>: observation measurement</dt><dd>
+<p>Observed scores are the response passed through the instrument: item difficulty, a persistent learner x item term, occasion noise on tests and rich-task ratings, multiple-choice guessing and recognition.</p>
+<p class="meta">Band: certainty rung C2</p>
+<details><summary>Source and cards</summary>
+<p>Source: none recorded</p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id observation-measurement).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-option-elimination"><code>option-elimination</code>: Choosing among options by elimination</dt><dd>
+<p>A wrong MC answer on a trap item picks the misconception option with chance 1/3 + 2/3 share of limit (v7e).</p>
+<p class="meta">Band: certainty rung C1</p>
+<details><summary>Source and cards</summary>
+<p>Source: none recorded</p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id option-elimination).</p>
+<p>Cards: <a href="../cards/index.html#card-measurement--ordered-partial-knowledge">measurement/ordered-partial-knowledge</a> (declared)</p></details></dd>
+<dt id="g-parental-help"><code>parental-help</code>: Parental help with homework</dt><dd>
+<p>A parent helps with optional homework with probability rising with home resources;</p>
+<p class="meta">Band: certainty rung C2</p>
+<details><summary>Source and cards</summary>
+<p>Source: none recorded</p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id parental-help).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-peer-help-networks"><code>peer-help-networks</code>: Peers, friendship and help networks</dt><dd>
+<p>Mutual friendships by similarity;</p>
+<p class="meta">Band: certainty rung C1</p>
+<details><summary>Source and cards</summary>
+<p>Source: none recorded</p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id peer-help-networks).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-response-and-within-task-learning"><code>response-and-within-task-learning</code>: response and within task learning</dt><dd>
+<p>One response per attempt from a half-conjunctive, half-compensatory combination of components, difficulty, a learner x item effect, overload and state;</p>
+<p class="meta">Band: certainty rung none</p>
+<details><summary>Source and cards</summary>
+<p>Source: none recorded</p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id response-and-within-task-learning).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-self-concept-comparison"><code>self-concept-comparison</code>: self concept comparison</dt><dd>
+<p>Weekly self-concept follows class- and cohort-referenced standing in the domain and is lowered by better standing in far domains (dimensional comparison, I/E model), producing low cross-domain self-concept correlations despite correlated achievement (P2, DV1, DC rows, BF1/BF2).</p>
+<p class="meta">Band: certainty rung C1</p>
+<details><summary>Source and cards</summary>
+<p>Source: none recorded</p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id self-concept-comparison).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-spacing"><code>spacing</code>: Spacing changes a component&#x27;s half-life</dt><dd>
+<p>A new day&#x27;s first retrieval of a component lengthens its half-life more the less was retained (v7h);</p>
+<p class="meta">Band: certainty rung C0</p>
+<details><summary>Source and cards</summary>
+<p>Source: none recorded</p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id spacing).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-state-estimation"><code>state-estimation</code>: state estimation</dt><dd>
+<p>A learner&#x27;s state is tracked by forecast-observe-update (filtering);</p>
+<p class="meta">Band: certainty rung C1</p>
+<details><summary>Source and cards</summary>
+<p>Source: none recorded</p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id state-estimation).</p>
+<p>Cards: <a href="../cards/index.html#card-measurement--learning-rate-material">measurement/learning-rate-material</a> (declared), <a href="../cards/index.html#card-measurement--transfer-levels-k16">measurement/transfer-levels-k16</a> (declared), <a href="../cards/index.html#card-measurement--transfer-levels-newkc">measurement/transfer-levels-newkc</a> (declared), <a href="../cards/index.html#card-models--e3-bridge06-items">models/e3-bridge06-items</a> (declared), <a href="../cards/index.html#card-models--e3-defaults-rep">models/e3-defaults-rep</a> (declared), <a href="../cards/index.html#card-models--e3-filter-floor-audit">models/e3-filter-floor-audit</a> (declared), <a href="../cards/index.html#card-models--e3-item-pool">models/e3-item-pool</a> (declared), <a href="../cards/index.html#card-models--e3-junyi-calibration">models/e3-junyi-calibration</a> (declared), <a href="../cards/index.html#card-models--e3-junyi-recovery">models/e3-junyi-recovery</a> (declared), <a href="../cards/index.html#card-models--e3-k16-bfix">models/e3-k16-bfix</a> (declared), <a href="../cards/index.html#card-models--e3-k16-bhybrid">models/e3-k16-bhybrid</a> (declared), <a href="../cards/index.html#card-models--e3-k16-bthin">models/e3-k16-bthin</a> (declared), <a href="../cards/index.html#card-models--e3-k16-junyi-exact">models/e3-k16-junyi-exact</a> (declared), <a href="../cards/index.html#card-models--e3-k16-junyi-null">models/e3-k16-junyi-null</a> (declared), <a href="../cards/index.html#card-models--e3-k16-port">models/e3-k16-port</a> (declared), <a href="../cards/index.html#card-models--e3-k16-variants-rep">models/e3-k16-variants-rep</a> (declared), <a href="../cards/index.html#card-models--e3-pool-k16">models/e3-pool-k16</a> (declared), <a href="../cards/index.html#card-models--e3-pool-restricted">models/e3-pool-restricted</a> (declared), <a href="../cards/index.html#card-models--e3-split-calibration">models/e3-split-calibration</a> (declared), <a href="../cards/index.html#card-models--e3-unit-filter">models/e3-unit-filter</a> (declared), <a href="../cards/index.html#card-models--e3-unit-forgetting">models/e3-unit-forgetting</a> (declared), <a href="../cards/index.html#card-models--e3-unit-modw-null">models/e3-unit-modw-null</a> (declared), <a href="../cards/index.html#card-models--e3-unit-nest">models/e3-unit-nest</a> (declared), <a href="../cards/index.html#card-models--k16-nesting-free">models/k16-nesting-free</a> (declared), <a href="../cards/index.html#card-models--state-estimator-benchmark">models/state-estimator-benchmark</a> (mentioned), <a href="../cards/index.html#card-measurement--learning-rate-eedi">measurement/learning-rate-eedi</a> (declared)</p></details></dd>
+<dt id="g-summer-break"><code>summer-break</code>: The summer break</dt><dd>
+<p>A break of SUMMER_DAYS calendar days with no school input;</p>
+<p class="meta">Band: certainty rung C0</p>
+<details><summary>Source and cards</summary>
+<p>Source: none recorded</p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id summer-break).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-task-class-rich-tasks"><code>task-class-rich-tasks</code>: Rich tasks, settings and task-class knowledge</dt><dd>
+<p>A rich task&#x27;s score reads components, the learner&#x27;s familiarity with its setting, task-class knowledge (a chunked schema), overload, state and rater error (v2, v3, S1).</p>
+<p class="meta">Band: certainty rung C1</p>
+<details><summary>Source and cards</summary>
+<p>Source: none recorded</p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id task-class-rich-tasks).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-transfer-span"><code>transfer-span</code>: Transfer span and noticing</dt><dd>
+<p>Beyond the taught context a learner must notice that a component applies;</p>
+<p class="meta">Band: certainty rung C2</p>
+<details><summary>Source and cards</summary>
+<p>Source: none recorded</p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id transfer-span).</p>
+<p>Cards: none yet</p></details></dd>
+<dt id="g-value-achievement"><code>value-achievement</code>: value achievement</dt><dd>
+<p>Maths task value (V8F) takes a direct, between-person achievement input whose weight rises with age (P), so that r(value, maths) sits at the age-9.5 centre (.21, V8E_r_value_pre, R0071), rises with age as the latent reliability-corrected correlation does in TIMSS 2019 (+.020 a year within class), an</p>
+<p class="meta">Band: certainty rung C2</p>
+<details><summary>Source and cards</summary>
+<p>Source: [&#x27;Garon-Carrier et al. (2016), latent CLPM, Quebec Grades 1-4: achievement -&gt; intrinsic value .09 / .14; Table 2 observed concurrent r .11 (G2) -&gt; .22 (G4) (docs/literature/learning-theory/K25-motivation-achievement-coupling.md 1.2 and its addendum; FULL).&#x27;, &#x27;TIMSS 2019 International Database, Grades 4 and 8, 33 countries: within-class latent r(like maths, maths PVs) .253 -&gt; .333, +.020 a year [+.012, +.028]; confidence +.013 (studies/measurement/value-age-trend; FULL).&#x27;, &#x27;Wigfield et al. (1997…</p>
+<p class="meta">From studies/simulation/whole-model/mechanisms.yaml (id value-achievement).</p>
+<p>Cards: none yet</p></details></dd>
+</dl></main></div></body></html>

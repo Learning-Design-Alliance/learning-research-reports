@@ -1,0 +1,377 @@
+{
+ "schema": 1,
+ "search_id": "structure-composition-bridge",
+ "question": "On Bridge 2008-09 half A traced skills, do answers on unseen skill sets read as associative, composable or a switch, on worlds replayed on the corpus layout?",
+ "search_ref": "studies/identifiability/structure-composition-bridge/sc_bridge.py",
+ "posthoc": false,
+ "inputs_matched": null,
+ "candidates": [
+  {
+   "candidate": "W1",
+   "setting": {
+    "basis": "5 spent development seeds on the corpus layout",
+    "expect": "ASSOCIATES"
+   },
+   "call": "FEASIBLE",
+   "label": "ILLUSTRATIVE",
+   "predicted": {
+    "dev_right": "5/5"
+   },
+   "err": {},
+   "invariants_pass": null,
+   "note": "the floor needs every world at 36 of 40 fresh seeds"
+  },
+  {
+   "candidate": "W1t",
+   "setting": {
+    "basis": "5 spent development seeds on the corpus layout",
+    "expect": "ASSOCIATES"
+   },
+   "call": "FEASIBLE",
+   "label": "ILLUSTRATIVE",
+   "predicted": {
+    "dev_right": "5/5"
+   },
+   "err": {},
+   "invariants_pass": null,
+   "note": "the floor needs every world at 36 of 40 fresh seeds"
+  },
+  {
+   "candidate": "W2",
+   "setting": {
+    "basis": "5 spent development seeds on the corpus layout",
+    "expect": "COMPOSES"
+   },
+   "call": "FEASIBLE",
+   "label": "ILLUSTRATIVE",
+   "predicted": {
+    "dev_right": "5/5"
+   },
+   "err": {},
+   "invariants_pass": null,
+   "note": "the floor needs every world at 36 of 40 fresh seeds"
+  },
+  {
+   "candidate": "W3-24",
+   "setting": {
+    "basis": "5 spent development seeds on the corpus layout",
+    "expect": "SWITCHES"
+   },
+   "call": "FEASIBLE",
+   "label": "ILLUSTRATIVE",
+   "predicted": {
+    "dev_right": "5/5"
+   },
+   "err": {},
+   "invariants_pass": null,
+   "note": "the floor needs every world at 36 of 40 fresh seeds"
+  },
+  {
+   "candidate": "W3-32",
+   "setting": {
+    "basis": "5 spent development seeds on the corpus layout",
+    "expect": "SWITCHES"
+   },
+   "call": "FEASIBLE",
+   "label": "ILLUSTRATIVE",
+   "predicted": {
+    "dev_right": "5/5"
+   },
+   "err": {},
+   "invariants_pass": null,
+   "note": "the floor needs every world at 36 of 40 fresh seeds"
+  },
+  {
+   "candidate": "W3-40",
+   "setting": {
+    "basis": "5 spent development seeds on the corpus layout",
+    "expect": "SWITCHES"
+   },
+   "call": "FEASIBLE",
+   "label": "ILLUSTRATIVE",
+   "predicted": {
+    "dev_right": "5/5"
+   },
+   "err": {},
+   "invariants_pass": null,
+   "note": "the floor needs every world at 36 of 40 fresh seeds"
+  },
+  {
+   "candidate": "W4",
+   "setting": {
+    "basis": "5 spent development seeds on the corpus layout",
+    "expect": "ASSOCIATES"
+   },
+   "call": "FEASIBLE",
+   "label": "ILLUSTRATIVE",
+   "predicted": {
+    "dev_right": "5/5"
+   },
+   "err": {},
+   "invariants_pass": null,
+   "note": "the floor needs every world at 36 of 40 fresh seeds"
+  },
+  {
+   "candidate": "W5",
+   "setting": {
+    "basis": "5 spent development seeds on the corpus layout",
+    "expect": "ASSOCIATES"
+   },
+   "call": "FEASIBLE",
+   "label": "ILLUSTRATIVE",
+   "predicted": {
+    "dev_right": "5/5"
+   },
+   "err": {},
+   "invariants_pass": null,
+   "note": "the floor needs every world at 36 of 40 fresh seeds"
+  },
+  {
+   "candidate": "W6",
+   "setting": {
+    "basis": "5 spent development seeds on the corpus layout",
+    "expect": "ASSOCIATES"
+   },
+   "call": "FEASIBLE",
+   "label": "ILLUSTRATIVE",
+   "predicted": {
+    "dev_right": "5/5"
+   },
+   "err": {},
+   "invariants_pass": null,
+   "note": "the floor needs every world at 36 of 40 fresh seeds"
+  },
+  {
+   "candidate": "W7",
+   "setting": {
+    "basis": "5 spent development seeds on the corpus layout",
+    "expect": "NOT COMPOSES OR SWITCHES"
+   },
+   "call": "FEASIBLE",
+   "label": "ILLUSTRATIVE",
+   "predicted": {
+    "dev_right": "5/5"
+   },
+   "err": {},
+   "invariants_pass": null,
+   "note": "the floor needs every world at 36 of 40 fresh seeds"
+  },
+  {
+   "candidate": "W8",
+   "setting": {
+    "basis": "5 spent development seeds on the corpus layout",
+    "expect": "NOT ASSOCIATES"
+   },
+   "call": "FEASIBLE",
+   "label": "ILLUSTRATIVE",
+   "predicted": {
+    "dev_right": "5/5"
+   },
+   "err": {},
+   "invariants_pass": null,
+   "note": "the floor needs every world at 36 of 40 fresh seeds"
+  }
+ ],
+ "flags": [],
+ "invariants": {},
+ "base_readouts": {},
+ "lean": {
+  "dir": null,
+  "claims": {},
+  "lake_build": "not run",
+  "reason": "no Lean toolchain on PATH (optional: the screen runs without it)"
+ },
+ "notes": [
+  "Calls are each world's predicted floor result from the spent development plants on the corpus layout, made before any fresh seed. No outcome of the corpus is read."
+ ],
+ "tiers": {
+  "sympy": {
+   "S1 z = 1, a 3-skill set: dP/dn_c = 0": {
+    "derivative": "0",
+    "pass": true,
+    "label": "SYMBOLIC"
+   },
+   "S2 z = 0, new set: dP/dp_k = 0 for every part": {
+    "derivatives": [
+     "0",
+     "0",
+     "0"
+    ],
+    "pass": true,
+    "label": "SYMBOLIC"
+   },
+   "S3 W8 equals W2 on a seen set (n_c >= 1)": {
+    "residual": "0",
+    "pass": true,
+    "label": "SYMBOLIC"
+   },
+   "S4 W7's trace on a new set falls with each part's difficulty (sign at the origin)": {
+    "derivatives": [
+     "-(-guess - slip + 1)*exp(-a0 + dk1 + dk2 + dk3 - g)/(exp(-a0 + dk1 + dk2 + dk3 - g) + 1)**2",
+     "-(-guess - slip + 1)*exp(-a0 + dk1 + dk2 + dk3 - g)/(exp(-a0 + dk1 + dk2 + dk3 - g) + 1)**2",
+     "-(-guess - slip + 1)*exp(-a0 + dk1 + dk2 + dk3 - g)/(exp(-a0 + dk1 + dk2 + dk3 - g) + 1)**2"
+    ],
+    "pass": true,
+    "label": "SYMBOLIC"
+   }
+  },
+  "hypothesis": {
+   "_sim's P equals the LearnerSim-function reference on 6 random small layouts, every world": {
+    "learnersim": "ede3e70123c231d15bef10d72d94d851b0f3bacb",
+    "max_abs_diff": 2.220446049250313e-16,
+    "pass": true,
+    "label": "CODE-VERIFIED"
+   },
+   "LearnerSim checks/test_composability.py": {
+    "learnersim": "ede3e70123c231d15bef10d72d94d851b0f3bacb",
+    "returncode": 0,
+    "tail": "PASS  OFF  \nPASS  MONO  \nPASS  RANGE  \nPASS  SEEN  \nPASS  INDEP  \nPASS  W1W2  \nPASS  NSTAR  \nPASS  PROBES  \n8/8 invariants hold\n",
+    "pass": true,
+    "label": "CODE-VERIFIED"
+   }
+  },
+  "z3": {
+   "verdict regions": {
+    "COMPOSES and ASSOCIATES never both (PROVED expected)": {
+     "status": "PROVED",
+     "z3": "unsat",
+     "seconds": 0.01,
+     "box": {
+      "S1": [
+       -5,
+       5
+      ],
+      "S1_HI": [
+       -5,
+       5
+      ],
+      "S2_LO": [
+       -5,
+       5
+      ],
+      "S2_HI": [
+       -5,
+       5
+      ]
+     },
+     "assume": [
+      "S1 <= S1_HI",
+      "S2_LO <= S2_HI"
+     ],
+     "claim": "Not(And(And(S1 > 0, S2_LO > -2/5),\n        And(S2_HI < -2/5, S1_HI < 3/10)))",
+     "label": "SOLVER-PROVED"
+    },
+    "COMPOSES reachable (REFUTED expected)": {
+     "status": "REFUTED",
+     "z3": "sat",
+     "seconds": 0.02,
+     "box": {
+      "S1": [
+       -5,
+       5
+      ],
+      "S1_HI": [
+       -5,
+       5
+      ],
+      "S2_LO": [
+       -5,
+       5
+      ],
+      "S2_HI": [
+       -5,
+       5
+      ]
+     },
+     "assume": [
+      "S1 <= S1_HI",
+      "S2_LO <= S2_HI"
+     ],
+     "claim": "Not(And(S1 > 0, S2_LO > -2/5))",
+     "witness": {
+      "S1": 0.4,
+      "S1_HI": 0.4,
+      "S2_LO": 0.0,
+      "S2_HI": 0.0
+     },
+     "label": "SOLVER-PROVED"
+    },
+    "ASSOCIATES reachable (REFUTED expected)": {
+     "status": "REFUTED",
+     "z3": "sat",
+     "seconds": 0.01,
+     "box": {
+      "S1": [
+       -5,
+       5
+      ],
+      "S1_HI": [
+       -5,
+       5
+      ],
+      "S2_LO": [
+       -5,
+       5
+      ],
+      "S2_HI": [
+       -5,
+       5
+      ]
+     },
+     "assume": [
+      "S1 <= S1_HI",
+      "S2_LO <= S2_HI"
+     ],
+     "claim": "Not(And(S2_HI < -2/5, S1_HI < 3/10))",
+     "witness": {
+      "S1": 0.0,
+      "S1_HI": 0.0,
+      "S2_LO": -0.7,
+      "S2_HI": -0.7
+     },
+     "label": "SOLVER-PROVED"
+    },
+    "NOT SEPARATED reachable (REFUTED expected)": {
+     "status": "REFUTED",
+     "z3": "sat",
+     "seconds": 0.01,
+     "box": {
+      "S1": [
+       -5,
+       5
+      ],
+      "S1_HI": [
+       -5,
+       5
+      ],
+      "S2_LO": [
+       -5,
+       5
+      ],
+      "S2_HI": [
+       -5,
+       5
+      ]
+     },
+     "assume": [
+      "S1 <= S1_HI",
+      "S2_LO <= S2_HI"
+     ],
+     "claim": "Or(And(S1 > 0, S2_LO > -2/5),\n   And(S2_HI < -2/5, S1_HI < 3/10))",
+     "witness": {
+      "S1": 0.0,
+      "S1_HI": 0.0,
+      "S2_LO": 0.0,
+      "S2_HI": 0.0
+     },
+     "label": "SOLVER-PROVED"
+    }
+   }
+  }
+ },
+ "written_at": "2026-12-18T04:27:20+00:00",
+ "repo_head": "2b7dd9e9eba819dadb995fda7fef750b094e0dba",
+ "results_read": "spent development plants (seeds 9001-9005) on the corpus layout; no corpus outcome",
+ "calls_sha256": "23a82018eef6914586130f18093d5f3478e5b12533cdeb8b8feb8d4555fc6321",
+ "all_checks_pass": true
+}

@@ -1,0 +1,170 @@
+{
+ "alpha": 0.05,
+ "cells": [
+  {
+   "channel": "LOG",
+   "design": "BASE",
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "ATTN-BOTTLENECK",
+    "ACQ-BOTTLENECK"
+   ]
+  },
+  {
+   "channel": "LOG",
+   "design": "BASE",
+   "label": "EXACT-FINITE",
+   "n_alpha": 941,
+   "tv_exact": "6595281/125000000",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "ATTN-BOTTLENECK+SLIP-A",
+    "ACQ-BOTTLENECK+SLIP-A"
+   ]
+  },
+  {
+   "channel": "DELAYED",
+   "design": "BASE",
+   "label": "EXACT-FINITE",
+   "n_alpha": null,
+   "tv_exact": null,
+   "verdict": "not separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "ATTN-BOTTLENECK",
+    "ACQ-BOTTLENECK"
+   ]
+  },
+  {
+   "channel": "DELAYED",
+   "design": "BASE",
+   "label": "EXACT-FINITE",
+   "n_alpha": 3127,
+   "tv_exact": "2945081997/78125000000",
+   "verdict": "separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "ATTN-BOTTLENECK+SLIP-A",
+    "ACQ-BOTTLENECK+SLIP-A"
+   ]
+  },
+  {
+   "channel": "LOG",
+   "design": "ATTN-SUPPORT",
+   "label": "EXACT-FINITE",
+   "n_alpha": 122,
+   "tv_exact": "23949595593/137312500000",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "ATTN-BOTTLENECK",
+    "ACQ-BOTTLENECK"
+   ]
+  },
+  {
+   "channel": "LOG",
+   "design": "ATTN-SUPPORT",
+   "label": "EXACT-FINITE",
+   "n_alpha": 300,
+   "tv_exact": "107269600977/1098500000000",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "ATTN-BOTTLENECK+SLIP-A",
+    "ACQ-BOTTLENECK+SLIP-A"
+   ]
+  },
+  {
+   "channel": "DELAYED",
+   "design": "ATTN-SUPPORT",
+   "label": "EXACT-FINITE",
+   "n_alpha": 458,
+   "tv_exact": "89326045328751/892531250000000",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "ATTN-BOTTLENECK",
+    "ACQ-BOTTLENECK"
+   ]
+  },
+  {
+   "channel": "DELAYED",
+   "design": "ATTN-SUPPORT",
+   "label": "EXACT-FINITE",
+   "n_alpha": 3359,
+   "tv_exact": "65943156052323/1785062500000000",
+   "verdict": "separable",
+   "verdict_at_n": "not separable at n",
+   "worlds": [
+    "ATTN-BOTTLENECK+SLIP-A",
+    "ACQ-BOTTLENECK+SLIP-A"
+   ]
+  },
+  {
+   "channel": "LOG",
+   "design": "INSTR-SUPPORT",
+   "label": "EXACT-FINITE",
+   "n_alpha": 122,
+   "tv_exact": "23949595593/137312500000",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "ATTN-BOTTLENECK",
+    "ACQ-BOTTLENECK"
+   ]
+  },
+  {
+   "channel": "LOG",
+   "design": "INSTR-SUPPORT",
+   "label": "EXACT-FINITE",
+   "n_alpha": 74,
+   "tv_exact": "1180499221341/5492500000000",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "ATTN-BOTTLENECK+SLIP-A",
+    "ACQ-BOTTLENECK+SLIP-A"
+   ]
+  },
+  {
+   "channel": "DELAYED",
+   "design": "INSTR-SUPPORT",
+   "label": "EXACT-FINITE",
+   "n_alpha": 458,
+   "tv_exact": "89326045328751/892531250000000",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "ATTN-BOTTLENECK",
+    "ACQ-BOTTLENECK"
+   ]
+  },
+  {
+   "channel": "DELAYED",
+   "design": "INSTR-SUPPORT",
+   "label": "EXACT-FINITE",
+   "n_alpha": 246,
+   "tv_exact": "607174358781969/4462656250000000",
+   "verdict": "separable",
+   "verdict_at_n": "separable at n",
+   "worlds": [
+    "ATTN-BOTTLENECK+SLIP-A",
+    "ACQ-BOTTLENECK+SLIP-A"
+   ]
+  }
+ ],
+ "jacobian_rank_base": 1,
+ "jacobian_rank_slip_depends_on_attention": 2,
+ "labels": {
+  "cells": "EXACT-FINITE",
+  "ranks": "SYMBOLIC"
+ },
+ "literature": "bellman-1970 (parameters entering only as a product); LITERATURE.md 5.2 item 2; LearnerSim RivalBacklog I1 (LEAN-PROVED, product vs additive)",
+ "n": 1000,
+ "row": "R3 attention x efficiency"
+}

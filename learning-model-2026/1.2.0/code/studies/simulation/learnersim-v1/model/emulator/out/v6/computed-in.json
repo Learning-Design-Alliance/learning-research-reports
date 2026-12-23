@@ -1,0 +1,1434 @@
+{
+ "rule": "read a target only in configurations that compute it: finite on every centre seed of the configuration and on >= 95% of its design runs (established by the run, out/v5/computed-in.json)",
+ "keys": {
+  "BF1_context": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "BF2_ratio": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "DC1_near": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "DC4_near_minus_far": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "DV1_r_maths_verbal": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "G1R_map": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "G1R_pap": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "G1R_pav": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "G2_share": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "H1_bottom": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "H1_top": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "P13_summer_loss": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "P2-SC": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "P2_self_concept": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "RE1": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "RE2": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "RE4_coef": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "RE4_r": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "S1_harvesters": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "V8E2_r_sc_pre": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "V8E4_PF2_value_direct": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "V8E5_effort_on_value_given_sc": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "V8E6_VS6_within_ar": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "V8E_C2_class_support": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "V8E_ach_to_value": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "V8E_r_P_value_within_a70": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "V8E_r_effort_pre": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "V8E_r_value_beta": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "V8E_r_value_pre": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "V8E_stab_value": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "V8F_EY4_within_r": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "V8F_TE1_r_effort_score": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "V8F_TE3_effort_given_sc": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  },
+  "LB_ratio_k": {
+   "c000": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c001": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c010": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c011": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c100": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c101": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c110": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   },
+   "c111": {
+    "computed": true,
+    "centre_finite": true,
+    "design_finite_share": 1.0
+   }
+  }
+ },
+ "not_computed": {}
+}

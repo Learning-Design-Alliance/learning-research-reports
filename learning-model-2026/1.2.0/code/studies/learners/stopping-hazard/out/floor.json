@@ -1,0 +1,522 @@
+{
+ "assist": {
+  "shape": {
+   "mean_len": 13.39551136127516,
+   "n_learners": 46514,
+   "n_sittings": 433138,
+   "n_attempts": 5802105,
+   "share_sittings_over_8": 0.5523712996781626,
+   "share_sittings_over_24": 0.14060414925497186
+  },
+  "h_after_correct": 0.07280662300758979,
+  "synthetic_mean_len": 13.393789046447091,
+  "worlds": {
+   "RULE": {
+    "gating": true,
+    "expected": "SIMULATOR RULE CONSISTENT",
+    "reads": [
+     {
+      "or": 1.0531986829441822,
+      "ci": [
+       1.0400835961918022,
+       1.0673887689289534
+      ],
+      "verdict": "SIMULATOR RULE CONSISTENT",
+      "informative_learners": 22450,
+      "stops_after_failure_long": 64384,
+      "gamma": {
+       "est": 0.004135032457331255,
+       "ci": [
+        -0.0028373769292153114,
+        0.012196267071752432
+       ],
+       "form": "log OR(t) = gamma * log2(max(t,6)/6), fitted on bin midpoints, inverse-variance weights"
+      }
+     },
+     {
+      "or": 1.0727541404350869,
+      "ci": [
+       1.057973973278181,
+       1.0878009797633872
+      ],
+      "verdict": "SIMULATOR RULE CONSISTENT",
+      "informative_learners": 22580,
+      "stops_after_failure_long": 64134,
+      "gamma": {
+       "est": 0.015006662309334073,
+       "ci": [
+        0.0068584425467804995,
+        0.023266762677416876
+       ],
+       "form": "log OR(t) = gamma * log2(max(t,6)/6), fitted on bin midpoints, inverse-variance weights"
+      }
+     },
+     {
+      "or": 1.0678144646585044,
+      "ci": [
+       1.0539472812467048,
+       1.0829098968022552
+      ],
+      "verdict": "SIMULATOR RULE CONSISTENT",
+      "informative_learners": 22507,
+      "stops_after_failure_long": 64297,
+      "gamma": {
+       "est": 0.00824648996506779,
+       "ci": [
+        0.0004752829290665815,
+        0.01622996937640394
+       ],
+       "form": "log OR(t) = gamma * log2(max(t,6)/6), fitted on bin midpoints, inverse-variance weights"
+      }
+     }
+    ],
+    "pass": true
+   },
+   "RISING": {
+    "gating": true,
+    "expected": "UNDER-PREDICTS LONG-SESSION STOPPING",
+    "reads": [
+     {
+      "or": 1.8474266626303684,
+      "ci": [
+       1.8223626952411154,
+       1.8712875803215965
+      ],
+      "verdict": "UNDER-PREDICTS LONG-SESSION STOPPING",
+      "informative_learners": 24050,
+      "stops_after_failure_long": 83541,
+      "gamma": {
+       "est": 0.3856596200918388,
+       "ci": [
+        0.37711573500562584,
+        0.39398227992724694
+       ],
+       "form": "log OR(t) = gamma * log2(max(t,6)/6), fitted on bin midpoints, inverse-variance weights"
+      }
+     },
+     {
+      "or": 1.8293203795936368,
+      "ci": [
+       1.8049990696000613,
+       1.8530403161395832
+      ],
+      "verdict": "UNDER-PREDICTS LONG-SESSION STOPPING",
+      "informative_learners": 24065,
+      "stops_after_failure_long": 83768,
+      "gamma": {
+       "est": 0.37926357600074656,
+       "ci": [
+        0.3710077201638743,
+        0.3871315106463908
+       ],
+       "form": "log OR(t) = gamma * log2(max(t,6)/6), fitted on bin midpoints, inverse-variance weights"
+      }
+     },
+     {
+      "or": 1.8214463285329185,
+      "ci": [
+       1.7978808671125894,
+       1.8453799092267809
+      ],
+      "verdict": "UNDER-PREDICTS LONG-SESSION STOPPING",
+      "informative_learners": 24064,
+      "stops_after_failure_long": 83523,
+      "gamma": {
+       "est": 0.37893492378477894,
+       "ci": [
+        0.37034379903922116,
+        0.38682047105470957
+       ],
+       "form": "log OR(t) = gamma * log2(max(t,6)/6), fitted on bin midpoints, inverse-variance weights"
+      }
+     }
+    ],
+    "pass": true
+   },
+   "FALLING": {
+    "gating": true,
+    "expected": "OVER-PREDICTS LONG-SESSION STOPPING",
+    "reads": [
+     {
+      "or": 0.6009033566532437,
+      "ci": [
+       0.5914657160090112,
+       0.6093135853920201
+      ],
+      "verdict": "OVER-PREDICTS LONG-SESSION STOPPING",
+      "informative_learners": 20781,
+      "stops_after_failure_long": 46280,
+      "gamma": {
+       "est": -0.3471347566015879,
+       "ci": [
+        -0.3560946466902743,
+        -0.33950507405540714
+       ],
+       "form": "log OR(t) = gamma * log2(max(t,6)/6), fitted on bin midpoints, inverse-variance weights"
+      }
+     },
+     {
+      "or": 0.6058726334914681,
+      "ci": [
+       0.597121609007796,
+       0.6148907863250809
+      ],
+      "verdict": "OVER-PREDICTS LONG-SESSION STOPPING",
+      "informative_learners": 20778,
+      "stops_after_failure_long": 46391,
+      "gamma": {
+       "est": -0.3491601775292695,
+       "ci": [
+        -0.3572590566382464,
+        -0.34102253519847564
+       ],
+       "form": "log OR(t) = gamma * log2(max(t,6)/6), fitted on bin midpoints, inverse-variance weights"
+      }
+     },
+     {
+      "or": 0.6055934004685557,
+      "ci": [
+       0.5960671864610949,
+       0.6151203423837023
+      ],
+      "verdict": "OVER-PREDICTS LONG-SESSION STOPPING",
+      "informative_learners": 21008,
+      "stops_after_failure_long": 46479,
+      "gamma": {
+       "est": -0.34485791944373456,
+       "ci": [
+        -0.3534294437281209,
+        -0.336356436594853
+       ],
+       "form": "log OR(t) = gamma * log2(max(t,6)/6), fitted on bin midpoints, inverse-variance weights"
+      }
+     }
+    ],
+    "pass": true
+   },
+   "STRESS": {
+    "gating": false,
+    "expected": null,
+    "reads": [
+     {
+      "or": 0.8315355619804712,
+      "ci": [
+       0.8202345122084742,
+       0.8434444522634152
+      ],
+      "verdict": "SIMULATOR RULE CONSISTENT",
+      "informative_learners": 23022,
+      "stops_after_failure_long": 61353,
+      "gamma": {
+       "est": -0.1436385332097992,
+       "ci": [
+        -0.1512770961251579,
+        -0.1352163565025821
+       ],
+       "form": "log OR(t) = gamma * log2(max(t,6)/6), fitted on bin midpoints, inverse-variance weights"
+      }
+     },
+     {
+      "or": 0.8238632954647823,
+      "ci": [
+       0.8126015337784369,
+       0.835010770789509
+      ],
+      "verdict": "SIMULATOR RULE CONSISTENT",
+      "informative_learners": 22967,
+      "stops_after_failure_long": 61378,
+      "gamma": {
+       "est": -0.14549707549081384,
+       "ci": [
+        -0.15381428685438975,
+        -0.13795580948672792
+       ],
+       "form": "log OR(t) = gamma * log2(max(t,6)/6), fitted on bin midpoints, inverse-variance weights"
+      }
+     },
+     {
+      "or": 0.8273370164261201,
+      "ci": [
+       0.815578454826766,
+       0.8393506799403143
+      ],
+      "verdict": "SIMULATOR RULE CONSISTENT",
+      "informative_learners": 22853,
+      "stops_after_failure_long": 61518,
+      "gamma": {
+       "est": -0.14515988021792783,
+       "ci": [
+        -0.15351957912711933,
+        -0.13725127887734243
+       ],
+       "form": "log OR(t) = gamma * log2(max(t,6)/6), fitted on bin midpoints, inverse-variance weights"
+      }
+     }
+    ],
+    "pass": null
+   }
+  },
+  "floor_pass": true,
+  "seconds": 49
+ },
+ "ednet": {
+  "shape": {
+   "mean_len": 17.747232200684216,
+   "n_learners": 200000,
+   "n_sittings": 1378803,
+   "n_attempts": 24469937,
+   "share_sittings_over_8": 0.6334291410738154,
+   "share_sittings_over_24": 0.2166088991683366
+  },
+  "h_after_correct": 0.04574260456072169,
+  "synthetic_mean_len": 17.7528254580241,
+  "worlds": {
+   "RULE": {
+    "gating": true,
+    "expected": "SIMULATOR RULE CONSISTENT",
+    "reads": [
+     {
+      "or": 1.0904201669891842,
+      "ci": [
+       1.0823044934314539,
+       1.0986606890156323
+      ],
+      "verdict": "SIMULATOR RULE CONSISTENT",
+      "informative_learners": 74667,
+      "stops_after_failure_long": 337613,
+      "gamma": {
+       "est": 0.002437419314976613,
+       "ci": [
+        -0.0011011479187812492,
+        0.005908934260508251
+       ],
+       "form": "log OR(t) = gamma * log2(max(t,6)/6), fitted on bin midpoints, inverse-variance weights"
+      }
+     },
+     {
+      "or": 1.0820313005189843,
+      "ci": [
+       1.0743318766317076,
+       1.0902873163193267
+      ],
+      "verdict": "SIMULATOR RULE CONSISTENT",
+      "informative_learners": 74386,
+      "stops_after_failure_long": 336859,
+      "gamma": {
+       "est": 0.0016161612628148286,
+       "ci": [
+        -0.0018429345472991824,
+        0.005367097807616157
+       ],
+       "form": "log OR(t) = gamma * log2(max(t,6)/6), fitted on bin midpoints, inverse-variance weights"
+      }
+     },
+     {
+      "or": 1.08118871456,
+      "ci": [
+       1.0724887787050315,
+       1.0894921776382522
+      ],
+      "verdict": "SIMULATOR RULE CONSISTENT",
+      "informative_learners": 74460,
+      "stops_after_failure_long": 338470,
+      "gamma": {
+       "est": -0.0020035895572348087,
+       "ci": [
+        -0.005859463359940087,
+        0.0017698874185442597
+       ],
+       "form": "log OR(t) = gamma * log2(max(t,6)/6), fitted on bin midpoints, inverse-variance weights"
+      }
+     }
+    ],
+    "pass": true
+   },
+   "RISING": {
+    "gating": true,
+    "expected": "UNDER-PREDICTS LONG-SESSION STOPPING",
+    "reads": [
+     {
+      "or": 1.9397996495219205,
+      "ci": [
+       1.9258448017428276,
+       1.953900310858262
+      ],
+      "verdict": "UNDER-PREDICTS LONG-SESSION STOPPING",
+      "informative_learners": 80852,
+      "stops_after_failure_long": 430128,
+      "gamma": {
+       "est": 0.37211083523885413,
+       "ci": [
+        0.36822417852004713,
+        0.37584347027077203
+       ],
+       "form": "log OR(t) = gamma * log2(max(t,6)/6), fitted on bin midpoints, inverse-variance weights"
+      }
+     },
+     {
+      "or": 1.9501881967094654,
+      "ci": [
+       1.9360228044235905,
+       1.9645006649074175
+      ],
+      "verdict": "UNDER-PREDICTS LONG-SESSION STOPPING",
+      "informative_learners": 80544,
+      "stops_after_failure_long": 429574,
+      "gamma": {
+       "est": 0.37429876288903896,
+       "ci": [
+        0.37058133333023846,
+        0.3779139001641794
+       ],
+       "form": "log OR(t) = gamma * log2(max(t,6)/6), fitted on bin midpoints, inverse-variance weights"
+      }
+     },
+     {
+      "or": 1.93666173564906,
+      "ci": [
+       1.9217193685543734,
+       1.9504824884963283
+      ],
+      "verdict": "UNDER-PREDICTS LONG-SESSION STOPPING",
+      "informative_learners": 80530,
+      "stops_after_failure_long": 429031,
+      "gamma": {
+       "est": 0.36897326688875326,
+       "ci": [
+        0.3650349462537703,
+        0.3729212532907389
+       ],
+       "form": "log OR(t) = gamma * log2(max(t,6)/6), fitted on bin midpoints, inverse-variance weights"
+      }
+     }
+    ],
+    "pass": true
+   },
+   "FALLING": {
+    "gating": true,
+    "expected": "OVER-PREDICTS LONG-SESSION STOPPING",
+    "reads": [
+     {
+      "or": 0.5709568979462447,
+      "ci": [
+       0.5656734084384538,
+       0.5758567772093196
+      ],
+      "verdict": "OVER-PREDICTS LONG-SESSION STOPPING",
+      "informative_learners": 66856,
+      "stops_after_failure_long": 241337,
+      "gamma": {
+       "est": -0.3637265208518885,
+       "ci": [
+        -0.3679605189914604,
+        -0.359755288718132
+       ],
+       "form": "log OR(t) = gamma * log2(max(t,6)/6), fitted on bin midpoints, inverse-variance weights"
+      }
+     },
+     {
+      "or": 0.573044999205146,
+      "ci": [
+       0.5679500913157765,
+       0.5778287359656831
+      ],
+      "verdict": "OVER-PREDICTS LONG-SESSION STOPPING",
+      "informative_learners": 67143,
+      "stops_after_failure_long": 241421,
+      "gamma": {
+       "est": -0.3605825802127548,
+       "ci": [
+        -0.36446674901521053,
+        -0.3570558237371275
+       ],
+       "form": "log OR(t) = gamma * log2(max(t,6)/6), fitted on bin midpoints, inverse-variance weights"
+      }
+     },
+     {
+      "or": 0.5722226957492149,
+      "ci": [
+       0.5672357146903785,
+       0.5778305694732875
+      ],
+      "verdict": "OVER-PREDICTS LONG-SESSION STOPPING",
+      "informative_learners": 67490,
+      "stops_after_failure_long": 241281,
+      "gamma": {
+       "est": -0.3627462167793546,
+       "ci": [
+        -0.3666405083980121,
+        -0.3587790241301475
+       ],
+       "form": "log OR(t) = gamma * log2(max(t,6)/6), fitted on bin midpoints, inverse-variance weights"
+      }
+     }
+    ],
+    "pass": true
+   },
+   "STRESS": {
+    "gating": false,
+    "expected": null,
+    "reads": [
+     {
+      "or": 0.8064190576301824,
+      "ci": [
+       0.7997834583838103,
+       0.8134516773907181
+      ],
+      "verdict": "IMPRECISE",
+      "informative_learners": 74199,
+      "stops_after_failure_long": 317272,
+      "gamma": {
+       "est": -0.15970607403718123,
+       "ci": [
+        -0.1632724603869996,
+        -0.15586649364803695
+       ],
+       "form": "log OR(t) = gamma * log2(max(t,6)/6), fitted on bin midpoints, inverse-variance weights"
+      }
+     },
+     {
+      "or": 0.8108591180847452,
+      "ci": [
+       0.8047077626495398,
+       0.8174500361959787
+      ],
+      "verdict": "SIMULATOR RULE CONSISTENT",
+      "informative_learners": 74040,
+      "stops_after_failure_long": 316665,
+      "gamma": {
+       "est": -0.15594059795537943,
+       "ci": [
+        -0.1596785881162851,
+        -0.15205202696368883
+       ],
+       "form": "log OR(t) = gamma * log2(max(t,6)/6), fitted on bin midpoints, inverse-variance weights"
+      }
+     },
+     {
+      "or": 0.809587078197244,
+      "ci": [
+       0.8034729331773337,
+       0.8162239922491905
+      ],
+      "verdict": "SIMULATOR RULE CONSISTENT",
+      "informative_learners": 74133,
+      "stops_after_failure_long": 317276,
+      "gamma": {
+       "est": -0.15785724706410517,
+       "ci": [
+        -0.16150477548776274,
+        -0.15404376094581532
+       ],
+       "form": "log OR(t) = gamma * log2(max(t,6)/6), fitted on bin midpoints, inverse-variance weights"
+      }
+     }
+    ],
+    "pass": null
+   }
+  },
+  "floor_pass": true,
+  "seconds": 236
+ }
+}

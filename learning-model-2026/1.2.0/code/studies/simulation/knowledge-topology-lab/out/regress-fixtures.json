@@ -1,0 +1,516 @@
+{
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "sympy": "1.14.0",
+  "z3": "5.5.0",
+  "float_tol": 1e-08,
+  "bundles": [
+    {
+      "bundle": "pilot01",
+      "source": "docs/notes/knowledge-topology-lab-pilot",
+      "commands": [
+        {
+          "cmd": [
+            "knowledge_topology_lab.py",
+            "--max-n",
+            "5"
+          ],
+          "returncode": 0,
+          "seconds": 35.8,
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "topology_marginals.py"
+          ],
+          "returncode": 0,
+          "seconds": 0.6,
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "topology_playability.py"
+          ],
+          "returncode": 0,
+          "seconds": 0.8,
+          "stderr_tail": ""
+        }
+      ],
+      "outputs": {
+        "knowledge_topology_results.json": {
+          "verdict": "byte-identical"
+        },
+        "topology_marginals_results.json": {
+          "verdict": "byte-identical"
+        },
+        "topology_playability_results.json": {
+          "verdict": "byte-identical"
+        }
+      },
+      "verdict": "PASS",
+      "seconds": 37.2
+    },
+    {
+      "bundle": "pilot02",
+      "source": "docs/notes/knowledge-topology-lab-pilot02",
+      "commands": [
+        {
+          "cmd": [
+            "knowledge_topology_control.py",
+            "--max-n",
+            "5"
+          ],
+          "returncode": 0,
+          "seconds": 6.3,
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "topology_frontier.py"
+          ],
+          "returncode": 0,
+          "seconds": 6.9,
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "topology_frontier_witness.py"
+          ],
+          "returncode": 0,
+          "seconds": 0.7,
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "verify_blind_curriculum.py"
+          ],
+          "returncode": 0,
+          "seconds": 0.4,
+          "stderr_tail": ""
+        }
+      ],
+      "outputs": {
+        "knowledge_topology_control_results.json": {
+          "verdict": "byte-identical"
+        },
+        "topology_frontier_results.json": {
+          "verdict": "byte-identical"
+        },
+        "topology_frontier_witness_results.json": {
+          "verdict": "pass within tolerance",
+          "diffs": [],
+          "n_diffs": 0,
+          "floats_differing": 0,
+          "max_float_diff": 0.0,
+          "tied_argmin_labels": []
+        },
+        "blind_curriculum_results.json": {
+          "verdict": "byte-identical"
+        }
+      },
+      "verdict": "PASS",
+      "not_run": "blind_curriculum.cpp and blind_curriculum_exact5.cpp (C++ searches; verify_blind_curriculum.py checks their committed lengths)",
+      "seconds": 14.4
+    },
+    {
+      "bundle": "pilot03",
+      "source": "docs/notes/knowledge-topology-lab-pilot03",
+      "commands": [
+        {
+          "cmd": [
+            "topology_stochastic.py",
+            "--section",
+            "atlas"
+          ],
+          "returncode": 0,
+          "seconds": 6.0,
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "topology_stochastic.py",
+            "--section",
+            "obs"
+          ],
+          "returncode": 0,
+          "seconds": 6.1,
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "topology_stochastic_extensions.py"
+          ],
+          "returncode": 0,
+          "seconds": 7.0,
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "topology_stochastic_checks.py"
+          ],
+          "returncode": 0,
+          "seconds": 0.9,
+          "stderr_tail": ""
+        }
+      ],
+      "outputs": {
+        "topology_stochastic_atlas_results.json": {
+          "verdict": "pass within tolerance",
+          "diffs": [],
+          "n_diffs": 0,
+          "floats_differing": 459,
+          "max_float_diff": 4.773959005888173e-15,
+          "tied_argmin_labels": [
+            "$.compound[0].max_gain_family: tied-argmax label differs, value gain.max compared",
+            "$.compound[1].max_gain_family: tied-argmax label differs, value gain.max compared",
+            "$.rows[2].worst_oracle_type: tied-argmin label differs, value equal",
+            "$.rows[3].best_oracle_type: tied-argmin label differs, value equal",
+            "$.rows[3].worst_oracle_type: tied-argmin label differs, value equal",
+            "$.rows[5].best_oracle_type: tied-argmin label differs, value equal",
+            "$.rows[5].worst_oracle_type: tied-argmin label differs, value equal",
+            "$.rows[7].best_oracle_type: tied-argmin label differs, value equal"
+          ]
+        },
+        "topology_stochastic_observation_results.json": {
+          "verdict": "pass within tolerance",
+          "diffs": [],
+          "n_diffs": 0,
+          "floats_differing": 1,
+          "max_float_diff": 1.1102230246251565e-16,
+          "tied_argmin_labels": []
+        },
+        "topology_stochastic_extensions_results.json": {
+          "verdict": "pass within tolerance",
+          "diffs": [],
+          "n_diffs": 0,
+          "floats_differing": 24,
+          "max_float_diff": 4.440892098500626e-16,
+          "tied_argmin_labels": []
+        },
+        "topology_stochastic_checks_results.json": {
+          "verdict": "byte-identical"
+        }
+      },
+      "verdict": "PASS",
+      "seconds": 20.0
+    },
+    {
+      "bundle": "pilot04",
+      "source": "docs/notes/knowledge-topology-lab-pilot04",
+      "commands": [
+        {
+          "cmd": [
+            "pilot.py"
+          ],
+          "returncode": 0,
+          "seconds": 1.2,
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "scale.py"
+          ],
+          "returncode": 0,
+          "seconds": 2.5,
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "smt_certify.py"
+          ],
+          "returncode": 0,
+          "seconds": 0.3,
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "general_bound.py"
+          ],
+          "returncode": 0,
+          "seconds": 0.1,
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "noise.py"
+          ],
+          "returncode": 0,
+          "seconds": 1.0,
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "-c",
+            "from atlas import unit_tests; unit_tests()"
+          ],
+          "returncode": 0,
+          "seconds": 0.1,
+          "stderr_tail": ""
+        }
+      ],
+      "outputs": {
+        "results.json": {
+          "verdict": "byte-identical"
+        },
+        "scale_results.json": {
+          "verdict": "byte-identical"
+        },
+        "smt_results.json": {
+          "verdict": "byte-identical"
+        },
+        "general_results.json": {
+          "verdict": "byte-identical"
+        },
+        "noise_results.json": {
+          "verdict": "byte-identical"
+        }
+      },
+      "smt2": {
+        "committed": 10,
+        "identical": 10,
+        "differ_or_missing": [],
+        "z3": "5.5.0"
+      },
+      "verdict": "PASS",
+      "seconds": 5.1
+    },
+    {
+      "bundle": "pilot05",
+      "source": "docs/notes/knowledge-topology-lab-pilot05",
+      "commands": [
+        {
+          "cmd": [
+            "probe.py"
+          ],
+          "returncode": 0,
+          "seconds": 1.7,
+          "stderr_tail": ""
+        }
+      ],
+      "outputs": {
+        "results.json": {
+          "verdict": "byte-identical"
+        }
+      },
+      "verdict": "PASS",
+      "seconds": 1.7
+    },
+    {
+      "bundle": "labs-05-10",
+      "source": "docs/notes/knowledge-topology-lab-labs-05-10",
+      "commands": [
+        {
+          "cmd": [
+            "01_geometry.py"
+          ],
+          "returncode": 0,
+          "seconds": 4.6,
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "01b_curvature.py"
+          ],
+          "returncode": 0,
+          "seconds": 1.1,
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "02_granularity.py"
+          ],
+          "returncode": 0,
+          "seconds": 5.2,
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "03_context.py"
+          ],
+          "returncode": 0,
+          "seconds": 1.1,
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "04_dynamics.py"
+          ],
+          "returncode": 0,
+          "seconds": 1.0,
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "05_uncertainty.py"
+          ],
+          "returncode": 0,
+          "seconds": 3.3,
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "06_verify.py"
+          ],
+          "returncode": 0,
+          "seconds": 0.2,
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "-c",
+            "from atlas import unit_tests; unit_tests()"
+          ],
+          "returncode": 0,
+          "seconds": 0.1,
+          "stderr_tail": ""
+        }
+      ],
+      "outputs": {
+        "01_geometry.json": {
+          "verdict": "byte-identical"
+        },
+        "01b_curvature.json": {
+          "verdict": "byte-identical"
+        },
+        "02_granularity.json": {
+          "verdict": "byte-identical"
+        },
+        "03_context.json": {
+          "verdict": "byte-identical"
+        },
+        "04_dynamics.json": {
+          "verdict": "byte-identical"
+        },
+        "05_uncertainty.json": {
+          "verdict": "byte-identical"
+        },
+        "06_verify.json": {
+          "verdict": "byte-identical"
+        }
+      },
+      "smt2": {
+        "committed": 17,
+        "identical": 17,
+        "differ_or_missing": [],
+        "z3": "5.5.0"
+      },
+      "verdict": "PASS",
+      "seconds": 16.6
+    },
+    {
+      "bundle": "mastery-series",
+      "source": "docs/notes/knowledge-topology-lab-mastery-series",
+      "commands": [
+        {
+          "cmd": [
+            "01_claims.py"
+          ],
+          "returncode": 0,
+          "seconds": 2.5,
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "02_memory.py"
+          ],
+          "returncode": 0,
+          "seconds": 1.6,
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "03_schemas.py"
+          ],
+          "returncode": 0,
+          "seconds": 0.1,
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "04_reversal.py"
+          ],
+          "returncode": 0,
+          "seconds": 0.5,
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "05_agency.py"
+          ],
+          "returncode": 0,
+          "seconds": 0.4,
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "06_equal_budget_geometry.py"
+          ],
+          "returncode": 0,
+          "seconds": 20.8,
+          "stderr_tail": ""
+        },
+        {
+          "cmd": [
+            "07_geometry_identifiability.py"
+          ],
+          "returncode": 0,
+          "seconds": 1.7,
+          "stderr_tail": ""
+        }
+      ],
+      "outputs": {
+        "01_claims.json": {
+          "verdict": "byte-identical"
+        },
+        "02_memory.json": {
+          "verdict": "byte-identical"
+        },
+        "03_schemas.json": {
+          "verdict": "byte-identical"
+        },
+        "04_reversal.json": {
+          "verdict": "byte-identical"
+        },
+        "05_agency.json": {
+          "verdict": "byte-identical"
+        },
+        "06_equal_budget_geometry.json": {
+          "verdict": "pass within tolerance",
+          "diffs": [],
+          "n_diffs": 0,
+          "floats_differing": 0,
+          "max_float_diff": 0.0,
+          "tied_argmin_labels": []
+        },
+        "07_geometry_identifiability.json": {
+          "verdict": "byte-identical"
+        }
+      },
+      "verdict": "PASS",
+      "seconds": 27.6
+    },
+    {
+      "bundle": "scope-followon",
+      "source": "docs/notes/knowledge-topology-lab-scope-followon",
+      "commands": [
+        {
+          "cmd": [
+            "pilot.py"
+          ],
+          "returncode": 0,
+          "seconds": 1.1,
+          "stderr_tail": ""
+        }
+      ],
+      "outputs": {
+        "results.json": {
+          "verdict": "byte-identical"
+        }
+      },
+      "verdict": "PASS",
+      "seconds": 1.1
+    }
+  ],
+  "all_pass": true
+}

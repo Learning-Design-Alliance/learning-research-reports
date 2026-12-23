@@ -1,0 +1,1729 @@
+{
+ "design": "diag/v1_release_base_reread.py docstring (pass rule committed before any run)",
+ "label": "development evidence on spent seeds (R0155)",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "release_base": {
+  "G9": 1,
+  "G9_F1_SESS": 4,
+  "G9_F1_RTRACE": true,
+  "G9_R102": 1,
+  "OCC_SD": 0.32
+ },
+ "fact_fix": 0,
+ "base_seconds_mean": 541.77,
+ "quit_curve_2": {
+  "code": {
+   "consolidate.py": "3723048db2e1c526ed795ad37269f87c5671ae57e6c8dd6e4b082d458577fd7f",
+   "diag/v1_release_base_reread.py": "939ec9952fec7636d6f01be0b732eb64ad086dff23b1f71be56c19a7c450c542",
+   "iafm.py": "6b9b7deac88396a602fb847b81b501d1824cdd95542ea71b6b54af1410bc9d7c",
+   "open_tasks.py": "de81e718fed842df0bf8b998a6991ecb98ca2afb8dca181265497bcffe3338ee",
+   "patterns.py": "fb535af82a75390b73bae805bcd5bdd0d66da4505dc441c62f4705c35a827633",
+   "response.py": "49fee373dbc85e6bebfb5a04025d9fba48349f73e80f240130ed2f5bc4e8f336",
+   "targets.py": "48463573ad3c297f0ccac7eb57c913ee1dcc146f4764e92d74c1d0944b5ba06f",
+   "world.py": "95917e86dde2a3dad64c724eb51a570af485e50b40f952c1e31876f7844af6a4"
+  },
+  "harness_only": [],
+  "P0": {
+   "quit_keys": {
+    "PS1_spin": {
+     "base": 0.17166666666666666,
+     "arm": 0.23266666666666666
+    },
+    "PS2_quit": {
+     "base": 0.22533333333333333,
+     "arm": 0.17483333333333334
+    },
+    "PS2_share": {
+     "base": 0.27704918032786885,
+     "arm": 0.23259423503325943
+    },
+    "quit_day_share": {
+     "base": 0.18038413169133483,
+     "arm": 0.0952654662446234
+    },
+    "V8E4_quit_day_share": {
+     "base": 0.1938183515604161,
+     "arm": 0.10311803018739302
+    },
+    "V8E2_EVC3_value_quit": {
+     "base": -0.21120933631946034,
+     "arm": -0.14714693261255363
+    }
+   },
+   "expresses": true
+  },
+  "verdicts": {
+   "BF1_context": {
+    "role": "tuned",
+    "verdict": "NOT COMPUTABLE",
+    "base_ok": false,
+    "arm_ok": false
+   },
+   "BF2_ratio": {
+    "role": "tuned",
+    "verdict": "NOT COMPUTABLE",
+    "base_ok": false,
+    "arm_ok": false
+   },
+   "DC1_near": {
+    "role": "tuned",
+    "verdict": "NOT COMPUTABLE",
+    "base_ok": false,
+    "arm_ok": false
+   },
+   "DC2_far": {
+    "role": "tuned",
+    "verdict": "NOT COMPUTABLE",
+    "base_ok": false,
+    "arm_ok": false
+   },
+   "DC2_gap": {
+    "role": "tuned",
+    "verdict": "NOT COMPUTABLE",
+    "base_ok": false,
+    "arm_ok": false
+   },
+   "DC3_far_ratio": {
+    "role": "tuned",
+    "verdict": "NOT COMPUTABLE",
+    "base_ok": false,
+    "arm_ok": false
+   },
+   "DC3_near_ratio": {
+    "role": "tuned",
+    "verdict": "NOT COMPUTABLE",
+    "base_ok": false,
+    "arm_ok": false
+   },
+   "DC4_near_minus_far": {
+    "role": "tuned",
+    "verdict": "NOT COMPUTABLE",
+    "base_ok": false,
+    "arm_ok": false
+   },
+   "DV1_r_maths_verbal": {
+    "role": "tuned",
+    "verdict": "NOT COMPUTABLE",
+    "base_ok": false,
+    "arm_ok": false
+   },
+   "G1R_map": {
+    "role": "tuned",
+    "band": [
+     0.05,
+     0.21
+    ],
+    "base": 0.2655826406278069,
+    "base_se": 0.006736140046831701,
+    "arm": 0.26617787710718943,
+    "arm_se": 0.00520363752789753,
+    "change": 0.0005952364793825327,
+    "sign": "+",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": false,
+    "away_from_band": true,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "G1R_pap": {
+    "role": "tuned",
+    "band": [
+     0.02,
+     0.18
+    ],
+    "base": 0.004647968834547024,
+    "base_se": 0.007240162081356112,
+    "arm": 0.007535107085753896,
+    "arm_se": 0.006223389285366542,
+    "change": 0.002887138251206872,
+    "sign": "+",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": true,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "G1R_pav": {
+    "role": "tuned",
+    "band": [
+     -0.22,
+     -0.06
+    ],
+    "base": -0.3639614204634595,
+    "base_se": 0.005628055817916714,
+    "arm": -0.3877204321400736,
+    "arm_se": 0.00557505097652877,
+    "change": -0.02375901167661415,
+    "sign": "-",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": false,
+    "away_from_band": true,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "G2_share": {
+    "role": "tuned",
+    "band": [
+     0.01,
+     0.06
+    ],
+    "base": 0.05760633182461965,
+    "base_se": 0.000857187674227503,
+    "arm": 0.06119079596695228,
+    "arm_se": 0.000878023332319924,
+    "change": 0.0035844641423326343,
+    "sign": "+",
+    "base_in": true,
+    "arm_in": false,
+    "toward_band": false,
+    "away_from_band": true,
+    "fact_engine": false,
+    "flip": true,
+    "edge": false
+   },
+   "H1_bottom": {
+    "role": "tuned",
+    "band": [
+     0.05,
+     0.2
+    ],
+    "base": 0.198352935480002,
+    "base_se": 0.001968416503123573,
+    "arm": 0.18870475475924361,
+    "arm_se": 0.0015769688404015836,
+    "change": -0.009648180720758376,
+    "sign": "-",
+    "base_in": true,
+    "arm_in": true,
+    "toward_band": false,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "H1_top": {
+    "role": "tuned",
+    "band": [
+     0.18,
+     0.4
+    ],
+    "base": 0.29068197819254993,
+    "base_se": 0.0029807417577837453,
+    "arm": 0.2907079018205336,
+    "arm_se": 0.003354691109225769,
+    "change": 2.5923627983648334e-05,
+    "sign": "+",
+    "base_in": true,
+    "arm_in": true,
+    "toward_band": false,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "IL1_d1": {
+    "role": "held-out",
+    "band": [
+     0.51,
+     1.91
+    ],
+    "base": 0.2702868597907092,
+    "base_se": 0.026940807583175682,
+    "arm": 0.26330694808630895,
+    "arm_se": 0.02778513602493129,
+    "change": -0.006979911704400266,
+    "sign": "-",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": false,
+    "away_from_band": true,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "P13_summer_loss": {
+    "role": "tuned",
+    "band": [
+     0.05,
+     0.35
+    ],
+    "base": 0.18131363866926922,
+    "base_se": 0.002588146913644134,
+    "arm": 0.1805802993896075,
+    "arm_se": 0.002963028737834476,
+    "change": -0.00073333927966171,
+    "sign": "-",
+    "base_in": true,
+    "arm_in": true,
+    "toward_band": false,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "P2-SC": {
+    "role": "tuned",
+    "verdict": "NOT COMPUTABLE",
+    "base_ok": false,
+    "arm_ok": false
+   },
+   "P2_self_concept": {
+    "role": "tuned",
+    "band": [
+     -0.05,
+     0.25
+    ],
+    "base": -0.17216962707754538,
+    "base_se": 0.01599794512983595,
+    "arm": -0.15121251662514018,
+    "arm_se": 0.016209215630935622,
+    "change": 0.020957110452405198,
+    "sign": "+",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": true,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "RE1": {
+    "role": "tuned",
+    "verdict": "NOT COMPUTABLE",
+    "base_ok": false,
+    "arm_ok": false
+   },
+   "RE2": {
+    "role": "tuned",
+    "verdict": "NOT COMPUTABLE",
+    "base_ok": false,
+    "arm_ok": false
+   },
+   "RE4_coef": {
+    "role": "tuned",
+    "verdict": "NOT COMPUTABLE",
+    "base_ok": false,
+    "arm_ok": false
+   },
+   "RE4_r": {
+    "role": "tuned",
+    "verdict": "NOT COMPUTABLE",
+    "base_ok": false,
+    "arm_ok": false
+   },
+   "S1_harvesters": {
+    "role": "tuned",
+    "band": [
+     0.01,
+     0.06
+    ],
+    "base": 0.024466666666666668,
+    "base_se": 0.0016983652270475993,
+    "arm": 0.025533333333333335,
+    "arm_se": 0.0015777777777777778,
+    "change": 0.0010666666666666672,
+    "sign": "+",
+    "base_in": true,
+    "arm_in": true,
+    "toward_band": false,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "V8E2_r_sc_pre": {
+    "role": "tuned",
+    "band": [
+     0.27,
+     0.44
+    ],
+    "base": 0.6891705096379629,
+    "base_se": 0.003006468484334878,
+    "arm": 0.6908088192619666,
+    "arm_se": 0.003509034415749109,
+    "change": 0.0016383096240036865,
+    "sign": "+",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": false,
+    "away_from_band": true,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "V8E4_PF2_value_direct": {
+    "role": "tuned",
+    "band": [
+     -0.1,
+     0.06
+    ],
+    "base": 0.08799894972807362,
+    "base_se": 0.007479693599508245,
+    "arm": 0.10385982352364757,
+    "arm_se": 0.003392123300017821,
+    "change": 0.01586087379557395,
+    "sign": "+",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": false,
+    "away_from_band": true,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "V8E5_effort_on_value_given_sc": {
+    "role": "tuned",
+    "band": [
+     0.25,
+     0.45
+    ],
+    "base": 0.29213449448225737,
+    "base_se": 0.012050146506979149,
+    "arm": 0.3127800423461272,
+    "arm_se": 0.012747925435127328,
+    "change": 0.02064554786386985,
+    "sign": "+",
+    "base_in": true,
+    "arm_in": true,
+    "toward_band": false,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "V8E6_VS6_within_ar": {
+    "role": "tuned",
+    "band": [
+     0.17,
+     0.76
+    ],
+    "base": 2.3156724320919424,
+    "base_se": 0.005154547983819924,
+    "arm": 2.3525239950313277,
+    "arm_se": 0.009519409257788363,
+    "change": 0.036851562939385296,
+    "sign": "+",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": false,
+    "away_from_band": true,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "V8E_C2_class_support": {
+    "role": "tuned",
+    "band": [
+     0.16,
+     0.76
+    ],
+    "base": 0.002332826462494872,
+    "base_se": 0.04010321254571441,
+    "arm": 0.007536714114426418,
+    "arm_se": 0.037784736835870296,
+    "change": 0.005203887651931546,
+    "sign": "+",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": true,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "V8E_ach_to_value": {
+    "role": "tuned",
+    "band": [
+     0.09,
+     0.14
+    ],
+    "base": 0.09710326415394036,
+    "base_se": 0.009218634552772926,
+    "arm": 0.08717686429226972,
+    "arm_se": 0.0056040696569542164,
+    "change": -0.00992639986167064,
+    "sign": "-",
+    "base_in": true,
+    "arm_in": false,
+    "toward_band": false,
+    "away_from_band": true,
+    "fact_engine": false,
+    "flip": true,
+    "edge": true
+   },
+   "V8E_r_P_value_within_a70": {
+    "role": "tuned",
+    "band": [
+     0.18,
+     0.29
+    ],
+    "base": 0.23293046943881873,
+    "base_se": 0.007337854853807625,
+    "arm": 0.24160073746443872,
+    "arm_se": 0.007545557566741102,
+    "change": 0.008670268025619987,
+    "sign": "+",
+    "base_in": true,
+    "arm_in": true,
+    "toward_band": false,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "V8E_r_effort_pre": {
+    "role": "tuned",
+    "band": [
+     0.25,
+     0.35
+    ],
+    "base": 0.5583818104605962,
+    "base_se": 0.004785623119858028,
+    "arm": 0.5703302308454764,
+    "arm_se": 0.004988200052330137,
+    "change": 0.011948420384880198,
+    "sign": "+",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": false,
+    "away_from_band": true,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "V8E_r_value_beta": {
+    "role": "tuned",
+    "band": [
+     0.59,
+     0.85
+    ],
+    "base": 0.9446410274043924,
+    "base_se": 0.0014124669387573052,
+    "arm": 0.9465668953949649,
+    "arm_se": 0.0013368235827705196,
+    "change": 0.001925867990572483,
+    "sign": "+",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": false,
+    "away_from_band": true,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "V8E_r_value_pre": {
+    "role": "tuned",
+    "band": [
+     0.168,
+     0.271
+    ],
+    "base": 0.7042627043928794,
+    "base_se": 0.004143769031013637,
+    "arm": 0.7110937256317291,
+    "arm_se": 0.003930518695906034,
+    "change": 0.0068310212388497105,
+    "sign": "+",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": false,
+    "away_from_band": true,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "V8E_stab_value": {
+    "role": "tuned",
+    "band": [
+     0.43,
+     0.8
+    ],
+    "base": 0.9114384135033063,
+    "base_se": 0.002531060423476432,
+    "arm": 0.91553011781343,
+    "arm_se": 0.002253559749522909,
+    "change": 0.004091704310123623,
+    "sign": "+",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": false,
+    "away_from_band": true,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "V8F_EY4_within_r": {
+    "role": "tuned",
+    "band": [
+     0.33,
+     0.77
+    ],
+    "base": 0.6893299136407748,
+    "base_se": 0.0036724297382570406,
+    "arm": 0.7021724148822941,
+    "arm_se": 0.005027718065389134,
+    "change": 0.01284250124151931,
+    "sign": "+",
+    "base_in": true,
+    "arm_in": true,
+    "toward_band": false,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "V8F_TE1_r_effort_score": {
+    "role": "tuned",
+    "band": [
+     0.05,
+     0.3
+    ],
+    "base": 0.7461256634326168,
+    "base_se": 0.003939465716903177,
+    "arm": 0.7524566713273912,
+    "arm_se": 0.004479263993643783,
+    "change": 0.006331007894774476,
+    "sign": "+",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": false,
+    "away_from_band": true,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "V8F_TE3_effort_given_sc": {
+    "role": "tuned",
+    "band": [
+     0.015,
+     0.21
+    ],
+    "base": 0.5264955971516502,
+    "base_se": 0.006886138524846663,
+    "arm": 0.5408323898295386,
+    "arm_se": 0.005861848334488354,
+    "change": 0.014336792677888455,
+    "sign": "+",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": false,
+    "away_from_band": true,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   }
+  },
+  "target_harms": [
+   "G2_share",
+   "V8E_ach_to_value"
+  ],
+  "target_gains": [],
+  "flips": {
+   "G2_share": {
+    "role": "tuned",
+    "band": [
+     0.01,
+     0.06
+    ],
+    "base": 0.05760633182461965,
+    "arm": 0.06119079596695228,
+    "change": 0.0035844641423326343,
+    "sign": "+",
+    "toward_band": false,
+    "away_from_band": true,
+    "edge": false,
+    "fact_engine": false,
+    "kind": "HARM (IN -> OUT)"
+   },
+   "V8E_ach_to_value": {
+    "role": "tuned",
+    "band": [
+     0.09,
+     0.14
+    ],
+    "base": 0.09710326415394036,
+    "arm": 0.08717686429226972,
+    "change": -0.00992639986167064,
+    "sign": "-",
+    "toward_band": false,
+    "away_from_band": true,
+    "edge": true,
+    "fact_engine": false,
+    "kind": "HARM (IN -> OUT)"
+   }
+  },
+  "not_computable": [
+   "BF1_context",
+   "BF2_ratio",
+   "DC1_near",
+   "DC2_far",
+   "DC2_gap",
+   "DC3_far_ratio",
+   "DC3_near_ratio",
+   "DC4_near_minus_far",
+   "DV1_r_maths_verbal",
+   "P2-SC",
+   "RE1",
+   "RE2",
+   "RE4_coef",
+   "RE4_r"
+  ],
+  "edge_flips": [
+   "V8E_ach_to_value"
+  ],
+  "moved_3sd": {
+   "C4S_bottom": {
+    "role": "diagnostic",
+    "z_base_sd": -4.3502443284598735,
+    "base": 0.3821347324867014,
+    "arm": 0.31780646228501364,
+    "sign": "-",
+    "fact_engine": false
+   },
+   "C4S_bottom_h0": {
+    "role": "unregistered",
+    "z_base_sd": -4.247798187968861,
+    "base": 0.26971444915429404,
+    "arm": 0.18667341141299013,
+    "sign": "-",
+    "fact_engine": false
+   },
+   "C4S_gap": {
+    "role": "diagnostic",
+    "z_base_sd": 3.0641349665974857,
+    "base": 0.23892966005634797,
+    "arm": 0.31217273580988275,
+    "sign": "+",
+    "fact_engine": false
+   },
+   "C4S_gap_h0": {
+    "role": "unregistered",
+    "z_base_sd": 3.0399712272013515,
+    "base": 0.2388318437437124,
+    "arm": 0.3107943663555869,
+    "sign": "+",
+    "fact_engine": false
+   },
+   "C4t_bottom": {
+    "role": "unregistered",
+    "z_base_sd": -3.6622178408775707,
+    "base": 0.35946992438016345,
+    "arm": 0.32035377367165846,
+    "sign": "-",
+    "fact_engine": false
+   },
+   "H1_unfollowed_1101b": {
+    "role": "unregistered",
+    "z_base_sd": -3.5301417324081936,
+    "base": 0.7507776969803039,
+    "arm": 0.7318738061802673,
+    "sign": "-",
+    "fact_engine": false
+   },
+   "P11_between": {
+    "role": "unregistered",
+    "z_base_sd": -12.014597478015691,
+    "base": 0.010297303929377041,
+    "arm": -0.0406785822370562,
+    "sign": "-",
+    "fact_engine": false
+   },
+   "P11_within": {
+    "role": "unregistered",
+    "z_base_sd": -13.313204891450088,
+    "base": 0.0007898484382715301,
+    "arm": -0.008828814551419813,
+    "sign": "-",
+    "fact_engine": false
+   },
+   "P5_item_pairs": {
+    "role": "unregistered",
+    "z_base_sd": 11.91491169507791,
+    "base": 2632362.8,
+    "arm": 2807233.2,
+    "sign": "+",
+    "fact_engine": false
+   },
+   "PS1_spin": {
+    "role": "diagnostic",
+    "z_base_sd": 3.234839867378004,
+    "base": 0.17965,
+    "arm": 0.22856666666666667,
+    "sign": "+",
+    "fact_engine": false
+   },
+   "V8E4_PE1_value_quit_or": {
+    "role": "unregistered",
+    "z_base_sd": 5.201683422847772,
+    "base": 0.6573798196847089,
+    "arm": 0.7781516637778844,
+    "sign": "+",
+    "fact_engine": false
+   },
+   "V8E4_PE2_sc_quit_or": {
+    "role": "unregistered",
+    "z_base_sd": 6.219710427959045,
+    "base": 0.619138219946064,
+    "arm": 0.7722610661463003,
+    "sign": "+",
+    "fact_engine": false
+   },
+   "V8E4_quit_day_share": {
+    "role": "unregistered",
+    "z_base_sd": -8.590978685490033,
+    "base": 0.20616017547800788,
+    "arm": 0.1033162572648831,
+    "sign": "-",
+    "fact_engine": false
+   },
+   "V8E_value_mean": {
+    "role": "unregistered",
+    "z_base_sd": -3.457509870442202,
+    "base": -0.4103258509444494,
+    "arm": -0.45644064993909944,
+    "sign": "-",
+    "fact_engine": false
+   },
+   "quit_day_share": {
+    "role": "unregistered",
+    "z_base_sd": -11.687973169435516,
+    "base": 0.18331314312451885,
+    "arm": 0.09430873274985656,
+    "sign": "-",
+    "fact_engine": false
+   }
+  },
+  "n_in_both": 33,
+  "known_answers": {
+   "harms": [],
+   "gains": [
+    "B2",
+    "B6_novice"
+   ],
+   "other_changes": {
+    "B4": {
+     "base": "PASS",
+     "arm": "PASS",
+     "base_sign": "-",
+     "arm_sign": "0"
+    }
+   },
+   "fact_engine_contrasts": [
+    "B9"
+   ],
+   "fact_engine_designs": [
+    "B9"
+   ],
+   "rows": {
+    "B1": {
+     "head_verdict": "PASS",
+     "edit_verdict": "PASS",
+     "head_sign": "+",
+     "edit_sign": "+",
+     "head_g": 0.12695166567483013,
+     "edit_g": 0.15267572980838368,
+     "change_D": {
+      "mean": 0.004606249999999992,
+      "se": 0.002388031681636578,
+      "k": 2.0,
+      "sign": "0",
+      "n": 10
+     },
+     "identical": false
+    },
+    "B1_0d": {
+     "head_verdict": "PASS",
+     "edit_verdict": "PASS",
+     "head_sign": "-",
+     "edit_sign": "-",
+     "head_g": -0.3011183491090727,
+     "edit_g": -0.28859575157875633,
+     "change_D": {
+      "mean": 0.0017875000000000085,
+      "se": 0.001674569803793729,
+      "k": 2.0,
+      "sign": "0",
+      "n": 10
+     },
+     "identical": false
+    },
+    "B2": {
+     "head_verdict": "FAIL (no effect)",
+     "edit_verdict": "PASS",
+     "head_sign": "0",
+     "edit_sign": "+",
+     "head_g": 0.012382951787906726,
+     "edit_g": 0.01304952016034401,
+     "change_D": {
+      "mean": 0.00041875000000000386,
+      "se": 0.0016390961792165316,
+      "k": 2.0,
+      "sign": "0",
+      "n": 10
+     },
+     "identical": false
+    },
+    "B3": {
+     "head_verdict": "PASS",
+     "edit_verdict": "PASS",
+     "head_sign": "+",
+     "edit_sign": "+",
+     "head_g": 0.07765258225550017,
+     "edit_g": 0.07108777284905875,
+     "change_D": {
+      "mean": -0.0010999999999999899,
+      "se": 0.002563773396339429,
+      "k": 2.0,
+      "sign": "0",
+      "n": 10
+     },
+     "identical": false
+    },
+    "B4": {
+     "head_verdict": "PASS",
+     "edit_verdict": "PASS",
+     "head_sign": "-",
+     "edit_sign": "0",
+     "head_g": -0.013048739328091707,
+     "edit_g": 0.010594282939710885,
+     "change_D": {
+      "mean": 0.005068749999999986,
+      "se": 0.0016565696756483794,
+      "k": 2.0,
+      "sign": "+",
+      "n": 10
+     },
+     "identical": false
+    },
+    "B5": {
+     "head_verdict": "PASS",
+     "edit_verdict": "PASS",
+     "head_sign": "+",
+     "edit_sign": "+",
+     "head_g": 0.11247494988060203,
+     "edit_g": 0.14077196554297705,
+     "change_D": {
+      "mean": 0.005574999999999983,
+      "se": 0.0028115245221923472,
+      "k": 2.0,
+      "sign": "0",
+      "n": 10
+     },
+     "identical": false
+    },
+    "B6_novice": {
+     "head_verdict": "FAIL (no effect)",
+     "edit_verdict": "PASS",
+     "head_sign": "0",
+     "edit_sign": "+",
+     "head_g": 0.043387590434134406,
+     "edit_g": 0.027887619447828922,
+     "change_D": {
+      "mean": -0.000671641791044774,
+      "se": 0.00211957961798707,
+      "k": 2.0,
+      "sign": "0",
+      "n": 10
+     },
+     "identical": false
+    },
+    "B6_reversal": {
+     "head_verdict": "PASS",
+     "edit_verdict": "PASS",
+     "head_sign": "-",
+     "edit_sign": "-",
+     "head_g": -0.3225304086474844,
+     "edit_g": -0.3650632581139589,
+     "change_D": {
+      "mean": -0.004008809336774778,
+      "se": 0.003374124552387176,
+      "k": 2.0,
+      "sign": "0",
+      "n": 10
+     },
+     "identical": false
+    },
+    "B7": {
+     "head_verdict": "PASS",
+     "edit_verdict": "PASS",
+     "head_sign": "+",
+     "edit_sign": "+",
+     "head_g": 0.10046026338940794,
+     "edit_g": 0.09401756062057183,
+     "change_D": {
+      "mean": -0.000693750000000004,
+      "se": 0.0026335418232339165,
+      "k": 2.0,
+      "sign": "0",
+      "n": 10
+     },
+     "identical": false
+    },
+    "B8": {
+     "head_verdict": "PASS",
+     "edit_verdict": "PASS",
+     "head_sign": "-",
+     "edit_sign": "-",
+     "head_g": -0.03612019180312666,
+     "edit_g": -0.05341111643063101,
+     "change_D": {
+      "mean": -0.0031312500000000103,
+      "se": 0.002797280580462619,
+      "k": 2.0,
+      "sign": "0",
+      "n": 10
+     },
+     "identical": false
+    },
+    "B9": {
+     "head_verdict": null,
+     "edit_verdict": null,
+     "head_sign": null,
+     "edit_sign": null,
+     "head_g": null,
+     "edit_g": null,
+     "change_D": null,
+     "identical": null
+    }
+   }
+  },
+  "design_advice": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+   ],
+   "harness": {
+    "evaluate.R58_DESIGN_FIX": true
+   },
+   "fact_engine": [],
+   "floor": {
+    "F0_null": true,
+    "F2_plant_R55": {
+     "E6_change": {
+      "mean": 0.005476562499999997,
+      "se": 0.002120759210496627,
+      "k": 3.0,
+      "sign": "0",
+      "n": 8
+     },
+     "unmoved_bit_identical": {
+      "E1": true,
+      "E2": true,
+      "E3": true,
+      "E9": true
+     },
+     "pass": false
+    },
+    "F3_resolution": {
+     "E2": {
+      "null_label_ok": true,
+      "planted_I3_lo": 0.034977366629340964,
+      "power": 1.0,
+      "pass": true
+     },
+     "E6": {
+      "null_label_ok": true,
+      "planted_I3_lo": 0.041200125101226476,
+      "power": 1.0,
+      "pass": true
+     },
+     "E7": {
+      "null_label_ok": true,
+      "planted_I3_lo": 0.02448068115824719,
+      "power": 0.9995,
+      "pass": true
+     },
+     "E9": {
+      "null_label_ok": true,
+      "planted_I3_lo": 0.03066210525833174,
+      "power": 1.0,
+      "pass": true
+     }
+    },
+    "F4_switch_takes": {
+     "E4_differs_every_seed": true,
+     "E4_base": 0.2560483870967742,
+     "E4_arm": 0.3755645161290322
+    }
+   },
+   "verdict": "FLOOR FAIL: NOT READ"
+  },
+  "decision": "BRING TO DAVID"
+ },
+ "fam_half_x_1": {
+  "code_equal_to_arm1": true,
+  "harness_only": [],
+  "P0": {
+   "named": {
+    "LB_ratio": {
+     "base": 1.745472082306291,
+     "arm": 1.7539548790432182
+    },
+    "H1_bottom": {
+     "base": 0.19614223527661392,
+     "arm": 0.19939130636805055
+    },
+    "G3_value": {
+     "base": -0.34575337530717604,
+     "arm": -0.38237094133253646
+    }
+   },
+   "expresses": true
+  },
+  "verdicts": {
+   "BF1_context": {
+    "role": "tuned",
+    "verdict": "NOT COMPUTABLE",
+    "base_ok": false,
+    "arm_ok": false
+   },
+   "BF2_ratio": {
+    "role": "tuned",
+    "verdict": "NOT COMPUTABLE",
+    "base_ok": false,
+    "arm_ok": false
+   },
+   "DC1_near": {
+    "role": "tuned",
+    "verdict": "NOT COMPUTABLE",
+    "base_ok": false,
+    "arm_ok": false
+   },
+   "DC2_far": {
+    "role": "tuned",
+    "verdict": "NOT COMPUTABLE",
+    "base_ok": false,
+    "arm_ok": false
+   },
+   "DC2_gap": {
+    "role": "tuned",
+    "verdict": "NOT COMPUTABLE",
+    "base_ok": false,
+    "arm_ok": false
+   },
+   "DC3_far_ratio": {
+    "role": "tuned",
+    "verdict": "NOT COMPUTABLE",
+    "base_ok": false,
+    "arm_ok": false
+   },
+   "DC3_near_ratio": {
+    "role": "tuned",
+    "verdict": "NOT COMPUTABLE",
+    "base_ok": false,
+    "arm_ok": false
+   },
+   "DC4_near_minus_far": {
+    "role": "tuned",
+    "verdict": "NOT COMPUTABLE",
+    "base_ok": false,
+    "arm_ok": false
+   },
+   "DV1_r_maths_verbal": {
+    "role": "tuned",
+    "verdict": "NOT COMPUTABLE",
+    "base_ok": false,
+    "arm_ok": false
+   },
+   "G1R_map": {
+    "role": "tuned",
+    "band": [
+     0.05,
+     0.21
+    ],
+    "base": 0.2655826406278069,
+    "base_se": 0.006736140046831701,
+    "arm": 0.2680078909486672,
+    "arm_se": 0.004470914400626244,
+    "change": 0.002425250320860328,
+    "sign": "+",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": false,
+    "away_from_band": true,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "G1R_pap": {
+    "role": "tuned",
+    "band": [
+     0.02,
+     0.18
+    ],
+    "base": 0.004647968834547024,
+    "base_se": 0.007240162081356112,
+    "arm": 0.010803044720090724,
+    "arm_se": 0.006642017182773594,
+    "change": 0.0061550758855437,
+    "sign": "+",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": true,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "G1R_pav": {
+    "role": "tuned",
+    "band": [
+     -0.22,
+     -0.06
+    ],
+    "base": -0.3639614204634595,
+    "base_se": 0.005628055817916714,
+    "arm": -0.3569270585561373,
+    "arm_se": 0.006307323338618161,
+    "change": 0.007034361907322151,
+    "sign": "+",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": true,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "G2_share": {
+    "role": "tuned",
+    "band": [
+     0.01,
+     0.06
+    ],
+    "base": 0.05760633182461965,
+    "base_se": 0.000857187674227503,
+    "arm": 0.05791805093497275,
+    "arm_se": 0.0008298466392040825,
+    "change": 0.0003117191103531036,
+    "sign": "+",
+    "base_in": true,
+    "arm_in": true,
+    "toward_band": false,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "H1_bottom": {
+    "role": "tuned",
+    "band": [
+     0.05,
+     0.2
+    ],
+    "base": 0.198352935480002,
+    "base_se": 0.001968416503123573,
+    "arm": 0.20033411007159252,
+    "arm_se": 0.0015590971139654323,
+    "change": 0.0019811745915905288,
+    "sign": "+",
+    "base_in": true,
+    "arm_in": false,
+    "toward_band": false,
+    "away_from_band": true,
+    "fact_engine": false,
+    "flip": true,
+    "edge": true
+   },
+   "H1_top": {
+    "role": "tuned",
+    "band": [
+     0.18,
+     0.4
+    ],
+    "base": 0.29068197819254993,
+    "base_se": 0.0029807417577837453,
+    "arm": 0.29084170380476143,
+    "arm_se": 0.002516956701163699,
+    "change": 0.00015972561221150317,
+    "sign": "+",
+    "base_in": true,
+    "arm_in": true,
+    "toward_band": false,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "IL1_d1": {
+    "role": "held-out",
+    "band": [
+     0.51,
+     1.91
+    ],
+    "base": 0.2702868597907092,
+    "base_se": 0.026940807583175682,
+    "arm": 0.2779218589990244,
+    "arm_se": 0.030942598053825886,
+    "change": 0.007634999208315174,
+    "sign": "+",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": true,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "P13_summer_loss": {
+    "role": "tuned",
+    "band": [
+     0.05,
+     0.35
+    ],
+    "base": 0.18131363866926922,
+    "base_se": 0.002588146913644134,
+    "arm": 0.18264209004807688,
+    "arm_se": 0.0029851867456610194,
+    "change": 0.0013284513788076602,
+    "sign": "+",
+    "base_in": true,
+    "arm_in": true,
+    "toward_band": false,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "P2-SC": {
+    "role": "tuned",
+    "verdict": "NOT COMPUTABLE",
+    "base_ok": false,
+    "arm_ok": false
+   },
+   "P2_self_concept": {
+    "role": "tuned",
+    "band": [
+     -0.05,
+     0.25
+    ],
+    "base": -0.17216962707754538,
+    "base_se": 0.01599794512983595,
+    "arm": -0.159296997389357,
+    "arm_se": 0.014842495903133046,
+    "change": 0.012872629688188392,
+    "sign": "+",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": true,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "RE1": {
+    "role": "tuned",
+    "verdict": "NOT COMPUTABLE",
+    "base_ok": false,
+    "arm_ok": false
+   },
+   "RE2": {
+    "role": "tuned",
+    "verdict": "NOT COMPUTABLE",
+    "base_ok": false,
+    "arm_ok": false
+   },
+   "RE4_coef": {
+    "role": "tuned",
+    "verdict": "NOT COMPUTABLE",
+    "base_ok": false,
+    "arm_ok": false
+   },
+   "RE4_r": {
+    "role": "tuned",
+    "verdict": "NOT COMPUTABLE",
+    "base_ok": false,
+    "arm_ok": false
+   },
+   "S1_harvesters": {
+    "role": "tuned",
+    "band": [
+     0.01,
+     0.06
+    ],
+    "base": 0.024466666666666668,
+    "base_se": 0.0016983652270475993,
+    "arm": 0.025066666666666664,
+    "arm_se": 0.0014374188114485535,
+    "change": 0.0005999999999999964,
+    "sign": "+",
+    "base_in": true,
+    "arm_in": true,
+    "toward_band": false,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "V8E2_r_sc_pre": {
+    "role": "tuned",
+    "band": [
+     0.27,
+     0.44
+    ],
+    "base": 0.6891705096379629,
+    "base_se": 0.003006468484334878,
+    "arm": 0.6853303298861613,
+    "arm_se": 0.003522539163475821,
+    "change": -0.00384017975180162,
+    "sign": "-",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": true,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "V8E4_PF2_value_direct": {
+    "role": "tuned",
+    "band": [
+     -0.1,
+     0.06
+    ],
+    "base": 0.08799894972807362,
+    "base_se": 0.007479693599508245,
+    "arm": 0.09937257724961492,
+    "arm_se": 0.008760873480955198,
+    "change": 0.011373627521541294,
+    "sign": "+",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": false,
+    "away_from_band": true,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "V8E5_effort_on_value_given_sc": {
+    "role": "tuned",
+    "band": [
+     0.25,
+     0.45
+    ],
+    "base": 0.29213449448225737,
+    "base_se": 0.012050146506979149,
+    "arm": 0.3030061771110728,
+    "arm_se": 0.012977204856605952,
+    "change": 0.010871682628815438,
+    "sign": "+",
+    "base_in": true,
+    "arm_in": true,
+    "toward_band": false,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "V8E6_VS6_within_ar": {
+    "role": "tuned",
+    "band": [
+     0.17,
+     0.76
+    ],
+    "base": 2.3156724320919424,
+    "base_se": 0.005154547983819924,
+    "arm": 2.3114890578272127,
+    "arm_se": 0.00963520409185376,
+    "change": -0.0041833742647297,
+    "sign": "-",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": true,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "V8E_C2_class_support": {
+    "role": "tuned",
+    "band": [
+     0.16,
+     0.76
+    ],
+    "base": 0.002332826462494872,
+    "base_se": 0.04010321254571441,
+    "arm": 0.000122635830413384,
+    "arm_se": 0.03789592980252255,
+    "change": -0.0022101906320814877,
+    "sign": "-",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": false,
+    "away_from_band": true,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "V8E_ach_to_value": {
+    "role": "tuned",
+    "band": [
+     0.09,
+     0.14
+    ],
+    "base": 0.09710326415394036,
+    "base_se": 0.009218634552772926,
+    "arm": 0.09245647332624236,
+    "arm_se": 0.008249427314761635,
+    "change": -0.004646790827697991,
+    "sign": "-",
+    "base_in": true,
+    "arm_in": true,
+    "toward_band": false,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "V8E_r_P_value_within_a70": {
+    "role": "tuned",
+    "band": [
+     0.18,
+     0.29
+    ],
+    "base": 0.23293046943881873,
+    "base_se": 0.007337854853807625,
+    "arm": 0.23161799727373727,
+    "arm_se": 0.0074753416701215485,
+    "change": -0.0013124721650814575,
+    "sign": "-",
+    "base_in": true,
+    "arm_in": true,
+    "toward_band": false,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "V8E_r_effort_pre": {
+    "role": "tuned",
+    "band": [
+     0.25,
+     0.35
+    ],
+    "base": 0.5583818104605962,
+    "base_se": 0.004785623119858028,
+    "arm": 0.5541767122294657,
+    "arm_se": 0.003920230798211994,
+    "change": -0.004205098231130466,
+    "sign": "-",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": true,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "V8E_r_value_beta": {
+    "role": "tuned",
+    "band": [
+     0.59,
+     0.85
+    ],
+    "base": 0.9446410274043924,
+    "base_se": 0.0014124669387573052,
+    "arm": 0.9443177942730026,
+    "arm_se": 0.0013208004586050353,
+    "change": -0.0003232331313898218,
+    "sign": "-",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": true,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "V8E_r_value_pre": {
+    "role": "tuned",
+    "band": [
+     0.168,
+     0.271
+    ],
+    "base": 0.7042627043928794,
+    "base_se": 0.004143769031013637,
+    "arm": 0.7026300861565351,
+    "arm_se": 0.004890463113131859,
+    "change": -0.0016326182363443076,
+    "sign": "-",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": true,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "V8E_stab_value": {
+    "role": "tuned",
+    "band": [
+     0.43,
+     0.8
+    ],
+    "base": 0.9114384135033063,
+    "base_se": 0.002531060423476432,
+    "arm": 0.9112993220488651,
+    "arm_se": 0.00153126750746542,
+    "change": -0.0001390914544412425,
+    "sign": "-",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": true,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "V8F_EY4_within_r": {
+    "role": "tuned",
+    "band": [
+     0.33,
+     0.77
+    ],
+    "base": 0.6893299136407748,
+    "base_se": 0.0036724297382570406,
+    "arm": 0.686929000376335,
+    "arm_se": 0.003260274780898609,
+    "change": -0.002400913264439808,
+    "sign": "-",
+    "base_in": true,
+    "arm_in": true,
+    "toward_band": false,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "V8F_TE1_r_effort_score": {
+    "role": "tuned",
+    "band": [
+     0.05,
+     0.3
+    ],
+    "base": 0.7461256634326168,
+    "base_se": 0.003939465716903177,
+    "arm": 0.7438460283754011,
+    "arm_se": 0.00290544776762491,
+    "change": -0.002279635057215623,
+    "sign": "-",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": true,
+    "away_from_band": false,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   },
+   "V8F_TE3_effort_given_sc": {
+    "role": "tuned",
+    "band": [
+     0.015,
+     0.21
+    ],
+    "base": 0.5264955971516502,
+    "base_se": 0.006886138524846663,
+    "arm": 0.5287230662900613,
+    "arm_se": 0.006422734651531069,
+    "change": 0.002227469138411098,
+    "sign": "+",
+    "base_in": false,
+    "arm_in": false,
+    "toward_band": false,
+    "away_from_band": true,
+    "fact_engine": false,
+    "flip": false,
+    "edge": false
+   }
+  },
+  "target_harms": [
+   "H1_bottom"
+  ],
+  "target_gains": [],
+  "flips": {
+   "H1_bottom": {
+    "role": "tuned",
+    "band": [
+     0.05,
+     0.2
+    ],
+    "base": 0.198352935480002,
+    "arm": 0.20033411007159252,
+    "change": 0.0019811745915905288,
+    "sign": "+",
+    "toward_band": false,
+    "away_from_band": true,
+    "edge": true,
+    "fact_engine": false,
+    "kind": "HARM (IN -> OUT)"
+   }
+  },
+  "not_computable": [
+   "BF1_context",
+   "BF2_ratio",
+   "DC1_near",
+   "DC2_far",
+   "DC2_gap",
+   "DC3_far_ratio",
+   "DC3_near_ratio",
+   "DC4_near_minus_far",
+   "DV1_r_maths_verbal",
+   "P2-SC",
+   "RE1",
+   "RE2",
+   "RE4_coef",
+   "RE4_r"
+  ],
+  "edge_flips": [
+   "H1_bottom"
+  ],
+  "moved_3sd": {},
+  "n_in_both": 34,
+  "decision": "BRING TO DAVID"
+ }
+}

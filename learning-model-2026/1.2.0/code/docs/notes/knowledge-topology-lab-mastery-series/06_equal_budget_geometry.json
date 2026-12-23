@@ -1,0 +1,1272 @@
+{
+  "worlds": 11415,
+  "dimensions": [
+    2,
+    4
+  ],
+  "budget_queries": {
+    "5": [
+      "G",
+      "AG",
+      "BG",
+      "CG",
+      "DG"
+    ],
+    "10": [
+      "G",
+      "AG",
+      "BG",
+      "CG",
+      "DG",
+      "ABG",
+      "ACG",
+      "ADG",
+      "BAG",
+      "BCG"
+    ],
+    "17": [
+      "G",
+      "AG",
+      "BG",
+      "CG",
+      "DG",
+      "ABG",
+      "ACG",
+      "ADG",
+      "BAG",
+      "BCG",
+      "BDG",
+      "CAG",
+      "CBG",
+      "CDG",
+      "DAG",
+      "DBG",
+      "DCG"
+    ]
+  },
+  "seeds": [
+    1701,
+    1702,
+    1703
+  ],
+  "summary": [
+    {
+      "model": "conditional_frequency",
+      "dimension": 0,
+      "budget": 5,
+      "regret": 0.678,
+      "oracle_cost_rate": 0.6133333333333333,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.23626386585574158,
+      "heldout_response_auc": 0.9434014002880851,
+      "regret_range": [
+        0.64,
+        0.718
+      ]
+    },
+    {
+      "model": "direct_safe",
+      "dimension": 0,
+      "budget": 5,
+      "regret": 0.678,
+      "oracle_cost_rate": 0.6133333333333333,
+      "initial_word_success": 1.0,
+      "regret_range": [
+        0.64,
+        0.718
+      ]
+    },
+    {
+      "model": "conditional_frequency",
+      "dimension": 0,
+      "budget": 10,
+      "regret": 0.162,
+      "oracle_cost_rate": 0.8713333333333333,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.17837846916367905,
+      "heldout_response_auc": 0.9703525553883914,
+      "regret_range": [
+        0.136,
+        0.184
+      ]
+    },
+    {
+      "model": "direct_safe",
+      "dimension": 0,
+      "budget": 10,
+      "regret": 0.162,
+      "oracle_cost_rate": 0.8713333333333333,
+      "initial_word_success": 1.0,
+      "regret_range": [
+        0.136,
+        0.184
+      ]
+    },
+    {
+      "model": "conditional_frequency",
+      "dimension": 0,
+      "budget": 17,
+      "regret": 0.09533333333333334,
+      "oracle_cost_rate": 0.9046666666666666,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.16161635013258802,
+      "heldout_response_auc": 0.9797681231379567,
+      "regret_range": [
+        0.086,
+        0.108
+      ]
+    },
+    {
+      "model": "direct_safe",
+      "dimension": 0,
+      "budget": 17,
+      "regret": 0.09533333333333334,
+      "oracle_cost_rate": 0.9046666666666666,
+      "initial_word_success": 1.0,
+      "regret_range": [
+        0.086,
+        0.108
+      ]
+    },
+    {
+      "model": "euclidean",
+      "dimension": 2,
+      "budget": 5,
+      "regret": 0.7193333333333333,
+      "oracle_cost_rate": 0.6353333333333334,
+      "initial_word_success": 0.9380000000000001,
+      "heldout_response_logloss": 0.37718084730790125,
+      "heldout_response_auc": 0.9075552884299672,
+      "regret_range": [
+        0.64,
+        0.862
+      ]
+    },
+    {
+      "model": "euclidean",
+      "dimension": 2,
+      "budget": 10,
+      "regret": 0.2886666666666667,
+      "oracle_cost_rate": 0.8933333333333334,
+      "initial_word_success": 0.9573333333333333,
+      "heldout_response_logloss": 0.28225918231959035,
+      "heldout_response_auc": 0.9348360461041967,
+      "regret_range": [
+        0.184,
+        0.386
+      ]
+    },
+    {
+      "model": "euclidean",
+      "dimension": 2,
+      "budget": 17,
+      "regret": 0.216,
+      "oracle_cost_rate": 0.9266666666666667,
+      "initial_word_success": 0.9626666666666667,
+      "heldout_response_logloss": 0.23981237415410062,
+      "heldout_response_auc": 0.933406116169055,
+      "regret_range": [
+        0.108,
+        0.306
+      ]
+    },
+    {
+      "model": "poincare",
+      "dimension": 2,
+      "budget": 5,
+      "regret": 0.726,
+      "oracle_cost_rate": 0.6206666666666667,
+      "initial_word_success": 0.9626666666666667,
+      "heldout_response_logloss": 0.3703808585977142,
+      "heldout_response_auc": 0.9064878920406202,
+      "regret_range": [
+        0.64,
+        0.862
+      ]
+    },
+    {
+      "model": "poincare",
+      "dimension": 2,
+      "budget": 10,
+      "regret": 0.162,
+      "oracle_cost_rate": 0.8713333333333333,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.280048750771333,
+      "heldout_response_auc": 0.9401898249163217,
+      "regret_range": [
+        0.136,
+        0.184
+      ]
+    },
+    {
+      "model": "poincare",
+      "dimension": 2,
+      "budget": 17,
+      "regret": 0.09533333333333334,
+      "oracle_cost_rate": 0.9046666666666666,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.22382334800576167,
+      "heldout_response_auc": 0.9415081975000387,
+      "regret_range": [
+        0.086,
+        0.108
+      ]
+    },
+    {
+      "model": "graphon",
+      "dimension": 2,
+      "budget": 5,
+      "regret": 0.726,
+      "oracle_cost_rate": 0.6206666666666667,
+      "initial_word_success": 0.9626666666666667,
+      "heldout_response_logloss": 0.29504724065376586,
+      "heldout_response_auc": 0.924272041789461,
+      "regret_range": [
+        0.64,
+        0.862
+      ]
+    },
+    {
+      "model": "graphon",
+      "dimension": 2,
+      "budget": 10,
+      "regret": 0.162,
+      "oracle_cost_rate": 0.8713333333333333,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.24004248906434153,
+      "heldout_response_auc": 0.9459742893642181,
+      "regret_range": [
+        0.136,
+        0.184
+      ]
+    },
+    {
+      "model": "graphon",
+      "dimension": 2,
+      "budget": 17,
+      "regret": 0.09533333333333334,
+      "oracle_cost_rate": 0.9046666666666666,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.20032728101615693,
+      "heldout_response_auc": 0.9508413593902499,
+      "regret_range": [
+        0.086,
+        0.108
+      ]
+    },
+    {
+      "model": "euclidean",
+      "dimension": 4,
+      "budget": 5,
+      "regret": 0.7959999999999999,
+      "oracle_cost_rate": 0.6466666666666666,
+      "initial_word_success": 0.8973333333333334,
+      "heldout_response_logloss": 0.390464216086756,
+      "heldout_response_auc": 0.8600859212431214,
+      "regret_range": [
+        0.68,
+        0.862
+      ]
+    },
+    {
+      "model": "euclidean",
+      "dimension": 4,
+      "budget": 10,
+      "regret": 0.228,
+      "oracle_cost_rate": 0.888,
+      "initial_word_success": 0.9766666666666667,
+      "heldout_response_logloss": 0.2501836229497875,
+      "heldout_response_auc": 0.9563460467352272,
+      "regret_range": [
+        0.136,
+        0.382
+      ]
+    },
+    {
+      "model": "euclidean",
+      "dimension": 4,
+      "budget": 17,
+      "regret": 0.2273333333333333,
+      "oracle_cost_rate": 0.9286666666666666,
+      "initial_word_success": 0.9593333333333334,
+      "heldout_response_logloss": 0.21529660568962986,
+      "heldout_response_auc": 0.9473692313672343,
+      "regret_range": [
+        0.092,
+        0.306
+      ]
+    },
+    {
+      "model": "poincare",
+      "dimension": 4,
+      "budget": 5,
+      "regret": 0.876,
+      "oracle_cost_rate": 0.64,
+      "initial_word_success": 0.8813333333333334,
+      "heldout_response_logloss": 0.44136944191285526,
+      "heldout_response_auc": 0.8546097249630525,
+      "regret_range": [
+        0.656,
+        1.11
+      ]
+    },
+    {
+      "model": "poincare",
+      "dimension": 4,
+      "budget": 10,
+      "regret": 0.162,
+      "oracle_cost_rate": 0.8713333333333333,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.24793965223476155,
+      "heldout_response_auc": 0.9510523741664585,
+      "regret_range": [
+        0.136,
+        0.184
+      ]
+    },
+    {
+      "model": "poincare",
+      "dimension": 4,
+      "budget": 17,
+      "regret": 0.09533333333333334,
+      "oracle_cost_rate": 0.9046666666666666,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.21466926872288247,
+      "heldout_response_auc": 0.9498844633173321,
+      "regret_range": [
+        0.086,
+        0.108
+      ]
+    },
+    {
+      "model": "graphon",
+      "dimension": 4,
+      "budget": 5,
+      "regret": 0.6713333333333334,
+      "oracle_cost_rate": 0.628,
+      "initial_word_success": 0.9753333333333334,
+      "heldout_response_logloss": 0.2744639236429711,
+      "heldout_response_auc": 0.9361618475654057,
+      "regret_range": [
+        0.64,
+        0.718
+      ]
+    },
+    {
+      "model": "graphon",
+      "dimension": 4,
+      "budget": 10,
+      "regret": 0.162,
+      "oracle_cost_rate": 0.8713333333333333,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.20752267381821618,
+      "heldout_response_auc": 0.9617505781866692,
+      "regret_range": [
+        0.136,
+        0.184
+      ]
+    },
+    {
+      "model": "graphon",
+      "dimension": 4,
+      "budget": 17,
+      "regret": 0.09533333333333334,
+      "oracle_cost_rate": 0.9046666666666666,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.17589698299067272,
+      "heldout_response_auc": 0.9664084965557893,
+      "regret_range": [
+        0.086,
+        0.108
+      ]
+    }
+  ],
+  "raw": [
+    {
+      "seed": 1701,
+      "dimension": 0,
+      "budget": 5,
+      "model": "conditional_frequency",
+      "regret": 0.64,
+      "oracle_cost_rate": 0.626,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.23166263292290146,
+      "heldout_response_auc": 0.9435681779228893
+    },
+    {
+      "seed": 1701,
+      "dimension": 0,
+      "budget": 5,
+      "model": "direct_safe",
+      "regret": 0.64,
+      "oracle_cost_rate": 0.626,
+      "initial_word_success": 1.0
+    },
+    {
+      "seed": 1701,
+      "dimension": 0,
+      "budget": 10,
+      "model": "conditional_frequency",
+      "regret": 0.184,
+      "oracle_cost_rate": 0.854,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.18393817580739885,
+      "heldout_response_auc": 0.9673238675545353
+    },
+    {
+      "seed": 1701,
+      "dimension": 0,
+      "budget": 10,
+      "model": "direct_safe",
+      "regret": 0.184,
+      "oracle_cost_rate": 0.854,
+      "initial_word_success": 1.0
+    },
+    {
+      "seed": 1701,
+      "dimension": 0,
+      "budget": 17,
+      "model": "conditional_frequency",
+      "regret": 0.108,
+      "oracle_cost_rate": 0.892,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.16790711714931336,
+      "heldout_response_auc": 0.9777702738269449
+    },
+    {
+      "seed": 1701,
+      "dimension": 0,
+      "budget": 17,
+      "model": "direct_safe",
+      "regret": 0.108,
+      "oracle_cost_rate": 0.892,
+      "initial_word_success": 1.0
+    },
+    {
+      "seed": 1701,
+      "dimension": 2,
+      "budget": 5,
+      "model": "euclidean",
+      "train_BCE_initial": 0.46828877656691653,
+      "train_BCE_final": 0.22620140197262975,
+      "regret": 0.64,
+      "oracle_cost_rate": 0.626,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.3860746879918618,
+      "heldout_response_auc": 0.9165028219845986
+    },
+    {
+      "seed": 1701,
+      "dimension": 2,
+      "budget": 10,
+      "model": "euclidean",
+      "train_BCE_initial": 0.46828877656691653,
+      "train_BCE_final": 0.22620140197262975,
+      "regret": 0.184,
+      "oracle_cost_rate": 0.854,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.2815689043690224,
+      "heldout_response_auc": 0.9412159083185188
+    },
+    {
+      "seed": 1701,
+      "dimension": 2,
+      "budget": 17,
+      "model": "euclidean",
+      "train_BCE_initial": 0.46828877656691653,
+      "train_BCE_final": 0.22620140197262975,
+      "regret": 0.108,
+      "oracle_cost_rate": 0.892,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.23283022342107076,
+      "heldout_response_auc": 0.9413026143427146
+    },
+    {
+      "seed": 1701,
+      "dimension": 2,
+      "budget": 5,
+      "model": "poincare",
+      "train_BCE_initial": 0.46829796707361104,
+      "train_BCE_final": 0.20352753021246442,
+      "regret": 0.64,
+      "oracle_cost_rate": 0.626,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.31188047397681967,
+      "heldout_response_auc": 0.9265690545165657
+    },
+    {
+      "seed": 1701,
+      "dimension": 2,
+      "budget": 10,
+      "model": "poincare",
+      "train_BCE_initial": 0.46829796707361104,
+      "train_BCE_final": 0.20352753021246442,
+      "regret": 0.184,
+      "oracle_cost_rate": 0.854,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.2723837207261042,
+      "heldout_response_auc": 0.9427952093264209
+    },
+    {
+      "seed": 1701,
+      "dimension": 2,
+      "budget": 17,
+      "model": "poincare",
+      "train_BCE_initial": 0.46829796707361104,
+      "train_BCE_final": 0.20352753021246442,
+      "regret": 0.108,
+      "oracle_cost_rate": 0.892,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.2159114898701326,
+      "heldout_response_auc": 0.9458768041942581
+    },
+    {
+      "seed": 1701,
+      "dimension": 2,
+      "budget": 5,
+      "model": "graphon",
+      "train_BCE_initial": 0.46783546910957996,
+      "train_BCE_final": 0.19932956562744564,
+      "regret": 0.64,
+      "oracle_cost_rate": 0.626,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.2774366660446024,
+      "heldout_response_auc": 0.9312319294566553
+    },
+    {
+      "seed": 1701,
+      "dimension": 2,
+      "budget": 10,
+      "model": "graphon",
+      "train_BCE_initial": 0.46783546910957996,
+      "train_BCE_final": 0.19932956562744564,
+      "regret": 0.184,
+      "oracle_cost_rate": 0.854,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.23569968603903824,
+      "heldout_response_auc": 0.9464897579639743
+    },
+    {
+      "seed": 1701,
+      "dimension": 2,
+      "budget": 17,
+      "model": "graphon",
+      "train_BCE_initial": 0.46783546910957996,
+      "train_BCE_final": 0.19932956562744564,
+      "regret": 0.108,
+      "oracle_cost_rate": 0.892,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.19610920020853162,
+      "heldout_response_auc": 0.9512221371646346
+    },
+    {
+      "seed": 1701,
+      "dimension": 4,
+      "budget": 5,
+      "model": "euclidean",
+      "train_BCE_initial": 0.46984695738828114,
+      "train_BCE_final": 0.13552216609147044,
+      "regret": 0.68,
+      "oracle_cost_rate": 0.676,
+      "initial_word_success": 0.916,
+      "heldout_response_logloss": 0.37984122996315006,
+      "heldout_response_auc": 0.8635885814904054
+    },
+    {
+      "seed": 1701,
+      "dimension": 4,
+      "budget": 10,
+      "model": "euclidean",
+      "train_BCE_initial": 0.46984695738828114,
+      "train_BCE_final": 0.13552216609147044,
+      "regret": 0.382,
+      "oracle_cost_rate": 0.904,
+      "initial_word_success": 0.93,
+      "heldout_response_logloss": 0.2569427901336293,
+      "heldout_response_auc": 0.953137279174817
+    },
+    {
+      "seed": 1701,
+      "dimension": 4,
+      "budget": 17,
+      "model": "euclidean",
+      "train_BCE_initial": 0.46984695738828114,
+      "train_BCE_final": 0.13552216609147044,
+      "regret": 0.284,
+      "oracle_cost_rate": 0.942,
+      "initial_word_success": 0.942,
+      "heldout_response_logloss": 0.21826018815000203,
+      "heldout_response_auc": 0.9421093111989761
+    },
+    {
+      "seed": 1701,
+      "dimension": 4,
+      "budget": 5,
+      "model": "poincare",
+      "train_BCE_initial": 0.4699618551250038,
+      "train_BCE_final": 0.14659797944319197,
+      "regret": 1.11,
+      "oracle_cost_rate": 0.64,
+      "initial_word_success": 0.83,
+      "heldout_response_logloss": 0.4543778446726928,
+      "heldout_response_auc": 0.8471236549612422
+    },
+    {
+      "seed": 1701,
+      "dimension": 4,
+      "budget": 10,
+      "model": "poincare",
+      "train_BCE_initial": 0.4699618551250038,
+      "train_BCE_final": 0.14659797944319197,
+      "regret": 0.184,
+      "oracle_cost_rate": 0.854,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.25209385602856194,
+      "heldout_response_auc": 0.9475365030139814
+    },
+    {
+      "seed": 1701,
+      "dimension": 4,
+      "budget": 17,
+      "model": "poincare",
+      "train_BCE_initial": 0.4699618551250038,
+      "train_BCE_final": 0.14659797944319197,
+      "regret": 0.108,
+      "oracle_cost_rate": 0.892,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.2158474569228921,
+      "heldout_response_auc": 0.950806877332086
+    },
+    {
+      "seed": 1701,
+      "dimension": 4,
+      "budget": 5,
+      "model": "graphon",
+      "train_BCE_initial": 0.4678749741812867,
+      "train_BCE_final": 0.1479721308448739,
+      "regret": 0.64,
+      "oracle_cost_rate": 0.626,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.26399810218918046,
+      "heldout_response_auc": 0.9392569037431804
+    },
+    {
+      "seed": 1701,
+      "dimension": 4,
+      "budget": 10,
+      "model": "graphon",
+      "train_BCE_initial": 0.4678749741812867,
+      "train_BCE_final": 0.1479721308448739,
+      "regret": 0.184,
+      "oracle_cost_rate": 0.854,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.21179382295497548,
+      "heldout_response_auc": 0.957681055144288
+    },
+    {
+      "seed": 1701,
+      "dimension": 4,
+      "budget": 17,
+      "model": "graphon",
+      "train_BCE_initial": 0.4678749741812867,
+      "train_BCE_final": 0.1479721308448739,
+      "regret": 0.108,
+      "oracle_cost_rate": 0.892,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.179710968550256,
+      "heldout_response_auc": 0.962325656593609
+    },
+    {
+      "seed": 1702,
+      "dimension": 0,
+      "budget": 5,
+      "model": "conditional_frequency",
+      "regret": 0.718,
+      "oracle_cost_rate": 0.598,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.2430062666288352,
+      "heldout_response_auc": 0.9428022643025784
+    },
+    {
+      "seed": 1702,
+      "dimension": 0,
+      "budget": 5,
+      "model": "direct_safe",
+      "regret": 0.718,
+      "oracle_cost_rate": 0.598,
+      "initial_word_success": 1.0
+    },
+    {
+      "seed": 1702,
+      "dimension": 0,
+      "budget": 10,
+      "model": "conditional_frequency",
+      "regret": 0.166,
+      "oracle_cost_rate": 0.874,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.17021738707375145,
+      "heldout_response_auc": 0.9728341658074284
+    },
+    {
+      "seed": 1702,
+      "dimension": 0,
+      "budget": 10,
+      "model": "direct_safe",
+      "regret": 0.166,
+      "oracle_cost_rate": 0.874,
+      "initial_word_success": 1.0
+    },
+    {
+      "seed": 1702,
+      "dimension": 0,
+      "budget": 17,
+      "model": "conditional_frequency",
+      "regret": 0.086,
+      "oracle_cost_rate": 0.914,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.17118821771854287,
+      "heldout_response_auc": 0.980685956329351
+    },
+    {
+      "seed": 1702,
+      "dimension": 0,
+      "budget": 17,
+      "model": "direct_safe",
+      "regret": 0.086,
+      "oracle_cost_rate": 0.914,
+      "initial_word_success": 1.0
+    },
+    {
+      "seed": 1702,
+      "dimension": 2,
+      "budget": 5,
+      "model": "euclidean",
+      "train_BCE_initial": 0.4495293903232039,
+      "train_BCE_final": 0.21618896004583577,
+      "regret": 0.862,
+      "oracle_cost_rate": 0.62,
+      "initial_word_success": 0.888,
+      "heldout_response_logloss": 0.3558360451493968,
+      "heldout_response_auc": 0.9022058178678465
+    },
+    {
+      "seed": 1702,
+      "dimension": 2,
+      "budget": 10,
+      "model": "euclidean",
+      "train_BCE_initial": 0.4495293903232039,
+      "train_BCE_final": 0.21618896004583577,
+      "regret": 0.386,
+      "oracle_cost_rate": 0.896,
+      "initial_word_success": 0.928,
+      "heldout_response_logloss": 0.29304468078970375,
+      "heldout_response_auc": 0.9265308507316252
+    },
+    {
+      "seed": 1702,
+      "dimension": 2,
+      "budget": 17,
+      "model": "euclidean",
+      "train_BCE_initial": 0.4495293903232039,
+      "train_BCE_final": 0.21618896004583577,
+      "regret": 0.306,
+      "oracle_cost_rate": 0.936,
+      "initial_word_success": 0.936,
+      "heldout_response_logloss": 0.2575050404562964,
+      "heldout_response_auc": 0.9207778806952425
+    },
+    {
+      "seed": 1702,
+      "dimension": 2,
+      "budget": 5,
+      "model": "poincare",
+      "train_BCE_initial": 0.44953560303614826,
+      "train_BCE_final": 0.19720661307166765,
+      "regret": 0.862,
+      "oracle_cost_rate": 0.62,
+      "initial_word_success": 0.888,
+      "heldout_response_logloss": 0.36775619077011495,
+      "heldout_response_auc": 0.893446666613192
+    },
+    {
+      "seed": 1702,
+      "dimension": 2,
+      "budget": 10,
+      "model": "poincare",
+      "train_BCE_initial": 0.44953560303614826,
+      "train_BCE_final": 0.19720661307166765,
+      "regret": 0.166,
+      "oracle_cost_rate": 0.874,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.28142048380944173,
+      "heldout_response_auc": 0.9376558656288905
+    },
+    {
+      "seed": 1702,
+      "dimension": 2,
+      "budget": 17,
+      "model": "poincare",
+      "train_BCE_initial": 0.44953560303614826,
+      "train_BCE_final": 0.19720661307166765,
+      "regret": 0.086,
+      "oracle_cost_rate": 0.914,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.23314373717825243,
+      "heldout_response_auc": 0.9371650191067941
+    },
+    {
+      "seed": 1702,
+      "dimension": 2,
+      "budget": 5,
+      "model": "graphon",
+      "train_BCE_initial": 0.4491152051734897,
+      "train_BCE_final": 0.18985029556539668,
+      "regret": 0.862,
+      "oracle_cost_rate": 0.62,
+      "initial_word_success": 0.888,
+      "heldout_response_logloss": 0.2956477483056404,
+      "heldout_response_auc": 0.9206404168503523
+    },
+    {
+      "seed": 1702,
+      "dimension": 2,
+      "budget": 10,
+      "model": "graphon",
+      "train_BCE_initial": 0.4491152051734897,
+      "train_BCE_final": 0.18985029556539668,
+      "regret": 0.166,
+      "oracle_cost_rate": 0.874,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.24827227053581177,
+      "heldout_response_auc": 0.9428812893714719
+    },
+    {
+      "seed": 1702,
+      "dimension": 2,
+      "budget": 17,
+      "model": "graphon",
+      "train_BCE_initial": 0.4491152051734897,
+      "train_BCE_final": 0.18985029556539668,
+      "regret": 0.086,
+      "oracle_cost_rate": 0.914,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.21320388845312335,
+      "heldout_response_auc": 0.9471413113738111
+    },
+    {
+      "seed": 1702,
+      "dimension": 4,
+      "budget": 5,
+      "model": "euclidean",
+      "train_BCE_initial": 0.45073114023981553,
+      "train_BCE_final": 0.13053690203173485,
+      "regret": 0.862,
+      "oracle_cost_rate": 0.62,
+      "initial_word_success": 0.888,
+      "heldout_response_logloss": 0.4046863172180138,
+      "heldout_response_auc": 0.8509235265500444
+    },
+    {
+      "seed": 1702,
+      "dimension": 4,
+      "budget": 10,
+      "model": "euclidean",
+      "train_BCE_initial": 0.45073114023981553,
+      "train_BCE_final": 0.13053690203173485,
+      "regret": 0.166,
+      "oracle_cost_rate": 0.874,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.2554189277973956,
+      "heldout_response_auc": 0.9566286953030602
+    },
+    {
+      "seed": 1702,
+      "dimension": 4,
+      "budget": 17,
+      "model": "euclidean",
+      "train_BCE_initial": 0.45073114023981553,
+      "train_BCE_final": 0.13053690203173485,
+      "regret": 0.306,
+      "oracle_cost_rate": 0.936,
+      "initial_word_success": 0.936,
+      "heldout_response_logloss": 0.2177582386439549,
+      "heldout_response_auc": 0.9491762987410388
+    },
+    {
+      "seed": 1702,
+      "dimension": 4,
+      "budget": 5,
+      "model": "poincare",
+      "train_BCE_initial": 0.45083895690082804,
+      "train_BCE_final": 0.13993084863035696,
+      "regret": 0.862,
+      "oracle_cost_rate": 0.62,
+      "initial_word_success": 0.888,
+      "heldout_response_logloss": 0.42450414282358645,
+      "heldout_response_auc": 0.8572201510359618
+    },
+    {
+      "seed": 1702,
+      "dimension": 4,
+      "budget": 10,
+      "model": "poincare",
+      "train_BCE_initial": 0.45083895690082804,
+      "train_BCE_final": 0.13993084863035696,
+      "regret": 0.166,
+      "oracle_cost_rate": 0.874,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.2657809125432364,
+      "heldout_response_auc": 0.9483820315292052
+    },
+    {
+      "seed": 1702,
+      "dimension": 4,
+      "budget": 17,
+      "model": "poincare",
+      "train_BCE_initial": 0.45083895690082804,
+      "train_BCE_final": 0.13993084863035696,
+      "regret": 0.086,
+      "oracle_cost_rate": 0.914,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.22204344822298067,
+      "heldout_response_auc": 0.9473556689333612
+    },
+    {
+      "seed": 1702,
+      "dimension": 4,
+      "budget": 5,
+      "model": "graphon",
+      "train_BCE_initial": 0.4490478324407985,
+      "train_BCE_final": 0.13886846473780778,
+      "regret": 0.718,
+      "oracle_cost_rate": 0.598,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.2761055400140461,
+      "heldout_response_auc": 0.9349959482965393
+    },
+    {
+      "seed": 1702,
+      "dimension": 4,
+      "budget": 10,
+      "model": "graphon",
+      "train_BCE_initial": 0.4490478324407985,
+      "train_BCE_final": 0.13886846473780778,
+      "regret": 0.166,
+      "oracle_cost_rate": 0.874,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.20824847430985938,
+      "heldout_response_auc": 0.9628278892392329
+    },
+    {
+      "seed": 1702,
+      "dimension": 4,
+      "budget": 17,
+      "model": "graphon",
+      "train_BCE_initial": 0.4490478324407985,
+      "train_BCE_final": 0.13886846473780778,
+      "regret": 0.086,
+      "oracle_cost_rate": 0.914,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.1774353102677938,
+      "heldout_response_auc": 0.967765224994175
+    },
+    {
+      "seed": 1703,
+      "dimension": 0,
+      "budget": 5,
+      "model": "conditional_frequency",
+      "regret": 0.676,
+      "oracle_cost_rate": 0.616,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.23412269801548807,
+      "heldout_response_auc": 0.9438337586387874
+    },
+    {
+      "seed": 1703,
+      "dimension": 0,
+      "budget": 5,
+      "model": "direct_safe",
+      "regret": 0.676,
+      "oracle_cost_rate": 0.616,
+      "initial_word_success": 1.0
+    },
+    {
+      "seed": 1703,
+      "dimension": 0,
+      "budget": 10,
+      "model": "conditional_frequency",
+      "regret": 0.136,
+      "oracle_cost_rate": 0.886,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.18097984460988686,
+      "heldout_response_auc": 0.9708996328032106
+    },
+    {
+      "seed": 1703,
+      "dimension": 0,
+      "budget": 10,
+      "model": "direct_safe",
+      "regret": 0.136,
+      "oracle_cost_rate": 0.886,
+      "initial_word_success": 1.0
+    },
+    {
+      "seed": 1703,
+      "dimension": 0,
+      "budget": 17,
+      "model": "conditional_frequency",
+      "regret": 0.092,
+      "oracle_cost_rate": 0.908,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.1457537155299078,
+      "heldout_response_auc": 0.9808481392575743
+    },
+    {
+      "seed": 1703,
+      "dimension": 0,
+      "budget": 17,
+      "model": "direct_safe",
+      "regret": 0.092,
+      "oracle_cost_rate": 0.908,
+      "initial_word_success": 1.0
+    },
+    {
+      "seed": 1703,
+      "dimension": 2,
+      "budget": 5,
+      "model": "euclidean",
+      "train_BCE_initial": 0.47946938904891623,
+      "train_BCE_final": 0.22953749463705161,
+      "regret": 0.656,
+      "oracle_cost_rate": 0.66,
+      "initial_word_success": 0.926,
+      "heldout_response_logloss": 0.389631808782445,
+      "heldout_response_auc": 0.9039572254374564
+    },
+    {
+      "seed": 1703,
+      "dimension": 2,
+      "budget": 10,
+      "model": "euclidean",
+      "train_BCE_initial": 0.47946938904891623,
+      "train_BCE_final": 0.22953749463705161,
+      "regret": 0.296,
+      "oracle_cost_rate": 0.93,
+      "initial_word_success": 0.944,
+      "heldout_response_logloss": 0.2721639618000449,
+      "heldout_response_auc": 0.9367613792624462
+    },
+    {
+      "seed": 1703,
+      "dimension": 2,
+      "budget": 17,
+      "model": "euclidean",
+      "train_BCE_initial": 0.47946938904891623,
+      "train_BCE_final": 0.22953749463705161,
+      "regret": 0.234,
+      "oracle_cost_rate": 0.952,
+      "initial_word_success": 0.952,
+      "heldout_response_logloss": 0.22910185858493473,
+      "heldout_response_auc": 0.9381378534692079
+    },
+    {
+      "seed": 1703,
+      "dimension": 2,
+      "budget": 5,
+      "model": "poincare",
+      "train_BCE_initial": 0.4794850527280376,
+      "train_BCE_final": 0.2176656624423148,
+      "regret": 0.676,
+      "oracle_cost_rate": 0.616,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.43150591104620795,
+      "heldout_response_auc": 0.8994479549921025
+    },
+    {
+      "seed": 1703,
+      "dimension": 2,
+      "budget": 10,
+      "model": "poincare",
+      "train_BCE_initial": 0.4794850527280376,
+      "train_BCE_final": 0.2176656624423148,
+      "regret": 0.136,
+      "oracle_cost_rate": 0.886,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.28634204777845323,
+      "heldout_response_auc": 0.9401183997936541
+    },
+    {
+      "seed": 1703,
+      "dimension": 2,
+      "budget": 17,
+      "model": "poincare",
+      "train_BCE_initial": 0.4794850527280376,
+      "train_BCE_final": 0.2176656624423148,
+      "regret": 0.092,
+      "oracle_cost_rate": 0.908,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.22241481696890003,
+      "heldout_response_auc": 0.9414827691990638
+    },
+    {
+      "seed": 1703,
+      "dimension": 2,
+      "budget": 5,
+      "model": "graphon",
+      "train_BCE_initial": 0.47876471036449963,
+      "train_BCE_final": 0.1979469859035943,
+      "regret": 0.676,
+      "oracle_cost_rate": 0.616,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.3120573076110548,
+      "heldout_response_auc": 0.920943779061375
+    },
+    {
+      "seed": 1703,
+      "dimension": 2,
+      "budget": 10,
+      "model": "graphon",
+      "train_BCE_initial": 0.47876471036449963,
+      "train_BCE_final": 0.1979469859035943,
+      "regret": 0.136,
+      "oracle_cost_rate": 0.886,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.2361555106181745,
+      "heldout_response_auc": 0.9485518207572083
+    },
+    {
+      "seed": 1703,
+      "dimension": 2,
+      "budget": 17,
+      "model": "graphon",
+      "train_BCE_initial": 0.47876471036449963,
+      "train_BCE_final": 0.1979469859035943,
+      "regret": 0.092,
+      "oracle_cost_rate": 0.908,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.19166875438681583,
+      "heldout_response_auc": 0.954160629632304
+    },
+    {
+      "seed": 1703,
+      "dimension": 4,
+      "budget": 5,
+      "model": "euclidean",
+      "train_BCE_initial": 0.4803183542264919,
+      "train_BCE_final": 0.1337822274662177,
+      "regret": 0.846,
+      "oracle_cost_rate": 0.644,
+      "initial_word_success": 0.888,
+      "heldout_response_logloss": 0.3868651010791043,
+      "heldout_response_auc": 0.8657456556889144
+    },
+    {
+      "seed": 1703,
+      "dimension": 4,
+      "budget": 10,
+      "model": "euclidean",
+      "train_BCE_initial": 0.4803183542264919,
+      "train_BCE_final": 0.1337822274662177,
+      "regret": 0.136,
+      "oracle_cost_rate": 0.886,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.23818915091833753,
+      "heldout_response_auc": 0.9592721657278042
+    },
+    {
+      "seed": 1703,
+      "dimension": 4,
+      "budget": 17,
+      "model": "euclidean",
+      "train_BCE_initial": 0.4803183542264919,
+      "train_BCE_final": 0.1337822274662177,
+      "regret": 0.092,
+      "oracle_cost_rate": 0.908,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.2098713902749326,
+      "heldout_response_auc": 0.9508220841616877
+    },
+    {
+      "seed": 1703,
+      "dimension": 4,
+      "budget": 5,
+      "model": "poincare",
+      "train_BCE_initial": 0.48040969187237126,
+      "train_BCE_final": 0.1476301631132674,
+      "regret": 0.656,
+      "oracle_cost_rate": 0.66,
+      "initial_word_success": 0.926,
+      "heldout_response_logloss": 0.4452263382422864,
+      "heldout_response_auc": 0.8594853688919537
+    },
+    {
+      "seed": 1703,
+      "dimension": 4,
+      "budget": 10,
+      "model": "poincare",
+      "train_BCE_initial": 0.48040969187237126,
+      "train_BCE_final": 0.1476301631132674,
+      "regret": 0.136,
+      "oracle_cost_rate": 0.886,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.22594418813248632,
+      "heldout_response_auc": 0.957238587956189
+    },
+    {
+      "seed": 1703,
+      "dimension": 4,
+      "budget": 17,
+      "model": "poincare",
+      "train_BCE_initial": 0.48040969187237126,
+      "train_BCE_final": 0.1476301631132674,
+      "regret": 0.092,
+      "oracle_cost_rate": 0.908,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.20611690102277466,
+      "heldout_response_auc": 0.9514908436865493
+    },
+    {
+      "seed": 1703,
+      "dimension": 4,
+      "budget": 5,
+      "model": "graphon",
+      "train_BCE_initial": 0.47871320392504024,
+      "train_BCE_final": 0.14428837556070298,
+      "regret": 0.656,
+      "oracle_cost_rate": 0.66,
+      "initial_word_success": 0.926,
+      "heldout_response_logloss": 0.2832881287256868,
+      "heldout_response_auc": 0.9342326906564973
+    },
+    {
+      "seed": 1703,
+      "dimension": 4,
+      "budget": 10,
+      "model": "graphon",
+      "train_BCE_initial": 0.47871320392504024,
+      "train_BCE_final": 0.14428837556070298,
+      "regret": 0.136,
+      "oracle_cost_rate": 0.886,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.20252572418981366,
+      "heldout_response_auc": 0.9647427901764869
+    },
+    {
+      "seed": 1703,
+      "dimension": 4,
+      "budget": 17,
+      "model": "graphon",
+      "train_BCE_initial": 0.47871320392504024,
+      "train_BCE_final": 0.14428837556070298,
+      "regret": 0.092,
+      "oracle_cost_rate": 0.908,
+      "initial_word_success": 1.0,
+      "heldout_response_logloss": 0.17054467015396832,
+      "heldout_response_auc": 0.9691346080795838
+    }
+  ],
+  "regularization": 0.005,
+  "training_iterations": 350,
+  "inference_iterations": 220,
+  "runtime": 13.075706481933594
+}

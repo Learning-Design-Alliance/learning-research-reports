@@ -1,0 +1,1034 @@
+{
+  "topologies": 672,
+  "pair_cases": 6720,
+  "summary": {
+    "AND/fine": {
+      "cases": 6720,
+      "exact": 0,
+      "nontrivial_exact": 0
+    },
+    "AND/macro_AB": {
+      "cases": 6720,
+      "exact": 1427,
+      "nontrivial_exact": 1427,
+      "all_goals_all_states_same_fine_cost": 0,
+      "some_unreachable": 0
+    },
+    "AND/macro_BA": {
+      "cases": 6720,
+      "exact": 430,
+      "nontrivial_exact": 430,
+      "all_goals_all_states_same_fine_cost": 0,
+      "some_unreachable": 0
+    },
+    "AND/macro_two_sweeps": {
+      "cases": 6720,
+      "exact": 1556,
+      "nontrivial_exact": 1556,
+      "all_goals_all_states_same_fine_cost": 0,
+      "some_unreachable": 0
+    },
+    "AND/either_two_offer_order": {
+      "cases": 6720,
+      "exact": 1489
+    },
+    "OR/fine": {
+      "cases": 6720,
+      "exact": 3041,
+      "nontrivial_exact": 3041
+    },
+    "OR/macro_AB": {
+      "cases": 6720,
+      "exact": 3041,
+      "nontrivial_exact": 3041
+    },
+    "OR/macro_BA": {
+      "cases": 6720,
+      "exact": 3041,
+      "nontrivial_exact": 3041
+    },
+    "OR/macro_two_sweeps": {
+      "cases": 6720,
+      "exact": 3041,
+      "nontrivial_exact": 3041
+    },
+    "OR/either_two_offer_order": {
+      "cases": 6720,
+      "exact": 3041
+    },
+    "COUNT/fine": {
+      "cases": 6720,
+      "exact": 1266,
+      "nontrivial_exact": 0
+    },
+    "COUNT/macro_AB": {
+      "cases": 6720,
+      "exact": 4429,
+      "nontrivial_exact": 3163
+    },
+    "COUNT/macro_BA": {
+      "cases": 6720,
+      "exact": 4429,
+      "nontrivial_exact": 3163
+    },
+    "COUNT/macro_two_sweeps": {
+      "cases": 6720,
+      "exact": 4429,
+      "nontrivial_exact": 3163
+    },
+    "COUNT/either_two_offer_order": {
+      "cases": 6720,
+      "exact": 4429
+    }
+  },
+  "worst_finite_extra_micro_offers": {
+    "AND/macro_AB": 1,
+    "AND/macro_two_sweeps": 3,
+    "AND/macro_BA": 1
+  },
+  "first_witnesses": {
+    "AND/fine": {
+      "family": [
+        0,
+        1,
+        3,
+        7,
+        15,
+        31
+      ],
+      "pair": [
+        0,
+        1
+      ],
+      "states": [
+        0,
+        1
+      ],
+      "projection": [
+        0,
+        0
+      ],
+      "successor_signatures": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "words": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ]
+    },
+    "AND/macro_BA": {
+      "family": [
+        0,
+        1,
+        3,
+        7,
+        15,
+        31
+      ],
+      "pair": [
+        0,
+        1
+      ],
+      "states": [
+        0,
+        1
+      ],
+      "projection": [
+        0,
+        0
+      ],
+      "successor_signatures": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "words": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "OR/fine": {
+      "family": [
+        0,
+        1,
+        3,
+        7,
+        15,
+        31
+      ],
+      "pair": [
+        0,
+        1
+      ],
+      "states": [
+        1,
+        3
+      ],
+      "projection": [
+        0,
+        1
+      ],
+      "successor_signatures": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "words": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ]
+    },
+    "OR/macro_AB": {
+      "family": [
+        0,
+        1,
+        3,
+        7,
+        15,
+        31
+      ],
+      "pair": [
+        0,
+        1
+      ],
+      "states": [
+        1,
+        3
+      ],
+      "projection": [
+        0,
+        1
+      ],
+      "successor_signatures": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "words": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "OR/macro_BA": {
+      "family": [
+        0,
+        1,
+        3,
+        7,
+        15,
+        31
+      ],
+      "pair": [
+        0,
+        1
+      ],
+      "states": [
+        1,
+        3
+      ],
+      "projection": [
+        0,
+        1
+      ],
+      "successor_signatures": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "words": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "OR/macro_two_sweeps": {
+      "family": [
+        0,
+        1,
+        3,
+        7,
+        15,
+        31
+      ],
+      "pair": [
+        0,
+        1
+      ],
+      "states": [
+        1,
+        3
+      ],
+      "projection": [
+        0,
+        1
+      ],
+      "successor_signatures": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "words": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "AND/macro_AB": {
+      "family": [
+        0,
+        1,
+        3,
+        7,
+        15,
+        31
+      ],
+      "pair": [
+        0,
+        2
+      ],
+      "states": [
+        0,
+        1
+      ],
+      "projection": [
+        0,
+        0
+      ],
+      "successor_signatures": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "words": [
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    "AND/macro_two_sweeps": {
+      "family": [
+        0,
+        1,
+        3,
+        7,
+        15,
+        31
+      ],
+      "pair": [
+        0,
+        2
+      ],
+      "states": [
+        0,
+        1
+      ],
+      "projection": [
+        0,
+        0
+      ],
+      "successor_signatures": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ],
+      "words": [
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          0,
+          2,
+          0,
+          2
+        ]
+      ]
+    },
+    "COUNT/fine": {
+      "family": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        15,
+        31
+      ],
+      "pair": [
+        0,
+        1
+      ],
+      "states": [
+        1,
+        2
+      ],
+      "projection": [
+        0,
+        1
+      ],
+      "successor_signatures": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "words": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ]
+    },
+    "COUNT/macro_AB": {
+      "family": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7,
+        15,
+        31
+      ],
+      "pair": [
+        0,
+        1
+      ],
+      "states": [
+        1,
+        2
+      ],
+      "projection": [
+        0,
+        1
+      ],
+      "successor_signatures": [
+        [
+          [
+            4,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "words": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "COUNT/macro_BA": {
+      "family": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7,
+        15,
+        31
+      ],
+      "pair": [
+        0,
+        1
+      ],
+      "states": [
+        1,
+        2
+      ],
+      "projection": [
+        0,
+        1
+      ],
+      "successor_signatures": [
+        [
+          [
+            4,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "words": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "COUNT/macro_two_sweeps": {
+      "family": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7,
+        15,
+        31
+      ],
+      "pair": [
+        0,
+        1
+      ],
+      "states": [
+        1,
+        2
+      ],
+      "projection": [
+        0,
+        1
+      ],
+      "successor_signatures": [
+        [
+          [
+            4,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "words": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ]
+    }
+  }
+}

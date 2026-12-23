@@ -1,0 +1,63 @@
+# study.yaml (schema study-card/1, shared/study_yaml.py). KTL step 2 (handover section 6; plan section 12): the
+# observing-system simulation experiment. Read 18 Dec 2026 (after repair R1, the paired bootstrap; osse.py docstring).
+# SIMULATION results throughout: LearnerSim dev d8f9dce, no corpus.
+schema: study-card/1
+id: simulation/knowledge-topology-lab/osse
+title: 'KTL OSSE: which observation design, at an equal budget, recovers which target in LearnerSim'
+question: At an equal per-learner budget of 12 answers beyond a 24-answer practice log, which observation designs
+  (the log extended, delayed probes, never-seen items, paired unaided/assisted probes, integrated tasks, probes before
+  and after practice, assigned lesson order) separate each target the programme cares about (durable level from item
+  trace, independent from externally routed success, spillover from a common cause, prerequisite direction, AND from
+  compensatory gate form) from its log-matched LearnerSim twin, do the observability map's predictions hold, and which
+  design is cheapest per target?
+registration: {commit: 47977bc825, date: 2026-12-18}   # repair R1 registered in 1aad97d870 before the re-read
+prediction:
+  - verdict: CELL
+    pass: "RECOVERED: <design> SEPARATES <family> FROM ITS TWIN AT N 1500 (n* <x> [<lo>, <hi>])"
+    fail: "NOT RECOVERED: <design> TIES <family> WITH ITS TWIN AT N 1500"
+    threshold: {statistic: "MARGIN_LO (5th percentile of lambda - 1.645 sd - lambda_crit at n 1500)", op: ge, value: 0.0}
+    sign: "+"
+  - verdict: MAP
+    pass: "THE MAP PREDICTS THE OSSE: <k> OF <m> CALLED CELLS AS CALLED"
+    fail: "THE MAP MISPREDICTS THE OSSE: <k> OF <m> CALLED CELLS AS CALLED; WRONG: <cells>"
+    threshold: {statistic: MAP_AGREE_SHARE (called cells settled as called), op: ge, value: 0.8}
+    sign: "+"
+methods: [M-identifiability-screen@2, M-formal-screen@1, M-feasibility@2, M-floor-plant@1]
+deviations:
+  - method: M-floor-plant@1
+    what: "The plant was raised from .20 to 1.5 logit before registration, and only the floor's P worlds were rerun"
+    why: "Item difficulty enters only the logistic part of respond(), gated by known(), so .20 logit moved practice accuracy by .007. A sweep on spent seed 0 set the smallest plant that separates LOG."
+  - method: M-identifiability-screen@2
+    what: "Repair R1: the bootstrap now resamples paired worlds jointly (one draw of seeds, or of learners within seed, indexes both A and B). The first reading is kept as superseded (out/reading-superseded-r0.json, MAP 10 of 27)."
+    why: "A and B branch from the same warm worlds and learners. Independent resampling inflated every interval, so true ties read UNSETTLED. Checked on the spent floor (out/floor-r1.json passes all three checks) and registered before the re-read."
+observed:
+  verdict: "THE MAP PREDICTS THE OSSE: 23 OF 27 CALLED CELLS AS CALLED"
+  source: "out/reading.json#/verdicts/MAP"
+  estimate:
+    value: 0.8519
+    lo: 0.8519
+    hi: 0.8519
+    statistic: "MAP_AGREE_SHARE, the share of the formal screen's 27 SEP/TIE calls settled as called"
+    unit: "share of called cells"
+    interval: "none: an exact count over the 27 cells, each cell called on a 90% paired seed bootstrap (12 worlds, 1,000 draws)"
+    from: "out/reading.json#/MAP_AGREE_SHARE"
+    prediction: MAP
+  also:
+    - {verdict: "RECOVERED: NOVEL SEPARATES DUR FROM ITS TWIN AT N 1500 (n* 228 [196, 259])", source: "out/reading.json#/cells/DUR/NOVEL/verdict"}
+    - {verdict: "RECOVERED: PREPOST SEPARATES ROUTE FROM ITS TWIN AT N 1500 (n* 94 [79, 105])", source: "out/reading.json#/cells/ROUTE/PREPOST/verdict"}
+    - {verdict: "RECOVERED: PREPOST SEPARATES XFER FROM ITS TWIN AT N 1500 (n* 41 [37, 45])", source: "out/reading.json#/cells/XFER/PREPOST/verdict"}
+    - {verdict: "NOT RECOVERED: ORDER TIES PRE-DIR WITH ITS TWIN AT N 1500", source: "out/reading.json#/cells/PRE-DIR/ORDER/verdict"}
+    - {verdict: "NOT RECOVERED: ORDER TIES PRE-GATE WITH ITS TWIN AT N 1500", source: "out/reading.json#/cells/PRE-GATE/ORDER/verdict"}
+verdict_class: answered
+decision: {action: "Adopt as the map's OSSE rows (O1-O5) and SCREEN.md design bearings. Cheapest designs: NOVEL or PAIRED for the durable level, PREPOST for routed success and for spillover; none for prerequisite direction or gate form at 1,500 learners. The map's C3 LOG tie is qualified for full LearnerSim (separates weakly from n about 550); its ORDER row is qualified (in LearnerSim's lesson-anchor gate, the weakest design).", ledger: R1212, d_record: none, rival_taken: none}
+seeds: {spent: ["0, 1 (calibration, floor)"], fresh: ["2617-2628 (reading); 2629-2630 spare, unused"]}
+terms: []
+literature: []
+next:
+  - {type: data, what: "unaided pretest and post-practice items never seen in practice, for the same learners and skills (DUR, ROUTE)", why: "the cheapest designs for the durable level and for routed success; added to issue #62"}
+  - {type: data, what: "unaided pre/post probes on untaught neighbour skills around a practice block (XFER); issue #67", why: "the only design that separates spillover from a common cause"}
+  - {type: experiment, what: "randomised topic order with pre/post probes on both topics; one prerequisite taught at random (issue #68, research backlog)", why: "no design recovers prerequisite direction or gate form at 1,500 learners per world"}
+  - {type: method-update, what: "re-calibrate the LOG twins on more seeds, or fit them per seed (QUEUE KTL-OSSE NEXT)", why: "the DUR and ROUTE twins matched the log on 2 spent seeds but not on 12 fresh ones"}
+publication: {release: null, wiki: reference-only}
+bearing:   # learning-model-2026 1.2.0 (RQ4), 18 Dec 2026
+  - {claim: CLM-ktl-osse-designs, bearing: supports}

@@ -1,0 +1,90 @@
+{
+ "cases": {
+  "S1_skill_mean_single_practice": {
+   "conditions": [
+    "-a*c_in",
+    "a*c_in"
+   ],
+   "reading": "lumpable iff c_in = 0 (a > 0): growth coupling breaks the skill average",
+   "solutions_in_(a,c_in)": [
+    {
+     "a": "0"
+    },
+    {
+     "c_in": "0"
+    }
+   ]
+  },
+  "S2_skill_mean_plus_schema_with_combination": {
+   "conditions": [
+    "-a*(a*c_in**2 + 2*a*c_in + a - c_in**2 - 2*c_in)",
+    "-a**2*(c_in + 1)**2",
+    "-a*c_in",
+    "a*(2*a*c_in**2 + 4*a*c_in + 2*a - c_in**2 - 2*c_in)",
+    "a*c_in"
+   ],
+   "reading": "lumpable only at a = 0: combination practice breaks average plus schema at every coupling",
+   "solutions_in_(a,c_in)": [
+    {
+     "a": "0"
+    }
+   ]
+  },
+  "S3_skill_orbit_without_peak_under_forgetting": {
+   "conditions": [
+    "-a*f",
+    "-f",
+    "-f*(a - 1)",
+    "-f*(a - 2)",
+    "a*f",
+    "f",
+    "f*(2*a - 1)",
+    "f*(a - 2)"
+   ],
+   "reading": "lumpable iff f = 0 (a > 0): the decay floor needs the peak in the grain",
+   "solutions_in_(a,f)": [
+    {
+     "f": "0"
+    }
+   ]
+  },
+  "S4_module_mean_single_practice": {
+   "n_conditions": 18,
+   "reading": "lumpable iff c_in = c_out = 0 (a > 0)",
+   "solutions_in_(a,c_in,c_out)": [
+    {
+     "a": "0"
+    },
+    {
+     "c_in": "0",
+     "c_out": "0"
+    }
+   ]
+  },
+  "S5_module_mean_uniform_coupling": {
+   "n_conditions": 6,
+   "reading": "uniform coupling does not rescue the module average: lumpable iff c = 0",
+   "solutions_in_(a,c)": [
+    {
+     "a": "0"
+    },
+    {
+     "c": "0"
+    }
+   ]
+  }
+ },
+ "general_identity": {
+  "residual_by_n": {
+   "2": "0",
+   "3": "0",
+   "4": "0",
+   "5": "0",
+   "6": "0",
+   "7": "0",
+   "8": "0"
+  },
+  "statement": "with no coupling the chance that a random one of n KCs rises is a (1 - S/(n T)), a function of the total S alone (a KC at its cap T gains 0, as the formula gives)"
+ },
+ "label": "SYMBOLIC (SymPy 1.14.0)"
+}

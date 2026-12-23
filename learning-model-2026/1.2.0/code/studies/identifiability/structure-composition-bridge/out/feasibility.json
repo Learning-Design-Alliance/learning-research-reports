@@ -1,0 +1,2789 @@
+{
+ "schema": 1,
+ "script": "sc_bridge.py",
+ "script_sha256": "481cca8d83fff0cbbb5e00e509d05eba827f38f0f81989e02c6588ad31369e82",
+ "registration_sha256": "7839f05b235960edfee1ca09bd3821133ee2b9ec816973396d6ed8eaffc50d66",
+ "written_at": "2026-12-18T14:47:45+00:00",
+ "verdicts": [
+  {
+   "name": "COMPOSES",
+   "pass": "COMPOSES",
+   "fail": "NOT SHOWN TO COMPOSE",
+   "conditions": [
+    {
+     "statistic": "S2_LO",
+     "op": "ge",
+     "threshold": -0.4
+    },
+    {
+     "statistic": "S1",
+     "op": "ge",
+     "threshold": 0.0
+    }
+   ],
+   "arms": [
+    {
+     "arm": "W2 compose-only",
+     "range": {
+      "S2_LO": [
+       -0.3420981656584229,
+       -0.2388997938290666
+      ],
+      "S1": [
+       0.4285735237236006,
+       0.47464524978863365
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W2 replayed on the Bridge 2008-09 half A traced-skill layout",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "W7 associative, inherited difficulty (mimic)",
+     "range": {
+      "S2_LO": [
+       -0.8744266606400324,
+       -0.7505424730232574
+      ],
+      "S1": [
+       0.03922587095564161,
+       0.3159107003774157
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W7 replayed on the Bridge 2008-09 half A traced-skill layout",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "false"
+    }
+   ],
+   "floor_worlds": [
+    {
+     "kind": "pass",
+     "world": "W2",
+     "values": {
+      "S2_LO": -0.27474324684309825,
+      "S1": 0.46889501248924664
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W2 replayed on the Bridge 2008-09 half A traced-skill layout",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "COMPOSES",
+     "ok": true
+    },
+    {
+     "kind": "null",
+     "world": "W1t",
+     "values": {
+      "S2_LO": -0.935929424522514,
+      "S1": -0.007097565800481479
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W1t replayed on the Bridge 2008-09 half A traced-skill layout",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "NOT SHOWN TO COMPOSE",
+     "ok": true
+    }
+   ],
+   "latent": "the population's structure state for the traced-skill family: associative (0), composable (1), or a switch at n*",
+   "reachable": "true",
+   "status": "PRODUCIBLE"
+  },
+  {
+   "name": "ASSOCIATES",
+   "pass": "ASSOCIATES",
+   "fail": "NOT SHOWN TO ASSOCIATE",
+   "conditions": [
+    {
+     "statistic": "S2_HI",
+     "op": "le",
+     "threshold": -0.4
+    },
+    {
+     "statistic": "S1_HI",
+     "op": "le",
+     "threshold": 0.3
+    }
+   ],
+   "arms": [
+    {
+     "arm": "W1",
+     "range": {
+      "S2_HI": [
+       -2.383530644601606,
+       -2.1535977359613407
+      ],
+      "S1_HI": [
+       0.059006784286548736,
+       0.11782743586351753
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W1 replayed on the Bridge 2008-09 half A traced-skill layout",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "W1t",
+     "range": {
+      "S2_HI": [
+       -0.8238772879470937,
+       -0.7407877963215403
+      ],
+      "S1_HI": [
+       0.059006784286548736,
+       0.11782743586302198
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W1t replayed on the Bridge 2008-09 half A traced-skill layout",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "W4",
+     "range": {
+      "S2_HI": [
+       -1.295615107306722,
+       -1.1971332805274226
+      ],
+      "S1_HI": [
+       0.0835272879334118,
+       0.12095186897547788
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W4 replayed on the Bridge 2008-09 half A traced-skill layout",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "W5",
+     "range": {
+      "S2_HI": [
+       -0.7914283333031916,
+       -0.6951405967466543
+      ],
+      "S1_HI": [
+       0.06121706934024968,
+       0.16655902512118076
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W5 replayed on the Bridge 2008-09 half A traced-skill layout",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "W6",
+     "range": {
+      "S2_HI": [
+       -1.138749202586967,
+       -1.0119615558690653
+      ],
+      "S1_HI": [
+       -0.011295225324736133,
+       0.12261679135069464
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W6 replayed on the Bridge 2008-09 half A traced-skill layout",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "W8 composer with a first-encounter cost (mimic)",
+     "range": {
+      "S2_HI": [
+       -0.6008232174251718,
+       -0.499070497135569
+      ],
+      "S1_HI": [
+       0.480471135388349,
+       0.5622573601837136
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W8 replayed on the Bridge 2008-09 half A traced-skill layout",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "false"
+    }
+   ],
+   "floor_worlds": [
+    {
+     "kind": "pass",
+     "world": "W1t",
+     "values": {
+      "S2_HI": -0.8218175430486767,
+      "S1_HI": 0.07084827301930534
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W1t replayed on the Bridge 2008-09 half A traced-skill layout",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "ASSOCIATES",
+     "ok": true
+    },
+    {
+     "kind": "null",
+     "world": "W2",
+     "values": {
+      "S2_HI": -0.15678357931808862,
+      "S1_HI": 0.547100382245984
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W2 replayed on the Bridge 2008-09 half A traced-skill layout",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "NOT SHOWN TO ASSOCIATE",
+     "ok": true
+    }
+   ],
+   "latent": "the population's structure state for the traced-skill family: associative (0), composable (1), or a switch at n*",
+   "reachable": "true",
+   "status": "PRODUCIBLE"
+  },
+  {
+   "name": "SWITCHES",
+   "pass": "SWITCHES AT n = k",
+   "fail": "NO SWITCH SHOWN",
+   "conditions": [
+    {
+     "statistic": "LR3",
+     "op": "ge",
+     "threshold": 150.0
+    },
+    {
+     "statistic": "JUMP",
+     "op": "ge",
+     "threshold": 0.0
+    },
+    {
+     "statistic": "CONT",
+     "op": "band",
+     "band": [
+      -0.3,
+      0.3
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "arm": "W3-24",
+     "range": {
+      "LR3": [
+       280.1729449286322,
+       323.7909580884816
+      ],
+      "JUMP": [
+       0.46038544598164666,
+       0.6933130437470258
+      ],
+      "CONT": [
+       -0.0337484148084136,
+       0.07428639428958217
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W3-24 replayed on the Bridge 2008-09 half A traced-skill layout",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "W3-32",
+     "range": {
+      "LR3": [
+       887.3834075411114,
+       1078.6307241599216
+      ],
+      "JUMP": [
+       0.46060185446689517,
+       0.6826161051799904
+      ],
+      "CONT": [
+       -0.06296703532038847,
+       0.08200823088509208
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W3-32 replayed on the Bridge 2008-09 half A traced-skill layout",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "W3-40",
+     "range": {
+      "LR3": [
+       828.7108448477384,
+       978.9829601105239
+      ],
+      "JUMP": [
+       0.5050369231814218,
+       0.8458450376859602
+      ],
+      "CONT": [
+       -0.04512732961746063,
+       0.07886246705913466
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W3-40 replayed on the Bridge 2008-09 half A traced-skill layout",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    }
+   ],
+   "floor_worlds": [
+    {
+     "kind": "pass",
+     "world": "W3-32",
+     "values": {
+      "LR3": 887.3834075411114,
+      "JUMP": 0.5239128352364917,
+      "CONT": 0.008761494580375461
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W3-32 replayed on the Bridge 2008-09 half A traced-skill layout",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "SWITCHES AT n = k",
+     "ok": true
+    },
+    {
+     "kind": "null",
+     "world": "W4",
+     "values": {
+      "LR3": 3.696287310898697,
+      "JUMP": -0.08507226847339369,
+      "CONT": 9.9
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W4 replayed on the Bridge 2008-09 half A traced-skill layout",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "NO SWITCH SHOWN",
+     "ok": true
+    }
+   ],
+   "latent": "the population's structure state for the traced-skill family: associative (0), composable (1), or a switch at n*",
+   "reachable": "true",
+   "status": "PRODUCIBLE"
+  },
+  {
+   "name": "SEEN-ONLY",
+   "pass": "STRUCTURE READ FROM SEEN COMBINATIONS",
+   "fail": "UNANSWERABLE: seen-item channel ties associative and compositional worlds",
+   "conditions": [
+    {
+     "statistic": "SEEN_SEPARATED",
+     "op": "ge",
+     "threshold": 1.0
+    }
+   ],
+   "arms": [
+    {
+     "arm": "seen combinations only, W1 vs W2",
+     "range": {
+      "SEEN_SEPARATED": [
+       0.0,
+       0.0
+      ]
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "W1 answers every practised set at the AND gate's value (LearnerSim W1W2 invariant)",
+      "inputs": {}
+     },
+     "expected": "UNANSWERABLE: seen-item channel ties associative and compositional worlds",
+     "reachable": "false"
+    }
+   ],
+   "floor_worlds": [
+    {
+     "kind": "pass",
+     "world": "formula: a protocol with unseen combinations",
+     "values": {
+      "SEEN_SEPARATED": 1.0
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "the unseen channel separates W1 and W2 (screen C-ID)",
+      "inputs": {}
+     },
+     "returns": "STRUCTURE READ FROM SEEN COMBINATIONS",
+     "ok": true
+    },
+    {
+     "kind": "null",
+     "world": "seen combinations only",
+     "values": {
+      "SEEN_SEPARATED": 0.0
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "as the arms",
+      "inputs": {}
+     },
+     "returns": "UNANSWERABLE: seen-item channel ties associative and compositional worlds",
+     "ok": true
+    }
+   ],
+   "latent": "the population's structure state for the traced-skill family: associative (0), composable (1), or a switch at n*",
+   "reachable": "false",
+   "not_identifiable": [
+    "C-ID-SEEN-ONLY: W1 vs W2, seen only"
+   ],
+   "status": "EXPECTED UNANSWERABLE"
+  },
+  {
+   "name": "COMPOSES-A",
+   "pass": "COMPOSES",
+   "fail": "NOT SHOWN TO COMPOSE",
+   "conditions": [
+    {
+     "statistic": "S2A_LO",
+     "op": "ge",
+     "threshold": -0.4
+    },
+    {
+     "statistic": "S1A",
+     "op": "ge",
+     "threshold": 0.0
+    }
+   ],
+   "arms": [
+    {
+     "arm": "W2 compose-only",
+     "range": {
+      "S2A_LO": [
+       0.17082803534121782,
+       0.24812819168077252
+      ],
+      "S1A": [
+       1.0523799931460933,
+       1.2520123804857226
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W2 on the corpus layout, amendment 1 statistics",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "W8 composer with first-encounter cost",
+     "range": {
+      "S2A_LO": [
+       -0.19552661846882152,
+       -0.11681126965951326
+      ],
+      "S1A": [
+       1.043637780877782,
+       1.2220991263515777
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W8 on the corpus layout, amendment 1 statistics",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    }
+   ],
+   "floor_worlds": [
+    {
+     "kind": "pass",
+     "world": "W2",
+     "values": {
+      "S2A_LO": 0.20633963336216435,
+      "S1A": 1.1185369807299386
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W2 on the corpus layout, amendment 1 statistics",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "COMPOSES",
+     "ok": true
+    },
+    {
+     "kind": "null",
+     "world": "W1t",
+     "values": {
+      "S2A_LO": -1.790504951635795,
+      "S1A": -0.11130078477726633
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W1t on the corpus layout, amendment 1 statistics",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "NOT SHOWN TO COMPOSE",
+     "ok": true
+    }
+   ],
+   "latent": "the population's structure state for the traced-skill family: associative (0), composable (1), or a switch at n*",
+   "reachable": "true",
+   "status": "PRODUCIBLE"
+  },
+  {
+   "name": "ASSOCIATES-A",
+   "pass": "ASSOCIATES",
+   "fail": "NOT SHOWN TO ASSOCIATE",
+   "conditions": [
+    {
+     "statistic": "S2A_HI",
+     "op": "le",
+     "threshold": -0.4
+    },
+    {
+     "statistic": "S1A_HI",
+     "op": "le",
+     "threshold": 0.6
+    }
+   ],
+   "arms": [
+    {
+     "arm": "W1",
+     "range": {
+      "S2A_HI": [
+       -1.814495138762907,
+       -1.6688570506082028
+      ],
+      "S1A_HI": [
+       -0.016289884205693744,
+       0.31611840315114326
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W1 on the corpus layout, amendment 1 statistics",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "W1t",
+     "range": {
+      "S2A_HI": [
+       -1.814495138762907,
+       -1.6688570506082028
+      ],
+      "S1A_HI": [
+       -0.016289884205693744,
+       0.31611840315114326
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W1t on the corpus layout, amendment 1 statistics",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "W4",
+     "range": {
+      "S2A_HI": [
+       -2.1774346130770406,
+       -2.0244034534712627
+      ],
+      "S1A_HI": [
+       0.001222910322092527,
+       0.2856252239498262
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W4 on the corpus layout, amendment 1 statistics",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "W5",
+     "range": {
+      "S2A_HI": [
+       -1.6005488232810696,
+       -1.4527082228435984
+      ],
+      "S1A_HI": [
+       -0.08093531508112763,
+       0.3343036590918429
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W5 on the corpus layout, amendment 1 statistics",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "W6",
+     "range": {
+      "S2A_HI": [
+       -2.612800244058815,
+       -2.445756797375385
+      ],
+      "S1A_HI": [
+       -0.15215889080967765,
+       0.2959912373020712
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W6 on the corpus layout, amendment 1 statistics",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    }
+   ],
+   "floor_worlds": [
+    {
+     "kind": "pass",
+     "world": "W1t",
+     "values": {
+      "S2A_HI": -1.6725259745747363,
+      "S1A_HI": -0.001484287434719636
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W1t on the corpus layout, amendment 1 statistics",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "ASSOCIATES",
+     "ok": true
+    },
+    {
+     "kind": "null",
+     "world": "W2",
+     "values": {
+      "S2A_HI": 0.30812987983489404,
+      "S1A_HI": 1.2363745283458767
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W2 on the corpus layout, amendment 1 statistics",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "NOT SHOWN TO ASSOCIATE",
+     "ok": true
+    }
+   ],
+   "latent": "the population's structure state for the traced-skill family: associative (0), composable (1), or a switch at n*",
+   "reachable": "true",
+   "status": "PRODUCIBLE"
+  },
+  {
+   "name": "SWITCHES-A",
+   "pass": "SWITCHES AT n = k",
+   "fail": "NO SWITCH SHOWN",
+   "conditions": [
+    {
+     "statistic": "LR3A",
+     "op": "ge",
+     "threshold": 150.0
+    },
+    {
+     "statistic": "JUMP_A",
+     "op": "ge",
+     "threshold": 0.0
+    },
+    {
+     "statistic": "CONT_A",
+     "op": "band",
+     "band": [
+      -0.3,
+      0.3
+     ]
+    }
+   ],
+   "arms": [
+    {
+     "arm": "W3-24",
+     "range": {
+      "LR3A": [
+       256.0092443919675,
+       315.67494542948316
+      ],
+      "JUMP_A": [
+       0.8074074341098946,
+       1.2039344787632202
+      ],
+      "CONT_A": [
+       -0.0337484148084136,
+       0.07428639428958217
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W3-24 on the corpus layout, amendment 1 statistics",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "W3-32",
+     "range": {
+      "LR3A": [
+       701.8693240405237,
+       845.2695018491522
+      ],
+      "JUMP_A": [
+       0.7410274524231234,
+       0.943606969679589
+      ],
+      "CONT_A": [
+       -0.06296703532038847,
+       0.08200823088509208
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W3-32 on the corpus layout, amendment 1 statistics",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "W3-40",
+     "range": {
+      "LR3A": [
+       394.04809074974855,
+       550.1897583798673
+      ],
+      "JUMP_A": [
+       0.6725657584010394,
+       1.2279859634978465
+      ],
+      "CONT_A": [
+       -0.04512732961746063,
+       0.07886246705913466
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W3-40 on the corpus layout, amendment 1 statistics",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    }
+   ],
+   "floor_worlds": [
+    {
+     "kind": "pass",
+     "world": "W3-32",
+     "values": {
+      "LR3A": 712.0948526055763,
+      "JUMP_A": 0.8479039395374569,
+      "CONT_A": 0.008761494580375461
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W3-32 on the corpus layout, amendment 1 statistics",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "SWITCHES AT n = k",
+     "ok": true
+    },
+    {
+     "kind": "null",
+     "world": "W4",
+     "values": {
+      "LR3A": 7.042332141923907,
+      "JUMP_A": -0.405434973763991,
+      "CONT_A": 9.9
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001,
+       9002,
+       9003,
+       9004,
+       9005
+      ],
+      "setting": "W4 on the corpus layout, amendment 1 statistics",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "NO SWITCH SHOWN",
+     "ok": true
+    }
+   ],
+   "latent": "the population's structure state for the traced-skill family: associative (0), composable (1), or a switch at n*",
+   "reachable": "true",
+   "status": "PRODUCIBLE"
+  }
+ ],
+ "floor_checks": [
+  {
+   "name": "FL1_CORE",
+   "what": "Every core world returns its verdict in at least 36 of 40 seeds (W3 with n_hat within 25% of n*).",
+   "mutations": [
+    {
+     "input": "all right (must be True)",
+     "returned": true
+    },
+    {
+     "input": "35 of 40 right",
+     "returned": false
+    },
+    {
+     "input": "n_hat off by 12",
+     "returned": false
+    },
+    {
+     "input": "a world missing",
+     "returned": false
+    }
+   ],
+   "can_fail": true
+  },
+  {
+   "name": "FL2_MIMICS",
+   "what": "Each mimic (W7, W8) avoids the verdict it imitates in at least 36 of 40 seeds.",
+   "mutations": [
+    {
+     "input": "mimics avoid their verdicts (must be True)",
+     "returned": true
+    },
+    {
+     "input": "mimics read the imitated verdict",
+     "returned": false
+    }
+   ],
+   "can_fail": true
+  }
+ ],
+ "identifiability": [
+  {
+   "name": "C-ID-COMPOSES",
+   "verdict": "COMPOSES",
+   "target": "the population's structure state for the traced-skill family: associative (0), composable (1), or a switch at n*",
+   "channels": [
+    "seen",
+    "unseen"
+   ],
+   "n": 1106,
+   "margin": 0.5,
+   "min_effect": null,
+   "alpha": 0.05,
+   "power": 0.8,
+   "pairs": [
+    {
+     "pair": "W1 associative matched vs W2 compose-only",
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001
+      ],
+      "setting": "worlds replayed on the corpus layout (sc_bridge.simulate)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "worlds": [
+      {
+       "label": "W1",
+       "target": 0.0,
+       "obs": {
+        "seen": {
+         "repeat_acc": {
+          "mean": 0.7179448374872287,
+          "var": 0.016057550630286403,
+          "n_sim": 1104
+         },
+         "single_acc": {
+          "mean": 0.7928575333621966,
+          "var": 0.0051917434508369645,
+          "n_sim": 1106
+         }
+        },
+        "unseen": {
+         "probe_acc": {
+          "mean": 0.25744904231172494,
+          "var": 0.04126496379649094,
+          "n_sim": 1106
+         },
+         "probe_minus_repeat": {
+          "mean": -0.46002940198291015,
+          "var": 0.049466811345453374,
+          "n_sim": 1104
+         }
+        }
+       }
+      },
+      {
+       "label": "W2",
+       "target": 1.0,
+       "obs": {
+        "seen": {
+         "repeat_acc": {
+          "mean": 0.7179448374872287,
+          "var": 0.016057550630286403,
+          "n_sim": 1104
+         },
+         "single_acc": {
+          "mean": 0.7928575333621966,
+          "var": 0.0051917434508369645,
+          "n_sim": 1106
+         }
+        },
+        "unseen": {
+         "probe_acc": {
+          "mean": 0.6680631897300477,
+          "var": 0.06259572587068132,
+          "n_sim": 1106
+         },
+         "probe_minus_repeat": {
+          "mean": -0.049577185456945436,
+          "var": 0.05107415219848681,
+          "n_sim": 1104
+         }
+        }
+       }
+      }
+     ],
+     "reading": {
+      "target_gap": 1.0,
+      "channels": {
+       "seen": {
+        "version": 2,
+        "stats": [
+         {
+          "stat": "repeat_acc",
+          "diff": 0.0,
+          "se": 0.005388614114972783,
+          "lambda": 0.0,
+          "noise": 1.0018115942028987,
+          "beyond_min_effect": true
+         },
+         {
+          "stat": "single_acc",
+          "diff": 0.0,
+          "se": 0.0030640372883217293,
+          "lambda": 0.0,
+          "noise": 1.0,
+          "beyond_min_effect": true
+         }
+        ],
+        "lambda": -2.0018115942028984,
+        "lambda_sd": 2.0018124139286146,
+        "guard_z": 1.645,
+        "lambda_crit": 7.848860509326199,
+        "ties": true
+       },
+       "unseen": {
+        "version": 2,
+        "stats": [
+         {
+          "stat": "probe_acc",
+          "diff": -0.4106141474183228,
+          "se": 0.009690541317137195,
+          "lambda": 1795.443495821351,
+          "noise": 1.0,
+          "beyond_min_effect": true
+         },
+         {
+          "stat": "probe_minus_repeat",
+          "diff": -0.4104522165259647,
+          "se": 0.009534412951464807,
+          "lambda": 1853.2640211574942,
+          "noise": 1.0018115942028982,
+          "beyond_min_effect": true
+         }
+        ],
+        "lambda": 3646.705705384642,
+        "lambda_sd": 2.001812413928614,
+        "guard_z": 1.645,
+        "lambda_crit": 7.848860509326199,
+        "ties": false
+       }
+      },
+      "status": "SEPARATED",
+      "separated_by": [
+       "unseen"
+      ]
+     }
+    },
+    {
+     "pair": "W8 composer with first-encounter cost vs W1t associative traced",
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001
+      ],
+      "setting": "worlds replayed on the corpus layout (sc_bridge.simulate)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "worlds": [
+      {
+       "label": "W1t",
+       "target": 0.0,
+       "obs": {
+        "seen": {
+         "repeat_acc": {
+          "mean": 0.5282498686484961,
+          "var": 0.016921294334709614,
+          "n_sim": 1104
+         },
+         "single_acc": {
+          "mean": 0.7928575333621966,
+          "var": 0.0051917434508369645,
+          "n_sim": 1106
+         }
+        },
+        "unseen": {
+         "probe_acc": {
+          "mean": 0.25744904231172494,
+          "var": 0.04126496379649094,
+          "n_sim": 1106
+         },
+         "probe_minus_repeat": {
+          "mean": -0.27033443314417743,
+          "var": 0.04854960784587842,
+          "n_sim": 1104
+         }
+        }
+       }
+      },
+      {
+       "label": "W8",
+       "target": 1.0,
+       "obs": {
+        "seen": {
+         "repeat_acc": {
+          "mean": 0.7179448374872287,
+          "var": 0.016057550630286403,
+          "n_sim": 1104
+         },
+         "single_acc": {
+          "mean": 0.7928575333621966,
+          "var": 0.0051917434508369645,
+          "n_sim": 1106
+         }
+        },
+        "unseen": {
+         "probe_acc": {
+          "mean": 0.5882507513324013,
+          "var": 0.06904714360714767,
+          "n_sim": 1106
+         },
+         "probe_minus_repeat": {
+          "mean": -0.12862841450386284,
+          "var": 0.05536700958313077,
+          "n_sim": 1104
+         }
+        }
+       }
+      }
+     ],
+     "reading": {
+      "target_gap": 1.0,
+      "channels": {
+       "seen": {
+        "version": 2,
+        "stats": [
+         {
+          "stat": "repeat_acc",
+          "diff": -0.1896949688387326,
+          "se": 0.005460597388395515,
+          "lambda": 1206.7889112690054,
+          "noise": 1.0018115942028984,
+          "beyond_min_effect": true
+         },
+         {
+          "stat": "single_acc",
+          "diff": 0.0,
+          "se": 0.0030640372883217293,
+          "lambda": 0.0,
+          "noise": 1.0,
+          "beyond_min_effect": true
+         }
+        ],
+        "lambda": 1204.7870996748024,
+        "lambda_sd": 2.001812413928614,
+        "guard_z": 1.645,
+        "lambda_crit": 7.848860509326199,
+        "ties": false
+       },
+       "unseen": {
+        "version": 2,
+        "stats": [
+         {
+          "stat": "probe_acc",
+          "diff": -0.3308017090206764,
+          "se": 0.009986976483398895,
+          "lambda": 1097.1536056454142,
+          "noise": 1.0000000000000002,
+          "beyond_min_effect": true
+         },
+         {
+          "stat": "probe_minus_repeat",
+          "diff": -0.1417060186403146,
+          "se": 0.009693150087342126,
+          "lambda": 213.72076396023627,
+          "noise": 1.0018115942028984,
+          "beyond_min_effect": true
+         }
+        ],
+        "lambda": 1308.8725580114476,
+        "lambda_sd": 2.0018124139286146,
+        "guard_z": 1.645,
+        "lambda_crit": 7.848860509326199,
+        "ties": false
+       }
+      },
+      "status": "SEPARATED",
+      "separated_by": [
+       "seen",
+       "unseen"
+      ]
+     }
+    }
+   ],
+   "version": 2,
+   "status": "IDENTIFIABLE-UNDER-PROTOCOL",
+   "same_law_pairs": []
+  },
+  {
+   "name": "C-ID-ASSOCIATES",
+   "verdict": "ASSOCIATES",
+   "target": "the population's structure state for the traced-skill family: associative (0), composable (1), or a switch at n*",
+   "channels": [
+    "seen",
+    "unseen"
+   ],
+   "n": 1106,
+   "margin": 0.5,
+   "min_effect": null,
+   "alpha": 0.05,
+   "power": 0.8,
+   "pairs": [
+    {
+     "pair": "W1 associative matched vs W2 compose-only",
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001
+      ],
+      "setting": "worlds replayed on the corpus layout (sc_bridge.simulate)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "worlds": [
+      {
+       "label": "W1",
+       "target": 0.0,
+       "obs": {
+        "seen": {
+         "repeat_acc": {
+          "mean": 0.7179448374872287,
+          "var": 0.016057550630286403,
+          "n_sim": 1104
+         },
+         "single_acc": {
+          "mean": 0.7928575333621966,
+          "var": 0.0051917434508369645,
+          "n_sim": 1106
+         }
+        },
+        "unseen": {
+         "probe_acc": {
+          "mean": 0.25744904231172494,
+          "var": 0.04126496379649094,
+          "n_sim": 1106
+         },
+         "probe_minus_repeat": {
+          "mean": -0.46002940198291015,
+          "var": 0.049466811345453374,
+          "n_sim": 1104
+         }
+        }
+       }
+      },
+      {
+       "label": "W2",
+       "target": 1.0,
+       "obs": {
+        "seen": {
+         "repeat_acc": {
+          "mean": 0.7179448374872287,
+          "var": 0.016057550630286403,
+          "n_sim": 1104
+         },
+         "single_acc": {
+          "mean": 0.7928575333621966,
+          "var": 0.0051917434508369645,
+          "n_sim": 1106
+         }
+        },
+        "unseen": {
+         "probe_acc": {
+          "mean": 0.6680631897300477,
+          "var": 0.06259572587068132,
+          "n_sim": 1106
+         },
+         "probe_minus_repeat": {
+          "mean": -0.049577185456945436,
+          "var": 0.05107415219848681,
+          "n_sim": 1104
+         }
+        }
+       }
+      }
+     ],
+     "reading": {
+      "target_gap": 1.0,
+      "channels": {
+       "seen": {
+        "version": 2,
+        "stats": [
+         {
+          "stat": "repeat_acc",
+          "diff": 0.0,
+          "se": 0.005388614114972783,
+          "lambda": 0.0,
+          "noise": 1.0018115942028987,
+          "beyond_min_effect": true
+         },
+         {
+          "stat": "single_acc",
+          "diff": 0.0,
+          "se": 0.0030640372883217293,
+          "lambda": 0.0,
+          "noise": 1.0,
+          "beyond_min_effect": true
+         }
+        ],
+        "lambda": -2.0018115942028984,
+        "lambda_sd": 2.0018124139286146,
+        "guard_z": 1.645,
+        "lambda_crit": 7.848860509326199,
+        "ties": true
+       },
+       "unseen": {
+        "version": 2,
+        "stats": [
+         {
+          "stat": "probe_acc",
+          "diff": -0.4106141474183228,
+          "se": 0.009690541317137195,
+          "lambda": 1795.443495821351,
+          "noise": 1.0,
+          "beyond_min_effect": true
+         },
+         {
+          "stat": "probe_minus_repeat",
+          "diff": -0.4104522165259647,
+          "se": 0.009534412951464807,
+          "lambda": 1853.2640211574942,
+          "noise": 1.0018115942028982,
+          "beyond_min_effect": true
+         }
+        ],
+        "lambda": 3646.705705384642,
+        "lambda_sd": 2.001812413928614,
+        "guard_z": 1.645,
+        "lambda_crit": 7.848860509326199,
+        "ties": false
+       }
+      },
+      "status": "SEPARATED",
+      "separated_by": [
+       "unseen"
+      ]
+     }
+    },
+    {
+     "pair": "W8 composer with first-encounter cost vs W1t associative traced",
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001
+      ],
+      "setting": "worlds replayed on the corpus layout (sc_bridge.simulate)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "worlds": [
+      {
+       "label": "W1t",
+       "target": 0.0,
+       "obs": {
+        "seen": {
+         "repeat_acc": {
+          "mean": 0.5282498686484961,
+          "var": 0.016921294334709614,
+          "n_sim": 1104
+         },
+         "single_acc": {
+          "mean": 0.7928575333621966,
+          "var": 0.0051917434508369645,
+          "n_sim": 1106
+         }
+        },
+        "unseen": {
+         "probe_acc": {
+          "mean": 0.25744904231172494,
+          "var": 0.04126496379649094,
+          "n_sim": 1106
+         },
+         "probe_minus_repeat": {
+          "mean": -0.27033443314417743,
+          "var": 0.04854960784587842,
+          "n_sim": 1104
+         }
+        }
+       }
+      },
+      {
+       "label": "W8",
+       "target": 1.0,
+       "obs": {
+        "seen": {
+         "repeat_acc": {
+          "mean": 0.7179448374872287,
+          "var": 0.016057550630286403,
+          "n_sim": 1104
+         },
+         "single_acc": {
+          "mean": 0.7928575333621966,
+          "var": 0.0051917434508369645,
+          "n_sim": 1106
+         }
+        },
+        "unseen": {
+         "probe_acc": {
+          "mean": 0.5882507513324013,
+          "var": 0.06904714360714767,
+          "n_sim": 1106
+         },
+         "probe_minus_repeat": {
+          "mean": -0.12862841450386284,
+          "var": 0.05536700958313077,
+          "n_sim": 1104
+         }
+        }
+       }
+      }
+     ],
+     "reading": {
+      "target_gap": 1.0,
+      "channels": {
+       "seen": {
+        "version": 2,
+        "stats": [
+         {
+          "stat": "repeat_acc",
+          "diff": -0.1896949688387326,
+          "se": 0.005460597388395515,
+          "lambda": 1206.7889112690054,
+          "noise": 1.0018115942028984,
+          "beyond_min_effect": true
+         },
+         {
+          "stat": "single_acc",
+          "diff": 0.0,
+          "se": 0.0030640372883217293,
+          "lambda": 0.0,
+          "noise": 1.0,
+          "beyond_min_effect": true
+         }
+        ],
+        "lambda": 1204.7870996748024,
+        "lambda_sd": 2.001812413928614,
+        "guard_z": 1.645,
+        "lambda_crit": 7.848860509326199,
+        "ties": false
+       },
+       "unseen": {
+        "version": 2,
+        "stats": [
+         {
+          "stat": "probe_acc",
+          "diff": -0.3308017090206764,
+          "se": 0.009986976483398895,
+          "lambda": 1097.1536056454142,
+          "noise": 1.0000000000000002,
+          "beyond_min_effect": true
+         },
+         {
+          "stat": "probe_minus_repeat",
+          "diff": -0.1417060186403146,
+          "se": 0.009693150087342126,
+          "lambda": 213.72076396023627,
+          "noise": 1.0018115942028984,
+          "beyond_min_effect": true
+         }
+        ],
+        "lambda": 1308.8725580114476,
+        "lambda_sd": 2.0018124139286146,
+        "guard_z": 1.645,
+        "lambda_crit": 7.848860509326199,
+        "ties": false
+       }
+      },
+      "status": "SEPARATED",
+      "separated_by": [
+       "seen",
+       "unseen"
+      ]
+     }
+    }
+   ],
+   "version": 2,
+   "status": "IDENTIFIABLE-UNDER-PROTOCOL",
+   "same_law_pairs": []
+  },
+  {
+   "name": "C-ID-COMPOSES-A",
+   "verdict": "COMPOSES-A",
+   "target": "the population's structure state for the traced-skill family: associative (0), composable (1), or a switch at n*",
+   "channels": [
+    "seen",
+    "unseen"
+   ],
+   "n": 1106,
+   "margin": 0.5,
+   "min_effect": null,
+   "alpha": 0.05,
+   "power": 0.8,
+   "pairs": [
+    {
+     "pair": "W1 associative matched vs W2 compose-only",
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001
+      ],
+      "setting": "worlds replayed on the corpus layout (sc_bridge.simulate)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "worlds": [
+      {
+       "label": "W1",
+       "target": 0.0,
+       "obs": {
+        "seen": {
+         "repeat_acc": {
+          "mean": 0.7179448374872287,
+          "var": 0.016057550630286403,
+          "n_sim": 1104
+         },
+         "single_acc": {
+          "mean": 0.7928575333621966,
+          "var": 0.0051917434508369645,
+          "n_sim": 1106
+         }
+        },
+        "unseen": {
+         "probe_acc": {
+          "mean": 0.25744904231172494,
+          "var": 0.04126496379649094,
+          "n_sim": 1106
+         },
+         "probe_minus_repeat": {
+          "mean": -0.46002940198291015,
+          "var": 0.049466811345453374,
+          "n_sim": 1104
+         }
+        }
+       }
+      },
+      {
+       "label": "W2",
+       "target": 1.0,
+       "obs": {
+        "seen": {
+         "repeat_acc": {
+          "mean": 0.7179448374872287,
+          "var": 0.016057550630286403,
+          "n_sim": 1104
+         },
+         "single_acc": {
+          "mean": 0.7928575333621966,
+          "var": 0.0051917434508369645,
+          "n_sim": 1106
+         }
+        },
+        "unseen": {
+         "probe_acc": {
+          "mean": 0.6680631897300477,
+          "var": 0.06259572587068132,
+          "n_sim": 1106
+         },
+         "probe_minus_repeat": {
+          "mean": -0.049577185456945436,
+          "var": 0.05107415219848681,
+          "n_sim": 1104
+         }
+        }
+       }
+      }
+     ],
+     "reading": {
+      "target_gap": 1.0,
+      "channels": {
+       "seen": {
+        "version": 2,
+        "stats": [
+         {
+          "stat": "repeat_acc",
+          "diff": 0.0,
+          "se": 0.005388614114972783,
+          "lambda": 0.0,
+          "noise": 1.0018115942028987,
+          "beyond_min_effect": true
+         },
+         {
+          "stat": "single_acc",
+          "diff": 0.0,
+          "se": 0.0030640372883217293,
+          "lambda": 0.0,
+          "noise": 1.0,
+          "beyond_min_effect": true
+         }
+        ],
+        "lambda": -2.0018115942028984,
+        "lambda_sd": 2.0018124139286146,
+        "guard_z": 1.645,
+        "lambda_crit": 7.848860509326199,
+        "ties": true
+       },
+       "unseen": {
+        "version": 2,
+        "stats": [
+         {
+          "stat": "probe_acc",
+          "diff": -0.4106141474183228,
+          "se": 0.009690541317137195,
+          "lambda": 1795.443495821351,
+          "noise": 1.0,
+          "beyond_min_effect": true
+         },
+         {
+          "stat": "probe_minus_repeat",
+          "diff": -0.4104522165259647,
+          "se": 0.009534412951464807,
+          "lambda": 1853.2640211574942,
+          "noise": 1.0018115942028982,
+          "beyond_min_effect": true
+         }
+        ],
+        "lambda": 3646.705705384642,
+        "lambda_sd": 2.001812413928614,
+        "guard_z": 1.645,
+        "lambda_crit": 7.848860509326199,
+        "ties": false
+       }
+      },
+      "status": "SEPARATED",
+      "separated_by": [
+       "unseen"
+      ]
+     }
+    },
+    {
+     "pair": "W8 composer with first-encounter cost vs W1t associative traced",
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001
+      ],
+      "setting": "worlds replayed on the corpus layout (sc_bridge.simulate)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "worlds": [
+      {
+       "label": "W1t",
+       "target": 0.0,
+       "obs": {
+        "seen": {
+         "repeat_acc": {
+          "mean": 0.5282498686484961,
+          "var": 0.016921294334709614,
+          "n_sim": 1104
+         },
+         "single_acc": {
+          "mean": 0.7928575333621966,
+          "var": 0.0051917434508369645,
+          "n_sim": 1106
+         }
+        },
+        "unseen": {
+         "probe_acc": {
+          "mean": 0.25744904231172494,
+          "var": 0.04126496379649094,
+          "n_sim": 1106
+         },
+         "probe_minus_repeat": {
+          "mean": -0.27033443314417743,
+          "var": 0.04854960784587842,
+          "n_sim": 1104
+         }
+        }
+       }
+      },
+      {
+       "label": "W8",
+       "target": 1.0,
+       "obs": {
+        "seen": {
+         "repeat_acc": {
+          "mean": 0.7179448374872287,
+          "var": 0.016057550630286403,
+          "n_sim": 1104
+         },
+         "single_acc": {
+          "mean": 0.7928575333621966,
+          "var": 0.0051917434508369645,
+          "n_sim": 1106
+         }
+        },
+        "unseen": {
+         "probe_acc": {
+          "mean": 0.5882507513324013,
+          "var": 0.06904714360714767,
+          "n_sim": 1106
+         },
+         "probe_minus_repeat": {
+          "mean": -0.12862841450386284,
+          "var": 0.05536700958313077,
+          "n_sim": 1104
+         }
+        }
+       }
+      }
+     ],
+     "reading": {
+      "target_gap": 1.0,
+      "channels": {
+       "seen": {
+        "version": 2,
+        "stats": [
+         {
+          "stat": "repeat_acc",
+          "diff": -0.1896949688387326,
+          "se": 0.005460597388395515,
+          "lambda": 1206.7889112690054,
+          "noise": 1.0018115942028984,
+          "beyond_min_effect": true
+         },
+         {
+          "stat": "single_acc",
+          "diff": 0.0,
+          "se": 0.0030640372883217293,
+          "lambda": 0.0,
+          "noise": 1.0,
+          "beyond_min_effect": true
+         }
+        ],
+        "lambda": 1204.7870996748024,
+        "lambda_sd": 2.001812413928614,
+        "guard_z": 1.645,
+        "lambda_crit": 7.848860509326199,
+        "ties": false
+       },
+       "unseen": {
+        "version": 2,
+        "stats": [
+         {
+          "stat": "probe_acc",
+          "diff": -0.3308017090206764,
+          "se": 0.009986976483398895,
+          "lambda": 1097.1536056454142,
+          "noise": 1.0000000000000002,
+          "beyond_min_effect": true
+         },
+         {
+          "stat": "probe_minus_repeat",
+          "diff": -0.1417060186403146,
+          "se": 0.009693150087342126,
+          "lambda": 213.72076396023627,
+          "noise": 1.0018115942028984,
+          "beyond_min_effect": true
+         }
+        ],
+        "lambda": 1308.8725580114476,
+        "lambda_sd": 2.0018124139286146,
+        "guard_z": 1.645,
+        "lambda_crit": 7.848860509326199,
+        "ties": false
+       }
+      },
+      "status": "SEPARATED",
+      "separated_by": [
+       "seen",
+       "unseen"
+      ]
+     }
+    }
+   ],
+   "version": 2,
+   "status": "IDENTIFIABLE-UNDER-PROTOCOL",
+   "same_law_pairs": []
+  },
+  {
+   "name": "C-ID-ASSOCIATES-A",
+   "verdict": "ASSOCIATES-A",
+   "target": "the population's structure state for the traced-skill family: associative (0), composable (1), or a switch at n*",
+   "channels": [
+    "seen",
+    "unseen"
+   ],
+   "n": 1106,
+   "margin": 0.5,
+   "min_effect": null,
+   "alpha": 0.05,
+   "power": 0.8,
+   "pairs": [
+    {
+     "pair": "W1 associative matched vs W2 compose-only",
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001
+      ],
+      "setting": "worlds replayed on the corpus layout (sc_bridge.simulate)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "worlds": [
+      {
+       "label": "W1",
+       "target": 0.0,
+       "obs": {
+        "seen": {
+         "repeat_acc": {
+          "mean": 0.7179448374872287,
+          "var": 0.016057550630286403,
+          "n_sim": 1104
+         },
+         "single_acc": {
+          "mean": 0.7928575333621966,
+          "var": 0.0051917434508369645,
+          "n_sim": 1106
+         }
+        },
+        "unseen": {
+         "probe_acc": {
+          "mean": 0.25744904231172494,
+          "var": 0.04126496379649094,
+          "n_sim": 1106
+         },
+         "probe_minus_repeat": {
+          "mean": -0.46002940198291015,
+          "var": 0.049466811345453374,
+          "n_sim": 1104
+         }
+        }
+       }
+      },
+      {
+       "label": "W2",
+       "target": 1.0,
+       "obs": {
+        "seen": {
+         "repeat_acc": {
+          "mean": 0.7179448374872287,
+          "var": 0.016057550630286403,
+          "n_sim": 1104
+         },
+         "single_acc": {
+          "mean": 0.7928575333621966,
+          "var": 0.0051917434508369645,
+          "n_sim": 1106
+         }
+        },
+        "unseen": {
+         "probe_acc": {
+          "mean": 0.6680631897300477,
+          "var": 0.06259572587068132,
+          "n_sim": 1106
+         },
+         "probe_minus_repeat": {
+          "mean": -0.049577185456945436,
+          "var": 0.05107415219848681,
+          "n_sim": 1104
+         }
+        }
+       }
+      }
+     ],
+     "reading": {
+      "target_gap": 1.0,
+      "channels": {
+       "seen": {
+        "version": 2,
+        "stats": [
+         {
+          "stat": "repeat_acc",
+          "diff": 0.0,
+          "se": 0.005388614114972783,
+          "lambda": 0.0,
+          "noise": 1.0018115942028987,
+          "beyond_min_effect": true
+         },
+         {
+          "stat": "single_acc",
+          "diff": 0.0,
+          "se": 0.0030640372883217293,
+          "lambda": 0.0,
+          "noise": 1.0,
+          "beyond_min_effect": true
+         }
+        ],
+        "lambda": -2.0018115942028984,
+        "lambda_sd": 2.0018124139286146,
+        "guard_z": 1.645,
+        "lambda_crit": 7.848860509326199,
+        "ties": true
+       },
+       "unseen": {
+        "version": 2,
+        "stats": [
+         {
+          "stat": "probe_acc",
+          "diff": -0.4106141474183228,
+          "se": 0.009690541317137195,
+          "lambda": 1795.443495821351,
+          "noise": 1.0,
+          "beyond_min_effect": true
+         },
+         {
+          "stat": "probe_minus_repeat",
+          "diff": -0.4104522165259647,
+          "se": 0.009534412951464807,
+          "lambda": 1853.2640211574942,
+          "noise": 1.0018115942028982,
+          "beyond_min_effect": true
+         }
+        ],
+        "lambda": 3646.705705384642,
+        "lambda_sd": 2.001812413928614,
+        "guard_z": 1.645,
+        "lambda_crit": 7.848860509326199,
+        "ties": false
+       }
+      },
+      "status": "SEPARATED",
+      "separated_by": [
+       "unseen"
+      ]
+     }
+    },
+    {
+     "pair": "W8 composer with first-encounter cost vs W1t associative traced",
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001
+      ],
+      "setting": "worlds replayed on the corpus layout (sc_bridge.simulate)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "worlds": [
+      {
+       "label": "W1t",
+       "target": 0.0,
+       "obs": {
+        "seen": {
+         "repeat_acc": {
+          "mean": 0.5282498686484961,
+          "var": 0.016921294334709614,
+          "n_sim": 1104
+         },
+         "single_acc": {
+          "mean": 0.7928575333621966,
+          "var": 0.0051917434508369645,
+          "n_sim": 1106
+         }
+        },
+        "unseen": {
+         "probe_acc": {
+          "mean": 0.25744904231172494,
+          "var": 0.04126496379649094,
+          "n_sim": 1106
+         },
+         "probe_minus_repeat": {
+          "mean": -0.27033443314417743,
+          "var": 0.04854960784587842,
+          "n_sim": 1104
+         }
+        }
+       }
+      },
+      {
+       "label": "W8",
+       "target": 1.0,
+       "obs": {
+        "seen": {
+         "repeat_acc": {
+          "mean": 0.7179448374872287,
+          "var": 0.016057550630286403,
+          "n_sim": 1104
+         },
+         "single_acc": {
+          "mean": 0.7928575333621966,
+          "var": 0.0051917434508369645,
+          "n_sim": 1106
+         }
+        },
+        "unseen": {
+         "probe_acc": {
+          "mean": 0.5882507513324013,
+          "var": 0.06904714360714767,
+          "n_sim": 1106
+         },
+         "probe_minus_repeat": {
+          "mean": -0.12862841450386284,
+          "var": 0.05536700958313077,
+          "n_sim": 1104
+         }
+        }
+       }
+      }
+     ],
+     "reading": {
+      "target_gap": 1.0,
+      "channels": {
+       "seen": {
+        "version": 2,
+        "stats": [
+         {
+          "stat": "repeat_acc",
+          "diff": -0.1896949688387326,
+          "se": 0.005460597388395515,
+          "lambda": 1206.7889112690054,
+          "noise": 1.0018115942028984,
+          "beyond_min_effect": true
+         },
+         {
+          "stat": "single_acc",
+          "diff": 0.0,
+          "se": 0.0030640372883217293,
+          "lambda": 0.0,
+          "noise": 1.0,
+          "beyond_min_effect": true
+         }
+        ],
+        "lambda": 1204.7870996748024,
+        "lambda_sd": 2.001812413928614,
+        "guard_z": 1.645,
+        "lambda_crit": 7.848860509326199,
+        "ties": false
+       },
+       "unseen": {
+        "version": 2,
+        "stats": [
+         {
+          "stat": "probe_acc",
+          "diff": -0.3308017090206764,
+          "se": 0.009986976483398895,
+          "lambda": 1097.1536056454142,
+          "noise": 1.0000000000000002,
+          "beyond_min_effect": true
+         },
+         {
+          "stat": "probe_minus_repeat",
+          "diff": -0.1417060186403146,
+          "se": 0.009693150087342126,
+          "lambda": 213.72076396023627,
+          "noise": 1.0018115942028984,
+          "beyond_min_effect": true
+         }
+        ],
+        "lambda": 1308.8725580114476,
+        "lambda_sd": 2.0018124139286146,
+        "guard_z": 1.645,
+        "lambda_crit": 7.848860509326199,
+        "ties": false
+       }
+      },
+      "status": "SEPARATED",
+      "separated_by": [
+       "seen",
+       "unseen"
+      ]
+     }
+    }
+   ],
+   "version": 2,
+   "status": "IDENTIFIABLE-UNDER-PROTOCOL",
+   "same_law_pairs": []
+  },
+  {
+   "name": "C-ID-SEEN-ONLY",
+   "verdict": "SEEN-ONLY",
+   "target": "the population's structure state for the traced-skill family: associative (0), composable (1), or a switch at n*",
+   "channels": [
+    "seen"
+   ],
+   "n": 1106,
+   "margin": 0.5,
+   "min_effect": null,
+   "alpha": 0.05,
+   "power": 0.8,
+   "pairs": [
+    {
+     "pair": "W1 vs W2, seen only",
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001
+      ],
+      "setting": "worlds replayed on the corpus layout (sc_bridge.simulate)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "worlds": [
+      {
+       "label": "W1",
+       "target": 0.0,
+       "obs": {
+        "seen": {
+         "repeat_acc": {
+          "mean": 0.7179448374872287,
+          "var": 0.016057550630286403,
+          "n_sim": 1104
+         },
+         "single_acc": {
+          "mean": 0.7928575333621966,
+          "var": 0.0051917434508369645,
+          "n_sim": 1106
+         }
+        }
+       }
+      },
+      {
+       "label": "W2",
+       "target": 1.0,
+       "obs": {
+        "seen": {
+         "repeat_acc": {
+          "mean": 0.7179448374872287,
+          "var": 0.016057550630286403,
+          "n_sim": 1104
+         },
+         "single_acc": {
+          "mean": 0.7928575333621966,
+          "var": 0.0051917434508369645,
+          "n_sim": 1106
+         }
+        }
+       }
+      }
+     ],
+     "reading": {
+      "target_gap": 1.0,
+      "channels": {
+       "seen": {
+        "version": 2,
+        "stats": [
+         {
+          "stat": "repeat_acc",
+          "diff": 0.0,
+          "se": 0.005388614114972783,
+          "lambda": 0.0,
+          "noise": 1.0018115942028987,
+          "beyond_min_effect": true
+         },
+         {
+          "stat": "single_acc",
+          "diff": 0.0,
+          "se": 0.0030640372883217293,
+          "lambda": 0.0,
+          "noise": 1.0,
+          "beyond_min_effect": true
+         }
+        ],
+        "lambda": -2.0018115942028984,
+        "lambda_sd": 2.0018124139286146,
+        "guard_z": 1.645,
+        "lambda_crit": 7.848860509326199,
+        "ties": true
+       }
+      },
+      "status": "NOT IDENTIFIABLE"
+     }
+    }
+   ],
+   "version": 2,
+   "status": "NOT IDENTIFIABLE",
+   "same_law_pairs": [
+    "W1 vs W2, seen only"
+   ]
+  },
+  {
+   "name": "C-ID-SWITCHES",
+   "verdict": "SWITCHES",
+   "target": "the population's structure state for the traced-skill family: associative (0), composable (1), or a switch at n*",
+   "channels": [
+    "seen",
+    "unseen"
+   ],
+   "n": 1106,
+   "margin": 0.5,
+   "min_effect": null,
+   "alpha": 0.05,
+   "power": 0.8,
+   "pairs": [
+    {
+     "pair": "W3 switch at 32 vs W4 learning-rate change",
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001
+      ],
+      "setting": "worlds replayed on the corpus layout (sc_bridge.simulate)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "worlds": [
+      {
+       "label": "W3-32",
+       "target": 1.0,
+       "obs": {
+        "seen": {
+         "repeat_acc": {
+          "mean": 0.6237187735291039,
+          "var": 0.01860661333847428,
+          "n_sim": 1104
+         },
+         "single_acc": {
+          "mean": 0.7928575333621966,
+          "var": 0.0051917434508369645,
+          "n_sim": 1106
+         }
+        },
+        "unseen": {
+         "probe_acc": {
+          "mean": 0.4671391987872178,
+          "var": 0.07224520468479927,
+          "n_sim": 1106
+         },
+         "probe_minus_repeat": {
+          "mean": -0.1557333080774166,
+          "var": 0.06227941917575033,
+          "n_sim": 1104
+         }
+        }
+       }
+      },
+      {
+       "label": "W4",
+       "target": 0.0,
+       "obs": {
+        "seen": {
+         "repeat_acc": {
+          "mean": 0.6118243367381504,
+          "var": 0.018550614128501862,
+          "n_sim": 1104
+         },
+         "single_acc": {
+          "mean": 0.8330416377288031,
+          "var": 0.0036177643055357706,
+          "n_sim": 1106
+         }
+        },
+        "unseen": {
+         "probe_acc": {
+          "mean": 0.25744904231172494,
+          "var": 0.04126496379649094,
+          "n_sim": 1106
+         },
+         "probe_minus_repeat": {
+          "mean": -0.35390890123383184,
+          "var": 0.05159153293914567,
+          "n_sim": 1104
+         }
+        }
+       }
+      }
+     ],
+     "reading": {
+      "target_gap": 1.0,
+      "channels": {
+       "seen": {
+        "version": 2,
+        "stats": [
+         {
+          "stat": "repeat_acc",
+          "diff": 0.011894436790953478,
+          "se": 0.005796209669632084,
+          "lambda": 4.211139141904449,
+          "noise": 1.0018115942028984,
+          "beyond_min_effect": true
+         },
+         {
+          "stat": "single_acc",
+          "diff": -0.04018410436660658,
+          "se": 0.002822268039434412,
+          "lambda": 202.72722278852802,
+          "noise": 1.0000000000000002,
+          "beyond_min_effect": true
+         }
+        ],
+        "lambda": 204.93655033622957,
+        "lambda_sd": 2.0018124139286146,
+        "guard_z": 1.645,
+        "lambda_crit": 7.848860509326199,
+        "ties": false
+       },
+       "unseen": {
+        "version": 2,
+        "stats": [
+         {
+          "stat": "probe_acc",
+          "diff": 0.20969015647549288,
+          "se": 0.010130708534354256,
+          "lambda": 428.4266186543493,
+          "noise": 1.0,
+          "beyond_min_effect": true
+         },
+         {
+          "stat": "probe_minus_repeat",
+          "diff": 0.19817559315641525,
+          "se": 0.010146795613642842,
+          "lambda": 381.4542943813846,
+          "noise": 1.0018115942028984,
+          "beyond_min_effect": true
+         }
+        ],
+        "lambda": 807.879101441531,
+        "lambda_sd": 2.001812413928614,
+        "guard_z": 1.645,
+        "lambda_crit": 7.848860509326199,
+        "ties": false
+       }
+      },
+      "status": "SEPARATED",
+      "separated_by": [
+       "seen",
+       "unseen"
+      ]
+     }
+    }
+   ],
+   "version": 2,
+   "status": "IDENTIFIABLE-UNDER-PROTOCOL",
+   "same_law_pairs": []
+  },
+  {
+   "name": "C-ID-SWITCHES-A",
+   "verdict": "SWITCHES-A",
+   "target": "the population's structure state for the traced-skill family: associative (0), composable (1), or a switch at n*",
+   "channels": [
+    "seen",
+    "unseen"
+   ],
+   "n": 1106,
+   "margin": 0.5,
+   "min_effect": null,
+   "alpha": 0.05,
+   "power": 0.8,
+   "pairs": [
+    {
+     "pair": "W3 switch at 32 vs W4 learning-rate change",
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       9001
+      ],
+      "setting": "worlds replayed on the corpus layout (sc_bridge.simulate)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "worlds": [
+      {
+       "label": "W3-32",
+       "target": 1.0,
+       "obs": {
+        "seen": {
+         "repeat_acc": {
+          "mean": 0.6237187735291039,
+          "var": 0.01860661333847428,
+          "n_sim": 1104
+         },
+         "single_acc": {
+          "mean": 0.7928575333621966,
+          "var": 0.0051917434508369645,
+          "n_sim": 1106
+         }
+        },
+        "unseen": {
+         "probe_acc": {
+          "mean": 0.4671391987872178,
+          "var": 0.07224520468479927,
+          "n_sim": 1106
+         },
+         "probe_minus_repeat": {
+          "mean": -0.1557333080774166,
+          "var": 0.06227941917575033,
+          "n_sim": 1104
+         }
+        }
+       }
+      },
+      {
+       "label": "W4",
+       "target": 0.0,
+       "obs": {
+        "seen": {
+         "repeat_acc": {
+          "mean": 0.6118243367381504,
+          "var": 0.018550614128501862,
+          "n_sim": 1104
+         },
+         "single_acc": {
+          "mean": 0.8330416377288031,
+          "var": 0.0036177643055357706,
+          "n_sim": 1106
+         }
+        },
+        "unseen": {
+         "probe_acc": {
+          "mean": 0.25744904231172494,
+          "var": 0.04126496379649094,
+          "n_sim": 1106
+         },
+         "probe_minus_repeat": {
+          "mean": -0.35390890123383184,
+          "var": 0.05159153293914567,
+          "n_sim": 1104
+         }
+        }
+       }
+      }
+     ],
+     "reading": {
+      "target_gap": 1.0,
+      "channels": {
+       "seen": {
+        "version": 2,
+        "stats": [
+         {
+          "stat": "repeat_acc",
+          "diff": 0.011894436790953478,
+          "se": 0.005796209669632084,
+          "lambda": 4.211139141904449,
+          "noise": 1.0018115942028984,
+          "beyond_min_effect": true
+         },
+         {
+          "stat": "single_acc",
+          "diff": -0.04018410436660658,
+          "se": 0.002822268039434412,
+          "lambda": 202.72722278852802,
+          "noise": 1.0000000000000002,
+          "beyond_min_effect": true
+         }
+        ],
+        "lambda": 204.93655033622957,
+        "lambda_sd": 2.0018124139286146,
+        "guard_z": 1.645,
+        "lambda_crit": 7.848860509326199,
+        "ties": false
+       },
+       "unseen": {
+        "version": 2,
+        "stats": [
+         {
+          "stat": "probe_acc",
+          "diff": 0.20969015647549288,
+          "se": 0.010130708534354256,
+          "lambda": 428.4266186543493,
+          "noise": 1.0,
+          "beyond_min_effect": true
+         },
+         {
+          "stat": "probe_minus_repeat",
+          "diff": 0.19817559315641525,
+          "se": 0.010146795613642842,
+          "lambda": 381.4542943813846,
+          "noise": 1.0018115942028984,
+          "beyond_min_effect": true
+         }
+        ],
+        "lambda": 807.879101441531,
+        "lambda_sd": 2.001812413928614,
+        "guard_z": 1.645,
+        "lambda_crit": 7.848860509326199,
+        "ties": false
+       }
+      },
+      "status": "SEPARATED",
+      "separated_by": [
+       "seen",
+       "unseen"
+      ]
+     }
+    }
+   ],
+   "version": 2,
+   "status": "IDENTIFIABLE-UNDER-PROTOCOL",
+   "same_law_pairs": []
+  }
+ ],
+ "formal_screen": {
+  "status": "run",
+  "file": "studies/identifiability/structure-composition-bridge/out/formal-screen-structure-composition-bridge-2026-12-18T042720Z.json"
+ }
+}

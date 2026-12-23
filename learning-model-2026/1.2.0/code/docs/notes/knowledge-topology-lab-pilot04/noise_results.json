@@ -1,0 +1,289 @@
+{
+  "noise_model": "independent symmetric flip on terminal binary acquisition only; identical initially empty cohorts, no stochastic latent acquisition",
+  "thresholds_95": [
+    {
+      "replicates": 5,
+      "endpoint_error": 0.05,
+      "majority_error": 0.001158125,
+      "worst_success": 0.9907724682372514,
+      "mean_success": 0.9964614332268121,
+      "lower_bound_all_correct": 0.9907724682372514,
+      "total_cohorts": 40,
+      "practice_offers": 95
+    },
+    {
+      "replicates": 7,
+      "endpoint_error": 0.1,
+      "majority_error": 0.002728,
+      "worst_success": 0.9783832425233578,
+      "mean_success": 0.9916873133965638,
+      "lower_bound_all_correct": 0.9783832425233578,
+      "total_cohorts": 56,
+      "practice_offers": 133
+    },
+    {
+      "replicates": 15,
+      "endpoint_error": 0.2,
+      "majority_error": 0.004239749709824,
+      "worst_success": 0.9665810703905012,
+      "mean_success": 0.9871143204731027,
+      "lower_bound_all_correct": 0.9665810703905012,
+      "total_cohorts": 120,
+      "practice_offers": 285
+    },
+    {
+      "replicates": 37,
+      "endpoint_error": 0.3,
+      "majority_error": 0.005273475352196138,
+      "worst_success": 0.9585827057103096,
+      "mean_success": 0.9840010227335494,
+      "lower_bound_all_correct": 0.9585827057103096,
+      "total_cohorts": 296,
+      "practice_offers": 703
+    }
+  ],
+  "rows": [
+    {
+      "replicates": 1,
+      "endpoint_error": 0.05,
+      "majority_error": 0.05,
+      "worst_success": 0.6634204312890625,
+      "mean_success": 0.8593227126709736,
+      "lower_bound_all_correct": 0.6634204312890625,
+      "total_cohorts": 8,
+      "practice_offers": 19
+    },
+    {
+      "replicates": 3,
+      "endpoint_error": 0.05,
+      "majority_error": 0.00725,
+      "worst_success": 0.9434506019045027,
+      "mean_success": 0.9780790447409557,
+      "lower_bound_all_correct": 0.9434506019045027,
+      "total_cohorts": 24,
+      "practice_offers": 57
+    },
+    {
+      "replicates": 5,
+      "endpoint_error": 0.05,
+      "majority_error": 0.001158125,
+      "worst_success": 0.9907724682372514,
+      "mean_success": 0.9964614332268121,
+      "lower_bound_all_correct": 0.9907724682372514,
+      "total_cohorts": 40,
+      "practice_offers": 95
+    },
+    {
+      "replicates": 9,
+      "endpoint_error": 0.05,
+      "majority_error": 3.322220703125e-05,
+      "worst_success": 0.9997342532457179,
+      "mean_success": 0.9998982947678567,
+      "lower_bound_all_correct": 0.9997342532457179,
+      "total_cohorts": 72,
+      "practice_offers": 171
+    },
+    {
+      "replicates": 15,
+      "endpoint_error": 0.05,
+      "majority_error": 1.829573378713379e-07,
+      "worst_success": 0.9999985363422342,
+      "mean_success": 0.9999994398692502,
+      "lower_bound_all_correct": 0.9999985363422342,
+      "total_cohorts": 120,
+      "practice_offers": 285
+    },
+    {
+      "replicates": 25,
+      "endpoint_error": 0.05,
+      "majority_error": 3.591139402335669e-11,
+      "worst_success": 0.9999999997127088,
+      "mean_success": 0.9999999998900558,
+      "lower_bound_all_correct": 0.9999999997127088,
+      "total_cohorts": 200,
+      "practice_offers": 475
+    },
+    {
+      "replicates": 1,
+      "endpoint_error": 0.1,
+      "majority_error": 0.1,
+      "worst_success": 0.43046721,
+      "mean_success": 0.740482353,
+      "lower_bound_all_correct": 0.43046721,
+      "total_cohorts": 8,
+      "practice_offers": 19
+    },
+    {
+      "replicates": 3,
+      "endpoint_error": 0.1,
+      "majority_error": 0.028,
+      "worst_success": 0.7967647635247549,
+      "mean_success": 0.9182745891828766,
+      "lower_bound_all_correct": 0.7967647635247549,
+      "total_cohorts": 24,
+      "practice_offers": 57
+    },
+    {
+      "replicates": 5,
+      "endpoint_error": 0.1,
+      "majority_error": 0.00856,
+      "worst_success": 0.9335369096358308,
+      "mean_success": 0.9741762220866408,
+      "lower_bound_all_correct": 0.9335369096358308,
+      "total_cohorts": 40,
+      "practice_offers": 95
+    },
+    {
+      "replicates": 9,
+      "endpoint_error": 0.1,
+      "majority_error": 0.00089092,
+      "worst_success": 0.9928948251197517,
+      "mean_success": 0.9972766039515475,
+      "lower_bound_all_correct": 0.9928948251197517,
+      "total_cohorts": 72,
+      "practice_offers": 171
+    },
+    {
+      "replicates": 15,
+      "endpoint_error": 0.1,
+      "majority_error": 3.3624887968e-05,
+      "worst_success": 0.9997310325518537,
+      "mean_success": 0.9998970620869235,
+      "lower_bound_all_correct": 0.9997310325518537,
+      "total_cohorts": 120,
+      "practice_offers": 285
+    },
+    {
+      "replicates": 25,
+      "endpoint_error": 0.1,
+      "majority_error": 1.6208341601860646e-07,
+      "worst_success": 0.9999987033334075,
+      "mean_success": 0.9999995037755267,
+      "lower_bound_all_correct": 0.9999987033334075,
+      "total_cohorts": 200,
+      "practice_offers": 475
+    },
+    {
+      "replicates": 1,
+      "endpoint_error": 0.2,
+      "majority_error": 0.2,
+      "worst_success": 0.16777216,
+      "mean_success": 0.553535488,
+      "lower_bound_all_correct": 0.16777216,
+      "total_cohorts": 8,
+      "practice_offers": 19
+    },
+    {
+      "replicates": 3,
+      "endpoint_error": 0.2,
+      "majority_error": 0.104,
+      "worst_success": 0.415397690167441,
+      "mean_success": 0.7317978140188387,
+      "lower_bound_all_correct": 0.415397690167441,
+      "total_cohorts": 24,
+      "practice_offers": 57
+    },
+    {
+      "replicates": 5,
+      "endpoint_error": 0.2,
+      "majority_error": 0.05792,
+      "worst_success": 0.6204435468495231,
+      "mean_success": 0.8391510978867983,
+      "lower_bound_all_correct": 0.6204435468495231,
+      "total_cohorts": 40,
+      "practice_offers": 95
+    },
+    {
+      "replicates": 9,
+      "endpoint_error": 0.2,
+      "majority_error": 0.01958144,
+      "worst_success": 0.8536742726828956,
+      "mean_success": 0.9420268219040255,
+      "lower_bound_all_correct": 0.8536742726828956,
+      "total_cohorts": 72,
+      "practice_offers": 171
+    },
+    {
+      "replicates": 15,
+      "endpoint_error": 0.2,
+      "majority_error": 0.004239749709824,
+      "worst_success": 0.9665810703905012,
+      "mean_success": 0.9871143204731027,
+      "lower_bound_all_correct": 0.9665810703905012,
+      "total_cohorts": 120,
+      "practice_offers": 285
+    },
+    {
+      "replicates": 25,
+      "endpoint_error": 0.2,
+      "majority_error": 0.0003690480345558278,
+      "worst_success": 0.9970514264107723,
+      "mean_success": 0.998870864652245,
+      "lower_bound_all_correct": 0.9970514264107723,
+      "total_cohorts": 200,
+      "practice_offers": 475
+    },
+    {
+      "replicates": 1,
+      "endpoint_error": 0.3,
+      "majority_error": 0.3,
+      "worst_success": 0.05764801,
+      "mean_success": 0.415717393,
+      "lower_bound_all_correct": 0.05764801,
+      "total_cohorts": 8,
+      "practice_offers": 19
+    },
+    {
+      "replicates": 3,
+      "endpoint_error": 0.3,
+      "majority_error": 0.216,
+      "worst_success": 0.14273434994667494,
+      "mean_success": 0.528670389935367,
+      "lower_bound_all_correct": 0.14273434994667494,
+      "total_cohorts": 24,
+      "practice_offers": 57
+    },
+    {
+      "replicates": 5,
+      "endpoint_error": 0.3,
+      "majority_error": 0.16308,
+      "worst_success": 0.24069749531396512,
+      "mean_success": 0.6157848946091296,
+      "lower_bound_all_correct": 0.24069749531396512,
+      "total_cohorts": 40,
+      "practice_offers": 95
+    },
+    {
+      "replicates": 9,
+      "endpoint_error": 0.3,
+      "majority_error": 0.09880866,
+      "worst_success": 0.4350468993796585,
+      "mean_success": 0.7430909952003554,
+      "lower_bound_all_correct": 0.4350468993796585,
+      "total_cohorts": 72,
+      "practice_offers": 171
+    },
+    {
+      "replicates": 15,
+      "endpoint_error": 0.3,
+      "majority_error": 0.050012540053776,
+      "worst_success": 0.663350377027673,
+      "mean_success": 0.8592903467983962,
+      "lower_bound_all_correct": 0.663350377027673,
+      "total_cohorts": 120,
+      "practice_offers": 285
+    },
+    {
+      "replicates": 25,
+      "endpoint_error": 0.3,
+      "majority_error": 0.017469740526057695,
+      "worst_success": 0.8684953059188699,
+      "mean_success": 0.9480928639381421,
+      "lower_bound_all_correct": 0.8684953059188699,
+      "total_cohorts": 200,
+      "practice_offers": 475
+    }
+  ],
+  "symbolic_example_world_0": "p**8 - 8*p**7 + 28*p**6 - 56*p**5 + 70*p**4 - 56*p**3 + 28*p**2 - 8*p + 1",
+  "unique_symbolic_polynomials": 23
+}

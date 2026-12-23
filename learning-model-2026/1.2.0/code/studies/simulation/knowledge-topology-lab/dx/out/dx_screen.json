@@ -1,0 +1,117 @@
+{
+ "S1_lemma_L1": {
+  "label": "SYMBOLIC",
+  "lemma": "L1: under P1-P4 the response law is the same whether or not probes act",
+  "cases_checked (topology, s0, non-repeating sequence)": 1200,
+  "identity_failures": [],
+  "holds": true,
+  "drop_P4_repeat (free|NONE, s0 empty, probes G,G): law(acting) - law(measurement)": {
+   "(1, 1)": "-a*g*(g + s - 1)",
+   "(1, 0)": "a*g*(g + s - 1)",
+   "(0, 1)": "a*(g - 1)*(g + s - 1)",
+   "(0, 0)": "-a*(g - 1)*(g + s - 1)"
+  },
+  "drop_P3_forgetting (free|NONE, s0 {A,B}, probes A,B, phi): law(acting) - law(measurement)": {
+   "(0, 1)": "phi*s*(g + s - 1)",
+   "(0, 0)": "-phi*s*(g + s - 1)",
+   "(1, 1)": "-phi*(s - 1)*(g + s - 1)",
+   "(1, 0)": "phi*(s - 1)*(g + s - 1)"
+  }
+ },
+ "S2_proposition_P": {
+  "label": "EXACT-FINITE",
+  "proposition": "P: under P1-P5 every static policy has the same value with and without state-changing probes, so EC2's guarantee transfers",
+  "P1-P5 holds": {
+   "tree_nodes_checked": 1053,
+   "nodes_posterior_differs": 0,
+   "policy_values_differ_across_a_probe": [],
+   "holds": true
+  },
+  "premise dropped": {
+   "P5 (CLAIM_NOW: the claim is about the state now), P1-P4 kept": {
+    "max_static_minus_aware": "47/175",
+    "float": 0.26857142857142857,
+    "at": {
+     "rule": "EC2",
+     "slip": "0",
+     "guess": "0",
+     "k": 3
+    }
+   },
+   "P5 (ROUTE: a plan from the state now), P1-P4 kept": {
+    "max_static_minus_aware": "19/225",
+    "float": 0.08444444444444445,
+    "at": {
+     "rule": "EVSI",
+     "slip": "0",
+     "guess": "0",
+     "k": 1
+    }
+   },
+   "P3 (forgetting phi 1/10), CLAIM_PRIOR, no repeats": {
+    "max_static_minus_aware": "0",
+    "float": 0.0,
+    "at": null
+   },
+   "P4 (repeats allowed), CLAIM_PRIOR, phi 0": {
+    "max_static_minus_aware": "1699/7875",
+    "float": 0.21574603174603174,
+    "at": {
+     "rule": "EC2",
+     "slip": "1/10",
+     "guess": "1/10",
+     "k": 3
+    }
+   }
+  }
+ },
+ "S3_one_probe_claim": {
+  "label": "SYMBOLIC (closed forms) + SOLVER-PROVED-BOUNDED (Z3 nonlinear real arithmetic, on the stated box)",
+  "closed_forms": {
+   "0": {
+    "static_certify_iff": "p*s > g*p - g - p + 1",
+    "aware_certify_iff": "a*g*p - a*g - a*p + a + p*s > -a*g*p + a*g + a*p - a + g*p - g - p + 1",
+    "regret_if_readings_differ": "|2*a*g*p - 2*a*g - 2*a*p + 2*a - g*p + g + p*s + p - 1|"
+   },
+   "1": {
+    "static_certify_iff": "-p*s + p > -g*p + g",
+    "aware_certify_iff": "-a*g*p + a*g - p*s + p > a*g*p - a*g - g*p + g",
+    "regret_if_readings_differ": "|-2*a*g*p + 2*a*g + g*p - g - p*s + p|"
+   }
+  },
+  "Z1 a in [0,1], s,g in [0,1/5]": {
+   "regret >= 1": "sat",
+   "regret > 1": "unsat",
+   "witness": {
+    "p": "0",
+    "s": "0",
+    "a": "1",
+    "g": "1/8"
+   },
+   "max_regret": "1"
+  },
+  "Z2 a in [0,1/2], s,g in [0,1/5]": {
+   "max_regret_in": [
+    "819/4096",
+    "3277/16384"
+   ],
+   "max_regret_lo_float": 0.199951171875,
+   "max_regret_hi_float": 0.20001220703125,
+   "witness_at_lo": {
+    "g": "6553/32768",
+    "a": "32767/65536",
+    "s": "13107/65536",
+    "p": "6553/32768"
+   }
+  },
+  "Z3 a = 0 (measurement), s,g in [0,1/5]": {
+   "regret > 0": "unsat",
+   "max_regret": "0"
+  },
+  "z3_version": "5.5.0"
+ },
+ "tools": {
+  "sympy": "1.14.0",
+  "z3": "5.5.0"
+ }
+}

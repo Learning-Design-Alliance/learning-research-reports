@@ -1,0 +1,2325 @@
+{
+ "old_ref": "v1.0.0 0119d088b9b604b673006324bdaa7539025006d8",
+ "new_ref": "650ff54dfa67c250977b18bcda8c8f59339015c1 650ff54dfa67c250977b18bcda8c8f59339015c1",
+ "readings": "studies/simulation/release-1-1-0-reread/out/stage-c-b1-1.2.0.json",
+ "sealed_tuned_skipped": {
+  "old": [],
+  "new": []
+ },
+ "table3b": {
+  "old": {
+   "ON": {
+    "tuned": 10,
+    "not_scored": 2,
+    "scored": 8,
+    "inside": 7,
+    "outside": 1,
+    "non_implausible": 8,
+    "with_I": 8,
+    "zero_not_ruled_out": 3
+   },
+   "PART": {
+    "tuned": 12,
+    "not_scored": 0,
+    "scored": 12,
+    "inside": 10,
+    "outside": 2,
+    "non_implausible": 12,
+    "with_I": 12,
+    "zero_not_ruled_out": 12
+   },
+   "OFF": {
+    "tuned": 15,
+    "not_scored": 8,
+    "scored": 7,
+    "inside": 6,
+    "outside": 1,
+    "non_implausible": 7,
+    "with_I": 7,
+    "zero_not_ruled_out": 6
+   },
+   "unspecified": {
+    "tuned": 0,
+    "not_scored": 0,
+    "scored": 0,
+    "inside": 0,
+    "outside": 0,
+    "non_implausible": 0,
+    "with_I": 0,
+    "zero_not_ruled_out": 0
+   },
+   "total": {
+    "tuned": 37,
+    "not_scored": 10,
+    "scored": 27,
+    "inside": 23,
+    "outside": 4,
+    "non_implausible": 27,
+    "with_I": 27,
+    "zero_not_ruled_out": 21
+   }
+  },
+  "new": {
+   "ON": {
+    "tuned": 19,
+    "not_scored": 3,
+    "scored": 16,
+    "inside": 13,
+    "outside": 3,
+    "non_implausible": 16,
+    "with_I": 16,
+    "zero_not_ruled_out": 9
+   },
+   "PART": {
+    "tuned": 7,
+    "not_scored": 0,
+    "scored": 7,
+    "inside": 6,
+    "outside": 1,
+    "non_implausible": 2,
+    "with_I": 2,
+    "zero_not_ruled_out": 2
+   },
+   "OFF": {
+    "tuned": 16,
+    "not_scored": 7,
+    "scored": 9,
+    "inside": 7,
+    "outside": 2,
+    "non_implausible": 0,
+    "with_I": 0,
+    "zero_not_ruled_out": 0
+   },
+   "unspecified": {
+    "tuned": 0,
+    "not_scored": 0,
+    "scored": 0,
+    "inside": 0,
+    "outside": 0,
+    "non_implausible": 0,
+    "with_I": 0,
+    "zero_not_ruled_out": 0
+   },
+   "total": {
+    "tuned": 42,
+    "not_scored": 10,
+    "scored": 32,
+    "inside": 26,
+    "outside": 6,
+    "non_implausible": 18,
+    "with_I": 18,
+    "zero_not_ruled_out": 11
+   }
+  }
+ },
+ "rows": {
+  "old": {
+   "BF1_context": {
+    "age": "PART",
+    "band": [
+     -0.35,
+     -0.1
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": -0.13904908978723873,
+    "se": 0.017278698309332326,
+    "inside": true,
+    "I": 0.88970733645223,
+    "I_zero": 2.3290521322720106
+   },
+   "BF2_ratio": {
+    "age": "PART",
+    "band": [
+     -0.7,
+     -0.25
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "soft",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": -0.419733005960403,
+    "se": 0.05318695282519214,
+    "inside": true,
+    "I": 0.08718914503969522,
+    "I_zero": 0.7493594434353147
+   },
+   "DC1_near": {
+    "age": "OFF",
+    "band": [
+     -0.06,
+     0.08
+    ],
+    "form": "contested",
+    "grades": {
+     "dir": "contested",
+     "size": "hazy",
+     "no-effect": "hazy"
+    },
+    "scored": false,
+    "why_not": "form contested: conflicting evidence: reported, low-information, not scored"
+   },
+   "DC2_far": {
+    "age": "OFF",
+    "band": [
+     -0.15,
+     0.1
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   },
+   "DC2_gap": {
+    "age": "OFF",
+    "band": [
+     0.04,
+     0.22
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   },
+   "DC3_far_ratio": {
+    "age": "OFF",
+    "band": [
+     -0.25,
+     -0.05
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "soft",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   },
+   "DC3_near_ratio": {
+    "age": "OFF",
+    "band": [
+     -0.05,
+     0.15
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   },
+   "DC4_near_minus_far": {
+    "age": "OFF",
+    "band": [
+     -0.05,
+     0.15
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.0335213465268178,
+    "se": 0.006105943960969056,
+    "inside": true,
+    "I": -0.11206996955162822,
+    "I_zero": -0.3400458955399902
+   },
+   "DV1_r_maths_verbal": {
+    "age": "ON",
+    "band": [
+     0.15,
+     0.35
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "soft",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.1660895933996875,
+    "se": 0.015015310999001264,
+    "inside": true,
+    "I": -1.6406645001108149,
+    "I_zero": -2.9992310366062287
+   },
+   "G1R_map": {
+    "age": "PART",
+    "band": [
+     0.05,
+     0.21
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.2821087621869798,
+    "se": 0.002442234003759943,
+    "inside": false,
+    "miss": [
+     "above",
+     0.07210876218697979
+    ],
+    "I": 0.7795561303279273,
+    "I_zero": -1.1033719327176401
+   },
+   "G1R_pap": {
+    "age": "PART",
+    "band": [
+     0.02,
+     0.18
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.02452462447920354,
+    "se": 0.009241704806376372,
+    "inside": true,
+    "I": -0.6970495193884624,
+    "I_zero": -0.8619765386922784
+   },
+   "G1R_pav": {
+    "age": "PART",
+    "band": [
+     -0.22,
+     -0.06
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": -0.29103879340383654,
+    "se": 0.010018749469700059,
+    "inside": false,
+    "miss": [
+     "below",
+     0.07103879340383654
+    ],
+    "I": -0.6685865268388972,
+    "I_zero": 1.2341164269276252
+   },
+   "G2_share": {
+    "age": "OFF",
+    "band": [
+     0.01,
+     0.06
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.046459256738818455,
+    "se": 0.0012720057878119761,
+    "inside": true,
+    "I": 0.20986861769339696,
+    "I_zero": -0.6410015751184106
+   },
+   "H1_bottom": {
+    "age": "OFF",
+    "band": [
+     0.05,
+     0.2
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.3330526617140894,
+    "se": 0.0032197120118071876,
+    "inside": false,
+    "miss": [
+     "above",
+     0.13305266171408942
+    ],
+    "I": 1.086819037087731,
+    "I_zero": -0.6844298128279768
+   },
+   "H1_top": {
+    "age": "OFF",
+    "band": [
+     0.18,
+     0.4
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy",
+     "ordering": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.39778666379955324,
+    "se": 0.02147830887902662,
+    "inside": true,
+    "I": 0.2684437484755475,
+    "I_zero": -0.7951743000913525
+   },
+   "P13_summer_loss": {
+    "age": "ON",
+    "band": [
+     0.05,
+     0.35
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.32873805735770856,
+    "se": 0.016190772762361753,
+    "inside": true,
+    "I": 1.465271990305977,
+    "I_zero": -2.2763618162026575
+   },
+   "P2-SC": {
+    "age": "PART",
+    "band": [
+     0.15,
+     0.6
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.20719258191720297,
+    "se": 0.02097816852133178,
+    "inside": true,
+    "I": -1.413668552718427,
+    "I_zero": -2.2100136589146033
+   },
+   "P2_self_concept": {
+    "age": "PART",
+    "band": [
+     0.15,
+     0.6
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.21175033953190897,
+    "se": 0.017128324063116766,
+    "inside": true,
+    "I": -1.397666125511241,
+    "I_zero": -2.212412314806718
+   },
+   "RE1": {
+    "age": "PART",
+    "band": [
+     0.08,
+     0.2
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.1176171472262669,
+    "se": 0.004962810365614923,
+    "inside": true,
+    "I": -0.15850156294024786,
+    "I_zero": -0.9913936814021995
+   },
+   "RE2": {
+    "age": "PART",
+    "band": [
+     0.03,
+     0.13
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft",
+     "ordering": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.09852905363605015,
+    "se": 0.004415666285296822,
+    "inside": true,
+    "I": 0.13218090727367596,
+    "I_zero": -0.5706968520680609
+   },
+   "RE4_coef": {
+    "age": "OFF",
+    "band": [
+     0.35,
+     0.65
+    ],
+    "form": "contested",
+    "grades": {
+     "dir": "contested",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "form contested: conflicting evidence: reported, low-information, not scored"
+   },
+   "RE4_r": {
+    "age": "OFF",
+    "band": [
+     0.55,
+     0.8
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.594418280179184,
+    "se": 0.0052386344349826955,
+    "inside": true,
+    "I": -0.5304769759819206,
+    "I_zero": -4.443587945057711
+   },
+   "S1_harvesters": {
+    "age": "OFF",
+    "band": [
+     0.01,
+     0.06
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.023333333333333334,
+    "se": 0.0005443310539518176,
+    "inside": true,
+    "I": -0.21371456876169592,
+    "I_zero": -0.641143706285088
+   },
+   "V8E2_r_sc_pre": {
+    "age": "ON",
+    "band": [
+     0.27,
+     0.44
+    ],
+    "form": "contested",
+    "grades": {
+     "dir": "contested",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "form contested: conflicting evidence: reported, low-information, not scored"
+   },
+   "V8E4_PF2_value_direct": {
+    "age": "PART",
+    "band": [
+     -0.1,
+     0.06
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "no-effect": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.053497417472982846,
+    "se": 0.010872147372339888,
+    "inside": true,
+    "I": 0.5100515685900093,
+    "I_zero": 0.13879441921275693
+   },
+   "V8E5_effort_on_value_given_sc": {
+    "age": "OFF",
+    "band": [
+     0.25,
+     0.45
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.27920202323781934,
+    "se": 0.010836861322908273,
+    "inside": true,
+    "I": -0.4806011695892614,
+    "I_zero": -2.3759211357307786
+   },
+   "V8E6_VS6_within_ar": {
+    "age": "ON",
+    "band": [
+     0.17,
+     0.76
+    ],
+    "form": "contested",
+    "grades": {
+     "dir": "contested",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "form contested: conflicting evidence: reported, low-information, not scored"
+   },
+   "V8E_C2_class_support": {
+    "age": "ON",
+    "band": [
+     0.16,
+     0.76
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.49697846758806385,
+    "se": 0.08044042225091468,
+    "inside": true,
+    "I": 0.20543827518265917,
+    "I_zero": -2.5555847158611598
+   },
+   "V8E_ach_to_value": {
+    "age": "PART",
+    "band": [
+     0.09,
+     0.14
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.09313814732755525,
+    "se": 0.008097828883207838,
+    "inside": true,
+    "I": -0.15774034942361717,
+    "I_zero": -0.8297622555374861
+   },
+   "V8E_r_P_value_within_a70": {
+    "age": "ON",
+    "band": [
+     0.18,
+     0.29
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.27203148866546156,
+    "se": 0.01747029746722787,
+    "inside": true,
+    "I": 0.6178205556942358,
+    "I_zero": -3.920658764214326
+   },
+   "V8E_r_effort_pre": {
+    "age": "PART",
+    "band": [
+     0.25,
+     0.35
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.3264183877468048,
+    "se": 0.008809729302236368,
+    "inside": true,
+    "I": -0.0961285407163716,
+    "I_zero": -2.3387491754278287
+   },
+   "V8E_r_value_beta": {
+    "age": "ON",
+    "band": [
+     0.59,
+     0.85
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.6578773149163877,
+    "se": 0.007402800095653688,
+    "inside": true,
+    "I": -0.7449506670496883,
+    "I_zero": -8.63395520579754
+   },
+   "V8E_r_value_pre": {
+    "age": "ON",
+    "band": [
+     0.168,
+     0.271
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.2781722828151614,
+    "se": 0.019103219891867154,
+    "inside": false,
+    "miss": [
+     "above",
+     0.007172282815161357
+    ],
+    "I": 0.9839910439320605,
+    "I_zero": -3.6812277242308853
+   },
+   "V8E_stab_value": {
+    "age": "ON",
+    "band": [
+     0.43,
+     0.8
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.6398970296725115,
+    "se": 0.004702082415383095,
+    "inside": true,
+    "I": 0.23286070512938659,
+    "I_zero": -5.752065026965379
+   },
+   "V8F_EY4_within_r": {
+    "age": "ON",
+    "band": [
+     0.33,
+     0.77
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.3853136593546234,
+    "se": 0.0044808191559865835,
+    "inside": true,
+    "I": -1.3393357847239622,
+    "I_zero": -4.472955551209884
+   },
+   "V8F_TE1_r_effort_score": {
+    "age": "OFF",
+    "band": [
+     0.05,
+     0.3
+    ],
+    "form": "contested",
+    "grades": {
+     "dir": "contested",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "form contested: conflicting evidence: reported, low-information, not scored"
+   },
+   "V8F_TE3_effort_given_sc": {
+    "age": "OFF",
+    "band": [
+     0.015,
+     0.21
+    ],
+    "form": "contested",
+    "grades": {
+     "dir": "contested",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "form contested: conflicting evidence: reported, low-information, not scored"
+   }
+  },
+  "new": {
+   "BF1_context": {
+    "age": "ON",
+    "band": [
+     -0.48,
+     0.1
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": -0.13904908978723873,
+    "se": 0.017278698309332326,
+    "inside": true,
+    "I": 0.32425013472742925,
+    "I_zero": 1.2091545634994605
+   },
+   "BF2_ratio": {
+    "age": "ON",
+    "band": [
+     -0.9,
+     -0.45
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "soft",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": -0.419733005960403,
+    "se": 0.05318695282519214,
+    "inside": false,
+    "miss": [
+     "above",
+     0.030266994039596984
+    ],
+    "I": 1.3796716591563898,
+    "I_zero": 3.648252189572551
+   },
+   "DC1_near": {
+    "age": "OFF",
+    "band": [
+     -0.06,
+     0.12
+    ],
+    "form": "contested",
+    "grades": {
+     "dir": "contested",
+     "size": "hazy",
+     "no-effect": "hazy"
+    },
+    "scored": false,
+    "why_not": "form contested: conflicting evidence: reported, low-information, not scored"
+   },
+   "DC2_far": {
+    "age": "OFF",
+    "band": [
+     -0.15,
+     0.1
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   },
+   "DC2_gap": {
+    "age": "OFF",
+    "band": [
+     0.04,
+     0.22
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   },
+   "DC3_far_ratio": {
+    "age": "OFF",
+    "band": [
+     -0.25,
+     -0.05
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "soft",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   },
+   "DC3_near_ratio": {
+    "age": "OFF",
+    "band": [
+     -0.05,
+     0.15
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "not computed by the calibration's readout"
+   },
+   "DC4_near_minus_far": {
+    "age": "OFF",
+    "band": [
+     -0.05,
+     0.3
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.0335213465268178,
+    "se": 0.006105943960969056,
+    "inside": true
+   },
+   "DV1_r_maths_verbal": {
+    "age": "ON",
+    "band": [
+     0.15,
+     0.35
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "soft",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.1660895933996875,
+    "se": 0.015015310999001264,
+    "inside": true,
+    "I": -1.6406645001108149,
+    "I_zero": -2.9992310366062287
+   },
+   "ES_day_carry_r": {
+    "age": "OFF",
+    "band": [
+     0.17,
+     0.4
+    ],
+    "form": "interval",
+    "grades": {},
+    "scored": true,
+    "why_not": null,
+    "mean": 0.178190491107126,
+    "se": 0.013756698316977395,
+    "inside": true
+   },
+   "G1R_map": {
+    "age": "PART",
+    "band": [
+     -0.06,
+     0.31
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.2821087621869798,
+    "se": 0.002442234003759943,
+    "inside": true
+   },
+   "G1R_pap": {
+    "age": "PART",
+    "band": [
+     -0.11,
+     0.3
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.02452462447920354,
+    "se": 0.009241704806376372,
+    "inside": true
+   },
+   "G1R_pav": {
+    "age": "PART",
+    "band": [
+     -0.29,
+     0.02
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": -0.29103879340383654,
+    "se": 0.010018749469700059,
+    "inside": false,
+    "miss": [
+     "below",
+     0.0010387934038365576
+    ]
+   },
+   "G2_share": {
+    "age": "OFF",
+    "band": [
+     0.01,
+     0.06
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.046459256738818455,
+    "se": 0.0012720057878119761,
+    "inside": true
+   },
+   "H1_bottom": {
+    "age": "OFF",
+    "band": [
+     0.03,
+     0.45
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.3330526617140894,
+    "se": 0.0032197120118071876,
+    "inside": true
+   },
+   "H1_top": {
+    "age": "OFF",
+    "band": [
+     0.03,
+     0.45
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy",
+     "ordering": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.39778666379955324,
+    "se": 0.02147830887902662,
+    "inside": true
+   },
+   "IL1_d1": {
+    "age": "OFF",
+    "band": [
+     0.51,
+     1.91
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "hazy",
+     "interaction": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.5052406185918621,
+    "se": 0.077019406028028,
+    "inside": false,
+    "miss": [
+     "below",
+     0.004759381408137919
+    ]
+   },
+   "MF_longgap_drop": {
+    "age": "OFF",
+    "band": [
+     -0.17,
+     -0.072
+    ],
+    "form": "interval",
+    "grades": {},
+    "scored": true,
+    "why_not": null,
+    "mean": -0.04857954633515226,
+    "se": 0.0083793940967085,
+    "inside": false,
+    "miss": [
+     "above",
+     0.023420453664847733
+    ]
+   },
+   "MF_longgap_vs_short": {
+    "age": "OFF",
+    "band": [
+     -0.12,
+     -0.049
+    ],
+    "form": "interval",
+    "grades": {},
+    "scored": true,
+    "why_not": null,
+    "mean": -0.053154679300204094,
+    "se": 0.008295165525967488,
+    "inside": true
+   },
+   "P13_summer_loss": {
+    "age": "ON",
+    "band": [
+     0.05,
+     0.35
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.32873805735770856,
+    "se": 0.016190772762361753,
+    "inside": true,
+    "I": 1.465271990305977,
+    "I_zero": -2.2763618162026575
+   },
+   "P2-SC": {
+    "age": "PART",
+    "band": [
+     0.15,
+     0.6
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.20719258191720297,
+    "se": 0.02097816852133178,
+    "inside": true,
+    "I": -1.413668552718427,
+    "I_zero": -2.2100136589146033
+   },
+   "P2_self_concept": {
+    "age": "PART",
+    "band": [
+     0.15,
+     0.6
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.21175033953190897,
+    "se": 0.017128324063116766,
+    "inside": true,
+    "I": -1.397666125511241,
+    "I_zero": -2.212412314806718
+   },
+   "RE1": {
+    "age": "ON",
+    "band": [
+     -0.06,
+     0.4
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.1176171472262669,
+    "se": 0.004962810365614923,
+    "inside": true,
+    "I": -0.4103515789358971,
+    "I_zero": -1.3317290816601512
+   },
+   "RE2": {
+    "age": "ON",
+    "band": [
+     -0.09,
+     0.21
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft",
+     "ordering": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.09852905363605015,
+    "se": 0.004415666285296822,
+    "inside": true,
+    "I": 0.4209720012530011,
+    "I_zero": -0.6555655457767805
+   },
+   "RE4_coef": {
+    "age": "ON",
+    "band": [
+     0.35,
+     0.65
+    ],
+    "form": "contested",
+    "grades": {
+     "dir": "contested",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "form contested: conflicting evidence: reported, low-information, not scored"
+   },
+   "RE4_r": {
+    "age": "ON",
+    "band": [
+     0.47,
+     0.8
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.594418280179184,
+    "se": 0.0052386344349826955,
+    "inside": true,
+    "I": -0.41387096692772257,
+    "I_zero": -6.476020857654699
+   },
+   "S1_harvesters": {
+    "age": "OFF",
+    "band": [
+     0.01,
+     0.06
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.023333333333333334,
+    "se": 0.0005443310539518176,
+    "inside": true
+   },
+   "SM_slope": {
+    "age": "ON",
+    "band": [
+     -0.025,
+     -0.001
+    ],
+    "form": "interval",
+    "grades": {},
+    "scored": true,
+    "why_not": null,
+    "mean": -0.012061601000625392,
+    "se": 0.0009442707854817969,
+    "inside": true,
+    "I": 0.11787462026622852,
+    "I_zero": 1.6329621669270862
+   },
+   "V8E2_r_sc_pre": {
+    "age": "ON",
+    "band": [
+     0.27,
+     0.44
+    ],
+    "form": "contested",
+    "grades": {
+     "dir": "contested",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "form contested: conflicting evidence: reported, low-information, not scored"
+   },
+   "V8E4_PF2_value_direct": {
+    "age": "PART",
+    "band": [
+     -0.07,
+     0.14
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "no-effect": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.053497417472982846,
+    "se": 0.010872147372339888,
+    "inside": true
+   },
+   "V8E5_effort_on_value_given_sc": {
+    "age": "PART",
+    "band": [
+     0.2,
+     0.47
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.27920202323781934,
+    "se": 0.010836861322908273,
+    "inside": true
+   },
+   "V8E6_VS6_within_ar": {
+    "age": "ON",
+    "band": [
+     0.17,
+     0.76
+    ],
+    "form": "contested",
+    "grades": {
+     "dir": "contested",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "form contested: conflicting evidence: reported, low-information, not scored"
+   },
+   "V8E_C2_class_support": {
+    "age": "ON",
+    "band": [
+     0.16,
+     0.76
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.49697846758806385,
+    "se": 0.08044042225091468,
+    "inside": true,
+    "I": 0.20543827518265917,
+    "I_zero": -2.5555847158611598
+   },
+   "V8E_ach_to_value": {
+    "age": "ON",
+    "band": [
+     -0.01,
+     0.15
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.09313814732755525,
+    "se": 0.008097828883207838,
+    "inside": true,
+    "I": 0.35569342664103015,
+    "I_zero": -1.0760818276587079
+   },
+   "V8E_r_P_value_within_a70": {
+    "age": "ON",
+    "band": [
+     0.18,
+     0.29
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "hazy",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.27203148866546156,
+    "se": 0.01747029746722787,
+    "inside": true,
+    "I": 0.6178205556942358,
+    "I_zero": -3.920658764214326
+   },
+   "V8E_r_effort_pre": {
+    "age": "ON",
+    "band": [
+     -0.13,
+     0.32
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.3264183877468048,
+    "se": 0.008809729302236368,
+    "inside": false,
+    "miss": [
+     "above",
+     0.00641838774680481
+    ],
+    "I": 1.395143511914864,
+    "I_zero": -0.778798140169228
+   },
+   "V8E_r_value_beta": {
+    "age": "ON",
+    "band": [
+     0.59,
+     0.85
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.6578773149163877,
+    "se": 0.007402800095653688,
+    "inside": true,
+    "I": -0.7449506670496883,
+    "I_zero": -8.63395520579754
+   },
+   "V8E_r_value_pre": {
+    "age": "ON",
+    "band": [
+     0.168,
+     0.271
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.2781722828151614,
+    "se": 0.019103219891867154,
+    "inside": false,
+    "miss": [
+     "above",
+     0.007172282815161357
+    ],
+    "I": 0.9839910439320605,
+    "I_zero": -3.6812277242308853
+   },
+   "V8E_stab_value": {
+    "age": "ON",
+    "band": [
+     0.43,
+     0.8
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "hazy"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.6398970296725115,
+    "se": 0.004702082415383095,
+    "inside": true,
+    "I": 0.23286070512938659,
+    "I_zero": -5.752065026965379
+   },
+   "V8F_EY4_within_r": {
+    "age": "ON",
+    "band": [
+     0.33,
+     0.77
+    ],
+    "form": "interval",
+    "grades": {
+     "dir": "firm",
+     "size": "soft"
+    },
+    "scored": true,
+    "why_not": null,
+    "mean": 0.3853136593546234,
+    "se": 0.0044808191559865835,
+    "inside": true,
+    "I": -1.3393357847239622,
+    "I_zero": -4.472955551209884
+   },
+   "V8F_TE1_r_effort_score": {
+    "age": "OFF",
+    "band": [
+     0.05,
+     0.3
+    ],
+    "form": "contested",
+    "grades": {
+     "dir": "contested",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "form contested: conflicting evidence: reported, low-information, not scored"
+   },
+   "V8F_TE3_effort_given_sc": {
+    "age": "OFF",
+    "band": [
+     0.015,
+     0.21
+    ],
+    "form": "contested",
+    "grades": {
+     "dir": "contested",
+     "size": "hazy"
+    },
+    "scored": false,
+    "why_not": "form contested: conflicting evidence: reported, low-information, not scored"
+   }
+  }
+ },
+ "registry": {
+  "old": {
+   "targets": 153,
+   "role": {
+    "diagnostic": 70,
+    "held-out": 46,
+    "tuned": 37
+   },
+   "age_status": {
+    "OFF": 48,
+    "ON": 15,
+    "PART": 48,
+    "unspecified": 42
+   },
+   "effective": {
+    "None": 140,
+    "draft": 9,
+    "next-registration": 4
+   },
+   "graded": 146,
+   "graded_in_force": 146,
+   "graded_in_force_not_held_out": 100,
+   "not_held_out": 107
+  },
+  "new": {
+   "targets": 161,
+   "role": {
+    "diagnostic": 74,
+    "held-out": 45,
+    "tuned": 42
+   },
+   "age_status": {
+    "OFF": 47,
+    "ON": 33,
+    "PART": 45,
+    "unspecified": 36
+   },
+   "effective": {
+    "None": 147,
+    "draft": 10,
+    "next-registration": 4
+   },
+   "graded": 93,
+   "graded_in_force": 90,
+   "graded_in_force_not_held_out": 88,
+   "not_held_out": 116
+  }
+ },
+ "changed": [
+  "BF1_context",
+  "BF2_ratio",
+  "DC1_near",
+  "DC4_near_minus_far",
+  "ES_day_carry_r",
+  "G1R_map",
+  "G1R_pap",
+  "G1R_pav",
+  "H1_bottom",
+  "H1_top",
+  "IL1_d1",
+  "MF_longgap_drop",
+  "MF_longgap_vs_short",
+  "RE1",
+  "RE2",
+  "RE4_coef",
+  "RE4_r",
+  "SM_slope",
+  "V8E4_PF2_value_direct",
+  "V8E5_effort_on_value_given_sc",
+  "V8E_ach_to_value",
+  "V8E_r_effort_pre"
+ ],
+ "history": {
+  "BF1_context": [
+   {
+    "merge": "6beb715a75a1",
+    "subject": "Merge pull request #397 from Learning-Design-Alliance/band-edits-existing-rows",
+    "d": [
+     "D0044"
+    ],
+    "from": [
+     [
+      -0.35,
+      -0.1
+     ],
+     "interval",
+     "PART"
+    ],
+    "to": [
+     [
+      -0.3,
+      -0.12
+     ],
+     "interval",
+     "ON"
+    ]
+   },
+   {
+    "merge": "6a2300ca697f",
+    "subject": "Merge pull request #434 from Learning-Design-Alliance/band-fixes-pi",
+    "d": [
+     "D0067"
+    ],
+    "from": [
+     [
+      -0.3,
+      -0.12
+     ],
+     "interval",
+     "ON"
+    ],
+    "to": [
+     [
+      -0.48,
+      0.1
+     ],
+     "interval",
+     "ON"
+    ]
+   }
+  ],
+  "BF2_ratio": [
+   {
+    "merge": "6beb715a75a1",
+    "subject": "Merge pull request #397 from Learning-Design-Alliance/band-edits-existing-rows",
+    "d": [
+     "D0044"
+    ],
+    "from": [
+     [
+      -0.7,
+      -0.25
+     ],
+     "interval",
+     "PART"
+    ],
+    "to": [
+     [
+      -0.9,
+      -0.25
+     ],
+     "interval",
+     "PART"
+    ]
+   },
+   {
+    "merge": "2a8f1ef736b2",
+    "subject": "Merge pull request #401 from Learning-Design-Alliance/pr-4c-band-context-rows",
+    "d": [
+     "D0046"
+    ],
+    "from": [
+     [
+      -0.9,
+      -0.25
+     ],
+     "interval",
+     "PART"
+    ],
+    "to": [
+     [
+      -0.9,
+      -0.45
+     ],
+     "interval",
+     "ON"
+    ]
+   }
+  ],
+  "DC1_near": [
+   {
+    "merge": "6beb715a75a1",
+    "subject": "Merge pull request #397 from Learning-Design-Alliance/band-edits-existing-rows",
+    "d": [
+     "D0044"
+    ],
+    "from": [
+     [
+      -0.06,
+      0.08
+     ],
+     "contested",
+     "OFF"
+    ],
+    "to": [
+     [
+      -0.06,
+      0.12
+     ],
+     "contested",
+     "OFF"
+    ]
+   }
+  ],
+  "DC4_near_minus_far": [
+   {
+    "merge": "6beb715a75a1",
+    "subject": "Merge pull request #397 from Learning-Design-Alliance/band-edits-existing-rows",
+    "d": [
+     "D0044"
+    ],
+    "from": [
+     [
+      -0.05,
+      0.15
+     ],
+     "interval",
+     "OFF"
+    ],
+    "to": [
+     [
+      -0.05,
+      0.3
+     ],
+     "interval",
+     "OFF"
+    ]
+   }
+  ],
+  "ES_day_carry_r": [
+   {
+    "merge": "bd6e1d450cf4",
+    "subject": "Merge pull request #442 from Learning-Design-Alliance/d0072-gap-carry-rows",
+    "d": [
+     "D0072"
+    ],
+    "from": null,
+    "to": [
+     [
+      0.17,
+      0.4
+     ],
+     "interval",
+     "OFF"
+    ]
+   }
+  ],
+  "G1R_map": [
+   {
+    "merge": "6a2300ca697f",
+    "subject": "Merge pull request #434 from Learning-Design-Alliance/band-fixes-pi",
+    "d": [
+     "D0067"
+    ],
+    "from": [
+     [
+      0.05,
+      0.21
+     ],
+     "interval",
+     "PART"
+    ],
+    "to": [
+     [
+      -0.06,
+      0.31
+     ],
+     "interval",
+     "PART"
+    ]
+   }
+  ],
+  "G1R_pap": [
+   {
+    "merge": "6a2300ca697f",
+    "subject": "Merge pull request #434 from Learning-Design-Alliance/band-fixes-pi",
+    "d": [
+     "D0067"
+    ],
+    "from": [
+     [
+      0.02,
+      0.18
+     ],
+     "interval",
+     "PART"
+    ],
+    "to": [
+     [
+      -0.11,
+      0.3
+     ],
+     "interval",
+     "PART"
+    ]
+   }
+  ],
+  "G1R_pav": [
+   {
+    "merge": "6a2300ca697f",
+    "subject": "Merge pull request #434 from Learning-Design-Alliance/band-fixes-pi",
+    "d": [
+     "D0067"
+    ],
+    "from": [
+     [
+      -0.22,
+      -0.06
+     ],
+     "interval",
+     "PART"
+    ],
+    "to": [
+     [
+      -0.29,
+      0.02
+     ],
+     "interval",
+     "PART"
+    ]
+   }
+  ],
+  "H1_bottom": [
+   {
+    "merge": "6beb715a75a1",
+    "subject": "Merge pull request #397 from Learning-Design-Alliance/band-edits-existing-rows",
+    "d": [
+     "D0044"
+    ],
+    "from": [
+     [
+      0.05,
+      0.2
+     ],
+     "interval",
+     "OFF"
+    ],
+    "to": [
+     [
+      0.03,
+      0.45
+     ],
+     "interval",
+     "OFF"
+    ]
+   }
+  ],
+  "H1_top": [
+   {
+    "merge": "6beb715a75a1",
+    "subject": "Merge pull request #397 from Learning-Design-Alliance/band-edits-existing-rows",
+    "d": [
+     "D0044"
+    ],
+    "from": [
+     [
+      0.18,
+      0.4
+     ],
+     "interval",
+     "OFF"
+    ],
+    "to": [
+     [
+      0.03,
+      0.45
+     ],
+     "interval",
+     "OFF"
+    ]
+   }
+  ],
+  "IL1_d1": [
+   {
+    "merge": "f6c6409b8769",
+    "subject": "Merge pull request #436 from Learning-Design-Alliance/d0069-held-out-z-il1",
+    "d": [
+     "D0069"
+    ],
+    "from": null,
+    "to": [
+     [
+      0.51,
+      1.91
+     ],
+     "interval",
+     "OFF"
+    ]
+   }
+  ],
+  "MF_longgap_drop": [
+   {
+    "merge": "bd6e1d450cf4",
+    "subject": "Merge pull request #442 from Learning-Design-Alliance/d0072-gap-carry-rows",
+    "d": [
+     "D0072"
+    ],
+    "from": null,
+    "to": [
+     [
+      -0.17,
+      -0.072
+     ],
+     "interval",
+     "OFF"
+    ]
+   }
+  ],
+  "MF_longgap_vs_short": [
+   {
+    "merge": "bd6e1d450cf4",
+    "subject": "Merge pull request #442 from Learning-Design-Alliance/d0072-gap-carry-rows",
+    "d": [
+     "D0072"
+    ],
+    "from": null,
+    "to": [
+     [
+      -0.12,
+      -0.049
+     ],
+     "interval",
+     "OFF"
+    ]
+   }
+  ],
+  "RE1": [
+   {
+    "merge": "6beb715a75a1",
+    "subject": "Merge pull request #397 from Learning-Design-Alliance/band-edits-existing-rows",
+    "d": [
+     "D0044"
+    ],
+    "from": [
+     [
+      0.08,
+      0.2
+     ],
+     "interval",
+     "PART"
+    ],
+    "to": [
+     [
+      0.12,
+      0.3
+     ],
+     "interval",
+     "ON"
+    ]
+   },
+   {
+    "merge": "2a8f1ef736b2",
+    "subject": "Merge pull request #401 from Learning-Design-Alliance/pr-4c-band-context-rows",
+    "d": [
+     "D0046"
+    ],
+    "from": [
+     [
+      0.12,
+      0.3
+     ],
+     "interval",
+     "ON"
+    ],
+    "to": [
+     [
+      0.12,
+      0.22
+     ],
+     "interval",
+     "ON"
+    ]
+   },
+   {
+    "merge": "6a2300ca697f",
+    "subject": "Merge pull request #434 from Learning-Design-Alliance/band-fixes-pi",
+    "d": [
+     "D0067"
+    ],
+    "from": [
+     [
+      0.12,
+      0.22
+     ],
+     "interval",
+     "ON"
+    ],
+    "to": [
+     [
+      -0.06,
+      0.4
+     ],
+     "interval",
+     "ON"
+    ]
+   }
+  ],
+  "RE2": [
+   {
+    "merge": "6beb715a75a1",
+    "subject": "Merge pull request #397 from Learning-Design-Alliance/band-edits-existing-rows",
+    "d": [
+     "D0044"
+    ],
+    "from": [
+     [
+      0.03,
+      0.13
+     ],
+     "interval",
+     "PART"
+    ],
+    "to": [
+     [
+      0.03,
+      0.2
+     ],
+     "interval",
+     "ON"
+    ]
+   },
+   {
+    "merge": "2a8f1ef736b2",
+    "subject": "Merge pull request #401 from Learning-Design-Alliance/pr-4c-band-context-rows",
+    "d": [
+     "D0046"
+    ],
+    "from": [
+     [
+      0.03,
+      0.2
+     ],
+     "interval",
+     "ON"
+    ],
+    "to": [
+     [
+      0.03,
+      0.13
+     ],
+     "interval",
+     "ON"
+    ]
+   },
+   {
+    "merge": "6a2300ca697f",
+    "subject": "Merge pull request #434 from Learning-Design-Alliance/band-fixes-pi",
+    "d": [
+     "D0067"
+    ],
+    "from": [
+     [
+      0.03,
+      0.13
+     ],
+     "interval",
+     "ON"
+    ],
+    "to": [
+     [
+      -0.09,
+      0.21
+     ],
+     "interval",
+     "ON"
+    ]
+   }
+  ],
+  "RE4_coef": [
+   {
+    "merge": "6beb715a75a1",
+    "subject": "Merge pull request #397 from Learning-Design-Alliance/band-edits-existing-rows",
+    "d": [
+     "D0044"
+    ],
+    "from": [
+     [
+      0.35,
+      0.65
+     ],
+     "contested",
+     "OFF"
+    ],
+    "to": [
+     [
+      0.35,
+      0.65
+     ],
+     "contested",
+     "ON"
+    ]
+   }
+  ],
+  "RE4_r": [
+   {
+    "merge": "6beb715a75a1",
+    "subject": "Merge pull request #397 from Learning-Design-Alliance/band-edits-existing-rows",
+    "d": [
+     "D0044"
+    ],
+    "from": [
+     [
+      0.55,
+      0.8
+     ],
+     "interval",
+     "OFF"
+    ],
+    "to": [
+     [
+      0.47,
+      0.8
+     ],
+     "interval",
+     "ON"
+    ]
+   }
+  ],
+  "SM_slope": [
+   {
+    "merge": "eb8ea42c6aa4",
+    "subject": "Merge pull request #400 from Learning-Design-Alliance/pr-4b-further-bands-new-targets-roles",
+    "d": [
+     "D0045"
+    ],
+    "from": null,
+    "to": [
+     [
+      -0.025,
+      -0.001
+     ],
+     "interval",
+     "ON"
+    ]
+   }
+  ],
+  "V8E4_PF2_value_direct": [
+   {
+    "merge": "6beb715a75a1",
+    "subject": "Merge pull request #397 from Learning-Design-Alliance/band-edits-existing-rows",
+    "d": [
+     "D0044"
+    ],
+    "from": [
+     [
+      -0.1,
+      0.06
+     ],
+     "interval",
+     "PART"
+    ],
+    "to": [
+     [
+      -0.07,
+      0.14
+     ],
+     "interval",
+     "PART"
+    ]
+   }
+  ],
+  "V8E5_effort_on_value_given_sc": [
+   {
+    "merge": "6beb715a75a1",
+    "subject": "Merge pull request #397 from Learning-Design-Alliance/band-edits-existing-rows",
+    "d": [
+     "D0044"
+    ],
+    "from": [
+     [
+      0.25,
+      0.45
+     ],
+     "interval",
+     "OFF"
+    ],
+    "to": [
+     [
+      0.2,
+      0.47
+     ],
+     "interval",
+     "PART"
+    ]
+   }
+  ],
+  "V8E_ach_to_value": [
+   {
+    "merge": "6beb715a75a1",
+    "subject": "Merge pull request #397 from Learning-Design-Alliance/band-edits-existing-rows",
+    "d": [
+     "D0044"
+    ],
+    "from": [
+     [
+      0.09,
+      0.14
+     ],
+     "interval",
+     "PART"
+    ],
+    "to": [
+     [
+      0.02,
+      0.16
+     ],
+     "interval",
+     "ON"
+    ]
+   },
+   {
+    "merge": "2a8f1ef736b2",
+    "subject": "Merge pull request #401 from Learning-Design-Alliance/pr-4c-band-context-rows",
+    "d": [
+     "D0046"
+    ],
+    "from": [
+     [
+      0.02,
+      0.16
+     ],
+     "interval",
+     "ON"
+    ],
+    "to": [
+     [
+      -0.01,
+      0.15
+     ],
+     "interval",
+     "ON"
+    ]
+   }
+  ],
+  "V8E_r_effort_pre": [
+   {
+    "merge": "6beb715a75a1",
+    "subject": "Merge pull request #397 from Learning-Design-Alliance/band-edits-existing-rows",
+    "d": [
+     "D0044"
+    ],
+    "from": [
+     [
+      0.25,
+      0.35
+     ],
+     "interval",
+     "PART"
+    ],
+    "to": [
+     [
+      0.05,
+      0.45
+     ],
+     "interval",
+     "ON"
+    ]
+   },
+   {
+    "merge": "2a8f1ef736b2",
+    "subject": "Merge pull request #401 from Learning-Design-Alliance/pr-4c-band-context-rows",
+    "d": [
+     "D0046"
+    ],
+    "from": [
+     [
+      0.05,
+      0.45
+     ],
+     "interval",
+     "ON"
+    ],
+    "to": [
+     [
+      -0.02,
+      0.22
+     ],
+     "interval",
+     "ON"
+    ]
+   },
+   {
+    "merge": "6a2300ca697f",
+    "subject": "Merge pull request #434 from Learning-Design-Alliance/band-fixes-pi",
+    "d": [
+     "D0067"
+    ],
+    "from": [
+     [
+      -0.02,
+      0.22
+     ],
+     "interval",
+     "ON"
+    ],
+    "to": [
+     [
+      -0.13,
+      0.32
+     ],
+     "interval",
+     "ON"
+    ]
+   }
+  ]
+ }
+}

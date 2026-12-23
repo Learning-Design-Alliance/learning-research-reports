@@ -1,0 +1,1942 @@
+{
+ "schema": 1,
+ "script": "osse.py",
+ "script_sha256": "1db467f66151b2cb1e6ae3c1d2f0f27373cd6198ffdf923f417234a2ffd79590",
+ "registration_sha256": "7c69b0a2ae48e02e4a38139b52f73bf0c32a677fed0cb1b65f91d28ac642189b",
+ "written_at": "2026-12-18T13:31:09+00:00",
+ "verdicts": [
+  {
+   "name": "CELL-LOG",
+   "pass": "RECOVERED: LOG SEPARATES <family> FROM ITS TWIN AT N 1500 (n* <x> [<lo>, <hi>])",
+   "fail": "NOT RECOVERED: LOG TIES <family> WITH ITS TWIN AT N 1500",
+   "conditions": [
+    {
+     "statistic": "MARGIN_LO",
+     "op": "ge",
+     "threshold": 0.0
+    }
+   ],
+   "arms": [
+    {
+     "arm": "DUR-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       158.78335664336308,
+       190.37796083227616
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "DUR: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "DUR-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       -9.540550874636045,
+       -1.679923455395243
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "DUR: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "false"
+    },
+    {
+     "arm": "ROUTE-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       136.83014928695167,
+       166.59718010482916
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "ROUTE: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "ROUTE-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       -9.219517026209802,
+       2.155349995315123
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "ROUTE: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "partial"
+    },
+    {
+     "arm": "XFER-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       165.10100708299788,
+       197.5062017214666
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "XFER: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "XFER-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       -12.685501576570859,
+       -6.229794808030478
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "XFER: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "false"
+    },
+    {
+     "arm": "PRE-DIR-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       527.2409133887651,
+       596.8437885691019
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-DIR: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "PRE-DIR-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       -11.127118070408411,
+       -6.230045556047944
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-DIR: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "false"
+    },
+    {
+     "arm": "PRE-GATE-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       527.7649676627577,
+       599.5531360048775
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-GATE: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "PRE-GATE-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       -13.655693806340123,
+       -13.538169083295614
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-GATE: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "false"
+    }
+   ],
+   "floor_worlds": [
+    {
+     "kind": "pass",
+     "world": "DUR-PLANT",
+     "values": {
+      "MARGIN_LO": 158.78335664336308
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "DUR: plant +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "RECOVERED: LOG SEPARATES <family> FROM ITS TWIN AT N 1500 (n* <x> [<lo>, <hi>])",
+     "ok": true
+    },
+    {
+     "kind": "null",
+     "world": "DUR-NULL",
+     "values": {
+      "MARGIN_LO": -12.84482956879376
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "DUR: world A on another random stream (the same law)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "NOT RECOVERED: LOG TIES <family> WITH ITS TWIN AT N 1500",
+     "ok": true
+    }
+   ],
+   "reachable": "true",
+   "status": "PRODUCIBLE"
+  },
+  {
+   "name": "CELL-DELAY",
+   "pass": "RECOVERED: DELAY SEPARATES <family> FROM ITS TWIN AT N 1500 (n* <x> [<lo>, <hi>])",
+   "fail": "NOT RECOVERED: DELAY TIES <family> WITH ITS TWIN AT N 1500",
+   "conditions": [
+    {
+     "statistic": "MARGIN_LO",
+     "op": "ge",
+     "threshold": 0.0
+    }
+   ],
+   "arms": [
+    {
+     "arm": "DUR-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       158.1506466332914,
+       191.72335894285933
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "DUR: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "DUR-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       -10.125635005737223,
+       -3.3738644681771497
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "DUR: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "false"
+    },
+    {
+     "arm": "ROUTE-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       135.8541614706273,
+       166.81646253579342
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "ROUTE: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "ROUTE-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       24.914784549474227,
+       52.898294540411406
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "ROUTE: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "XFER-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       373.43067437182384,
+       435.2743227011124
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "XFER: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "XFER-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       -12.34980007890336,
+       -6.931614916166967
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "XFER: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "false"
+    },
+    {
+     "arm": "PRE-DIR-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       526.5946301686747,
+       598.4184833962922
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-DIR: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "PRE-DIR-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       -11.421115043007147,
+       -6.676012582015549
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-DIR: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "false"
+    },
+    {
+     "arm": "PRE-GATE-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       524.806388491155,
+       599.1784881008666
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-GATE: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "PRE-GATE-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       -12.914540289156223,
+       -12.808205434442806
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-GATE: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "false"
+    }
+   ],
+   "floor_worlds": [
+    {
+     "kind": "pass",
+     "world": "DUR-PLANT",
+     "values": {
+      "MARGIN_LO": 158.1506466332914
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "DUR: plant +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "RECOVERED: DELAY SEPARATES <family> FROM ITS TWIN AT N 1500 (n* <x> [<lo>, <hi>])",
+     "ok": true
+    },
+    {
+     "kind": "null",
+     "world": "DUR-NULL",
+     "values": {
+      "MARGIN_LO": -11.592261141702501
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "DUR: world A on another random stream (the same law)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "NOT RECOVERED: DELAY TIES <family> WITH ITS TWIN AT N 1500",
+     "ok": true
+    }
+   ],
+   "reachable": "true",
+   "status": "PRODUCIBLE"
+  },
+  {
+   "name": "CELL-NOVEL",
+   "pass": "RECOVERED: NOVEL SEPARATES <family> FROM ITS TWIN AT N 1500 (n* <x> [<lo>, <hi>])",
+   "fail": "NOT RECOVERED: NOVEL TIES <family> WITH ITS TWIN AT N 1500",
+   "conditions": [
+    {
+     "statistic": "MARGIN_LO",
+     "op": "ge",
+     "threshold": 0.0
+    }
+   ],
+   "arms": [
+    {
+     "arm": "DUR-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       163.7738920272812,
+       195.0745650677503
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "DUR: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "DUR-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       39.49544967260461,
+       59.4078631917595
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "DUR: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "ROUTE-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       146.58531423838937,
+       174.15291017298577
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "ROUTE: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "ROUTE-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       68.63954117278388,
+       97.01637147445267
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "ROUTE: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "XFER-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       608.2844707605425,
+       699.4057213494582
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "XFER: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "XFER-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       -12.20725182770551,
+       -6.161266239506556
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "XFER: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "false"
+    },
+    {
+     "arm": "PRE-DIR-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       572.2995237184834,
+       645.8940994001482
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-DIR: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "PRE-DIR-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       -11.039336958801675,
+       -5.55743967783196
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-DIR: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "false"
+    },
+    {
+     "arm": "PRE-GATE-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       535.9828476018529,
+       607.9240675252767
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-GATE: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "PRE-GATE-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       -12.915414162666375,
+       -12.827018716895763
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-GATE: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "false"
+    }
+   ],
+   "floor_worlds": [
+    {
+     "kind": "pass",
+     "world": "DUR-PLANT",
+     "values": {
+      "MARGIN_LO": 163.7738920272812
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "DUR: plant +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "RECOVERED: NOVEL SEPARATES <family> FROM ITS TWIN AT N 1500 (n* <x> [<lo>, <hi>])",
+     "ok": true
+    },
+    {
+     "kind": "null",
+     "world": "DUR-NULL",
+     "values": {
+      "MARGIN_LO": -12.238384947318968
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "DUR: world A on another random stream (the same law)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "NOT RECOVERED: NOVEL TIES <family> WITH ITS TWIN AT N 1500",
+     "ok": true
+    }
+   ],
+   "reachable": "true",
+   "status": "PRODUCIBLE"
+  },
+  {
+   "name": "CELL-PAIRED",
+   "pass": "RECOVERED: PAIRED SEPARATES <family> FROM ITS TWIN AT N 1500 (n* <x> [<lo>, <hi>])",
+   "fail": "NOT RECOVERED: PAIRED TIES <family> WITH ITS TWIN AT N 1500",
+   "conditions": [
+    {
+     "statistic": "MARGIN_LO",
+     "op": "ge",
+     "threshold": 0.0
+    }
+   ],
+   "arms": [
+    {
+     "arm": "DUR-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       163.10638587140735,
+       195.27680381619936
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "DUR: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "DUR-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       31.675439673976474,
+       49.556207833957885
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "DUR: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "ROUTE-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       141.51264637708775,
+       170.42340817948457
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "ROUTE: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "ROUTE-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       63.933490791818016,
+       92.25061068199504
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "ROUTE: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "XFER-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       553.5979928293423,
+       645.1990405655027
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "XFER: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "XFER-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       -12.87464866255143,
+       -6.7402766465871675
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "XFER: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "false"
+    },
+    {
+     "arm": "PRE-DIR-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       576.0992465854576,
+       653.4780961010608
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-DIR: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "PRE-DIR-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       -12.249128268948644,
+       -6.483165569304191
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-DIR: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "false"
+    },
+    {
+     "arm": "PRE-GATE-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       533.9126349915671,
+       602.2631626111587
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-GATE: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "PRE-GATE-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       -13.655676558247503,
+       -13.556923127622373
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-GATE: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "false"
+    }
+   ],
+   "floor_worlds": [
+    {
+     "kind": "pass",
+     "world": "DUR-PLANT",
+     "values": {
+      "MARGIN_LO": 163.10638587140735
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "DUR: plant +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "RECOVERED: PAIRED SEPARATES <family> FROM ITS TWIN AT N 1500 (n* <x> [<lo>, <hi>])",
+     "ok": true
+    },
+    {
+     "kind": "null",
+     "world": "DUR-NULL",
+     "values": {
+      "MARGIN_LO": -12.730458408552725
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "DUR: world A on another random stream (the same law)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "NOT RECOVERED: PAIRED TIES <family> WITH ITS TWIN AT N 1500",
+     "ok": true
+    }
+   ],
+   "reachable": "true",
+   "status": "PRODUCIBLE"
+  },
+  {
+   "name": "CELL-INTEG",
+   "pass": "RECOVERED: INTEG SEPARATES <family> FROM ITS TWIN AT N 1500 (n* <x> [<lo>, <hi>])",
+   "fail": "NOT RECOVERED: INTEG TIES <family> WITH ITS TWIN AT N 1500",
+   "conditions": [
+    {
+     "statistic": "MARGIN_LO",
+     "op": "ge",
+     "threshold": 0.0
+    }
+   ],
+   "arms": [
+    {
+     "arm": "DUR-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       199.4487576188014,
+       238.0758152022302
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "DUR: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "DUR-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       -6.98898471811422,
+       1.3936993964607935
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "DUR: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "partial"
+    },
+    {
+     "arm": "ROUTE-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       181.9191647185524,
+       216.91536495502692
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "ROUTE: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "ROUTE-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       11.141359775307556,
+       30.505359912306698
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "ROUTE: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "XFER-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       511.45767989063773,
+       585.8639537734385
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "XFER: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "XFER-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       -11.626771709351802,
+       -5.437497019071971
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "XFER: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "false"
+    },
+    {
+     "arm": "PRE-DIR-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       556.2559046793123,
+       631.6110292648746
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-DIR: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "PRE-DIR-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       -10.977986727885844,
+       -7.001466945430232
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-DIR: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "false"
+    },
+    {
+     "arm": "PRE-GATE-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       559.6760895499615,
+       627.3717879169352
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-GATE: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "PRE-GATE-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       -12.906225760518325,
+       -12.78911773905307
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-GATE: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "false"
+    }
+   ],
+   "floor_worlds": [
+    {
+     "kind": "pass",
+     "world": "DUR-PLANT",
+     "values": {
+      "MARGIN_LO": 199.4487576188014
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "DUR: plant +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "RECOVERED: INTEG SEPARATES <family> FROM ITS TWIN AT N 1500 (n* <x> [<lo>, <hi>])",
+     "ok": true
+    },
+    {
+     "kind": "null",
+     "world": "DUR-NULL",
+     "values": {
+      "MARGIN_LO": -12.120715571604
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "DUR: world A on another random stream (the same law)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "NOT RECOVERED: INTEG TIES <family> WITH ITS TWIN AT N 1500",
+     "ok": true
+    }
+   ],
+   "reachable": "true",
+   "status": "PRODUCIBLE"
+  },
+  {
+   "name": "CELL-PREPOST",
+   "pass": "RECOVERED: PREPOST SEPARATES <family> FROM ITS TWIN AT N 1500 (n* <x> [<lo>, <hi>])",
+   "fail": "NOT RECOVERED: PREPOST TIES <family> WITH ITS TWIN AT N 1500",
+   "conditions": [
+    {
+     "statistic": "MARGIN_LO",
+     "op": "ge",
+     "threshold": 0.0
+    }
+   ],
+   "arms": [
+    {
+     "arm": "DUR-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       170.4099054153686,
+       199.48121377452603
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "DUR: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "DUR-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       38.5243311197822,
+       65.49499463953182
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "DUR: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "ROUTE-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       164.8947815687062,
+       190.88772978859737
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "ROUTE: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "ROUTE-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       94.06904967836353,
+       125.68870202105916
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "ROUTE: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "XFER-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       710.498901125277,
+       804.6942346088879
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "XFER: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "XFER-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       323.77393075784255,
+       395.3465295103592
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "XFER: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "PRE-DIR-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       733.4164074073867,
+       818.6507028364443
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-DIR: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "PRE-DIR-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       -12.108163510179741,
+       -8.079086517545838
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-DIR: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "false"
+    },
+    {
+     "arm": "PRE-GATE-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       745.0168463185424,
+       833.5000996448254
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-GATE: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "PRE-GATE-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       -13.675076241646371,
+       -13.624758512047924
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-GATE: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "false"
+    }
+   ],
+   "floor_worlds": [
+    {
+     "kind": "pass",
+     "world": "DUR-PLANT",
+     "values": {
+      "MARGIN_LO": 170.4099054153686
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "DUR: plant +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "RECOVERED: PREPOST SEPARATES <family> FROM ITS TWIN AT N 1500 (n* <x> [<lo>, <hi>])",
+     "ok": true
+    },
+    {
+     "kind": "null",
+     "world": "DUR-NULL",
+     "values": {
+      "MARGIN_LO": -11.44356479813662
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "DUR: world A on another random stream (the same law)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "NOT RECOVERED: PREPOST TIES <family> WITH ITS TWIN AT N 1500",
+     "ok": true
+    }
+   ],
+   "reachable": "true",
+   "status": "PRODUCIBLE"
+  },
+  {
+   "name": "CELL-ORDER",
+   "pass": "RECOVERED: ORDER SEPARATES <family> FROM ITS TWIN AT N 1500 (n* <x> [<lo>, <hi>])",
+   "fail": "NOT RECOVERED: ORDER TIES <family> WITH ITS TWIN AT N 1500",
+   "conditions": [
+    {
+     "statistic": "MARGIN_LO",
+     "op": "ge",
+     "threshold": 0.0
+    }
+   ],
+   "arms": [
+    {
+     "arm": "PRE-DIR-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       496.2825435775662,
+       562.437403089857
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-DIR: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "PRE-DIR-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       -14.079929464754533,
+       -6.214404495745518
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-DIR: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "false"
+    },
+    {
+     "arm": "PRE-GATE-PLANT",
+     "range": {
+      "MARGIN_LO": [
+       497.00328074496787,
+       569.5344348205
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-GATE: world A against A with every touched item +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "true"
+    },
+    {
+     "arm": "PRE-GATE-TWIN",
+     "range": {
+      "MARGIN_LO": [
+       -15.614259856818556,
+       -8.894766438888869
+      ]
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-GATE: world A against its calibrated twin (the reading's pair, spent seeds)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "expected": null,
+     "reachable": "false"
+    }
+   ],
+   "floor_worlds": [
+    {
+     "kind": "pass",
+     "world": "PRE-DIR-PLANT",
+     "values": {
+      "MARGIN_LO": 496.2825435775662
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-DIR: plant +1.5 logit",
+      "planted_pass_world": true,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "RECOVERED: ORDER SEPARATES <family> FROM ITS TWIN AT N 1500 (n* <x> [<lo>, <hi>])",
+     "ok": true
+    },
+    {
+     "kind": "null",
+     "world": "PRE-DIR-NULL",
+     "values": {
+      "MARGIN_LO": -12.595971963709394
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       0,
+       1
+      ],
+      "setting": "PRE-DIR: world A on another random stream (the same law)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "NOT RECOVERED: ORDER TIES <family> WITH ITS TWIN AT N 1500",
+     "ok": true
+    }
+   ],
+   "reachable": "true",
+   "status": "PRODUCIBLE"
+  },
+  {
+   "name": "MAP",
+   "pass": "THE MAP PREDICTS THE OSSE: <k> OF <m> CALLED CELLS AS CALLED",
+   "fail": "THE MAP MISPREDICTS THE OSSE: <k> OF <m> CALLED CELLS AS CALLED; WRONG: <cells>",
+   "conditions": [
+    {
+     "statistic": "MAP_AGREE_SHARE",
+     "op": "ge",
+     "threshold": 0.8
+    }
+   ],
+   "arms": [
+    {
+     "arm": "READ",
+     "range": {
+      "MAP_AGREE_SHARE": [
+       0.0,
+       1.0
+      ]
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "share of 27 called cells settled as called, k / 27",
+      "inputs": {
+       "m": 27
+      }
+     },
+     "expected": null,
+     "reachable": "true"
+    }
+   ],
+   "floor_worlds": [
+    {
+     "kind": "pass",
+     "world": "ALL-AS-CALLED",
+     "values": {
+      "MAP_AGREE_SHARE": 1.0
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "every called cell as called",
+      "inputs": {
+       "k": 27
+      }
+     },
+     "returns": "THE MAP PREDICTS THE OSSE: <k> OF <m> CALLED CELLS AS CALLED",
+     "ok": true
+    },
+    {
+     "kind": "null",
+     "world": "NONE-AS-CALLED",
+     "values": {
+      "MAP_AGREE_SHARE": 0.0
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "no called cell as called",
+      "inputs": {
+       "k": 0
+      }
+     },
+     "returns": "THE MAP MISPREDICTS THE OSSE: <k> OF <m> CALLED CELLS AS CALLED; WRONG: <cells>",
+     "ok": true
+    }
+   ],
+   "reachable": "true",
+   "status": "PRODUCIBLE"
+  }
+ ],
+ "floor_checks": [
+  {
+   "name": "FL-PLANT",
+   "what": "every design separates the plant in every family",
+   "mutations": [
+    {
+     "input": "as run",
+     "returned": true
+    },
+    {
+     "input": "one plant cell unsettled",
+     "returned": false
+    }
+   ],
+   "can_fail": true
+  },
+  {
+   "name": "FL-NULL",
+   "what": "the null pair is recovered in at most 2 of 32 cells",
+   "mutations": [
+    {
+     "input": "as run",
+     "returned": true
+    },
+    {
+     "input": "three null cells recovered",
+     "returned": false
+    }
+   ],
+   "can_fail": true
+  },
+  {
+   "name": "FL-SCREEN",
+   "what": "the instrument's tie calls equal channel_tie(version=2)'s",
+   "mutations": [
+    {
+     "input": "as run",
+     "returned": true
+    },
+    {
+     "input": "one call flipped",
+     "returned": false
+    }
+   ],
+   "can_fail": true
+  }
+ ],
+ "formal_screen": {
+  "status": "run",
+  "file": "out/formal-screen-ktl-osse-20261218T112622Z.json"
+ }
+}

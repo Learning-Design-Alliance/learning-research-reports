@@ -1,0 +1,17 @@
+{
+ "rule": "placement table before any run of more than an hour (the programme's rented-compute lessons, section 11): each job's measured time per unit and peak memory on each device it could run on, the source of each measurement, the chosen device and the limit it must fit under",
+ "limit": "local bash cgroup memory 13,674 MB (memory.limit_in_bytes 14338371584, read 27 Nov); 4 CPUs, 3 workers at nice 10 (registered; another agent may use the fourth core)",
+ "jobs": [
+  {"job": "pat (narrow patterns.py + LB_ratio_k, N 1500), one point x seed", "count": "344 design + 86 replicates + 48 validation + 32 centre, plus any confirmations",
+   "measured_seconds_local": [94.9, 98.0], "peak_rss_mb_local": [1199.7, 1230.3],
+   "source": "out/v6/check.json (c000 and c111, seed 0, 3 at once); peak RSS from the jobs' own records (getrusage), Amendment 2's check (same code path)",
+   "rented": "not measured: a rented machine clones only the research repository, not this one", "device": "local CPU"},
+  {"job": "sc (explore_selfconcept, N 1500), one point x seed", "count": "as pat", "measured_seconds_local": [87.2, 91.2],
+   "peak_rss_mb_local": [686.7, 700.7], "source": "out/v6/check.json; peak RSS as above", "rented": "not measured", "device": "local CPU"},
+  {"job": "full (patterns.py main, N 1500), check only", "count": 2, "measured_seconds_local": [324.3, 335.8], "peak_rss_mb_local": [1283.6, 1319.0],
+   "source": "out/v6/check.json; peak RSS as above", "rented": "not used", "device": "local CPU (done)"},
+  {"job": "eva (five designs + no_quitting, N 400), one world x seed", "count": 64, "measured_seconds_local": 85.8, "peak_rss_mb_local": 192.9,
+   "source": "one timed unit at the B1 centre (zc000, seed 0), 27 Nov, alone", "rented": "not used", "device": "local CPU"}
+ ],
+ "total_estimate": "plan's formula at these timings: about 10.4 h wall for the 510 target point-seeds at 3 workers, plus about 0.5 h for the evaluator worlds and the floor's fits; peak memory 3 x 1.3 GB, far under the limit. Local: the budget (12 h) holds N_MAX, so no rented machine is needed (the row's $40 cap untouched). Runner detached, run in chunks under 2 h (EMU4_HOURS 1.9), resumable from per-job records (finished records are never re-run); only a watcher is tracked, restarted at each 2-hour limit."
+}

@@ -1,0 +1,77 @@
+[
+  {
+    "n": 4,
+    "types": 34,
+    "full_pair_types": 9,
+    "full_pair_expected_offers_min": "25/3",
+    "full_pair_expected_offers_max": "10",
+    "full_pair_expected_offers_max_family": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      11,
+      13,
+      14,
+      15
+    ],
+    "full_pair_expected_offers_max_paths": 8,
+    "all_expected_offers_min": "25/3",
+    "all_expected_offers_max": "16",
+    "equal_signature_witness": [
+      {
+        "paths": 5,
+        "expected_offers": "23/2",
+        "expected_offers_float": 11.5
+      },
+      {
+        "paths": 6,
+        "expected_offers": "11",
+        "expected_offers_float": 11.0
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "types": 672,
+    "full_pair_types": 208,
+    "full_pair_expected_offers_min": "137/12",
+    "full_pair_expected_offers_max": "15",
+    "full_pair_expected_offers_max_family": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      11,
+      13,
+      14,
+      15,
+      23,
+      27,
+      29,
+      30,
+      31
+    ],
+    "full_pair_expected_offers_max_paths": 16,
+    "all_expected_offers_min": "137/12",
+    "all_expected_offers_max": "25",
+    "equal_signature_witness": [
+      {
+        "paths": 30,
+        "expected_offers": "1555/108",
+        "expected_offers_float": 14.398148148148149
+      },
+      {
+        "paths": 37,
+        "expected_offers": "985/72",
+        "expected_offers_float": 13.680555555555555
+      }
+    ]
+  }
+]

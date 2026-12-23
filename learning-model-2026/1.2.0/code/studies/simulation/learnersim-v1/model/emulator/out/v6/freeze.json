@@ -1,0 +1,29 @@
+{
+ "branch": "B1",
+ "commit": "1bc0d3506d1262f4a4226333ccd320b7f9423bb6",
+ "sim": "<scratch>/emulator-sim-v6",
+ "files": {
+  "model/world.py": "db0e39912eb772b84585023d324dd3e79375556560224a2181eeb6beabd0fb29",
+  "model/patterns.py": "c779c6492291b09a315fec00a0d123da6a762ef83a11d991de1fd33596e95714",
+  "model/response.py": "39548ec05ab6a853827a95bfd86e1bce28e3d53f9bfdc71c793dc57e1c4a635f",
+  "model/open_tasks.py": "de81e718fed842df0bf8b998a6991ecb98ca2afb8dca181265497bcffe3338ee",
+  "model/consolidate.py": "10bebf580d76ee83d95acd70268b2ad96ad9b1a5a2b0a8b5f3f095d169fccf4a",
+  "model/iafm.py": "15ea52cfaff07119905bc6ecf5f2c4a61bf21f25cc8424ba1899bc4a7a97c47c",
+  "model/targets.py": "9f4ddf854c60ba34cf1df460ce4fd211033c37f713b9162bb8d1308e9b09e3a2",
+  "model/certainty/board.yaml": "302e2b3fedac04146f7b584124697e75a97b750afc5336a75a682bdccc3234db",
+  "model/principles/principles.yaml": "06604880028dfa3dd26134ea2e247a72abc77f3049c9f80a5a9738305835494e",
+  "model/explore_selfconcept.py": "f5ce817835f805a29c9b39a03cdbe3914112b154b2785be13ee5ee39afc8c74c",
+  "model/evaluator/compile.py": "e4690d126669b898a5b69a25540030e1b706e10fb2edf0d0508f9b91a918c930",
+  "model/evaluator/evaluate.py": "6f00eab2cfef1f160ed5b705604867694bf47cf14b9403fc7684dac53ba1fad8",
+  "model/evaluator/workarounds.py": "322129b0730f9cd3b5afcb391374641a5bd75e655f28c3c4491bd58c309bc50c",
+  "model/evaluator/levers.yaml": "ba7b5d664af8a07d720ac7428cda17f0111d80b3c7c8126cfaf142a371eabb5b",
+  "model/evaluator/designs/a-spaced-retrieval.yaml": "201b1b42c45c8b20430e07d89d02e1e107d93d9e79c8f700cef1558dd5d1d9e3",
+  "model/evaluator/designs/b-worked-examples-fading.yaml": "daf09f594d0dbafc6b185a02450c89833504fb2c90e142d1d709a737f6105059",
+  "model/evaluator/designs/c-third-grade-leaderboard.yaml": "c2f99a1eba81c9d99a664c2ff92203e86297f53fa0f3f01e2ad3f89027cb4b7f",
+  "model/evaluator/designs/d-catalogue-adult-italian.yaml": "44759c15313f35d2e9c82ce18f136032a02760bc7f3b96dc0bfec7dfb03755a2",
+  "model/evaluator/designs/e-single-pack-retrieval.yaml": "e71ac98db68c5120f3526e072873e403ce180319693c65f107453ed0964f56f3",
+  "model/clean_switches.py": "b92ee043b4adacbacfb35e9649b999dc34e2e523c67fbaee92b1cffca04c202c",
+  "model/emulator/ensemble_switches.py": "883fd11635615542ad996acf5c3b0ba45bb70c4b4fe274b41b256152d9d0f521",
+  "model/release_base.py": "a5dd3eb1d46ca027e28678902f406551e3cb8234af06fea90d825a7d1290a0f6"
+ }
+}

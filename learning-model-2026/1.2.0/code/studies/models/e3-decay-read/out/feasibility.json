@@ -1,0 +1,239 @@
+{
+ "schema": 1,
+ "script": "decay_read.py",
+ "script_sha256": "13fc7a40dcec293dd34d9211c4aa45ebe15abed1dee1b09767e64f63bc831f05",
+ "registration_sha256": "a92d45435abec65a77530dc8d800188b2d47bb4ea873c0d9db0262fd1c95308d",
+ "written_at": "2026-12-09T21:35:23+00:00",
+ "verdicts": [
+  {
+   "name": "ADOPT",
+   "pass": "ADOPT DECAY BEFORE PREDICTING: E3's calibrate and run_filter default to decay_read=True",
+   "fail": "DECAY BEFORE PREDICTING NOT ADOPTED",
+   "conditions": [
+    {
+     "statistic": "D_all_lo",
+     "op": "ge",
+     "threshold": 1e-12
+    },
+    {
+     "statistic": "D_G4_lo",
+     "op": "ge",
+     "threshold": 1e-12
+    },
+    {
+     "statistic": "no_harm",
+     "op": "ge",
+     "threshold": 1.0
+    }
+   ],
+   "arms": [
+    {
+     "arm": "READ",
+     "range": {
+      "D_all_lo": [
+       -0.01,
+       0.01
+      ],
+      "D_G4_lo": [
+       -0.05,
+       0.05
+      ],
+      "no_harm": [
+       0.0,
+       1.0
+      ]
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "D is a difference of mean log losses of two forecasts that coincide at zero gap and differ only by the decay r in (0, 1]; |D| per answer is bounded by the log-loss change of moving P within its decay range, at most a few hundredths of a nat after long gaps (S2: m moves by S e (1 - r) q / ((1 + S q)(1 + S r q)))",
+      "inputs": {
+       "HARM": 0.002
+      }
+     },
+     "expected": null,
+     "reachable": "partial"
+    }
+   ],
+   "floor_worlds": [
+    {
+     "kind": "pass",
+     "world": "FD2",
+     "values": {
+      "D_all_lo": 0.001,
+      "D_G4_lo": 0.005,
+      "no_harm": 1.0
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       43
+      ],
+      "setting": "amendment A1: the whole learner state decays, OU tau 1 d, sd sqrt 2, no persistent theta (values it must give)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "ADOPT DECAY BEFORE PREDICTING: E3's calibrate and run_filter default to decay_read=True",
+     "ok": true
+    },
+    {
+     "kind": "null",
+     "world": "FN",
+     "values": {
+      "D_all_lo": -0.002,
+      "D_G4_lo": -0.01,
+      "no_harm": 1.0
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       42
+      ],
+      "setting": "no decay, r = 1 (values it must give)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "DECAY BEFORE PREDICTING NOT ADOPTED",
+     "ok": true
+    }
+   ],
+   "reachable": "partial",
+   "status": "PARTIAL"
+  },
+  {
+   "name": "OVERSTATE",
+   "pass": "LAZY OVERSTATES AFTER A LONG GAP",
+   "fail": "NO OVERSTATEMENT AFTER A LONG GAP",
+   "conditions": [
+    {
+     "statistic": "citl_lazy_G4_lo",
+     "op": "ge",
+     "threshold": 1e-12
+    },
+    {
+     "statistic": "dcitl_G4_lo",
+     "op": "ge",
+     "threshold": 1e-12
+    }
+   ],
+   "arms": [
+    {
+     "arm": "LAZY",
+     "range": {
+      "citl_lazy_G4_lo": [
+       -0.1,
+       0.1
+      ],
+      "dcitl_G4_lo": [
+       -0.05,
+       0.05
+      ]
+     },
+     "basis": {
+      "kind": "formula",
+      "arithmetic": "CITL is a mean of P - y in [-1, 1]; after a long gap the lazy forecast sits above the decayed one when evidence is above the prior (S3)",
+      "inputs": {}
+     },
+     "expected": null,
+     "reachable": "true"
+    }
+   ],
+   "floor_worlds": [
+    {
+     "kind": "pass",
+     "world": "FD-high",
+     "values": {
+      "citl_lazy_G4_lo": 0.01,
+      "dcitl_G4_lo": 0.005
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       41
+      ],
+      "setting": "FD restricted to learners above the prior (illustrative)",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "LAZY OVERSTATES AFTER A LONG GAP",
+     "ok": true
+    },
+    {
+     "kind": "null",
+     "world": "FN",
+     "values": {
+      "citl_lazy_G4_lo": -0.01,
+      "dcitl_G4_lo": 0.0
+     },
+     "basis": {
+      "kind": "plant",
+      "seeds": [
+       42
+      ],
+      "setting": "no decay",
+      "planted_pass_world": false,
+      "spent": true,
+      "note": ""
+     },
+     "returns": "NO OVERSTATEMENT AFTER A LONG GAP",
+     "ok": true
+    }
+   ],
+   "reachable": "true",
+   "status": "PRODUCIBLE"
+  }
+ ],
+ "floor_checks": [
+  {
+   "name": "POSITIVITY",
+   "what": "held-out answers after >= 7 days: >= 2000 rows, >= 100 learners",
+   "mutations": [
+    {
+     "input": "as measured",
+     "returned": true
+    },
+    {
+     "input": "G4 thinned to 10 rows, still marked answerable",
+     "returned": false
+    }
+   ],
+   "can_fail": true
+  },
+  {
+   "name": "FLOOR-RULE",
+   "what": "FD2 adopts, FN does not, D_G4(FD2) - D_G4(FN) lower bound > 0 (amendment A1)",
+   "mutations": [
+    {
+     "input": "separated worlds",
+     "returned": true
+    },
+    {
+     "input": "FN also adopts, equal D",
+     "returned": false
+    }
+   ],
+   "can_fail": true
+  },
+  {
+   "name": "DIRECTION",
+   "what": "OVERSTATE needs a signed interval above 0 (LAZY understating fails)",
+   "mutations": [
+    {
+     "input": "overstates",
+     "returned": true
+    },
+    {
+     "input": "understates (sign flipped)",
+     "returned": false
+    }
+   ],
+   "can_fail": true
+  }
+ ],
+ "formal_screen": {
+  "status": "run",
+  "file": "out/formal-screen-e3-decay-read-2026-12-09T194834Z.json"
+ }
+}

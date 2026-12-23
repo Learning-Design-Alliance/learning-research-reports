@@ -1,0 +1,381 @@
+{
+ "label": "PROCESS CHECK ON SPENT TARGETS, NOT EVIDENCE",
+ "script": "emulator_v6.py (registration and Amendments 1-4 in its docstring)",
+ "base": "B1 (release base at the final calibration's stage C commit)",
+ "floor": "FLOOR PASS",
+ "pipeline": "PIPELINE WORKS",
+ "keys_read": 33,
+ "dropped": {
+  "V8E_r_value_pre": "its band is read on V8E_r_value_pre_gc4, which this run does not record (Amendment 4)"
+ },
+ "configurations": {
+  "c000": {
+   "verdict": "SURVIVES (share 0.00111; kept in the sample)",
+   "b1_point": "B1 POINT KEPT IN c000",
+   "g9off_point": "G9_R102 OFF POINT RULED OUT IN c000",
+   "I_b1_top3": {
+    "G1R_pav": 2.747,
+    "G1R_map": 2.12,
+    "G1R_pap": 1.908
+   },
+   "I_g9off_top3": {
+    "P13_summer_loss": 3.303,
+    "G1R_pav": 2.85,
+    "G1R_map": 2.197
+   }
+  },
+  "c001": {
+   "verdict": "SURVIVES (share 0.00142; kept in the sample)",
+   "b1_point": "B1 POINT KEPT IN c001",
+   "g9off_point": "G9_R102 OFF POINT RULED OUT IN c001",
+   "I_b1_top3": {
+    "G1R_pav": 2.468,
+    "H1_bottom": 1.874,
+    "G1R_pap": 1.874
+   },
+   "I_g9off_top3": {
+    "P13_summer_loss": 3.235,
+    "G1R_pav": 2.571,
+    "H1_bottom": 1.872
+   }
+  },
+  "c010": {
+   "verdict": "SURVIVES (share 0.00131; kept in the sample)",
+   "b1_point": "B1 POINT KEPT IN c010",
+   "g9off_point": "G9_R102 OFF POINT RULED OUT IN c010",
+   "I_b1_top3": {
+    "G1R_pav": 2.643,
+    "G1R_pap": 1.931,
+    "G1R_map": 1.922
+   },
+   "I_g9off_top3": {
+    "P13_summer_loss": 3.369,
+    "G1R_pav": 2.745,
+    "G1R_map": 1.999
+   }
+  },
+  "c011": {
+   "verdict": "SURVIVES (share 0.00154; kept in the sample)",
+   "b1_point": "B1 POINT KEPT IN c011",
+   "g9off_point": "G9_R102 OFF POINT RULED OUT IN c011",
+   "I_b1_top3": {
+    "G1R_pav": 2.389,
+    "H1_bottom": 1.906,
+    "G1R_pap": 1.897
+   },
+   "I_g9off_top3": {
+    "P13_summer_loss": 3.3,
+    "G1R_pav": 2.49,
+    "H1_bottom": 1.904
+   }
+  },
+  "c100": {
+   "verdict": "SURVIVES (share 0.00132; kept in the sample)",
+   "b1_point": "B1 POINT KEPT IN c100",
+   "g9off_point": "G9_R102 OFF POINT RULED OUT IN c100",
+   "I_b1_top3": {
+    "G1R_pav": 2.61,
+    "G1R_pap": 1.959,
+    "H1_bottom": 1.947
+   },
+   "I_g9off_top3": {
+    "P13_summer_loss": 3.497,
+    "G1R_pav": 2.713,
+    "G1R_map": 1.946
+   }
+  },
+  "c101": {
+   "verdict": "SURVIVES (share 0.00154; kept in the sample)",
+   "b1_point": "B1 POINT KEPT IN c101",
+   "g9off_point": "G9_R102 OFF POINT RULED OUT IN c101",
+   "I_b1_top3": {
+    "G1R_pav": 2.316,
+    "H1_bottom": 1.939,
+    "G1R_pap": 1.925
+   },
+   "I_g9off_top3": {
+    "P13_summer_loss": 3.43,
+    "G1R_pav": 2.418,
+    "H1_bottom": 1.937
+   }
+  },
+  "c110": {
+   "verdict": "SURVIVES (share 0.00146; kept in the sample)",
+   "b1_point": "B1 POINT KEPT IN c110",
+   "g9off_point": "G9_R102 OFF POINT RULED OUT IN c110",
+   "I_b1_top3": {
+    "G1R_pav": 2.499,
+    "G1R_pap": 1.982,
+    "H1_bottom": 1.979
+   },
+   "I_g9off_top3": {
+    "P13_summer_loss": 3.602,
+    "G1R_pav": 2.601,
+    "H1_bottom": 1.976
+   }
+  },
+  "c111": {
+   "verdict": "SURVIVES (share 0.00159; kept in the sample)",
+   "b1_point": "B1 POINT KEPT IN c111",
+   "g9off_point": "G9_R102 OFF POINT RULED OUT IN c111",
+   "I_b1_top3": {
+    "G1R_pav": 2.229,
+    "H1_bottom": 1.971,
+    "G1R_pap": 1.948
+   },
+   "I_g9off_top3": {
+    "P13_summer_loss": 3.534,
+    "G1R_pav": 2.331,
+    "H1_bottom": 1.968
+   }
+  }
+ },
+ "out_of_reach": "OUT OF REACH IN EVERY CONFIGURATION: none",
+ "advice": {
+  "E1": {
+   "verdict": "ROBUST (+)",
+   "means": {
+    "c000": 0.043,
+    "c001": 0.0477,
+    "c010": 0.0431,
+    "c011": 0.046,
+    "c100": 0.0541,
+    "c101": 0.0455,
+    "c110": 0.0496,
+    "c111": 0.0485
+   },
+   "signs": {
+    "c000": 1,
+    "c001": 1,
+    "c010": 1,
+    "c011": 1,
+    "c100": 1,
+    "c101": 1,
+    "c110": 1,
+    "c111": 1
+   },
+   "run5_verdict": "ROBUST (+)"
+  },
+  "E2": {
+   "verdict": "ROBUST (+)",
+   "means": {
+    "c000": 0.0389,
+    "c001": 0.0443,
+    "c010": 0.0404,
+    "c011": 0.0464,
+    "c100": 0.0473,
+    "c101": 0.0443,
+    "c110": 0.0415,
+    "c111": 0.0447
+   },
+   "signs": {
+    "c000": 1,
+    "c001": 1,
+    "c010": 1,
+    "c011": 1,
+    "c100": 1,
+    "c101": 1,
+    "c110": 1,
+    "c111": 1
+   },
+   "run5_verdict": "ROBUST (+)"
+  },
+  "E3": {
+   "verdict": "UNSETTLED",
+   "means": {
+    "c000": -0.0242,
+    "c001": -0.0441,
+    "c010": -0.0249,
+    "c011": -0.0331,
+    "c100": -0.0307,
+    "c101": -0.0123,
+    "c110": -0.0387,
+    "c111": -0.0317
+   },
+   "signs": {
+    "c000": -1,
+    "c001": -1,
+    "c010": 0,
+    "c011": -1,
+    "c100": -1,
+    "c101": 0,
+    "c110": -1,
+    "c111": 0
+   },
+   "run5_verdict": "ROBUST (-)"
+  },
+  "E6": {
+   "verdict": "UNSETTLED",
+   "means": {
+    "c000": 0.0112,
+    "c001": 0.02,
+    "c010": 0.0163,
+    "c011": 0.0174,
+    "c100": 0.0105,
+    "c101": 0.0194,
+    "c110": 0.0162,
+    "c111": 0.0076
+   },
+   "signs": {
+    "c000": 0,
+    "c001": 0,
+    "c010": 1,
+    "c011": 1,
+    "c100": 1,
+    "c101": 1,
+    "c110": 1,
+    "c111": 1
+   },
+   "run5_verdict": "UNSETTLED"
+  },
+  "E7": {
+   "verdict": "UNSETTLED",
+   "means": {
+    "c000": 0.0092,
+    "c001": 0.0186,
+    "c010": 0.0162,
+    "c011": 0.0209,
+    "c100": 0.0093,
+    "c101": 0.0211,
+    "c110": 0.0079,
+    "c111": 0.0087
+   },
+   "signs": {
+    "c000": 0,
+    "c001": 0,
+    "c010": 1,
+    "c011": 1,
+    "c100": 0,
+    "c101": 1,
+    "c110": 0,
+    "c111": 0
+   },
+   "run5_verdict": "UNSETTLED"
+  },
+  "E8": {
+   "verdict": "ROBUST (-)",
+   "means": {
+    "c000": -1.2237,
+    "c001": -1.1719,
+    "c010": -1.2181,
+    "c011": -1.4419,
+    "c100": -1.5428,
+    "c101": -1.3925,
+    "c110": -1.3138,
+    "c111": -1.3647
+   },
+   "signs": {
+    "c000": -1,
+    "c001": -1,
+    "c010": -1,
+    "c011": -1,
+    "c100": -1,
+    "c101": -1,
+    "c110": -1,
+    "c111": -1
+   },
+   "run5_verdict": "ROBUST (-)"
+  },
+  "E9": {
+   "verdict": "UNSETTLED",
+   "means": {
+    "c000": 0.0013,
+    "c001": 0.0006,
+    "c010": -0.0018,
+    "c011": -0.0008,
+    "c100": -0.0022,
+    "c101": 0.0018,
+    "c110": 0.0024,
+    "c111": -0.0007
+   },
+   "signs": {
+    "c000": 0,
+    "c001": 0,
+    "c010": 0,
+    "c011": 0,
+    "c100": 0,
+    "c101": 0,
+    "c110": 0,
+    "c111": 0
+   },
+   "run5_verdict": "UNSETTLED"
+  },
+  "E10": {
+   "verdict": "ROBUST (+)",
+   "means": {
+    "c000": 0.4692,
+    "c001": 0.4573,
+    "c010": 0.4708,
+    "c011": 0.4848,
+    "c100": 0.2422,
+    "c101": 0.2219,
+    "c110": 0.2351,
+    "c111": 0.2318
+   },
+   "signs": {
+    "c000": 1,
+    "c001": 1,
+    "c010": 1,
+    "c011": 1,
+    "c100": 1,
+    "c101": 1,
+    "c110": 1,
+    "c111": 1
+   },
+   "run5_verdict": "ROBUST (+)"
+  }
+ },
+ "run5": {},
+ "levels": {
+  "E4": {
+   "c000": 0.3519,
+   "c001": 0.3203,
+   "c010": 0.2675,
+   "c011": 0.2616,
+   "c100": 0.3459,
+   "c101": 0.3297,
+   "c110": 0.3266,
+   "c111": 0.3134
+  },
+  "E5": {
+   "c000": 0.7273,
+   "c001": 0.7219,
+   "c010": 0.6535,
+   "c011": 0.6638,
+   "c100": 0.7587,
+   "c101": 0.7064,
+   "c110": 0.7677,
+   "c111": 0.6791
+  },
+  "E11": {
+   "c000": 0.5243,
+   "c001": 0.5554,
+   "c010": 0.5265,
+   "c011": 0.5362,
+   "c100": 0.5364,
+   "c101": 0.5375,
+   "c110": 0.5413,
+   "c111": 0.5226
+  },
+  "E12": {
+   "c000": 0.4686,
+   "c001": 0.5027,
+   "c010": 0.4713,
+   "c011": 0.4812,
+   "c100": 0.4832,
+   "c101": 0.4712,
+   "c110": 0.4921,
+   "c111": 0.4713
+  },
+  "E13": {
+   "c000": 0.6341,
+   "c001": 0.6291,
+   "c010": 0.5603,
+   "c011": 0.5641,
+   "c100": 0.6531,
+   "c101": 0.6144,
+   "c110": 0.6591,
+   "c111": 0.595
+  }
+ }
+}

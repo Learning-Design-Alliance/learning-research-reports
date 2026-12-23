@@ -1,0 +1,156 @@
+[
+  {
+    "n": 2,
+    "k": 1,
+    "worlds": 3,
+    "sweep_upper_bound": 3,
+    "optimal_adaptive_worst": 3,
+    "adaptive_mean": "7/3",
+    "adaptive_mean_float": 2.3333333333333335,
+    "minimax_dp_nodes": 5,
+    "mean_dp_nodes": 5
+  },
+  {
+    "n": 2,
+    "k": 2,
+    "worlds": 1,
+    "sweep_upper_bound": 2,
+    "optimal_adaptive_worst": 2,
+    "adaptive_mean": "2",
+    "adaptive_mean_float": 2.0,
+    "minimax_dp_nodes": 2,
+    "mean_dp_nodes": 2
+  },
+  {
+    "n": 3,
+    "k": 1,
+    "worlds": 22,
+    "sweep_upper_bound": 6,
+    "optimal_adaptive_worst": 6,
+    "adaptive_mean": "42/11",
+    "adaptive_mean_float": 3.8181818181818183,
+    "minimax_dp_nodes": 52,
+    "mean_dp_nodes": 52
+  },
+  {
+    "n": 3,
+    "k": 2,
+    "worlds": 4,
+    "sweep_upper_bound": 4,
+    "optimal_adaptive_worst": 4,
+    "adaptive_mean": "13/4",
+    "adaptive_mean_float": 3.25,
+    "minimax_dp_nodes": 11,
+    "mean_dp_nodes": 11
+  },
+  {
+    "n": 3,
+    "k": 3,
+    "worlds": 1,
+    "sweep_upper_bound": 3,
+    "optimal_adaptive_worst": 3,
+    "adaptive_mean": "3",
+    "adaptive_mean_float": 3.0,
+    "minimax_dp_nodes": 4,
+    "mean_dp_nodes": 4
+  },
+  {
+    "n": 4,
+    "k": 1,
+    "worlds": 485,
+    "sweep_upper_bound": 10,
+    "optimal_adaptive_worst": 10,
+    "adaptive_mean": "2543/485",
+    "adaptive_mean_float": 5.243298969072165,
+    "minimax_dp_nodes": 890,
+    "mean_dp_nodes": 890
+  },
+  {
+    "n": 4,
+    "k": 2,
+    "worlds": 87,
+    "sweep_upper_bound": 6,
+    "optimal_adaptive_worst": 6,
+    "adaptive_mean": "135/29",
+    "adaptive_mean_float": 4.655172413793103,
+    "minimax_dp_nodes": 248,
+    "mean_dp_nodes": 248
+  },
+  {
+    "n": 4,
+    "k": 3,
+    "worlds": 5,
+    "sweep_upper_bound": 5,
+    "optimal_adaptive_worst": 5,
+    "adaptive_mean": "21/5",
+    "adaptive_mean_float": 4.2,
+    "minimax_dp_nodes": 23,
+    "mean_dp_nodes": 23
+  },
+  {
+    "n": 4,
+    "k": 4,
+    "worlds": 1,
+    "sweep_upper_bound": 4,
+    "optimal_adaptive_worst": 4,
+    "adaptive_mean": "4",
+    "adaptive_mean_float": 4.0,
+    "minimax_dp_nodes": 8,
+    "mean_dp_nodes": 8
+  },
+  {
+    "n": 5,
+    "k": 1,
+    "worlds": 59386,
+    "sweep_upper_bound": 15,
+    "optimal_adaptive_worst": 15,
+    "adaptive_mean": "388785/59386",
+    "adaptive_mean_float": 6.546745024079749,
+    "minimax_dp_nodes": 23638,
+    "mean_dp_nodes": 23638
+  },
+  {
+    "n": 5,
+    "k": 2,
+    "worlds": 16686,
+    "sweep_upper_bound": 9,
+    "optimal_adaptive_worst": 9,
+    "adaptive_mean": "51062/8343",
+    "adaptive_mean_float": 6.120340405130049,
+    "minimax_dp_nodes": 8246,
+    "mean_dp_nodes": 8246
+  },
+  {
+    "n": 5,
+    "k": 3,
+    "worlds": 351,
+    "sweep_upper_bound": 7,
+    "optimal_adaptive_worst": 7,
+    "adaptive_mean": "50/9",
+    "adaptive_mean_float": 5.555555555555555,
+    "minimax_dp_nodes": 918,
+    "mean_dp_nodes": 918
+  },
+  {
+    "n": 5,
+    "k": 4,
+    "worlds": 6,
+    "sweep_upper_bound": 6,
+    "optimal_adaptive_worst": 6,
+    "adaptive_mean": "31/6",
+    "adaptive_mean_float": 5.166666666666667,
+    "minimax_dp_nodes": 47,
+    "mean_dp_nodes": 47
+  },
+  {
+    "n": 5,
+    "k": 5,
+    "worlds": 1,
+    "sweep_upper_bound": 5,
+    "optimal_adaptive_worst": 5,
+    "adaptive_mean": "5",
+    "adaptive_mean_float": 5.0,
+    "minimax_dp_nodes": 16,
+    "mean_dp_nodes": 16
+  }
+]

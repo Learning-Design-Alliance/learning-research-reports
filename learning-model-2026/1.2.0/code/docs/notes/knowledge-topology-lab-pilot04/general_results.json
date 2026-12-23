@@ -1,0 +1,77 @@
+{
+  "checked": [
+    {
+      "n": 2,
+      "all_queries": 2,
+      "canonical_necessary_sufficient": 1,
+      "constructive_pairs_verified": 1,
+      "offer_cost": 1
+    },
+    {
+      "n": 3,
+      "all_queries": 5,
+      "canonical_necessary_sufficient": 3,
+      "constructive_pairs_verified": 3,
+      "offer_cost": 5
+    },
+    {
+      "n": 4,
+      "all_queries": 16,
+      "canonical_necessary_sufficient": 8,
+      "constructive_pairs_verified": 8,
+      "offer_cost": 19
+    },
+    {
+      "n": 5,
+      "all_queries": 65,
+      "canonical_necessary_sufficient": 24,
+      "constructive_pairs_verified": 24,
+      "offer_cost": 76
+    },
+    {
+      "n": 6,
+      "all_queries": 326,
+      "canonical_necessary_sufficient": 89,
+      "constructive_pairs_verified": 89,
+      "offer_cost": 361
+    }
+  ],
+  "formula": [
+    {
+      "n": 2,
+      "fixed_minimum": 1
+    },
+    {
+      "n": 3,
+      "fixed_minimum": 3
+    },
+    {
+      "n": 4,
+      "fixed_minimum": 8
+    },
+    {
+      "n": 5,
+      "fixed_minimum": 24
+    },
+    {
+      "n": 6,
+      "fixed_minimum": 89
+    },
+    {
+      "n": 7,
+      "fixed_minimum": 415
+    },
+    {
+      "n": 8,
+      "fixed_minimum": 2372
+    },
+    {
+      "n": 9,
+      "fixed_minimum": 16072
+    },
+    {
+      "n": 10,
+      "fixed_minimum": 125673
+    }
+  ]
+}

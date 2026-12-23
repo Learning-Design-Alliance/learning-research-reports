@@ -1,0 +1,491 @@
+{
+ "claims": {
+  "T1": {
+   "claim": "COVAR hop-1 neighbours improve g + E3/K16's forecast of the first attempt on a never-met unit",
+   "kind": "predictive",
+   "label": "EMPIRICAL (registered development reading, quoted)",
+   "licenses": "the forecast only; NEXT-ITEM AUC (OR LOG LOSS, OR A FORECAST GAIN) IS NOT A MASTERY OR TRANSFER CLAIM",
+   "validate": {
+    "issuable": true,
+    "marks": [
+     "calibration unchecked: the mass is not checked out of sample (P4) on this scope"
+    ],
+    "needs_entailment": [],
+    "refusals": []
+   },
+   "verdict": "SUPPORTED AS A PREDICTIVE CLAIM (registered verdict): THE COVAR NEIGHBOURHOOD ADDS TO g AND E3/K16'S COLD-UNIT FORECAST, NO WORSE IN EITHER STRATUM (EXCESS +0.00040 [+0.00029, +0.00052] NATS PER TARGET)"
+  },
+  "T2": {
+   "claim": "succeeding on a hop-1 neighbour raises success on the never-met unit (ATE >= 1/1000)",
+   "general": "LEAN-PROVED in LearnerSim: every observational law has a no-effect twin (ObservationTies.twin_logged_eq, snapshot_twin); map rows R4a, R5a",
+   "grid": [
+    {
+     "ate_interval": [
+      "-8790421/18462246",
+      "9671825/18462246"
+     ],
+     "base_rate": "3/5",
+     "d": "220351/9231123",
+     "gain_nats": 0.0011876280067162218,
+     "gain_of_rational_law": 0.0011876280067155687,
+     "gain_source": "COVAR-NEAR",
+     "naive_difference": "440702/9231123",
+     "solvers_agree": true,
+     "verdict": "NOT ENTAILED: COUNTEREXAMPLE WORLD",
+     "witness": {
+      "fails": [],
+      "law": {
+       "000": "19564001/92311230",
+       "011": "13295807/46155615",
+       "100": "17360491/92311230",
+       "111": "14397562/46155615"
+      },
+      "p_event": "0",
+      "verified_exact": true
+     }
+    },
+    {
+     "ate_interval": [
+      "-8767449/18354466",
+      "9587017/18354466"
+     ],
+     "base_rate": "7/10",
+     "d": "204892/9177233",
+     "gain_nats": 0.0011876280067162218,
+     "gain_of_rational_law": 0.001187628006712349,
+     "gain_source": "COVAR-NEAR",
+     "naive_difference": "409784/9177233",
+     "solvers_agree": true,
+     "verdict": "NOT ENTAILED: COUNTEREXAMPLE WORLD",
+     "witness": {
+      "fails": [],
+      "law": {
+       "000": "29580619/183544660",
+       "011": "62191711/183544660",
+       "100": "25482779/183544660",
+       "111": "66289551/183544660"
+      },
+      "p_event": "0",
+      "verified_exact": true
+     }
+    },
+    {
+     "ate_interval": [
+      "-4747839/9880670",
+      "5132831/9880670"
+     ],
+     "base_rate": "4/5",
+     "d": "96248/4940335",
+     "gain_nats": 0.0011876280067162218,
+     "gain_of_rational_law": 0.0011876280067183442,
+     "gain_source": "COVAR-NEAR",
+     "naive_difference": "192496/4940335",
+     "solvers_agree": true,
+     "verdict": "NOT ENTAILED: COUNTEREXAMPLE WORLD",
+     "witness": {
+      "fails": [],
+      "law": {
+       "000": "216863/1976134",
+       "011": "385602/988067",
+       "100": "891819/9880670",
+       "111": "2024258/4940335"
+      },
+      "p_event": "0",
+      "verified_exact": true
+     }
+    },
+    {
+     "ate_interval": [
+      "-9683287/19948982",
+      "10265695/19948982"
+     ],
+     "base_rate": "9/10",
+     "d": "145602/9974491",
+     "gain_nats": 0.0011876280067162218,
+     "gain_of_rational_law": 0.0011876280067185663,
+     "gain_source": "COVAR-NEAR",
+     "naive_difference": "291204/9974491",
+     "solvers_agree": true,
+     "verdict": "NOT ENTAILED: COUNTEREXAMPLE WORLD",
+     "witness": {
+      "fails": [],
+      "law": {
+       "000": "11430511/199489820",
+       "011": "88314399/199489820",
+       "100": "8518471/199489820",
+       "111": "91226439/199489820"
+      },
+      "p_event": "0",
+      "verified_exact": true
+     }
+    },
+    {
+     "ate_interval": [
+      "-1298497/2671268",
+      "1372771/2671268"
+     ],
+     "base_rate": "3/5",
+     "d": "37137/2671268",
+     "gain_nats": 0.0004027221382449931,
+     "gain_of_rational_law": 0.00040272213824554814,
+     "gain_source": "COVAR-OVER-GK16",
+     "naive_difference": "37137/1335634",
+     "solvers_agree": true,
+     "verdict": "NOT ENTAILED: COUNTEREXAMPLE WORLD",
+     "witness": {
+      "fails": [],
+      "law": {
+       "000": "5528221/26712680",
+       "011": "7828119/26712680",
+       "100": "5156851/26712680",
+       "111": "8199489/26712680"
+      },
+      "p_event": "0",
+      "verified_exact": true
+     }
+    },
+    {
+     "ate_interval": [
+      "-9430157/19363930",
+      "9933773/19363930"
+     ],
+     "base_rate": "7/10",
+     "d": "125904/9681965",
+     "gain_nats": 0.0004027221382449931,
+     "gain_of_rational_law": 0.0004027221382454371,
+     "gain_source": "COVAR-OVER-GK16",
+     "naive_difference": "251808/9681965",
+     "solvers_agree": true,
+     "verdict": "NOT ENTAILED: COUNTEREXAMPLE WORLD",
+     "witness": {
+      "fails": [],
+      "law": {
+       "000": "6060987/38727860",
+       "011": "13302943/38727860",
+       "100": "5557371/38727860",
+       "111": "13806559/38727860"
+      },
+      "p_event": "0",
+      "verified_exact": true
+     }
+    },
+    {
+     "ate_interval": [
+      "-2890485/5915242",
+      "3024757/5915242"
+     ],
+     "base_rate": "4/5",
+     "d": "33568/2957621",
+     "gain_nats": 0.0004027221382449931,
+     "gain_of_rational_law": 0.0004027221382463253,
+     "gain_source": "COVAR-OVER-GK16",
+     "naive_difference": "67136/2957621",
+     "solvers_agree": true,
+     "verdict": "NOT ENTAILED: COUNTEREXAMPLE WORLD",
+     "witness": {
+      "fails": [],
+      "law": {
+       "000": "3125461/29576210",
+       "011": "5831322/14788105",
+       "100": "2789781/29576210",
+       "111": "5999162/14788105"
+      },
+      "p_event": "0",
+      "verified_exact": true
+     }
+    },
+    {
+     "ate_interval": [
+      "-9252963/18826330",
+      "9573367/18826330"
+     ],
+     "base_rate": "9/10",
+     "d": "80101/9413165",
+     "gain_nats": 0.0004027221382449931,
+     "gain_of_rational_law": 0.000402722138244771,
+     "gain_source": "COVAR-OVER-GK16",
+     "naive_difference": "160202/9413165",
+     "solvers_agree": true,
+     "verdict": "NOT ENTAILED: COUNTEREXAMPLE WORLD",
+     "witness": {
+      "fails": [],
+      "law": {
+       "000": "408567/7530532",
+       "011": "3356699/7530532",
+       "100": "1722431/37652660",
+       "111": "17103899/37652660"
+      },
+      "p_event": "0",
+      "verified_exact": true
+     }
+    }
+   ],
+   "kind": "causal",
+   "label": {
+    "verdict": "SOLVER-PROVED-BOUNDED (exact LP over potential-outcome types, per grid point)",
+    "witness": "EXACT-FINITE"
+   },
+   "separating_design": "assigned or randomised neighbour practice with a cold-unit probe (map R4c, R5c; backlog \"randomised earlier-day practice\")",
+   "validate": {
+    "issuable": false,
+    "marks": [
+     "calibration unchecked: the mass is not checked out of sample (P4) on this scope"
+    ],
+    "needs_entailment": [],
+    "refusals": [
+     "NEXT-ITEM AUC (OR LOG LOSS, OR A FORECAST GAIN) IS NOT A MASTERY OR TRANSFER CLAIM: a causal claim rests only on ['forecast-gain']",
+     "a causal claim on observational evidence only: a confounded twin ties it (map R4a, R5a); needs an assigned or randomised design"
+    ]
+   },
+   "verdict": "NOT ENTAILED: A COUNTEREXAMPLE WORLD FOR EVERY BASE RATE AND BOTH GAINS"
+  },
+  "T3": {
+   "claim": "a learner with a high forecast for the never-met unit has mastered it (D >= .80, mass >= .95, unaided)",
+   "entailment": {
+    "all_marginals": {
+     "assumptions": [],
+     "cells": [
+      "u1",
+      "u2",
+      "u3",
+      "u4"
+     ],
+     "claim": "all four succeed >= .95, from four marginals at .95",
+     "interval": [
+      "4/5",
+      "19/20"
+     ],
+     "interval_float": [
+      0.8,
+      0.95
+     ],
+     "interval_highs": [
+      0.7999999999999998,
+      0.95
+     ],
+     "label": {
+      "verdict_and_interval": "SOLVER-PROVED-BOUNDED (exact LP over every law on these cells)",
+      "witness": "EXACT-FINITE (re-verified in rational arithmetic)"
+     },
+     "min_world_note": "interval[0] is the smallest P(event) any compatible law gives",
+     "observations": [
+      "P(u1) = 19/20",
+      "P(u2) = 19/20",
+      "P(u3) = 19/20",
+      "P(u4) = 19/20"
+     ],
+     "solvers_agree": true,
+     "status": "sat",
+     "theta": "19/20",
+     "verdict": "NOT ENTAILED: COUNTEREXAMPLE WORLD",
+     "witness": {
+      "fails": [],
+      "law": {
+       "0000": "3/80",
+       "0101": "1/80",
+       "1010": "1/80",
+       "1111": "15/16"
+      },
+      "p_event": "15/16",
+      "verified_exact": true
+     }
+    },
+    "one_forecast": {
+     "assumptions": [],
+     "cells": [
+      "u1",
+      "u2",
+      "u3",
+      "u4"
+     ],
+     "claim": "pool of four tasks all succeed >= .95, from one forecast",
+     "interval": [
+      "0",
+      "99/100"
+     ],
+     "interval_float": [
+      0.0,
+      0.99
+     ],
+     "interval_highs": [
+      0.0,
+      0.99
+     ],
+     "label": {
+      "verdict_and_interval": "SOLVER-PROVED-BOUNDED (exact LP over every law on these cells)",
+      "witness": "EXACT-FINITE (re-verified in rational arithmetic)"
+     },
+     "min_world_note": "interval[0] is the smallest P(event) any compatible law gives",
+     "observations": [
+      "first attempt (forecast) 99/100"
+     ],
+     "solvers_agree": true,
+     "status": "sat",
+     "theta": "19/20",
+     "verdict": "NOT ENTAILED: COUNTEREXAMPLE WORLD",
+     "witness": {
+      "fails": [],
+      "law": {
+       "0100": "1/100",
+       "1110": "99/100"
+      },
+      "p_event": "0",
+      "verified_exact": true
+     }
+    }
+   },
+   "kind": "transfer",
+   "label": {
+    "entailment": "SOLVER-PROVED-BOUNDED; witness EXACT-FINITE",
+    "refusal": "contract"
+   },
+   "validate": {
+    "issuable": false,
+    "marks": [
+     "calibration unchecked: the mass is not checked out of sample (P4) on this scope"
+    ],
+    "needs_entailment": [],
+    "refusals": [
+     "NEXT-ITEM AUC (OR LOG LOSS, OR A FORECAST GAIN) IS NOT A MASTERY OR TRANSFER CLAIM: a transfer claim rests only on ['forecast-gain']",
+     "a transfer claim with no evidence on the receiving scope and no named transfer premise"
+    ]
+   },
+   "verdict": "REFUSED BY THE CONTRACT (NEXT-ITEM AUC (OR LOG LOSS, OR A FORECAST GAIN) IS NOT A MASTERY OR TRANSFER CLAIM); NOT ENTAILED EVEN GRANTING THE FORECAST"
+  },
+  "T4": {
+   "claim": "succeeds on u in familiar and novel contexts at two delays together, P >= .65 (lab 01 numbers)",
+   "entailment": {
+    "all_pairs": {
+     "interval": [
+      "63/100",
+      "33/50"
+     ],
+     "verdict": "NOT ENTAILED: COUNTEREXAMPLE WORLD",
+     "witness": {
+      "fails": [],
+      "law": {
+       "000011": "1/100",
+       "011111": "9/100",
+       "101111": "9/100",
+       "110110": "1/50",
+       "110111": "7/100",
+       "111011": "9/100",
+       "111101": "1/20",
+       "111111": "29/50"
+      },
+      "p_event": "63/100",
+      "verified_exact": true
+     }
+    },
+    "full_joint": {
+     "interval": [
+      "6561/10000",
+      "6561/10000"
+     ],
+     "verdict": "ENTAILED (CONDITIONAL ON THE ASSUMPTIONS)"
+    },
+    "marginals": {
+     "interval": [
+      "3/5",
+      "9/10"
+     ],
+     "verdict": "NOT ENTAILED: COUNTEREXAMPLE WORLD",
+     "witness": {
+      "fails": [],
+      "law": {
+       "001111": "3/80",
+       "011100": "1/50",
+       "011101": "3/100",
+       "011111": "1/80",
+       "101111": "1/16",
+       "110111": "1/10",
+       "111011": "1/10",
+       "111111": "51/80"
+      },
+      "p_event": "51/80",
+      "verified_exact": true
+     }
+    }
+   },
+   "kind": "mastery (joint-block)",
+   "lean": "MultipleClaims.four_claims_frechet (LearnerSim): [3/5, 9/10] from four marginals at 9/10, both ends attained",
+   "note": "the battery carries no such cells: this is what a transfer-battery claim across contexts would need",
+   "validate": {
+    "issuable": false,
+    "marks": [
+     "calibration unchecked: the mass is not checked out of sample (P4) on this scope"
+    ],
+    "needs_entailment": [
+     "joint-block claim from per-cell evidence: entailment check needed (marginals give only [1 - k(1 - p), min p]; MultipleClaims.four_claims_frechet)"
+    ],
+    "refusals": []
+   },
+   "verdict": "NOT ENTAILED FROM MARGINALS ([3/5, 9/10]) OR ALL PAIRS ([63/100, 33/50]); ENTAILED FROM THE FULL JOINT"
+  },
+  "T5": {
+   "claim": "COVAR adds beyond E3/K16 alone (12f'(K16))",
+   "kind": "predictive",
+   "label": "contract",
+   "validate": {
+    "issuable": true,
+    "marks": [
+     "calibration unchecked: the mass is not checked out of sample (P4) on this scope"
+    ],
+    "needs_entailment": [],
+    "refusals": []
+   },
+   "verdict": "REFUSED: THE REGISTERED VERDICT IS UNANSWERABLE: FLOOR; a claim cannot rest on a reading its own floor did not pass (12f'(K16b) is the passing instrument: T1)"
+  }
+ },
+ "reads_no_corpus": true,
+ "sources": {
+  "COVAR-NEAR": {
+   "ci": [
+    0.0009403093924743777,
+    0.001436954423242771
+   ],
+   "der_mean": -4.9440292711633024e-06,
+   "excess": 0.0011876280067162218,
+   "gain": 0.0011826839774450586,
+   "n": 127927,
+   "p": 0.004975124378109453
+  },
+  "COVAR-OVER-GK16": {
+   "ci": [
+    0.00028690918499898983,
+    0.0005162255751014595
+   ],
+   "der_mean": -1.906156381327041e-06,
+   "excess": 0.0004027221382449931,
+   "gain": 0.00040081598186366606,
+   "n": 253453,
+   "p": 0.004975124378109453
+  },
+  "COVAR-OVER-K16 verdict": "UNANSWERABLE: FLOOR",
+  "LLM-PRIOR": {
+   "ci": [
+    0.0014899979472344275,
+    0.0019483688646905189
+   ],
+   "excess": 0.0017206093474438629,
+   "gain": 0.0017206093474438629,
+   "n": 253453
+  },
+  "development_reading": "XES3G5M is spent (R0534): TRAIN learners only, a development reading",
+  "n_learners": 7341,
+  "n_targets": 253453
+ },
+ "summary": {
+  "licensed": [
+   "T1 (predictive, as registered)"
+  ],
+  "refused_or_not_entailed": [
+   "T2 causal transfer (counterexample world at every base rate)",
+   "T3 mastery or transfer from a forecast (refused; not entailed even granting it)",
+   "T4 joint claim from marginals or pairs",
+   "T5 unanswerable reading"
+  ],
+  "rule": "NEXT-ITEM AUC (OR LOG LOSS, OR A FORECAST GAIN) IS NOT A MASTERY OR TRANSFER CLAIM"
+ },
+ "what": "KTL-CLAIM on E3's outputs, transfer battery family (1) (XES3G5M TRAIN aggregates already committed)"
+}

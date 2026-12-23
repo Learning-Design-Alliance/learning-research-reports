@@ -1,0 +1,646 @@
+{
+  "task_space": 16,
+  "menus": {
+    "massed": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "vary_filler": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "vary_role": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "confounded_diagonal": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "crossed": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ]
+    ]
+  },
+  "rows": {
+    "massed": {
+      "equal": {
+        "posterior_families": {
+          "constant": 0.25,
+          "X": 0.25,
+          "Y": 0.25,
+          "XY": 0.25
+        },
+        "unique_training_cells": 1,
+        "unseen_cells": 15,
+        "mean_predictive_probability_true_on_unseen": 0.2625,
+        "certified_novel_macro_coverage": 0.0,
+        "certified_novel_wrong": 0,
+        "cost_on_unseen_original_world": 3.0,
+        "cost_on_unseen_context_shift_world": 3.0,
+        "rote_chunk_coverage_on_unseen": 0.0
+      },
+      "lookup_heavy_90": {
+        "posterior_families": {
+          "constant": 0.03333333333333333,
+          "X": 0.03333333333333333,
+          "Y": 0.03333333333333333,
+          "XY": 0.9
+        },
+        "unique_training_cells": 1,
+        "unseen_cells": 15,
+        "mean_predictive_probability_true_on_unseen": 0.25166666666666665,
+        "certified_novel_macro_coverage": 0.0,
+        "certified_novel_wrong": 0,
+        "cost_on_unseen_original_world": 3.0,
+        "cost_on_unseen_context_shift_world": 3.0,
+        "rote_chunk_coverage_on_unseen": 0.0
+      },
+      "lookup_heavy_99": {
+        "posterior_families": {
+          "constant": 0.0033333333333333335,
+          "X": 0.0033333333333333335,
+          "Y": 0.0033333333333333335,
+          "XY": 0.99
+        },
+        "unique_training_cells": 1,
+        "unseen_cells": 15,
+        "mean_predictive_probability_true_on_unseen": 0.25016666666666665,
+        "certified_novel_macro_coverage": 0.0,
+        "certified_novel_wrong": 0,
+        "cost_on_unseen_original_world": 3.0,
+        "cost_on_unseen_context_shift_world": 3.0,
+        "rote_chunk_coverage_on_unseen": 0.0
+      }
+    },
+    "vary_filler": {
+      "equal": {
+        "posterior_families": {
+          "constant": 0.49230769230769234,
+          "X": 0.49230769230769234,
+          "Y": 0.007692307692307693,
+          "XY": 0.007692307692307693
+        },
+        "unique_training_cells": 4,
+        "unseen_cells": 12,
+        "mean_predictive_probability_true_on_unseen": 0.125,
+        "certified_novel_macro_coverage": 0.0,
+        "certified_novel_wrong": 0,
+        "cost_on_unseen_original_world": 3.0,
+        "cost_on_unseen_context_shift_world": 3.0,
+        "rote_chunk_coverage_on_unseen": 0.0
+      },
+      "lookup_heavy_90": {
+        "posterior_families": {
+          "constant": 0.41025641025641024,
+          "X": 0.41025641025641024,
+          "Y": 0.00641025641025641,
+          "XY": 0.17307692307692307
+        },
+        "unique_training_cells": 4,
+        "unseen_cells": 12,
+        "mean_predictive_probability_true_on_unseen": 0.14583333333333334,
+        "certified_novel_macro_coverage": 0.0,
+        "certified_novel_wrong": 0,
+        "cost_on_unseen_original_world": 3.0,
+        "cost_on_unseen_context_shift_world": 3.0,
+        "rote_chunk_coverage_on_unseen": 0.0
+      },
+      "lookup_heavy_99": {
+        "posterior_families": {
+          "constant": 0.15023474178403756,
+          "X": 0.15023474178403756,
+          "Y": 0.002347417840375587,
+          "XY": 0.6971830985915493
+        },
+        "unique_training_cells": 4,
+        "unseen_cells": 12,
+        "mean_predictive_probability_true_on_unseen": 0.21185446009389672,
+        "certified_novel_macro_coverage": 0.0,
+        "certified_novel_wrong": 0,
+        "cost_on_unseen_original_world": 3.0,
+        "cost_on_unseen_context_shift_world": 3.0,
+        "rote_chunk_coverage_on_unseen": 0.0
+      }
+    },
+    "vary_role": {
+      "equal": {
+        "posterior_families": {
+          "constant": 0.0,
+          "X": 0.5,
+          "Y": 0.0,
+          "XY": 0.5
+        },
+        "unique_training_cells": 4,
+        "unseen_cells": 12,
+        "mean_predictive_probability_true_on_unseen": 0.625,
+        "certified_novel_macro_coverage": 0.0,
+        "certified_novel_wrong": 0,
+        "cost_on_unseen_original_world": 3.0,
+        "cost_on_unseen_context_shift_world": 3.0,
+        "rote_chunk_coverage_on_unseen": 0.0
+      },
+      "lookup_heavy_90": {
+        "posterior_families": {
+          "constant": 0.0,
+          "X": 0.03571428571428571,
+          "Y": 0.0,
+          "XY": 0.9642857142857143
+        },
+        "unique_training_cells": 4,
+        "unseen_cells": 12,
+        "mean_predictive_probability_true_on_unseen": 0.2767857142857143,
+        "certified_novel_macro_coverage": 0.0,
+        "certified_novel_wrong": 0,
+        "cost_on_unseen_original_world": 3.0,
+        "cost_on_unseen_context_shift_world": 3.0,
+        "rote_chunk_coverage_on_unseen": 0.0
+      },
+      "lookup_heavy_99": {
+        "posterior_families": {
+          "constant": 0.0,
+          "X": 0.003355704697986577,
+          "Y": 0.0,
+          "XY": 0.9966442953020134
+        },
+        "unique_training_cells": 4,
+        "unseen_cells": 12,
+        "mean_predictive_probability_true_on_unseen": 0.2525167785234899,
+        "certified_novel_macro_coverage": 0.0,
+        "certified_novel_wrong": 0,
+        "cost_on_unseen_original_world": 3.0,
+        "cost_on_unseen_context_shift_world": 3.0,
+        "rote_chunk_coverage_on_unseen": 0.0
+      }
+    },
+    "confounded_diagonal": {
+      "equal": {
+        "posterior_families": {
+          "constant": 0.0,
+          "X": 0.3333333333333333,
+          "Y": 0.3333333333333333,
+          "XY": 0.3333333333333333
+        },
+        "unique_training_cells": 4,
+        "unseen_cells": 12,
+        "mean_predictive_probability_true_on_unseen": 0.4166666666666667,
+        "certified_novel_macro_coverage": 0.0,
+        "certified_novel_wrong": 0,
+        "cost_on_unseen_original_world": 3.0,
+        "cost_on_unseen_context_shift_world": 3.0,
+        "rote_chunk_coverage_on_unseen": 0.0
+      },
+      "lookup_heavy_90": {
+        "posterior_families": {
+          "constant": 0.0,
+          "X": 0.034482758620689655,
+          "Y": 0.034482758620689655,
+          "XY": 0.9310344827586207
+        },
+        "unique_training_cells": 4,
+        "unseen_cells": 12,
+        "mean_predictive_probability_true_on_unseen": 0.2672413793103448,
+        "certified_novel_macro_coverage": 0.0,
+        "certified_novel_wrong": 0,
+        "cost_on_unseen_original_world": 3.0,
+        "cost_on_unseen_context_shift_world": 3.0,
+        "rote_chunk_coverage_on_unseen": 0.0
+      },
+      "lookup_heavy_99": {
+        "posterior_families": {
+          "constant": 0.0,
+          "X": 0.0033444816053511705,
+          "Y": 0.0033444816053511705,
+          "XY": 0.9933110367892977
+        },
+        "unique_training_cells": 4,
+        "unseen_cells": 12,
+        "mean_predictive_probability_true_on_unseen": 0.2516722408026756,
+        "certified_novel_macro_coverage": 0.0,
+        "certified_novel_wrong": 0,
+        "cost_on_unseen_original_world": 3.0,
+        "cost_on_unseen_context_shift_world": 3.0,
+        "rote_chunk_coverage_on_unseen": 0.0
+      }
+    },
+    "crossed": {
+      "equal": {
+        "posterior_families": {
+          "constant": 0.0,
+          "X": 0.9961089494163424,
+          "Y": 0.0,
+          "XY": 0.0038910505836575876
+        },
+        "unique_training_cells": 8,
+        "unseen_cells": 8,
+        "mean_predictive_probability_true_on_unseen": 0.9970817120622568,
+        "certified_novel_macro_coverage": 1.0,
+        "certified_novel_wrong": 0,
+        "cost_on_unseen_original_world": 1.0,
+        "cost_on_unseen_context_shift_world": 5.5,
+        "rote_chunk_coverage_on_unseen": 0.0
+      },
+      "lookup_heavy_90": {
+        "posterior_families": {
+          "constant": 0.0,
+          "X": 0.9045936395759717,
+          "Y": 0.0,
+          "XY": 0.09540636042402827
+        },
+        "unique_training_cells": 8,
+        "unseen_cells": 8,
+        "mean_predictive_probability_true_on_unseen": 0.9284452296819788,
+        "certified_novel_macro_coverage": 0.0,
+        "certified_novel_wrong": 0,
+        "cost_on_unseen_original_world": 1.0,
+        "cost_on_unseen_context_shift_world": 5.5,
+        "rote_chunk_coverage_on_unseen": 0.0
+      },
+      "lookup_heavy_99": {
+        "posterior_families": {
+          "constant": 0.0,
+          "X": 0.4629294755877034,
+          "Y": 0.0,
+          "XY": 0.5370705244122965
+        },
+        "unique_training_cells": 8,
+        "unseen_cells": 8,
+        "mean_predictive_probability_true_on_unseen": 0.5971971066907775,
+        "certified_novel_macro_coverage": 0.0,
+        "certified_novel_wrong": 0,
+        "cost_on_unseen_original_world": 3.0,
+        "cost_on_unseen_context_shift_world": 3.0,
+        "rote_chunk_coverage_on_unseen": 0.0
+      }
+    }
+  },
+  "learning_trajectory": {
+    "massed": [
+      {
+        "n_observations": 1,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.25
+      },
+      {
+        "n_observations": 2,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.25
+      },
+      {
+        "n_observations": 3,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.25
+      },
+      {
+        "n_observations": 4,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.25
+      },
+      {
+        "n_observations": 5,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.25
+      },
+      {
+        "n_observations": 6,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.25
+      },
+      {
+        "n_observations": 7,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.25
+      },
+      {
+        "n_observations": 8,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.25
+      }
+    ],
+    "vary_filler": [
+      {
+        "n_observations": 1,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.25
+      },
+      {
+        "n_observations": 2,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.4
+      },
+      {
+        "n_observations": 3,
+        "novel_macro_coverage": 0.07692307692307693,
+        "X_posterior": 0.47058823529411764
+      },
+      {
+        "n_observations": 4,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.49230769230769234
+      },
+      {
+        "n_observations": 5,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.49230769230769234
+      },
+      {
+        "n_observations": 6,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.49230769230769234
+      },
+      {
+        "n_observations": 7,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.49230769230769234
+      },
+      {
+        "n_observations": 8,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.49230769230769234
+      }
+    ],
+    "vary_role": [
+      {
+        "n_observations": 1,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.25
+      },
+      {
+        "n_observations": 2,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.5
+      },
+      {
+        "n_observations": 3,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.5
+      },
+      {
+        "n_observations": 4,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.5
+      },
+      {
+        "n_observations": 5,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.5
+      },
+      {
+        "n_observations": 6,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.5
+      },
+      {
+        "n_observations": 7,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.5
+      },
+      {
+        "n_observations": 8,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.5
+      }
+    ],
+    "confounded_diagonal": [
+      {
+        "n_observations": 1,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.25
+      },
+      {
+        "n_observations": 2,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.3333333333333333
+      },
+      {
+        "n_observations": 3,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.3333333333333333
+      },
+      {
+        "n_observations": 4,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.3333333333333333
+      },
+      {
+        "n_observations": 5,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.3333333333333333
+      },
+      {
+        "n_observations": 6,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.3333333333333333
+      },
+      {
+        "n_observations": 7,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.3333333333333333
+      },
+      {
+        "n_observations": 8,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.3333333333333333
+      }
+    ],
+    "crossed": [
+      {
+        "n_observations": 1,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.25
+      },
+      {
+        "n_observations": 2,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.4
+      },
+      {
+        "n_observations": 3,
+        "novel_macro_coverage": 0.0,
+        "X_posterior": 0.8
+      },
+      {
+        "n_observations": 4,
+        "novel_macro_coverage": 0.3333333333333333,
+        "X_posterior": 0.9411764705882353
+      },
+      {
+        "n_observations": 5,
+        "novel_macro_coverage": 0.6363636363636364,
+        "X_posterior": 0.9411764705882353
+      },
+      {
+        "n_observations": 6,
+        "novel_macro_coverage": 0.6,
+        "X_posterior": 0.9846153846153847
+      },
+      {
+        "n_observations": 7,
+        "novel_macro_coverage": 1.0,
+        "X_posterior": 0.9846153846153847
+      },
+      {
+        "n_observations": 8,
+        "novel_macro_coverage": 1.0,
+        "X_posterior": 0.9961089494163424
+      }
+    ]
+  },
+  "arbitrary_function_counts": {
+    "massed": 1073741824,
+    "vary_filler": 16777216,
+    "vary_role": 16777216,
+    "confounded_diagonal": 16777216,
+    "crossed": 65536
+  }
+}

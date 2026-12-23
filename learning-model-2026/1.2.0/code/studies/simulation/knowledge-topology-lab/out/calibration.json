@@ -1,0 +1,24 @@
+{
+ "rows": {
+  "C1": {
+   "verdict": "NOT SEPARABLE",
+   "label": "SYMBOLIC",
+   "source": "studies/identifiability/claims-and-structure/voi/out/formal-screen-claims-and-structure-voi-2026-12-10T183859Z.json",
+   "scope": "one parent per module"
+  },
+  "C2": {
+   "verdict": "NOT SEPARABLE",
+   "label": "SYMBOLIC",
+   "source": "out/c2_noise_sparsity.json#/verdict/eps_free_channel",
+   "scope": "one mastery pattern per learner, noise rate not identified; with eps .05 known: SEPARABLE AT N >= 80"
+  },
+  "C3": {
+   "verdict": "NOT SEPARABLE AT n 1500",
+   "label": "EXACT-FINITE",
+   "source": "out/c3_paired_worlds.json#/verdict/learning_curve",
+   "scope": "LS-core at LearnerSim 948b067, n 1500; delayed new items separate: True"
+  }
+ },
+ "rows_not_separable_exact": 3,
+ "verdict": "CALIBRATION PASSES: SEPARABLE-CELL RULE IN EFFECT"
+}

@@ -108,5 +108,12 @@
   "published_at": "2026-12-08",
   "published_by": "human:david",
   "zip_sha256": "5366b2ba987667176c0579b967696ffe1f5a052fd3e30768a4dec72ee959f3c0"
+ },
+ "learning-model-2026/1.2.0": {
+  "doi": "10.5281/zenodo.25579774",
+  "registrar": "zenodo",
+  "deposition": 25579774,
+  "state": "reserved",
+  "reserved_at": "2026-12-23"
  }
 }

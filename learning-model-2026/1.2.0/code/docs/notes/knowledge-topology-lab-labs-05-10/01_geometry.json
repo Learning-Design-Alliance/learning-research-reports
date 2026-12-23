@@ -1,0 +1,246 @@
+{
+  "worlds": 11415,
+  "shape_types": 672,
+  "splits": [
+    {
+      "seed": 641,
+      "train": 2400,
+      "test": 700,
+      "train_groups": 499,
+      "test_groups": 122
+    },
+    {
+      "seed": 642,
+      "train": 2400,
+      "test": 700,
+      "train_groups": 507,
+      "test_groups": 125
+    },
+    {
+      "seed": 643,
+      "train": 2400,
+      "test": 700,
+      "train_groups": 501,
+      "test_groups": 125
+    },
+    {
+      "seed": 644,
+      "train": 2400,
+      "test": 700,
+      "train_groups": 508,
+      "test_groups": 126
+    },
+    {
+      "seed": 645,
+      "train": 2400,
+      "test": 700,
+      "train_groups": 496,
+      "test_groups": 123
+    }
+  ],
+  "summary": {
+    "random_donor": {
+      "regret": {
+        "mean": 2.5755464285714282,
+        "min": 2.5004136904761904,
+        "max": 2.614494047619048
+      },
+      "optimal": {
+        "mean": 0.1502882142857143,
+        "min": 0.14744880952380954,
+        "max": 0.1542922619047619
+      },
+      "initial_success": {
+        "mean": 0.48470023809523816,
+        "min": 0.46837499999999993,
+        "max": 0.504667261904762
+      }
+    },
+    "necessary_edges": {
+      "regret": {
+        "mean": 2.099774442090216,
+        "min": 2.0515218440447276,
+        "max": 2.2094422213979183
+      },
+      "optimal": {
+        "mean": 0.3021302882696647,
+        "min": 0.2861247581476522,
+        "max": 0.31413310874857564
+      },
+      "initial_success": {
+        "mean": 0.5775484615515218,
+        "min": 0.544907406976191,
+        "max": 0.5903759348030408
+      }
+    },
+    "rank_counts": {
+      "regret": {
+        "mean": 2.491567987922269,
+        "min": 2.4153978873347315,
+        "max": 2.5817431440233323
+      },
+      "optimal": {
+        "mean": 0.2202734168142642,
+        "min": 0.2106313619849587,
+        "max": 0.23752353112282878
+      },
+      "initial_success": {
+        "mean": 0.5046537233367898,
+        "min": 0.4839165019992392,
+        "max": 0.5239168340949499
+      }
+    },
+    "state_support": {
+      "regret": {
+        "mean": 0.5042209678276904,
+        "min": 0.43351836655408077,
+        "max": 0.55106240584812
+      },
+      "optimal": {
+        "mean": 0.8477170968154161,
+        "min": 0.8361369365928188,
+        "max": 0.8640866395509252
+      },
+      "initial_success": {
+        "mean": 0.8999694357463266,
+        "min": 0.8894929911358482,
+        "max": 0.915276033490319
+      }
+    },
+    "nongoal_traces": {
+      "regret": {
+        "mean": 2.262735717804302,
+        "min": 2.18142756799369,
+        "max": 2.3250796565873157
+      },
+      "optimal": {
+        "mean": 0.2533350027860191,
+        "min": 0.24266745907916223,
+        "max": 0.26757234233202243
+      },
+      "initial_success": {
+        "mean": 0.5466974119258079,
+        "min": 0.5235938834857953,
+        "max": 0.5687133795515462
+      }
+    },
+    "goal_probes_le2": {
+      "regret": {
+        "mean": 1.2461012769807565,
+        "min": 1.1629650410012946,
+        "max": 1.3304628808044956
+      },
+      "optimal": {
+        "mean": 0.6801781975027845,
+        "min": 0.662114758947057,
+        "max": 0.6972996691123579
+      },
+      "initial_success": {
+        "mean": 0.7490021504130413,
+        "min": 0.7321591245193729,
+        "max": 0.767022011221407
+      }
+    },
+    "goal_probes_le3": {
+      "regret": {
+        "mean": 0.2942037993232972,
+        "min": 0.2819246566551149,
+        "max": 0.3123975764218731
+      },
+      "optimal": {
+        "mean": 0.9300115829412403,
+        "min": 0.9274801485811717,
+        "max": 0.932938616163643
+      },
+      "initial_success": {
+        "mean": 0.9407116953379253,
+        "min": 0.9370935939593228,
+        "max": 0.9461218072134514
+      }
+    },
+    "direct_probe_le2": {
+      "regret": {
+        "mean": 0.6882857142857143,
+        "min": 0.6614285714285715,
+        "max": 0.7257142857142858
+      },
+      "optimal": {
+        "mean": 0.6054285714285713,
+        "min": 0.5842857142857143,
+        "max": 0.6285714285714286
+      },
+      "initial_success": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    "direct_probe_le3": {
+      "regret": {
+        "mean": 0.10085714285714287,
+        "min": 0.08142857142857143,
+        "max": 0.11142857142857143
+      },
+      "optimal": {
+        "mean": 0.8991428571428572,
+        "min": 0.8885714285714286,
+        "max": 0.9185714285714286
+      },
+      "initial_success": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    "baseline": {
+      "regret": {
+        "mean": 2.7137142857142855,
+        "min": 2.684285714285714,
+        "max": 2.74
+      },
+      "optimal": {
+        "mean": 0.013142857142857145,
+        "min": 0.004285714285714286,
+        "max": 0.018571428571428572
+      },
+      "initial_success": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    }
+  },
+  "ambiguity": {
+    "necessary_edges": {
+      "classes": 357,
+      "ambiguous_length_worlds": 10730,
+      "max_length_range": 3
+    },
+    "rank_counts": {
+      "classes": 200,
+      "ambiguous_length_worlds": 11272,
+      "max_length_range": 3
+    },
+    "state_support": {
+      "classes": 11415,
+      "ambiguous_length_worlds": 0,
+      "max_length_range": 0
+    },
+    "nongoal_traces": {
+      "classes": 130,
+      "ambiguous_length_worlds": 11415,
+      "max_length_range": 4
+    },
+    "goal_probes_le2": {
+      "classes": 17,
+      "ambiguous_length_worlds": 4642,
+      "max_length_range": 2
+    },
+    "goal_probes_le3": {
+      "classes": 406,
+      "ambiguous_length_worlds": 1206,
+      "max_length_range": 1
+    }
+  },
+  "notes": "Oracle shortest fixed word; ties uniformly over donor worlds, donor uses first shortest word; fallback known baseline after failure; no sampling of human learners."
+}

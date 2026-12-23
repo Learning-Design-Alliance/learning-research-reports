@@ -1,0 +1,209 @@
+{
+ "what": "exploratory (CHANGES 1); not pre-registered",
+ "corpora": {
+  "assist2012": {
+   "err_run_or_vs_k1": {
+    "2": {
+     "or_vs_k1": 1.1986107172172622,
+     "ci": [
+      1.1818480255276247,
+      1.2173396849997304
+     ],
+     "stops": 28716
+    },
+    "3": {
+     "or_vs_k1": 1.2372436874898771,
+     "ci": [
+      1.2168859408142847,
+      1.2616567677517858
+     ],
+     "stops": 14392
+    },
+    "4": {
+     "or_vs_k1": 1.285767999339283,
+     "ci": [
+      1.252598760987364,
+      1.3214252269259876
+     ],
+     "stops": 8266
+    },
+    "5": {
+     "or_vs_k1": 1.2608972539539918,
+     "ci": [
+      1.2224339936339645,
+      1.304353072954538
+     ],
+     "stops": 4846
+    },
+    "6": {
+     "or_vs_k1": 1.1952647887150656,
+     "ci": [
+      1.1471930636421717,
+      1.2471330910273293
+     ],
+     "stops": 2985
+    },
+    "7+": {
+     "or_vs_k1": 1.297623732915156,
+     "ci": [
+      1.2562449854000886,
+      1.3398515674726446
+     ],
+     "stops": 8178
+    }
+   },
+   "beta_per_extra_error": 0.06457484383991588,
+   "rule_Q_RUN": 0.5,
+   "completion_fixed_sitting": {
+    "acc0.5_len6": {
+     "rule": 0.79711,
+     "rule_x_position": 0.79711,
+     "measured_k_and_position": 0.85321
+    },
+    "acc0.5_len12": {
+     "rule": 0.61327,
+     "rule_x_position": 0.572445,
+     "measured_k_and_position": 0.69076
+    },
+    "acc0.5_len24": {
+     "rule": 0.36356,
+     "rule_x_position": 0.22976,
+     "measured_k_and_position": 0.371455
+    },
+    "acc0.65_len6": {
+     "rule": 0.873675,
+     "rule_x_position": 0.873675,
+     "measured_k_and_position": 0.897025
+    },
+    "acc0.65_len12": {
+     "rule": 0.756565,
+     "rule_x_position": 0.72638,
+     "measured_k_and_position": 0.77771
+    },
+    "acc0.65_len24": {
+     "rule": 0.56747,
+     "rule_x_position": 0.429005,
+     "measured_k_and_position": 0.512345
+    },
+    "acc0.8_len6": {
+     "rule": 0.934535,
+     "rule_x_position": 0.934535,
+     "measured_k_and_position": 0.94081
+    },
+    "acc0.8_len12": {
+     "rule": 0.871675,
+     "rule_x_position": 0.853795,
+     "measured_k_and_position": 0.86843
+    },
+    "acc0.8_len24": {
+     "rule": 0.75905,
+     "rule_x_position": 0.658435,
+     "measured_k_and_position": 0.688055
+    }
+   },
+   "completion_note": "share finishing a sitting of L attempts at constant accuracy, err_run starting at 0, base logit = logit E(1) of the rule (population mean), no heterogeneity"
+  },
+  "ednet-kt1": {
+   "err_run_or_vs_k1": {
+    "2": {
+     "or_vs_k1": 1.1466816806259874,
+     "ci": [
+      1.1389689818864308,
+      1.1563126241622899
+     ],
+     "stops": 129153
+    },
+    "3": {
+     "or_vs_k1": 1.2449817076771155,
+     "ci": [
+      1.2324237775545483,
+      1.258500013562957
+     ],
+     "stops": 62229
+    },
+    "4": {
+     "or_vs_k1": 1.2371848103288006,
+     "ci": [
+      1.2203305953025125,
+      1.254493174326584
+     ],
+     "stops": 29520
+    },
+    "5": {
+     "or_vs_k1": 1.2258380874344617,
+     "ci": [
+      1.201762534209389,
+      1.248708802211396
+     ],
+     "stops": 15724
+    },
+    "6": {
+     "or_vs_k1": 1.1702597942781474,
+     "ci": [
+      1.1420425124580311,
+      1.206073144304202
+     ],
+     "stops": 8413
+    },
+    "7+": {
+     "or_vs_k1": 0.975015926899846,
+     "ci": [
+      0.9481397878868851,
+      1.0007399060903748
+     ],
+     "stops": 10443
+    }
+   },
+   "beta_per_extra_error": 0.05610151044853187,
+   "rule_Q_RUN": 0.5,
+   "completion_fixed_sitting": {
+    "acc0.5_len6": {
+     "rule": 0.79711,
+     "rule_x_position": 0.79711,
+     "measured_k_and_position": 0.85391
+    },
+    "acc0.5_len12": {
+     "rule": 0.61327,
+     "rule_x_position": 0.596075,
+     "measured_k_and_position": 0.713485
+    },
+    "acc0.5_len24": {
+     "rule": 0.36356,
+     "rule_x_position": 0.305325,
+     "measured_k_and_position": 0.46564
+    },
+    "acc0.65_len6": {
+     "rule": 0.873675,
+     "rule_x_position": 0.873675,
+     "measured_k_and_position": 0.89731
+    },
+    "acc0.65_len12": {
+     "rule": 0.756565,
+     "rule_x_position": 0.744195,
+     "measured_k_and_position": 0.79433
+    },
+    "acc0.65_len24": {
+     "rule": 0.56747,
+     "rule_x_position": 0.51091,
+     "measured_k_and_position": 0.595415
+    },
+    "acc0.8_len6": {
+     "rule": 0.934535,
+     "rule_x_position": 0.934535,
+     "measured_k_and_position": 0.94085
+    },
+    "acc0.8_len12": {
+     "rule": 0.871675,
+     "rule_x_position": 0.864515,
+     "measured_k_and_position": 0.87858
+    },
+    "acc0.8_len24": {
+     "rule": 0.75905,
+     "rule_x_position": 0.720455,
+     "measured_k_and_position": 0.747915
+    }
+   },
+   "completion_note": "share finishing a sitting of L attempts at constant accuracy, err_run starting at 0, base logit = logit E(1) of the rule (population mean), no heterogeneity"
+  }
+ }
+}

@@ -1,0 +1,628 @@
+# Publication readiness for learning-model-2026 1.0.0
+# (research/article/an-open-learning-model-specification.md). Skeleton 2026-11-28: no independent check has run.
+# See docs/specs/PUBLICATION-READINESS.md. Agents never sign explain_back or waive a review.
+release: learning-model-2026
+# Version 1.2.0 (15 Dec 2026, SCOPE-1.2.0 step C6): the first version in the cards format (R1189). Every check below
+# that names an earlier version's audit or sign-off is that version's, kept as history; 1.2.0 needs its own.
+version: 1.2.0
+report_format: {kind: cards, from_version: 1.2.0}
+
+# Analyses declared in the release file (1.0.0.yaml, analyses:), each with its learning-simulator script and commit,
+# and the reproduce.py step that reruns it:
+#   registries          model/mechanisms_registry.py, constants_registry.py, target_registry.py @852f612   registries
+#   fast-tier           checks/fast_tier.py @852f612                                                        fast-tier
+#   final-calibration   model/diag/final_calibration.py s/j/c @1bc0d35                                       final-calibration
+#   fingerprints        model/discrimination_v2.py run/report/heldout @1bc0d35 (outputs 4b56870)            fingerprints
+#   rival-sort          model/diag/row417 @81cee9d, row425 @968ce0d, row426 @e703f4f                         rival-sort
+#   advice-b1           model/diag/row26_b1_advice.py @f026cf5 (result f87097c)                              advice-b1
+#   world-ensemble      model/emulator/emulator_v6.py @ec3b678 (registration 1e06b05; result 25a8216)       world-ensemble
+#   component-appendix  model/release/component_appendix.py --check @da58edc                                component-appendix
+#   flight1, reflight, flight2, flight2-secondaries, flight-aggregates                                      flights (hashes only)
+# Drafting agent's own run (not an independent reproduction), 28 Nov 2026, from a copy of the release folder alone
+# with a local clone of learning-simulator: copies, registries, component-appendix, flights MATCH (seconds);
+# fast-tier MATCH (3 min 19 s). The five long steps were NOT run end to end; each output comes from its own registered
+# run at the commit named. The four notebooks executed in the report build and from a copy of the release folder; in
+# an empty folder they stop with the "could not find the code package" message, as designed.
+
+# 1.2.0: the AI-use section is the maintainer's standing disclosure (docs/AI-USE.md, 18 Dec 2026, R1214), inserted verbatim.
+disclosure: {section: "AI use (the maintainer's standing disclosure, written by David S. Porcaro, 18 December 2026, docs/AI-USE.md; one typographical fix by an agent listed there; the 1.0.0 and 1.1.0 text, written 2026-11-29, ships with those versions)", present: true}
+# The explain-back signed for 1.1.0 (human:david, 2026-12-08) does not cover 1.2.0's rewritten article and claims; it is
+# kept here as history and 1.2.0's sign-off is the maintainer's to give (agents never sign it).
+# explain_back (1.1.0): {signed_by: "human:david", date: "2026-12-08"}
+explain_back: {signed_by: "human:david", date: "2026-12-22"}
+# Scope audit 1 ran in three parts (scope-audit-1a.md 11 open, -1b.md 7, -1c.md 11) at 2a562c392, with reproduction 1
+# and the precedence sweep; corrections-1.md answers them. Round 2 (the verification audit of corrections 1) ran at
+# 673279e08: scope audit 2 (3 open), reproduction 2 (0 unexplained), precedence 2 (0 overclaimed); corrections-2.md
+# answers them, and a fresh scope audit and reproduction must run on a commit containing the last headline correction.
+# Round 3 (verification of corrections 2) at 9cf6eed22: scope audit 3 (1 open), reproduction 3 (0 unexplained);
+# corrections-3.md answers them; a narrow scope audit 4 verifies it.
+# Round 4 (narrow verification of corrections 3) at 96771c609: scope audit 4 (1 open); corrections-4.md answers it.
+# Round 5 (narrow verification of corrections 4) at ad31dbe8b: scope audit 5, 0 open (two optional wording notes,
+# left unchanged so the audited text stands).
+# Scope audit 12 (963e0b790, 4 open) was answered by corrections-17; scope audit 13 audited 1.1.0 at f0714c1a01.
+# Scope audit 14 (05bf84027b, 2 open) was answered by corrections-19; scope audit 15 audited it at f543788052.
+# 1.1.0's last scope audit: scope-audit-16.md at cbfb4485fc (0 open). 1.2.0's first whole-paper scope audit, 17, ran at
+# d0a63c1 (10 open; corrections-24.md answers them). Scope audit 18, the narrow verification of corrections 24, ran at
+# e2bd9b66 (contains c4ad1a83e0, the last headline correction): 0 open, notes N-A to N-F (corrections-25.md).
+# 18 Dec: verification audit 14 at 6b70b104feb (contains 033e5053238): A1-A8, C1-C2, M1-M4 resolved; F1-F4 open (7-42 days, rq4 notebook min rule, sample-size sentence, map D1 row); earlier: scope_audit:     {date: 2026-12-18, by: agent, report: scope-audit-1.2.0-cards-13.md, open_findings: 10, audited_commit: e1cc22e14cd307d1c469f0f993abaf2c6d3d00f4}
+# 18 Dec: scope audit 15 at 0c5a521e8cd: corrections 27 and verification 14 resolved; F1-F5 open (bridge claim's reading against W2, S1A inside floor ranges, §5.4 opening, limits in the Answers, release file counts); earlier: scope_audit: {date: 2026-12-18, by: agent, report: verification-audit-1.2.0-cards-14.md, open_findings: 4, audited_commit: 6b70b104febb6870c0d57c3ac5c27f2a5e80e1ee}
+# 18 Dec: verification audit 16 at d1b0a8b724d (contains 4a84f3c15d7): corrections 28 resolved except two wording slips (F1 'only the pair' clause, F2 'answered above the product' in the register decision and card next); earlier: scope_audit: {date: 2026-12-18, by: agent, report: scope-audit-1.2.0-cards-15.md, open_findings: 5, audited_commit: 0c5a521e8cd9ab584b2bdd8ab74dbd586f2aca1c}
+# 18 Dec: verification audit 17 at d63068a5dac (contains 4a84f3c15d7): corrections 29 resolved audit 16's F1, F2; F1 open (bridge README 'answered above the product' scoped-finding line); earlier: scope_audit: {date: 2026-12-18, by: agent, report: verification-audit-1.2.0-cards-16.md, open_findings: 2, audited_commit: d1b0a8b724df683356451a8b0ce8ff13973071e2}
+# 18 Dec: verification audit 18 at 15e4e102fde (contains 4a84f3c15d7): corrections 30 resolved audit 17's F1; 0 open; earlier: scope_audit: {date: 2026-12-18, by: agent, report: verification-audit-1.2.0-cards-17.md, open_findings: 1, audited_commit: d63068a5dace44095f0a7c38dac2218037fae452}
+# 20 Dec: scope audit 19 at 669d6479d8f (contains bcd1842e86a): corrections 31 (D0079) checked; F1-F5 open (Changes/§9 say every §5.1 release-base result reran at 3ee7025, release file LIM-0017 0.38/0.21, reread-b2-adults README, reproduce.py step label, occasion_check.py docstring); answered by corrections-1.2.0-cards-32; earlier: scope_audit: {date: 2026-12-18, by: agent, report: verification-audit-1.2.0-cards-18.md, open_findings: 0, audited_commit: 15e4e102fde23aeea17fd2c891b2ef5aa24fdc45}
+# earlier: scope_audit: {date: 2026-12-23, by: agent, report: verification-audit-1.2.0-cards-31.md, open_findings: 1, audited_commit: cbac2efe64adc34f469b1bbf03c7fbe55c5c6d7b}
+# earlier: scope_audit: {date: 2026-12-23, by: agent, report: verification-audit-1.2.0-cards-32.md, open_findings: 1, audited_commit: 2af2f6455dbe5b4ed4065b357c41fb9395b774bc}
+# earlier: scope_audit: {date: 2026-12-23, by: agent, report: verification-audit-1.2.0-cards-33.md, open_findings: 0, audited_commit: bbf9ace1f2d8c61dcfc3dc2f6a76cfbb7d961ae8}
+# earlier: scope_audit: {date: 2026-12-23, by: agent, report: verification-audit-1.2.0-cards-34.md, open_findings: 0, audited_commit: eaba6407dfadc4afe4245cc35031cc1003d5e164}
+# earlier: scope_audit: {date: 2026-12-23, by: agent, report: verification-audit-1.2.0-cards-35.md, open_findings: 0, audited_commit: 3dd618dad4e3052a85359a98badc58e6eba368dc}
+# 23 Dec: verification audit 1.2.0 cards 38 of corrections-1.2.0-cards-54 at f2f84823db2 reported 0 open; its auditor withdrew that the same day, because Section 7.5's opening sentence was not supported (code of analyses of ASSISTments data not public). Not recorded as an audit; corrections-1.2.0-cards-55 answers it and waits for audit 39.
+# 23 Dec: verification audit 1.2.0 cards 39 of corrections-1.2.0-cards-55 at e624a369f07: P1 open (Section 7.5's list left out two analyses the corrections file named), corrected in the same corrections file's "Audit 39", which the auditor's narrow recheck has to check; earlier: scope_audit: {date: 2026-12-23, by: agent, report: verification-audit-1.2.0-cards-36.md, open_findings: 0, audited_commit: 5ff059c7a8a217a13ac2b7cc45b49194ad4c3fe0}
+# 23 Dec: verification audit 1.2.0 cards 40 at dd723b42ece: audit 39's P1 closed; P2 (scope) open (Section 7.5's list left out F-attribution), corrected in corrections-1.2.0-cards-55's Audit 40, which the auditor's recheck has to check; earlier: scope_audit: {date: 2026-12-23, by: agent, report: verification-audit-1.2.0-cards-39.md, open_findings: 1, audited_commit: e624a369f07f349d5cb4c24deccef4e0d00ed564}
+# 23 Dec: verification audit 1.2.0 cards 41 at 673b45f587a: audit 40's P2 closed, 0 open; earlier: scope_audit: {date: 2026-12-23, by: agent, report: verification-audit-1.2.0-cards-40.md, open_findings: 1, audited_commit: dd723b42ecef2295b412e8af27d33e964ec82886}
+scope_audit: {date: 2026-12-23, by: agent, report: verification-audit-1.2.0-cards-41.md, open_findings: 0, audited_commit: 673b45f587a0fa514710777d95b573e878b43f0a}
+# 23 Dec: verification audit 1.2.0 cards 31 at cbac2efe64a, L1 to L8 resolved; M1 open (two reported studies have no card), corrected in corrections-1.2.0-cards-47, which a later audit has to check; earlier: scope_audit: {date: 2026-12-22, by: agent, report: verification-audit-1.2.0-cards-30.md, open_findings: 8, audited_commit: c257a6cd64ab49ae618425d37bd34b2b5a2cbcc3}
+# 22 Dec: verification audits 1.2.0 cards 27 and 28 at c2353331bdb and 8c2fffb4f2a, 0 open (J1 and J2 resolved); cards 29 at 2eacbcca3c3, 2 open (K1, K2: corrections 45);
+# cards 30 at c257a6cd64a, 8 open (L1 to L8: corrections 46), which a later audit has to check; earlier: scope_audit: {date: 2026-12-22, by: agent, report: verification-audit-1.2.0-cards-26.md, open_findings: 2, audited_commit: cca6f65903be38457c52e1c45edd4eb26e6660eb}
+# 22 Dec: verification audit 1.2.0 cards 26 at cca6f65903b, H1 resolved; J1 and J2 open (CLM-unit-evidence-half-life: the drift measured on the corpus produces the fall with no fading), corrected in corrections-1.2.0-cards-42; earlier: scope_audit: {date: 2026-12-22, by: agent, report: verification-audit-1.2.0-cards-24.md, open_findings: 1, audited_commit: 6ed8989caa84a6485748fb2673f3d79d27795ec8}
+# 22 Dec: verification audit 1.2.0 cards 24 at 6ed8989caa8, G1-G3 resolved; H1 open (Section 9 omits the disclosures file from what ships partly unmasked); corrected in corrections-1.2.0-cards-41; earlier: scope_audit: {date: 2026-12-22, by: agent, report: verification-audit-1.2.0-cards-23.md, open_findings: 3, audited_commit: 2be2b03581dd6c0725368b788b516a1af4d22b07}
+# 22 Dec: verification audit 1.2.0 cards 23 at 2be2b03581d, of corrections 38 and 39: F6 resolved; G1-G3 open (caveat's drift size, two source phrases in the snapshot, five passages without the caveat); corrected in corrections-1.2.0-cards-40; earlier: scope_audit: {date: 2026-12-22, by: agent, report: scope-audit-1.2.0-cards-21.md, open_findings: 0, audited_commit: a97f2e052db92eb232b7ac5a3e5bdd731bb67ab4}
+# 22 Dec: verification audit 1.2.0 cards 21 of corrections-1.2.0-cards-37 at 6cf76ccfc4f: F1-F5 resolved; F6 open (CLM-unit-evidence-half-life does not say that a drifting general level was not ruled out), corrected in corrections-1.2.0-cards-38, the current record waits for the re-check: scope_audit: {date: 2026-12-22, by: agent, report: verification-audit-1.2.0-cards-21.md, open_findings: 1, audited_commit: 6cf76ccfc4fb50b4d434c4a1d7fb6e8a5ced2d6e}
+# 22 Dec: scope audit 1.2.0 cards 22 at 5a255af7a14 (corrections 35 and 36): F1-F5 open (F1 the calibration's prior-knowledge correlation called a held-out target; F2 three tuned twins undisclosed; F3-F4 what ships unredacted and since when; F5 two scheduling remarks in unit-fade), narrow reproduction of the changed steps 15 MATCH, unexplained_mismatches: 0; corrected in corrections-1.2.0-cards-37, the current record waits for the verification audit: scope_audit: {date: 2026-12-22, by: agent, report: scope-audit-1.2.0-cards-22.md, open_findings: 5, audited_commit: 5a255af7a14969debb9c83cefb371253ca32b07c}
+# 22 Dec: scope audit 1.2.0 cards 21 at a97f2e052db (contains 646d074dfb, corrections 33-35): the matched-null paragraph checked against null-offset.json (rebuilt byte-identical); 0 open, notes N1-N5; earlier: scope_audit: {date: 2026-12-20, by: agent, report: verification-audit-1.2.0-cards-20.md, open_findings: 0, audited_commit: d522a0c26b927caeba8c860ba015b321ddb49e25}
+# 20 Dec: verification audit 1.2.0 cards 20 of corrections-1.2.0-cards-32 (scope audit 19 F1-F5 resolved; 0 open, notes V1-V4); earlier: scope_audit: {date: 2026-12-20, by: agent, report: scope-audit-1.2.0-cards-19.md, open_findings: 5, audited_commit: 669d6479d8fe6552050cc2a192033f643c6f3090}
+# 18 Dec: scope audit 1.2.0 cards 13 of the KTL integration (RQ4, sections 2.7, 4.11, 5.4, repin to cd94c79, clock disclosure, David's AI use) at the frozen e1cc22e14cd (contains f4aa54dd98); A1-A8 article/release/package and C1-C2 (card simulation/knowledge-topology-lab) open; earlier: scope_audit:     {date: 2026-12-18, by: agent, report: scope-audit-1.2.0-cards-12.md, open_findings: 0, audited_commit: 3131395540b961bfcae16cd2340a020c80772359}
+# 18 Dec: scope audit 1.2.0 cards 12 of corrections-1.2.0-cards-23 (F1-F4 resolved) and claim-mixed-practice at d885b580f1 (pass); 0 open, notes N1-N3; earlier: scope_audit:     {date: 2026-12-18, by: agent, report: scope-audit-1.2.0-cards-11.md, open_findings: 4, audited_commit: 7bc3b2c2c09e8ccdcacb5451fb5ed08e9c4733f5}
+# 18 Dec: scope audit 1.2.0 cards 11 of corrections-1.2.0-cards-22 (F1, F2, N1 resolved) and claim-mixed-practice at dd8b7946ba (fail); open: F1 card next/README still present R1201 as recommended, F2 card next/literature quote 2131b4a numbers, F3 article Table 2 gives CLM-mixed-practice-s30 1 card (snapshot 2), F4 LIM-0060 quotes 2131b4a values of three rerun cards; earlier: scope_audit:     {date: 2026-12-17, by: agent, report: verification-audit-1.2.0-cards-10.md, open_findings: 1, audited_commit: 3c8193494cee6141ae18de55e9933228006bbe94}
+# 17 Dec: verification audit 1.2.0 cards 10 of corrections-1.2.0-cards-20 (F1-F7, N9, N15, N17 resolved) and -21 (R1201 withdrawn; repair card sound) and the six cards at 21ab8c130f; F2 open: measurement/claim-mixed-practice-repair, cited by the article and the register, is not in the release snapshot (F1 in claims_audit); earlier: scope_audit:     {date: 2026-12-17, by: agent, report: scope-audit-1.2.0-cards-8.md, open_findings: 6, audited_commit: e2434392aa62765062ed02a45e937cf930447fbb}
+# 17 Dec: scope audit 1.2.0 cards 8 of the twelve LIM-0062 cards rerun at 254685d (corrections-1.2.0-cards-19) and the article/release diff since 71e4e39d20 (F1-F4 cards, F6-F7 article open; F5 in claims_audit); earlier: scope_audit:     {date: 2026-12-16, by: agent, report: verification-audit-1.2.0-18.md, open_findings: 0, audited_commit: 71e4e39d203e33aad598ff6d44856fa8a3a761d0}
+# 16 Dec: verification audit 18 of corrections-1.2.0-cards-18 (I1, N5-N7 resolved; 0 open, note N8); earlier: scope_audit:     {date: 2026-12-16, by: agent, report: verification-audit-1.2.0-17.md, open_findings: 1, audited_commit: a340c33afca095ee960978895af2edaf5254855a}
+# 16 Dec: verification audit 17 of corrections-1.2.0-cards-17 (H3, N3, N4 resolved; I1 open: limitation 3's "(by 0.084 and 0.090)" reads as the margin over the corpora, not the simulator's own falls); earlier: scope_audit:     {date: 2026-12-16, by: agent, report: verification-audit-1.2.0-16.md, open_findings: 1, audited_commit: 3fbc7618ed7910914375f59ff9746848334d03de}
+# 16 Dec: verification audit 16 of corrections-1.2.0-cards-16 (H2, N1, N2 resolved; H3 open: the first limitation's last sentence gives the 7- and 14-day fall as evidence about long-gap forgetting and leaves the 1.2.0-base 60-day reading out of that conclusion); earlier: scope_audit:     {date: 2026-12-16, by: agent, report: verification-audit-1.2.0-15.md, open_findings: 1, audited_commit: 91d536955bb949dd9c872a8032562cc8016786f2}
+# 16 Dec: verification audit 15 of corrections-1.2.0-cards-15 (H1 resolved in the interpretation, W1 resolved; H2 open: the release file's first limitation puts B2's corrected-base direction on the 1.1.0 base and the 1.1.0-base long-gap readings on the base 1.2.0 ships on); earlier: scope_audit:     {date: 2026-12-16, by: agent, report: verification-audit-1.2.0-14.md, open_findings: 1, audited_commit: b1db4e2d188e2ea80b958a509322e203f9caa09f}
+# 16 Dec: verification audit 14 of corrections-1.2.0-cards-14 (G1, G2, V1-V4, V6 resolved; H1 open: the release file's interpretation and first limitation still say 27 of 28 and six of eight); earlier: scope_audit:     {date: 2026-12-16, by: agent, report: verification-audit-1.2.0-13.md, open_findings: 2, audited_commit: ec70c69c48a56e8c024a64e6ed4aae42c0521c28}
+# 16 Dec: verification audit 13 of corrections-1.2.0-cards-13 (F1-F4 resolved; F5 resolved in its card, G1: snapshot not refreshed; G2: Section 9 and release header breadth); earlier: scope_audit:     {date: 2026-12-16, by: agent, report: scope-audit-1.2.0-delta-1.md, open_findings: 4, audited_commit: ff900c00578496eef672be5a9262dfdc9234c1b5}
+# 16 Dec: delta 1 (after the repin to ba917a6) F1-F4 open; earlier: scope_audit:     {date: 2026-12-15, by: agent, report: verification-audit-1.2.0-12.md, open_findings: 0, audited_commit: 29060dfbc65798f66dd2c446db6ef7c4342dbc62}
+# Scope audit 11's notes N1-N2 (release file: summary.json also carries run 5's verdicts; a rerun's match stage writes
+# an uncompacted runs.json) are wording in the ensemble's record, left for 1.0.1 so the audited text stands.
+precedence:      {date: 2026-11-28, by: agent, report: precedence-2.md, overclaimed_open: 0, audited_commit: 673279e08d439434280538dcf55f16c260633104}
+# 1.1.0's last reproduction: reproduction-8.md at 53ed9b2223 (0 unexplained). 1.2.0's reproduction 9 ran at d0a63c1
+# (0 unexplained; its F1, the stale component appendix, and N1 are answered by corrections-24.md, and the repin it forced
+# is verified by reproduction 10).
+# 16 Dec 2026, card reproduction 10 (delta briefs 3-7 and 8c, after the repin to LearnerSim 1.2.0): the changed steps
+# rerun at 53613d7f46 (copies, registries, fast-tier, component-appendix, release-1-1-0-reread, pi-band-recount,
+# table3b-rescore, package and report checks) all match; the other steps carried from reproduction-10 by name. Was:
+# reproduction:    {date: 2026-12-15, by: agent, report: reproduction-10.md, unexplained_mismatches: 0, audited_commit: e2bd9b660fa6f18e7db49aa15e74b11988f8138e}
+# 18 Dec 2026, reproduction-1.2.0-cards-5: the twelve LIM-0062 cards rerun at LearnerSim 254685d and
+# claim-mixed-practice-repair, each from its own invocations (0 unexplained; EDM-corpus parts and the n45 refits not rerun). Was:
+# reproduction:    {date: 2026-12-16, by: agent, report: card-reproduction-1.2.0-10.md, unexplained_mismatches: 0, audited_commit: 53613d7f46a8dd1be774235a5432c80e6fb88e8a}
+# 18 Dec: reproduction 1.2.0 cards 8 at 0c5a521e8cd (contains 056157362fa): every changed step MATCH from the package, M1-M4 closed, 144 provenance numbers pass; earlier: reproduction:    {date: 2026-12-18, by: agent, report: reproduction-1.2.0-cards-6.md, unexplained_mismatches: 4, audited_commit: e1cc22e14cd307d1c469f0f993abaf2c6d3d00f4}
+# 18 Dec: reproduction 1.2.0 cards 9 at d1b0a8b724d (contains 4a84f3c15d7): every changed step MATCH from the package, 158 provenance numbers, six cards pass (two carried); earlier: reproduction: {date: 2026-12-18, by: agent, report: reproduction-1.2.0-cards-8.md, unexplained_mismatches: 0, audited_commit: 0c5a521e8cd9ab584b2bdd8ab74dbd586f2aca1c}
+reproduction: {date: 2026-12-22, by: agent, report: reproduction-1.2.0-cards-12.md, unexplained_mismatches: 0, audited_commit: c2353331bdb0934231117e952cb8e136a16a1cad}
+# 22 Dec: reproduction 12 after the headline correction 09b82d4a1cd; earlier: reproduction: {date: 2026-12-22, by: agent, report: reproduction-1.2.0-cards-11.md, unexplained_mismatches: 0, audited_commit: a97f2e052db92eb232b7ac5a3e5bdd731bb67ab4}
+# 22 Dec: reproduction 1.2.0 cards 11 at a97f2e052db (contains 646d074dfb, corrections 32-35): 16 reproduce.py steps MATCH (ktl-regress, unchanged, not completed within 30 minutes under load), forest-and-trees' reading, floor and null-offset rebuilt byte-identical, every changed number checked with sign, 0 unexplained; earlier: reproduction: {date: 2026-12-20, by: agent, report: reproduction-1.2.0-cards-10.md, unexplained_mismatches: 0, audited_commit: 669d6479d8fe6552050cc2a192033f643c6f3090}
+# 20 Dec: reproduction 1.2.0 cards 10 of corrections-31 (D0079) at 669d6479d8f: 17 reproduce.py steps MATCH, reruns byte-identical or equal but for run time and memory, 0 unexplained; earlier: reproduction: {date: 2026-12-18, by: agent, report: reproduction-1.2.0-cards-9.md, unexplained_mismatches: 0, audited_commit: d1b0a8b724df683356451a8b0ce8ff13973071e2}
+# 18 Dec: reproduction 1.2.0 cards 6 at the frozen e1cc22e14cd (contains f4aa54dd98): 12 steps match, 2 skipped (unchanged, hours, corpus absent), report byte-identical, package check passes; M1-M3 printed quantities misnamed, M4 osse fixture fails from the package (1.1.0 shared/feasibility.py); earlier: reproduction:    {date: 2026-12-18, by: agent, report: reproduction-1.2.0-cards-5.md, unexplained_mismatches: 0, audited_commit: 51cd4da65544b2b7ec112e715f10bf4bafb0005b}
+corrections:
+  # 2026-11-28 (corrections-1.md: scope audit 1's 29 open findings and 37 notes, reproduction 1's O1-O2 and notes,
+  # the precedence sweep's four OVERCLAIMED items): headline wording changed in the subtitle, the Abstract, the
+  # Conclusion and the Answers to RQ3 and RQ4; no headline number changed. E3's benchmark-protocol rows (Tables 7
+  # and 8) now ship (studies/models/e3-benchmark-protocol/), EDM Cup 2023 is in Table 1 and the release file, the
+  # 0.295 is replaced by stage C's shipped 0.308, the rival-sort classes are restated from the registered rule, and
+  # every HTML comment moved to source-notes.md. The precedence items are credited in Sections 2.1, 2.3, 4.2, 4.5, 4.6
+  # and 6.
+  - {date: 2026-11-28, by: agent, report: corrections-1.md}
+  # 2026-11-29 (corrections-2.md: scope audit 2's F1-F3 and notes, reproduction 2's notes, precedence 2's notes):
+  # headline wording changed in the subtitle, the Abstract, the Conclusion and the Answer to RQ4 (the state estimation
+  # pass is of the form that flew; version 1's default form of forgetting has not flown); no headline number changed.
+  # Seven development records behind Disclosures 4, 14, 22, 24, 28 and 31 now ship in code/.
+  - {date: 2026-11-29, by: agent, report: corrections-2.md}
+  # 2026-11-29 (corrections-3.md: scope audit 3's F1 and reproduction 3's notes): Section 4.6's account of when the
+  # flown form's changes were adopted, and two disclosure wordings; no headline wording or number changed.
+  - {date: 2026-11-29, by: agent, report: corrections-3.md}
+  # 2026-11-29 (corrections-4.md: scope audit 4's F1): Disclosure 4's sentence on the four constants restored with its basis.
+  - {date: 2026-11-29, by: agent, report: corrections-4.md}
+  # 2026-11-29 (corrections-5.md: David's decisions R0716): E0 and E5 unmasked (Table 6's two engine rows, the
+  # prior-only arm's AUCs, Sections 4.7, 7.6 and 9), licences MIT for code and CC BY 4.0 for text, the held-out read's
+  # departure from the plan disclosed, R7's post hoc size reading in Section 7.4, Disclosure 4's counts dated, and
+  # Disclosure 13's sample sizes corrected; repinned to learning-simulator 83ad851. No headline wording or number
+  # changed.
+  - {date: 2026-11-29, by: agent, report: corrections-5.md}
+  # 2026-11-29 (corrections-6.md: David's approved front-section edit, R0717 and R0719, and his notes during the round):
+  # headline wording changed in the title (now "An Open, Bottom-Up Simulator of Learning", no subtitle), the Abstract,
+  # the Answers to RQ3 and RQ4 and the Conclusion; no headline number changed. Process models, layers and subsystems
+  # defined; Figures 1 and 2 drawn by a committed script; flight 3 removed; formal statements in expandable blocks;
+  # Tables 3a-3c; the advice comparisons labelled A1-A10; shared tooling in 6ec707030.
+  - {date: 2026-11-29, by: agent, report: corrections-6.md}
+  # 2026-11-29 (corrections-7.md): repinned to learning-simulator c79d80f (the explorer's and the appendix's wording
+  # only; the readers' labels now come from the pin), and the production engine's benchmark rows (E0 as it runs, E5
+  # refitted; the benchmark's own runs, R0716) added to Tables 7 and 8 and Figure 3 from engine_benchmark_rows.py.
+  # No headline wording or number changed; cooling_off is unchanged.
+  - {date: 2026-11-29, by: agent, report: corrections-7.md}
+  # 2026-11-29 (corrections-8.md: David's notes (a) to (c), (e) and (f), and R0720): the production engine (E0, E5) left
+  # out of the article, report and release (reversing R0716; Tables 6 to 9, Figure 3, Sections 4.6, 4.7, 7.6, 9, the
+  # glossary, the flight aggregates' secondaries file); the Abstract's count of models whose retention was read is now
+  # 12, not 13 (a headline number); Disclosure 28 rewritten with a table; Section 7.5's table of datasets and their
+  # terms; Section 7's long sentences split, with tables; Section 7.6's marker removed; David's AI-use section inserted.
+  - {date: 2026-11-29, by: agent, report: corrections-8.md}
+  # 2026-11-29 (corrections-9.md): version 1's form of E3 on EDM Cup 2023 (R0718) added to the Abstract (a headline
+  # number), Sections 4.6 and 5.4, Table 7, Figure 3 and the Answer to RQ4.
+  - {date: 2026-11-29, by: agent, report: corrections-9.md}
+  # 2026-11-30 (corrections-10.md: scope audit 6's F1-F6 and notes): version 1's form ranks fourth on EDM Cup 2023, not
+  # third (Abstract, Section 5.4, Figure 3; a headline correction, cooling_off updated); its per-job records and collector
+  # ship, so its aggregate can be rebuilt; Table 9 and REPRODUCE.md map its Table 8 row; the flight scripts' three kinds
+  # of change; REPRODUCE.md no longer states the embargo in words.
+  - {date: 2026-11-30, by: agent, report: corrections-10.md}
+  # 2026-11-30 (corrections-11.md: reproduction 4's U1-U2 and notes): U1 was corrections 10's F1; reproduce.py sets
+  # aside the top-level `commit` field the lab-based long steps record (U2), stated in REPRODUCE.md; the paper says the
+  # E3 registration and the half-B size-check record are not shipped. No headline wording or number changed.
+  - {date: 2026-11-30, by: agent, report: corrections-11.md}
+  # 2026-11-30 (corrections-12.md): repinned to LearnerSim 0119d08 from f95eea9 (the world ensemble's freeze now copies
+  # from LearnerSim's own files; site and prose changes are not pinned); reproduce.py's world-ensemble-quick step (freeze,
+  # check, trace, corners) and REPRODUCE.md's account of the frozen copy. No headline wording or number changed.
+  - {date: 2026-11-30, by: agent, report: corrections-12.md}
+  # 2026-11-30 (corrections-13.md: scope audit 8's F1-F2 and notes): the full world-ensemble step sets aside every
+  # measurement of the machine, drops the hand-committed placement table, and reports NOT COMPARABLE when the plan cuts
+  # the design; Section 9 says three of the 22 copied files differ in content. No headline change.
+  - {date: 2026-11-30, by: agent, report: corrections-13.md}
+  # 2026-11-30 (corrections-14.md: scope audit 9's F1-F2 and notes): the full world-ensemble step compares only the
+  # files its stages write and finishes its run stages in one pass. No headline change.
+  - {date: 2026-11-30, by: agent, report: corrections-14.md}
+  # 2026-11-30 (corrections-15.md: scope audit 10's F1-F2 and notes): the release file records the ensemble's
+  # EMU4_HOURS and which files its stages write; Section 9's list of set-aside values is an example. No headline change.
+  - {date: 2026-11-30, by: agent, report: corrections-15.md}
+  # 2026-11-30 (corrections-16.md): two quoted markers rewritten in code; no text change.
+  - {date: 2026-11-30, by: agent, report: corrections-16.md}
+  # 2026-12-04 (corrections-17.md: scope audit 12's F1-F4 and notes): the headline count of tuned findings reproduced
+  # is 26 of 27, the inference stance's rule (i) with single-study bands widened (the recount's registered secondary
+  # reading), beside 24 (pooled bands only) and 20 (registered bands); held-out readings and a band left Section 4.4;
+  # the changes section lists everything 1.0.0 printed of held-out targets; the calibration's two uses of held-out
+  # targets disclosed (Disclosure 24, Section 5.2). A headline correction: cooling_off updated.
+  - {date: 2026-12-04, by: agent, report: corrections-17.md}
+  # 2026-12-07 (corrections-18.md: scope audit 13's F1-F5 and notes N1-N9; numbered 18 because corrections-13 is taken):
+  # the long-gap limitation is stated as the shape of forgetting, both directions with their sizes, and the tuned
+  # target MF_longgap_drop is named as a known miss the count of 28 leaves out (Abstract, Changes, Section 7.2, Answer
+  # to RQ2, Conclusion, the release file); "calibrated on version 1's base and read again on the 1.1.0 base"; Section
+  # 4.3's count is 28; the Discussion's held-out sentence; the consolidation README carries a SUPERSEDED notice; Table
+  # 9's notebook column. A headline wording correction (no headline number changed): cooling_off updated.
+  - {date: 2026-12-07, by: agent, report: corrections-18.md}
+  # 2026-12-07 (corrections-19.md: scope audit 14's F1-F2 and notes N1-N9): Section 4.3's grade counts agree with the
+  # D0068 sentence; the consolidation README's notice names 531a473 (#446) and cites no amendment; both fixes (#445,
+  # #446) named; the Abstract says the 28 leave out four tuned targets, two known outside (MF_longgap_drop, IL1_d1);
+  # the four defects numbered; MF_longgap_drop's numbers given a source (d0072-rows) and said to be on spent seeds.
+  # A headline wording correction (no headline number changed): cooling_off updated.
+  - {date: 2026-12-07, by: agent, report: corrections-19.md}
+  # 2026-12-07 (corrections-20.md: scope audit 15's F1 and notes): the code package ships consolidation.py as first
+  # registered (f1e20e17e9, the version that wrote out/consolidation.json) through board/package-sources; the code
+  # manifest names #445 and #446; REPRODUCE.md's cost wording. Not a headline correction: cooling_off unchanged.
+  - {date: 2026-12-07, by: agent, report: corrections-20.md}
+  # 2026-12-07 (corrections-21.md: reproduction 8's U0): reproduce.py re-redacts with key_lines_only=True, as the
+  # package build does; copies and component-appendix now MATCH. Not a headline correction.
+  - {date: 2026-12-07, by: agent, report: corrections-21.md}
+  # 2026-12-07 (corrections-22.md: the package went stale when 9cd9573f65 changed shared/feasibility.py): the
+  # manifest packages a pinned copy; no shipped byte changes. Not a headline correction.
+  - {date: 2026-12-07, by: agent, report: corrections-22.md}
+  # 2026-12-07 (corrections-23.md: the package went stale when a8438ab922 rewrote the consolidation README): the
+  # manifest packages the README as it stood before; no shipped byte and no headline changed.
+  - {date: 2026-12-07, by: agent, report: corrections-23.md}
+  # 2026-12-11 (corrections-1.2.0-cards-6.md: scope audit 4 of the 1.2.0 cards, scope-audit-1.2.0-cards-4.md, F1-F6
+  # and N1-N8, on CLM-spacing-b2-adults and CLM-lesson-encoding-form): which cell gives which FIRST; the lesson claim's
+  # bearings (reread-lesson-form supports, lesson-encoding-r2 qualifies) and its `expected` from its own registration;
+  # one certainty rule for both claims (scope-audit-1.2.0-cards-3 F8), the lesson claim re-rated low -> moderate;
+  # BALANCE scoped to its registered definitions with R1072's band stated; the two preconditions named. Headline wording
+  # and a certainty rung changed: both claims' cooling-off entries updated.
+  - {date: 2026-12-11, by: agent, report: corrections-1.2.0-cards-6.md}
+  # 2026-12-11 (corrections-1.2.0-cards-7.md, R1211): LAPSE-RLC, the default claim reader, refitted at N = 45 (the
+  # registered rule's pick once every N converged; was N = 1 from unconverged fits). CLM-unannounced-claim-lapse-rlc's
+  # estimate is the N = 45 FC-NB eps re-computed on the read worlds (-0.0298 [-0.0459, -0.0086]; was -0.0296
+  # [-0.0454, -0.0138] at N = 1), with its certainty reasons and decision; the card claim-lapse-recency records the
+  # deviation. A headline number changed: its cooling-off entry is dated 2026-12-11.
+  - {date: 2026-12-11, by: agent, report: corrections-1.2.0-cards-7.md}
+  # 2026-12-11 (corrections-1.2.0-cards-9.md: scope audit 6 of the 1.2.0 cards, F1-F3 and N1-N9): the first N decision's
+  # read-world exposure disclosed (F1); recompute.py's docstring (F3); claim-mixed-practice's per-arm LAPSE-RLC refitted
+  # from several starts (F2): only M0 converges under the declared criteria (N 15 -> 45), the read still recommends S30,
+  # CLM-mixed-practice-s30's estimate interval and status quo change (0.0651 [0.0616, 0.0687] against .027; was
+  # [0.0613, 0.0686] against .028) and its training-pick reason is rewritten. A headline number changed: its
+  # cooling-off entry is dated 2026-12-11.
+  - {date: 2026-12-11, by: agent, report: corrections-1.2.0-cards-9.md}
+  # 2026-12-15 (corrections-24.md: scope audit 17's F1-F10 and N1-N12, reproduction 9's F1 and N1, the ASSISTments terms
+  # (David, 15 Dec), LIM-0061 (David, 15 Dec)): the Abstract's account of the model of lapses and of why no claim is
+  # rated high, and the change note's PISA value (-0.022 -> -0.021); the release repinned to LearnerSim fbd6e02 (the
+  # release branch: the 8bef95a freeze with the rebuilt component appendix); e3-decay-read's code packaged; E3's
+  # within-session double counting disclosed as LIM-0061 on seven claims, no rung changed. A headline correction:
+  # cooling_off updated; no claim's statement, rung or status changed, so the per-claim entries stay.
+  - {date: 2026-12-15, by: agent, report: corrections-24.md}
+  # 2026-12-15 (corrections-25.md: scope audit 18's notes N-A to N-F, reproduction 10's F1 as relayed): shared/paths.py
+  # and the held-out budget packaged as published copies; the Changes sentence on the pin and the change note; the
+  # Abstract's clause on the unannounced claim (wording); LIM-0061 cited on each of the three mastery claims; two rows
+  # of corrections-24 corrected. No headline number, verdict or rung changed: cooling_off unchanged. A narrow
+  # verification audit of this round, and reproduction 10's notes, are still to come.
+  - {date: 2026-12-15, by: agent, report: corrections-25.md}
+  # 2026-12-15 (corrections-26.md: card scope audit 10's F1-F3): CLM-e3-pairwise-misses-and's learner-data card
+  # (k3-corpus) added to the register, snapshot and article; lesson-encoding's card carries its 3 Dec relabel
+  # (UNANSWERABLE). No headline number or verdict changed; last_headline_correction unchanged; the claim's own
+  # cooling-off entry is set.
+  - {date: 2026-12-15, by: agent, report: corrections-26.md}
+  # 2026-12-16 (corrections-1.2.0-cards-12.md): the release repinned to LearnerSim 1.2.0 (ba917a6, D0076); the five
+  # cards that read the release base rerun and changed (tuned findings 26 of 32, known answers 7 of 8, the recount 25,
+  # the adult B2 and lesson numbers); the article's "Results that moved since version 1.1.0". Headline numbers changed:
+  # cooling_off updated.
+  - {date: 2026-12-16, by: agent, report: corrections-1.2.0-cards-12.md}
+  # 2026-12-16 (corrections-1.2.0-cards-13.md: scope audit 1.2.0 delta 1, F1-F5 and notes): the RQ3 cards (2131b4a)
+  # and pruning-rules (e78b272) read the base before D0076 and were not rerun (about 50-60 CPU-hours over twelve
+  # serially dependent cards plus their audits, not finishable before 17 Dec); the article, release file and LIM-0062
+  # say so. Verdict strings, the adult range, MF_longgap_drop's place in the count, qualifiers' commit, N4-N12;
+  # provenance for the moved-results table and the counts; repinned to LearnerSim 254685d (release-1.2.0 head; code
+  # unchanged from ba917a6). No headline number, verdict or rung changed: cooling_off unchanged.
+  - {date: 2026-12-16, by: agent, report: corrections-1.2.0-cards-13.md}
+  # 2026-12-17 (corrections-1.2.0-cards-19.md; David, 17 Dec: "Rerun the 12 cards before we release"): the twelve cards
+  # read before D0076 rerun at LearnerSim 254685d on their registered seeds, vstate-occasion with its grid fixed; LIM-0062
+  # fixed. Two headlines moved: G-SPEED is UNANSWERABLE (CLM-g-share-early-speed very low) and claim-mixed-practice
+  # recommends no design (CLM-mixed-practice-s30 contradicted, very low; R1201 to David). cooling_off updated.
+  - {date: 2026-12-17, by: agent, report: corrections-1.2.0-cards-19.md}
+  # 2026-12-18 (corrections-1.2.0-cards-24.md; David, 18 Dec: the knowledge topology lab's findings go into 1.2.0, with
+  # the Lean proofs in the tag): a claim screen of the existing text (E1-E6), RQ4 and Sections 2.7, 4.11 and 5.4 with four
+  # new claims (CLM-ktl-*), the release repinned to LearnerSim cd94c79 (release-1.2.0 head; Lean proofs added under
+  # formal/, nothing else changed but CHANGELOG.md), three analyses, two reproduce.py steps, a notebook and provenance.
+  # Headline numbers changed (17 claims; 6 moderate, 9 low, 2 very low): cooling_off updated. The OSSE claim's numbers
+  # stay marked PLACEHOLDER until the delayed-probe clock check reports.
+  - {date: 2026-12-18, by: agent, report: corrections-1.2.0-cards-24.md}
+  # 2026-12-18 (corrections-1.2.0-cards-25.md: scope audit 13's A1-A8, C1-C2 and reproduction 6's M1-M4 at e1cc22e14cd):
+  # RQ4's scope in the Abstract, Answer, Discussion and Implications; 7.2's delay account and 4.11's 32 cells; Section 9's
+  # rows not rerun; the clock disclosure's numbers from a committed check (occasion-check step); the lab's card; 5.4 and
+  # the register's grid (4 rates at 2 gains), each greedy rule's regret (EVSI 0.11, EC2 0.16) and 21 combinations; the
+  # current shared/feasibility.py packaged; the three exact claims' estimates. No headline number, verdict or rung
+  # changed. (Corrected by corrections-1.2.0-cards-27, n6: the commit that recorded corrections-25, 6b70b104feb, did move
+  # cooling_off, to 033e50532387613e072e168fa63b9213c34d3a3b, because A3 and M2 changed headline wording; the
+  # corrections file's own "unchanged" is left as written and corrected there.)
+  - {date: 2026-12-18, by: agent, report: corrections-1.2.0-cards-25.md}
+  # 2026-12-18 (corrections-1.2.0-cards-27.md: two results added at David's instruction of 18 Dec, and verification
+  # audit 14's F1-F4 and notes): CLM-unit-evidence-half-life (RQ2, card measurement/unit-fade) and
+  # CLM-unseen-skill-sets-compose (RQ4, card identifiability/structure-composition-bridge), which also qualifies
+  # CLM-e3-pairwise-misses-and; 19 claims (6 moderate, 11 low, 2 very low); F1 Section 7.4's delayed checks, F2 the rq4
+  # notebook, F3 the sample-size sentence, F4 the map's D1 row; n1-n4, n6-n8. Headline numbers and wording changed:
+  # cooling_off updated.
+  - {date: 2026-12-18, by: agent, report: corrections-1.2.0-cards-27.md}
+  # 2026-12-18 (corrections-1.2.0-cards-28.md: scope audit 15's F1-F5 and notes at 0c5a521e8cd): the Bridge claim read
+  # against the floor's product world W2 (S2A +0.207 to +0.330; the corpus's lower end +0.431 above it, its slope +0.25
+  # below W2's 0.93 to 1.18), not against zero (F1); outside every world on S2A and outside the composer worlds on both
+  # statistics, not on both against every world (F2); Section 5.4's opening scoped to the four map-row claims (F3); the
+  # new claims' limits in the Answers to RQ2 and RQ4 and What is new (F4); the release file at 19 claims (F5); notes
+  # n1-n5, n7. Headline wording changed (the Answers, two claim statements; no number, verdict or rung): cooling_off
+  # updated.
+  - {date: 2026-12-18, by: agent, report: corrections-1.2.0-cards-28.md}
+  # 2026-12-18 (corrections-1.2.0-cards-29.md: verification audit 16's F1, F2 and notes at d1b0a8b724d): the clause
+  # "only the two statistics together place it outside every world" removed from Section 5.4, the bridge card and its
+  # README, since S2A alone is above every floor world (F1); the register's decision and the card's next state the
+  # finding against the product world W2, not as "answered above the product" (F2); n1 and n4. No headline wording,
+  # number, verdict or rung changed: cooling_off unchanged.
+  - {date: 2026-12-18, by: agent, report: corrections-1.2.0-cards-29.md}
+  # 2026-12-20 (corrections-1.2.0-cards-31.md; David, 19 Dec: "Correct 1.2.0 and reaudit."): LearnerSim D0079 (the
+  # design evaluator ends the last day of practice before a delayed check; #556, merge 3ee7025) and the regenerated
+  # component appendix (#558, merge 7741750, the new pin). The battery, the tuned rescore and the occasion check rerun at
+  # 3ee7025 (B2 +0.036 [+0.018, +0.054], B8 +0.034, IL1_d1 .5052; occasion -0.140), the two adult spacing cards rerun at
+  # 3ee7025 (adults' B2 +0.006 to +0.024; SE's B2 +0.005, B2w4 +0.006), and the 1.1.0 base's readings taken with the
+  # last day ended on the 1.1.0 code (0.80/0.56/0.39/0.22; dose-matched B2 0.22 [0.21, 0.23]). The Abstract's range
+  # changed: a headline correction, cooling_off updated. No verdict class, count or rung changed; the adult cards'
+  # verdict strings moved.
+  - {date: 2026-12-20, by: agent, report: corrections-1.2.0-cards-31.md}
+  # 2026-12-20 (corrections-1.2.0-cards-32.md: scope audit 19's F1-F5 and notes at 669d6479d8f): the article's
+  # provenance sentences (Changes, Section 9) name reread-lesson-form's ba917a6 reading (F1); the release file's long-gap
+  # limitation prints 0.39 and 0.22 (F2); the reread-b2-adults README's interval sentence (F3); reproduce.py's step label
+  # (F4); occasion_check.py's docstring (F5); N1-N3, N6, N7, N10. Stale text brought into line with numbers corrections 31
+  # already printed; no headline number, verdict or rung changed: cooling_off unchanged.
+  - {date: 2026-12-20, by: agent, report: corrections-1.2.0-cards-32.md}
+  # 2026-12-20 (corrections-1.2.0-cards-33.md, David: "Correct the k16 card in place"): card models/k16-real's decision
+  # carries k16-real-repair's readings (sizes since superseded: the card is held out by corrections 50); its
+  # snapshot entry replaced in place. No claim, article text or release-file line cites the card: cooling_off unchanged.
+  - {date: 2026-12-20, by: agent, report: corrections-1.2.0-cards-33.md}
+  # 2026-12-20 (corrections-1.2.0-cards-34.md, QUEUE K3-NULL-OFFSET): CLM-e3-pairwise-misses-and's estimate is read
+  # against the matched null world, +0.0559 [+0.0148, +0.0970] (was +0.0857 against 0; the floor's W1s worlds carry
+  # +0.0298 with no hyperedge); the "unplanted" (1,2,3) triples where 6 of 7 hits fall are hyperedges in the generator.
+  # Study README and study.yaml, the register, Section 5.2, the card and claim in the snapshot, the site patch. Verdict,
+  # statement, rung and status unchanged; a claim estimate moved, so a headline correction: cooling_off updated.
+  - {date: 2026-12-20, by: agent, report: corrections-1.2.0-cards-34.md}
+  # 2026-12-22 (corrections-1.2.0-cards-37.md: scope audit 22's F1-F5 and notes at 5a255af7a14): wording only. The
+  # article's seven statements on the final calibration's prior-knowledge correlation (F1), three tuned twins disclosed
+  # (F2), Section 9 and reproduce.py on what ships unredacted (F3, F4), a remark dropped from unit-fade's fade.py and
+  # PLAN.md (F5), N3 and N4. No number, verdict, claim or rung changed: cooling_off unchanged.
+  - {date: 2026-12-22, by: agent, report: corrections-1.2.0-cards-37.md}
+  # 2026-12-22 (corrections-1.2.0-cards-38.md: verification audit 21's F6): CLM-unit-evidence-half-life says that a drift
+  # in the learner's general level was not ruled out as the cause (register, article Changes and 5.2, release file, claim page).
+  # The audit's first text was corrected against ptadisc-fade before use. No number, verdict or rung changed (low):
+  # cooling_off unchanged.
+  - {date: 2026-12-22, by: agent, report: corrections-1.2.0-cards-38.md}
+  # 2026-12-22 (corrections-1.2.0-cards-42.md: verification audit cards 26's J1 and J2): CLM-unit-evidence-half-life goes
+  # from low to very low, because the drift measured on its corpus produces the fall with no fading in 40 of 40 simulated
+  # worlds; the Abstract's rung totals become ten low and three very low. cooling_off updated.
+  - {date: 2026-12-22, by: agent, report: corrections-1.2.0-cards-42.md}
+  # 2026-12-22 (corrections-1.2.0-cards-43.md, found while repairing LearnerSim's tests; corrections-1.2.0-cards-44.md: the
+  # two notes of reproduction 12; corrections-1.2.0-cards-45.md: verification audit cards 29's K1 and K2). No number, verdict,
+  # claim or rung changed: cooling_off unchanged.
+  - {date: 2026-12-22, by: agent, report: corrections-1.2.0-cards-43.md}
+  - {date: 2026-12-22, by: agent, report: corrections-1.2.0-cards-44.md}
+  - {date: 2026-12-22, by: agent, report: corrections-1.2.0-cards-45.md}
+  # 2026-12-23 (corrections-1.2.0-cards-46.md: verification audit cards 30's L1 to L8): a private download address taken out of
+  # a packaged script, and a gate check that refuses one; what the cards, reproduce.py, the registrations and the package hold
+  # is stated as it is. No number, verdict, claim or rung changed: cooling_off unchanged.
+  - {date: 2026-12-23, by: agent, report: corrections-1.2.0-cards-46.md}
+  # 2026-12-23 (corrections-1.2.0-cards-47.md: four cards whose decisions were withdrawn or replaced on 22 Dec taken out of
+  # the snapshot, eight out of the card pages; TODO on published cards put into words; datasets named for four analyses;
+  # verification audit cards 31's M1). No number, verdict, claim or rung changed: cooling_off unchanged.
+  - {date: 2026-12-23, by: agent, report: corrections-1.2.0-cards-47.md}
+  # 2026-12-23 (corrections-1.2.0-cards-49.md: limits added to seven cards; corrections-1.2.0-cards-50.md: models/k16-real out
+  # of the snapshot, and it and k16-real-repair out of the card pages; CLM-ktl-claim-scope's two gain sizes named as read on
+  # XES3G5M). No number, verdict or rung of the article or a claim changed: cooling_off unchanged.
+  - {date: 2026-12-23, by: agent, report: corrections-1.2.0-cards-49.md}
+  - {date: 2026-12-23, by: agent, report: corrections-1.2.0-cards-50.md}
+  # 2026-12-23 (corrections-1.2.0-cards-51.md, verification audit cards 34's N2): one sentence of CLM-ktl-claim-scope says whose
+  # gain it names. No number, verdict or rung changed: cooling_off unchanged.
+  - {date: 2026-12-23, by: agent, report: corrections-1.2.0-cards-51.md}
+  # 2026-12-23 (corrections-1.2.0-cards-52.md): models/k16-nesting out of the snapshot, and it and k16-nesting-repair out of the
+  # card pages, while the study is rerun. No number, verdict or rung of the article or a claim changed: cooling_off unchanged.
+  - {date: 2026-12-23, by: agent, report: corrections-1.2.0-cards-52.md}
+  # 2026-12-23 (corrections-1.2.0-cards-53.md): Table 1, its dependants and the release file's datasets name every corpus behind
+  # a target, setting or claim. No number, band, setting, verdict or rung changed: cooling_off unchanged.
+  - {date: 2026-12-23, by: agent, report: corrections-1.2.0-cards-53.md}
+  # 2026-12-23 (corrections-1.2.0-cards-54.md): the ASSISTments terms, the sources of two targets, and the training limit behind
+  # E3's rank. No number, band, setting, verdict or rung changed: cooling_off unchanged.
+  - {date: 2026-12-23, by: agent, report: corrections-1.2.0-cards-54.md}
+  # 2026-12-23 (corrections-1.2.0-cards-55.md): Table 1, Section 7.5 and the release file's datasets name every corpus's use in
+  # developing, rehearsing and checking E3, and what is left out. No number, band, setting, verdict or rung changed:
+  # cooling_off unchanged.
+  - {date: 2026-12-23, by: agent, report: corrections-1.2.0-cards-55.md}
+cooling_off:
+  # 2026-11-28: the draft with every results placeholder filled (baseline, 116288447).
+  # 2026-11-28 (corrections-1): headline wording corrected in 8e05c5fff. This field first named its parent, a484604ac,
+  # which an audit could have read without reading the correction; the gate requires the audited commit to CONTAIN the
+  # correcting commit, so the field names the correcting commit itself (corrections-2, scope audit 2 N7).
+  # 2026-11-29 (corrections-2): headline wording corrected again. A commit cannot name its own hash, so the correcting
+  # commit (b050f0b8e) sets the date and a follow-up commit, touching only this field, names it.
+  # 2026-11-29 (corrections-6): headline wording corrected again (title, Abstract, Answers to RQ3 and RQ4, Conclusion);
+  # the same routine: the corrections commit sets the date, and a follow-up commit names it here.
+  # 2026-11-29 (corrections-8): a headline number corrected (the Abstract's "13 models" is now 12, with the production
+  # engine left out, R0720); the same routine again.
+  # 2026-11-29 (corrections-9): a headline number added (the Abstract's EDM Cup reading of version 1's form, R0718);
+  # the same routine again.
+  # 2026-11-30 (corrections-10): a headline corrected (the Abstract's rank of version 1's form on EDM Cup 2023 is fourth,
+  # not third; scope audit 6 F1); the same routine again.
+  # 2026-12-04 (version 1.1.0, R1111): the headline count of tuned findings reproduced is 25 of 27 under
+  # prediction-interval bands, beside 22 of 27 under the registered bands (Abstract, Section 5.2, Answer to RQ2,
+  # Conclusion; the pi-band-recount study); the same routine: this commit sets the date, a follow-up names it.
+  # 2026-12-04 (version 1.1.0, R1115): scored against the revised target registry (LearnerSim 90fe484), the headline
+  # count is 24 of 27 under prediction-interval bands and 20 of 27 under the registered bands (Abstract, Changes in
+  # version 1.1.0, Sections 4.3 and 5.2, Tables 3b to 3d, Answer to RQ2, Conclusion; the table3b-rescore analysis), and
+  # held-out readings are no longer printed; the same routine: this commit sets the date, a follow-up names it.
+  # 2026-12-04 (corrections-17, scope audit 12 F1): the headline count is 26 of 27 under prediction intervals as the
+  # stance's rule (i) reads them, single-study bands included, beside 24 (pooled bands only) and 20 (registered bands)
+  # (Abstract, Changes in version 1.1.0, Sections 4.3 and 5.2, Table 3d, Answer to RQ2, Conclusion, the release file's
+  # change note and interpretation); the same routine: this commit sets the date, a follow-up names it.
+  # 2026-12-07 (version 1.1.0 on the 1.1.0 release base, D0063 and D0064, David's scope decision of 7 Dec): the tuned
+  # readouts and the known-answer battery are read on the new base and scored against the registry at LearnerSim
+  # 650ff54: 27 of 28 tuned findings inside the registered bands (prediction intervals for pooled bands, D0067); six of
+  # eight battery designs (B2 and B8 fail); the long-gap forgetting, B2/B8 and one-day-to-two-week retention disclosed
+  # as known limitations, not repaired (Abstract, Changes in version 1.1.0, Sections 4.3, 5.2 and 7.2, Tables 3 and 3b
+  # to 3d, Answer to RQ2, Conclusion, Section 9 and Table 9, the release file); the same routine: this commit sets the
+  # date, a follow-up names it.
+  # 2026-12-07 (corrections-18, scope audit 13 F3 and N5): headline wording; the long-gap limitation stated as the
+  # shape of forgetting with MF_longgap_drop named as a known miss outside the count of 28, and the calibration said to
+  # be version 1's base's, read again on the 1.1.0 base (Abstract, Changes, Section 7.2, Answer to RQ2, Conclusion, the
+  # release file); no headline number changed; the same routine: this commit sets the date, a follow-up names it.
+  # 2026-12-07 (corrections-19, scope audit 14 N1-N4): headline wording; the Abstract says the 28 leave out four tuned
+  # targets, two known outside, and that the 0.051 is on spent seeds; the change note numbers the four defects and
+  # names #445 and #446; no headline number changed; the same routine: this commit sets the date, a follow-up names it.
+  # 2026-12-15 (version 1.2.0, SCOPE-1.2.0 C6): the article is rewritten in the cards format; its Abstract, Section 5
+  # (the claims), Discussion and Conclusion are new headlines, and the release repins LearnerSim at 8bef95a. Every
+  # earlier audit predates it. The same routine: this commit sets the date, a follow-up names it.
+  # 2026-12-15 (corrections-24, scope audit 17 F1, F7-F9): the Abstract's headline wording and the change note's PISA
+  # value (-0.021); the release repins LearnerSim at fbd6e02. The same routine: this commit sets the date, a follow-up
+  # names it (1a0921fecb named the C6 rewrite before it).
+  # 2026-12-16 (corrections-1.2.0-cards-12): the release repinned to LearnerSim ba917a6 (D0076); headline numbers of
+  # four claims changed (Abstract, Changes, Section 5.1, Answer to RQ1, Conclusion, the release file). The same routine:
+  # this commit sets the date, a follow-up names it (c4ad1a83e0 named corrections-24 before it).
+  # 2026-12-17 (corrections-1.2.0-cards-19): the twelve cards read before D0076 rerun at LearnerSim 254685d; two claims'
+  # verdicts changed (CLM-g-share-early-speed, CLM-mixed-practice-s30) and numbers in three more (Abstract, Changes,
+  # Sections 5.2, 5.3 and 9, Answer to RQ3, Discussion, Conclusion, the release file). The same routine: this commit
+  # sets the date, a follow-up names it (82bd88be56 named corrections-1.2.0-cards-12 before it).
+  # 2026-12-18 (corrections-1.2.0-cards-24): RQ4 and four new claims (the knowledge topology lab), the claim count and
+  # rung totals in the Abstract, Changes, Sections 5, 6 and 8 and the release file, and the repin to LearnerSim cd94c79.
+  # The same routine: this commit sets the date, a follow-up names it (f4aa54dd98; 8fcd18ca93 named corrections-1.2.0-cards-19).
+  # 2026-12-18 (corrections-1.2.0-cards-25, recorded by the main session): A3 rewords the Abstract and the Answer to RQ4,
+  # and M2 adds EC2's 0.16 to CLM-ktl-separating-designs' statement. Headline wording (precedent: corrections-18), so
+  # cooling_off names 033e5053238; was f4aa54dd98. The verification audit must read a commit containing it.
+  # 2026-12-18 (corrections-1.2.0-cards-27): two new claims and the claim count and rung totals (Abstract, Changes,
+  # Sections 5, 6 and 8), a sentence for each in the Answers to RQ2 and RQ4, and the gate-form wording of the Abstract
+  # and the Answer to RQ4 (n2, n3). The same routine: 056157362fa set the date, this follow-up names it (was 033e5053238).
+  # 2026-12-18 (corrections-1.2.0-cards-28): headline wording (the Answers to RQ2 and RQ4, What is new, and the
+  # statements of CLM-unseen-skill-sets-compose and CLM-ktl-separating-designs); no headline number, verdict or rung.
+  # The same routine: 4a84f3c15d7 set the date, this follow-up names it (was 056157362fa).
+  # 2026-12-20 (corrections-1.2.0-cards-31, D0079): the Abstract's adult spacing range (+0.006 to +0.024) and numbers in
+  # Changes and Sections 5.1, 7.2 and 7.4; the release repinned to LearnerSim 7741750. The same routine: this commit
+  # sets the date, a follow-up names it (was 4a84f3c15d7): bcd1842e86a set it, this follow-up names it.
+  # 2026-12-20 (corrections-1.2.0-cards-34, K3-NULL-OFFSET): CLM-e3-pairwise-misses-and's estimate read against the
+  # matched null (+0.0559 for +0.0857). The same routine: this commit sets the date, a follow-up names it (was
+  # bcd1842e86a): 646d074dfb set it, this follow-up names it.
+  # 2026-12-22 (corrections-1.2.0-cards-42): CLM-unit-evidence-half-life's rung (low to very low) and the rung totals in the
+  # Abstract, Discussion and Conclusion. The same routine: this commit sets the date, a follow-up names it (was 646d074dfb): 09b82d4a1cd
+  # set it, this follow-up names it.
+  last_headline_correction: 2026-12-22
+  last_headline_correction_commit: 09b82d4a1cd
+  # 2026-12-10 (1.2.0 cards, corrections-1.2.0-cards-1): six claims reworded after the cards scope audit (F1-F7);
+  # each claim's cards and the claims audit must be re-read at a commit containing the correction.
+  claims:
+    # 2026-12-18 (corrections-1.2.0-cards-25 M2): statement adds EC2-aware's maximum loss 0.16.
+    # 2026-12-18 (corrections-1.2.0-cards-28 n3; was {date: 2026-12-18, commit: 033e5053238}): the statement names the
+    # two static greedy rules (EVSI and EC2); numbers unchanged. Same routine.
+    CLM-ktl-separating-designs: {date: 2026-12-18, commit: 4a84f3c15d7}
+    # 2026-12-16 (corrections-1.2.0-cards-12 C1-C3; was {date: 2026-12-10, commit: 4bfba03c91}): re-read at ba917a6.
+    # 2026-12-20 (corrections-1.2.0-cards-31; was {date: 2026-12-16, commit: 82bd88be56}): rescored at 3ee7025 (D0079;
+    # IL1_d1 .5052, counts unchanged). Same routine.
+    CLM-tuned-findings-1-1-0: {date: 2026-12-20, commit: bcd1842e86a}
+    # 2026-12-16 (corrections-1.2.0-cards-12 C1-C3; was {date: 2026-12-10, commit: 4bfba03c91}): re-read at ba917a6.
+    # 2026-12-20 (corrections-1.2.0-cards-31; was {date: 2026-12-16, commit: 82bd88be56}): battery rerun at 3ee7025
+    # (D0079); estimate B2 +0.036 [+0.018, +0.054]. Same routine.
+    CLM-known-answer-battery-1-1-0: {date: 2026-12-20, commit: bcd1842e86a}
+    CLM-e3-edmcup-ranking: {date: 2026-12-10, commit: 4bfba03c91}
+    CLM-e3-lazy-read-long-gaps: {date: 2026-12-10, commit: 4bfba03c91}
+    # 2026-12-17 (corrections-1.2.0-cards-19; was {date: 2026-12-10, commit: 4bfba03c91}): its cards rerun at LearnerSim 254685d. Same routine.
+    CLM-mastery-claim-policy: {date: 2026-12-17, commit: 8fcd18ca93}
+    # 2026-12-11 (corrections-1.2.0-cards-3, scope audit cards-3 F6-F8): CLM-scoped-mastery-claim's statement fixes eps
+    # at .05, gains an estimand and estimate, its certainty is re-rated (low) and its status set to contradicted; the
+    # same routine: this commit sets the date, a follow-up names it.
+    # 2026-12-17 (corrections-1.2.0-cards-19; was {date: 2026-12-11, commit: 5bdab9bc16}): its cards rerun at LearnerSim 254685d. Same routine.
+    CLM-scoped-mastery-claim: {date: 2026-12-17, commit: 8fcd18ca93}
+    # 2026-12-11 (corrections-1.2.0-cards-5, after the edge reconciliation): the certainty reasons were rewritten over
+    # the claim's ten cards (risk of bias: the fresh-seed cards are its own, against other truths); rung (low), status and
+    # statement unchanged, so the cooling-off date and commit stay.
+    # 2026-12-11 (re-read on the shipping base, REREAD-1.2.0-CARDS.md section 6): CLM-spacing-b2-adults gains the card
+    # reread-b2-adults (supports) and is re-rated low -> moderate; CLM-lesson-encoding-form gains reread-lesson-form
+    # (contradicts: SE meets the precondition, GAIN +0.097 not +0.236), certainty low with its reasons rewritten. Both
+    # statements still quote the earlier numbers and are to be rewritten; the scope audit and reproduction follow.
+    # 2026-12-11 (statements rewritten): both statements now quote the shipping-base readings (CLM-spacing-b2-adults:
+    # B2 +0.009 to +0.034, B2w4 +0.025 to +0.055, FIRST .643 to .717; CLM-lesson-encoding-form: GATE .937, release
+    # lesson .820 not met, SE meets PRE at .918, GAIN +0.097), with their estimands, estimate and decision; status open.
+    # The same routine: this commit sets the date, a follow-up names it.
+    # 2026-12-11 (corrections-1.2.0-cards-6, scope audit cards-4 F1-F6): both statements reworded (the B2 claim: which
+    # cell gives which FIRST, B2SET named, the precondition's two conditions; the lesson claim: its precondition named,
+    # BALANCE scoped to its registered definitions with R1072's band stated), the lesson claim's bearings reset and its
+    # certainty re-rated low -> moderate under scope-audit-1.2.0-cards-3 F8's rule. The same routine: this commit sets
+    # the date, a follow-up names it.
+    # 2026-12-16 (corrections-1.2.0-cards-12 C4-C6; was {date: 2026-12-11, commit: 3702f3b03f}): the adult studies
+    # re-read at ba917a6; numbers in both statements changed, no verdict class. Same routine.
+    # 2026-12-20 (corrections-1.2.0-cards-31; was {date: 2026-12-16, commit: 82bd88be56}): the adult studies rerun at
+    # 3ee7025 (D0079); numbers in the B2 claim's statement, estimate and decision and in the lesson claim's decision
+    # changed, no verdict class or rung. Same routine.
+    CLM-spacing-b2-adults: {date: 2026-12-20, commit: bcd1842e86a}
+    CLM-lesson-encoding-form: {date: 2026-12-20, commit: bcd1842e86a}
+    # 2026-12-11 (corrections-1.2.0-cards-7, R1211): LAPSE-RLC refitted at N = 45; the claim's estimate (a headline
+    # number) is the N = 45 FC-NB eps re-computed on the read worlds. The same routine: this commit sets the date, a
+    # follow-up names it.
+    # 2026-12-17 (corrections-1.2.0-cards-19; was {date: 2026-12-11, commit: 153421236a}): its cards rerun at LearnerSim 254685d. Same routine.
+    CLM-unannounced-claim-lapse-rlc: {date: 2026-12-17, commit: 8fcd18ca93}
+    # 2026-12-11 (corrections-1.2.0-cards-9, scope audit cards-6 F2; was {date: 2026-12-10, commit: 4bfba03c91}):
+    # claim-mixed-practice's LAPSE-RLC refitted from several starts; the claim's estimate interval and status quo (a
+    # headline number) and its certainty reasons are re-computed. The same routine: this commit sets the date, a
+    # follow-up names it.
+    # 2026-12-17 (corrections-1.2.0-cards-19; was {date: 2026-12-11, commit: 54554ccde1}): its cards rerun at LearnerSim 254685d. Same routine.
+    CLM-mixed-practice-s30: {date: 2026-12-17, commit: 8fcd18ca93}
+    # 2026-12-15 (corrections-26, card scope audit 10 F1-F2): CLM-e3-pairwise-misses-and gains the card
+    # learners/forest-and-trees/k3-corpus (qualifies: no k = 3 structure on XES3G5M at module grain), its first
+    # certainty reason and the article's passage and Answer to RQ2 say so; statement, estimate, rung and status
+    # unchanged. Its cards and the claims audit are re-read after it. The same routine: this commit sets the date, a
+    # follow-up names it.
+    # 2026-12-20 (corrections-1.2.0-cards-34; was {date: 2026-12-18, commit: 056157362fa}): estimate read against the
+    # matched null world, +0.0559 [+0.0148, +0.0970]. Same routine.
+    CLM-e3-pairwise-misses-and: {date: 2026-12-20, commit: 646d074dfb}
+    # 2026-12-17 (corrections-1.2.0-cards-19): pruning-rules rerun at LearnerSim 254685d; G-SPEED is UNANSWERABLE and the
+    # claim is re-rated very low. Its card and the claims audit are re-read after it. Same routine.
+    CLM-g-share-early-speed: {date: 2026-12-17, commit: 8fcd18ca93}
+    # 2026-12-18 (corrections-1.2.0-cards-24): four new claims from the knowledge topology lab; their cards and the
+    # claims audit are read at a commit containing it. The same routine: this commit sets the date, a follow-up names it.
+    CLM-ktl-outcome-ties: {date: 2026-12-18, commit: 056157362fa}
+    CLM-ktl-claim-scope: {date: 2026-12-18, commit: f4aa54dd98}
+    # (CLM-ktl-separating-designs' entry is the one above, from corrections-25 M2; a second key here silently
+    # overrode it, removed by corrections-1.2.0-cards-27.)
+    CLM-ktl-osse-designs: {date: 2026-12-18, commit: f4aa54dd98}
+    # 2026-12-18 (corrections-1.2.0-cards-27): two new claims; CLM-e3-pairwise-misses-and gains the card
+    # identifiability/structure-composition-bridge (qualifies; statement, estimate and rung unchanged; was
+    # {date: 2026-12-15, commit: 26da5e650a}); CLM-ktl-outcome-ties' estimate interval no longer pairs a bound with the
+    # logged difference (n1; was {date: 2026-12-18, commit: f4aa54dd98}). Their cards and the claims audit are read at
+    # a commit containing it. The same routine: this commit sets the date, a follow-up names it.
+    # 2026-12-22 (corrections-1.2.0-cards-42; was {date: 2026-12-18, commit: 056157362fa}): re-rated very low, statement
+    # and decision reworded for the drift. Its card and the claims audit are re-read after it. Same routine.
+    CLM-unit-evidence-half-life: {date: 2026-12-22, commit: 09b82d4a1cd}
+    # 2026-12-18 (corrections-1.2.0-cards-28 F1, F2; was {date: 2026-12-18, commit: 056157362fa}): the statement reads
+    # S2A against the floor's product world W2, and the corpus outside every world on S2A and outside the composer
+    # worlds on both statistics; estimate, rung and status unchanged. Its card and the claims audit are read at a
+    # commit containing it. Same routine.
+    CLM-unseen-skill-sets-compose: {date: 2026-12-18, commit: 4a84f3c15d7}
+
+# D12 (David, 12 Nov 2026): David is the learning-sciences reviewer; every other specialist review is a
+# nice-to-have, listed here as an optional post-publication review, never a step or a blocker.
+specialist_reviews:
+  - claim: "the joint calibration (history matching with an emulator, implausibility below 3) and the world ensemble
+      support the reading of the release base and of the advice's stability on spent targets"
+    role: simulation-calibration specialist (precedence elements 3 and 5)
+    status: optional, post-publication
+  - claim: "the model-coded evidence grades of the targets (D13)"
+    role: human coding panel
+    status: optional, post-publication
+
+for_the_maintainer:
+  - "1.2.0: the AI-use section is the maintainer's standing disclosure (18 Dec 2026, inserted verbatim); the
+     explain-back needs his sign-off for 1.2.0's claims (the 1.1.0 signature is kept as history)."
+  - "1.2.0: the claim CLM-e3-lazy-read-long-gaps reads ASSISTments Longitudinal (assist-longitudinal), whose terms of
+     use are still unread (data/data-sources.json): Section 7.5 says so. Reading them (research@assistments.org) is a
+     person's step."
+  - "1.2.0: the studies behind the nine new claims ship as cards (snapshot, card pages); their scripts and outputs are
+     not in the code package, so a reader reproduces them from the cards' pointers, not from reproduce.py. Packaging
+     them is a scope decision (Section 9, Table 9, last row)."
+  - "The explain-back is signed (human:david, 2026-11-28) and the AI-use section is written (corrections 8)."
+  - "The flight code (David, 28 Nov: port, but nothing for the production engine): ported to learning-simulator
+     model/flights/; the release cites it there at the v1.0.0 tag. It computes E3's prior-only arm (key E0 in flight
+     1's, the re-flight's and flight 2's primary outputs) as it flew. Since R0720 (29 Nov) the production engine and
+     its refit (flight 2's secondary E0 and E5) are left out of the article, report and release, and removed from the
+     shipped secondaries aggregate; learning-simulator's flight code drops them in a separate change, after which the
+     release is repinned. Flight 1 and the re-flight rerun from it (reproduce.py flight-reruns); flight 2's reading is
+     not rerun (half B read once), and its secondary rivals' training (the benchmark's code) is not ported."
+  - "The production engine's benchmark rows (engine_benchmark_rows.py, out/engine-benchmark.json, ENGINE-ROWS.md in
+     studies/models/e3-benchmark-protocol/) stay in this repository, unshipped and uncited (R0720)."
+  - "Protocol (D11): no protocol object exists yet; the release carries no_protocol_reason. The existing
+     knowledge-tracing-tutor-logs protocol says half B of Algebra I 2006-07 is never read under it, and flight 2
+     reads half B, so it cannot be reused."
+  - "Evidence: the release declares evidence: [] (no observation records or claim pages yet)."
+  - "Placeholder 10a (the per-component appendix) is the main session's; the appendix's generator ran at
+     learning-simulator da58edc, whose registry holds 31 records (Table 2's 29 plus two default-off switches)."
+card_audits: card-audits-1.2.0.yaml
+# 18 Dec: claims audit in scope audit 15: four pass; CLM-unseen-skill-sets-compose open on F1, F2; earlier: claims_audit: {date: 2026-12-18, by: agent, audited_commit: e1cc22e14cd307d1c469f0f993abaf2c6d3d00f4, open_findings: 0, report: scope-audit-1.2.0-cards-13.md}
+# 18 Dec: verification audit 16 at d1b0a8b724d (contains 4a84f3c15d7): corrections 28 resolved except two wording slips (F1 'only the pair' clause, F2 'answered above the product' in the register decision and card next); earlier: claims_audit: {date: 2026-12-18, by: agent, audited_commit: 0c5a521e8cd9ab584b2bdd8ab74dbd586f2aca1c, open_findings: 2, report: scope-audit-1.2.0-cards-15.md}
+# 18 Dec: earlier claims_audit: {date: 2026-12-18, by: agent, audited_commit: d1b0a8b724df683356451a8b0ce8ff13973071e2, open_findings: 1, report: verification-audit-1.2.0-cards-16.md}
+# 20 Dec: claims audit in scope audit 19 at 669d6479d8f: the four claims corrections 31 changed pass; 19 claims, register equals snapshot; earlier: claims_audit: {date: 2026-12-18, by: agent, audited_commit: d63068a5dace44095f0a7c38dac2218037fae452, open_findings: 0, report: verification-audit-1.2.0-cards-17.md}
+# earlier: claims_audit: {date: 2026-12-23, by: agent, report: verification-audit-1.2.0-cards-31.md, open_findings: 0, audited_commit: cbac2efe64adc34f469b1bbf03c7fbe55c5c6d7b}
+# earlier: claims_audit: {date: 2026-12-23, by: agent, report: verification-audit-1.2.0-cards-32.md, open_findings: 0, audited_commit: 2af2f6455dbe5b4ed4065b357c41fb9395b774bc}
+# earlier: claims_audit: {date: 2026-12-23, by: agent, report: verification-audit-1.2.0-cards-33.md, open_findings: 0, audited_commit: bbf9ace1f2d8c61dcfc3dc2f6a76cfbb7d961ae8}
+# earlier: claims_audit: {date: 2026-12-23, by: agent, report: verification-audit-1.2.0-cards-34.md, open_findings: 1, audited_commit: eaba6407dfadc4afe4245cc35031cc1003d5e164}
+# earlier: claims_audit: {date: 2026-12-23, by: agent, report: verification-audit-1.2.0-cards-35.md, open_findings: 0, audited_commit: 3dd618dad4e3052a85359a98badc58e6eba368dc}
+# 23 Dec: verification audit 1.2.0 cards 38 of corrections-1.2.0-cards-54 at f2f84823db2 reported 0 open; its auditor withdrew that the same day, because Section 7.5's opening sentence was not supported (code of analyses of ASSISTments data not public). Not recorded as an audit; corrections-1.2.0-cards-55 answers it and waits for audit 39.
+# 23 Dec: verification audit 1.2.0 cards 39 of corrections-1.2.0-cards-55 at e624a369f07: 0 open; earlier: claims_audit: {date: 2026-12-23, by: agent, report: verification-audit-1.2.0-cards-36.md, open_findings: 0, audited_commit: 5ff059c7a8a217a13ac2b7cc45b49194ad4c3fe0}
+# 23 Dec: verification audit 1.2.0 cards 40 at dd723b42ece: audit 39's P1 closed; P2 (scope) open (Section 7.5's list left out F-attribution), corrected in corrections-1.2.0-cards-55's Audit 40, which the auditor's recheck has to check; earlier: claims_audit: {date: 2026-12-23, by: agent, report: verification-audit-1.2.0-cards-39.md, open_findings: 0, audited_commit: e624a369f07f349d5cb4c24deccef4e0d00ed564}
+# 23 Dec: verification audit 1.2.0 cards 41 at 673b45f587a: audit 40's P2 closed, 0 open; earlier: claims_audit: {date: 2026-12-23, by: agent, report: verification-audit-1.2.0-cards-40.md, open_findings: 0, audited_commit: dd723b42ecef2295b412e8af27d33e964ec82886}
+claims_audit: {date: 2026-12-23, by: agent, report: verification-audit-1.2.0-cards-41.md, open_findings: 0, audited_commit: 673b45f587a0fa514710777d95b573e878b43f0a}
+# 23 Dec: verification audit 1.2.0 cards 31 at cbac2efe64a, 0 open; earlier: claims_audit: {date: 2026-12-22, by: agent, report: verification-audit-1.2.0-cards-30.md, open_findings: 0, audited_commit: c257a6cd64ab49ae618425d37bd34b2b5a2cbcc3}
+# 22 Dec: verification audits 1.2.0 cards 27, 28, 29 and 30, 0 open; earlier: claims_audit: {date: 2026-12-22, by: agent, report: verification-audit-1.2.0-cards-26.md, open_findings: 2, audited_commit: cca6f65903be38457c52e1c45edd4eb26e6660eb}
+# 22 Dec: verification audit 1.2.0 cards 26 at cca6f65903b, J1 and J2 open, corrected in corrections-1.2.0-cards-42; earlier: claims_audit: {date: 2026-12-22, by: agent, report: verification-audit-1.2.0-cards-24.md, open_findings: 0, audited_commit: 6ed8989caa84a6485748fb2673f3d79d27795ec8}
+# 22 Dec: verification audit 1.2.0 cards 24 at 6ed8989caa8, 0 open; earlier: claims_audit: {date: 2026-12-22, by: agent, report: verification-audit-1.2.0-cards-23.md, open_findings: 2, audited_commit: 2be2b03581dd6c0725368b788b516a1af4d22b07}
+# 22 Dec: verification audit 1.2.0 cards 23 at 2be2b03581d, G1 and G3 open on CLM-unit-evidence-half-life; corrected in corrections-1.2.0-cards-40; earlier: claims_audit: {date: 2026-12-22, by: agent, report: scope-audit-1.2.0-cards-21.md, open_findings: 0, audited_commit: a97f2e052db92eb232b7ac5a3e5bdd731bb67ab4}
+# 22 Dec: claims audit in verification audit 1.2.0 cards 21: F6 open on CLM-unit-evidence-half-life (a drifting general level not ruled out); corrected in corrections-1.2.0-cards-38, the current record waits for the re-check: claims_audit: {date: 2026-12-22, by: agent, report: verification-audit-1.2.0-cards-21.md, open_findings: 1, audited_commit: 6cf76ccfc4fb50b4d434c4a1d7fb6e8a5ced2d6e}
+# 22 Dec: claims audit in scope audit 1.2.0 cards 21: 19 claims equal the snapshot and Table 2 (6 moderate, 11 low, 2 very low); CLM-e3-pairwise-misses-and, -edmcup-ranking and -lazy-read-long-gaps rechecked against their sources; earlier: claims_audit: {date: 2026-12-20, by: agent, report: verification-audit-1.2.0-cards-20.md, open_findings: 0, audited_commit: d522a0c26b927caeba8c860ba015b321ddb49e25}
+# 20 Dec: verification audit 1.2.0 cards 20: 19 claims equal the snapshot (6 moderate, 11 low, 2 very low); earlier: claims_audit: {date: 2026-12-20, by: agent, report: scope-audit-1.2.0-cards-19.md, open_findings: 0, audited_commit: 669d6479d8fe6552050cc2a192033f643c6f3090}
+# 18 Dec: scope audit 1.2.0 cards 13: the four CLM-ktl-* claims (all low) pass; 17 claims, 6 moderate, 9 low, 2 very low; earlier: claims_audit: {date: 2026-12-18, by: agent, audited_commit: 7bc3b2c2c09e8ccdcacb5451fb5ed08e9c4733f5, open_findings: 0, report: scope-audit-1.2.0-cards-11.md}
+# 18 Dec: scope audit 1.2.0 cards 11: F1 resolved (register parses; R1201 withdrawn; statuses and certainties match the snapshot, 6 moderate, 5 low, 2 very low; two contradicted); earlier: claims_audit: {date: 2026-12-17, by: agent, audited_commit: 3c8193494cee6141ae18de55e9933228006bbe94, open_findings: 1, report: verification-audit-1.2.0-cards-10.md}
+# 17 Dec: verification audit 1.2.0 cards 10: F5 (transfer .549) resolved; F1 open: register.yaml:431 re-indented by 3c8193494c, so the register no longer parses as YAML; earlier: claims_audit: {date: 2026-12-17, by: agent, audited_commit: e2434392aa62765062ed02a45e937cf930447fbb, open_findings: 1, report: scope-audit-1.2.0-cards-8.md}
+# 17 Dec: scope audit 1.2.0 cards 8, claim certainties and statuses after the rerun (6 moderate, 5 low, 2 very low; two contradicted); F5 open (register.yaml:157 transfer .544 beside pin 254685d); earlier: claims_audit: {date: 2026-12-16, by: agent, audited_commit: 71e4e39d203e33aad598ff6d44856fa8a3a761d0, open_findings: 0, report: verification-audit-1.2.0-18.md}
+# 16 Dec: verification audit 18, claim certainties and statuses as the release file states them (6 moderate, 7 low, one contradicted); earlier: claims_audit: {date: 2026-12-16, by: agent, audited_commit: a340c33afca095ee960978895af2edaf5254855a, open_findings: 0, report: verification-audit-1.2.0-17.md}
+# 16 Dec: verification audit 17, claim certainties and statuses as the release file states them (6 moderate, 7 low, one contradicted); earlier: claims_audit: {date: 2026-12-16, by: agent, audited_commit: 3fbc7618ed7910914375f59ff9746848334d03de, open_findings: 0, report: verification-audit-1.2.0-16.md}
+# 16 Dec: verification audit 16, claim certainties and statuses as the release file states them (6 moderate, 7 low, one contradicted); earlier: claims_audit: {date: 2026-12-16, by: agent, audited_commit: 91d536955bb949dd9c872a8032562cc8016786f2, open_findings: 0, report: verification-audit-1.2.0-15.md}
+# 16 Dec: verification audit 15, claim certainties and statuses as the release file states them (6 moderate, 7 low, one contradicted); earlier: claims_audit: {date: 2026-12-16, by: agent, audited_commit: b1db4e2d188e2ea80b958a509322e203f9caa09f, open_findings: 0, report: verification-audit-1.2.0-14.md}
+# 16 Dec: verification audit 14, G1 resolved (snapshot refreshed; claims and limitations match a fresh build); earlier: claims_audit: {date: 2026-12-16, audited_commit: ec70c69c48a56e8c024a64e6ed4aae42c0521c28, open_findings: 1, report: verification-audit-1.2.0-13.md}
+# 16 Dec: verification audit 13, G1 open (F5's fix and LIM-0062 not in the cards snapshot); earlier: claims_audit: {date: 2026-12-16, audited_commit: ff900c00578496eef672be5a9262dfdc9234c1b5, open_findings: 1, report: scope-audit-1.2.0-delta-1.md}
+# 16 Dec: delta 1 (briefs 1 and 2 in one report), F5 open; earlier: claims_audit: {date: 2026-12-15, audited_commit: 29060dfbc65798f66dd2c446db6ef7c4342dbc62, open_findings: 0, report: verification-audit-1.2.0-12.md}
+# 15 Dec: scope audit 18 (verification of corrections 24, at e2bd9b66) audited all 13 claims: 0 open.
+# 15 Dec: scope audit 17 (whole paper, at d0a63c1) left 8 open findings bearing on claims; corrections-24.md answers them.
+# Before it: verification-audit-1.2.0-cards-9.md at 5e76b5468f (0 open).
+# 11 Dec, later: scope audit 6 (N = 45, 3 open), scope audit 7 (b2-se-mastered, 2 open), verification audit 8 (2 open) and
+# verification audit 9 (0 open; covers all 13 claims at 5e76b5468f, which contains every cooling-off commit) followed;
+# corrections 9-11 answer them. Earlier claims_audit: scope-audit-1.2.0-cards-5.md at 39d7fe1552 (0 open).
+# claims_audit: CLM-scoped-mastery-claim (cooling-off 5bdab9bc16) by scope audit 3 and verification audits 3-7 (7: its ten cards); the other
+# claims then in the register by verification-audit-1.2.0-cards-1.md at 58a663128c (0 open). CLM-spacing-b2-adults and
+# CLM-lesson-encoding-form are not audited: their cards are re-read on the 1.1.1 base first (David, 10 Dec).
+# 2026-12-11: they were re-read on the shipping base (reread-b2-adults, reread-lesson-form) and their statements
+# rewritten (82900ab33f). Scope audit 4 of the 1.2.0 cards (scope-audit-1.2.0-cards-4.md) left 6 open findings on them;
+# corrections-1.2.0-cards-6.md answers them. A narrow verification audit by an independent agent and the reproduction
+# of the two cards follow; until they record 0 open, the two claims and reread-lesson-form's card are not passed. The
+# audit's closing record (scope-audit-1.2.0-cards-4.md, at 17fb4dbf65): reread-b2-adults pass, reread-lesson-form fail,
+# claims 6 open. Scope audit 5 (scope-audit-1.2.0-cards-5.md, at 39d7fe1552, which contains every claim's cooling-off
+# commit then in the register, including 5bdab9bc16 and 3702f3b03f) verified the corrections: 0 open, notes VN1-VN6.
+# Reproduction 4 (reproduction-1.2.0-cards-4.md, at f1e71ed9e9) reproduced both cards, 0 unexplained. claims_audit above
+# now names scope audit 5; the earlier claims were audited by verification-audit-1.2.0-cards-7.md at c3c941f9a5
+# (0 open), unchanged since. VN1 and VN3 were answered in wording only (corrections-1.2.0-cards-8.md); no number,
+# verdict or certainty changed, so no cooling-off date moved. The card records are in card-audits-1.2.0.yaml.

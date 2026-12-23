@@ -1,0 +1,125 @@
+# PUBLISHED COPY of the program's held-out budget (studies/simulation/whole-model/holdout.yaml), for the release
+# package. It keeps only what shared/semisynth.py reads through shared/holdout.py at import: each corpus's id, its
+# data-sources id, file stem, label and state, and each part's state (and whether it is sealed). It leaves out the
+# simulator seed ledger, who spent each corpus and when, decision references, part sizes and evidence paths, which
+# record the program's unpublished work and mean nothing to a reader. No outcome of any corpus is recorded here.
+# shared/holdout.py's --check (seed ranges, evidence paths) does not run on this copy; spent_sources() and
+# held_out_stems() return the same keys as on the full registry.
+
+corpora:
+- id: assist17
+  source: assist-longitudinal
+  state: spent
+- id: bridge06
+  source: kddcup2010-bridge06
+  file_stem: bridge_to_algebra_2006_2007
+  label: KDD Cup Bridge to Algebra 2006-07 train
+  state: spent
+- id: algebra0607
+  source: kddcup2010-algebra0607
+  file_stem: algebra_2006_2007
+  label: KDD Cup Algebra I 2006-07 train
+  parts:
+  - part: A
+    state: spent
+  - part: B
+    state: spent
+- id: assist2012
+  source: assist2012
+  state: spent
+- id: algebra0506
+  source: kddcup2010-algebra0506
+  file_stem: algebra_2005_2006
+  label: KDD Cup Algebra I 2005-06 train
+  parts:
+  - part: A
+    state: spent
+  - part: B
+    state: spent
+- id: algebra0809
+  source: kddcup2010-algebra0809
+  file_stem: algebra_2008_2009
+  label: KDD Cup Algebra 2008-09 train
+  state: untouched
+- id: bridge0809
+  source: kddcup2010-bridge0809
+  file_stem: bridge_to_algebra_2008_2009
+  label: KDD Cup Bridge to Algebra 2008-09 train
+  parts:
+  - part: A
+    state: reserved
+  - part: B
+    state: reserved
+    sealed: true
+- id: edmcup2023
+  source: edmcup2023
+  label: EDM Cup 2023 (ASSISTments)
+  state: spent
+- id: junyi2020
+  source: junyi2020
+  label: Junyi Academy learning activity 2018-19 ("Junyi 2020")
+  state: spent
+- id: xes3g5m
+  source: xes3g5m
+  label: XES3G5M (TAL Education)
+  state: spent
+- id: slepemapy
+  source: slepemapy
+  label: slepemapy.cz adaptive geography practice (Masaryk University)
+  state: spent
+- id: timss2019-ubr
+  source: timss2019-idb-allcountries
+  label: TIMSS 2019 item responses by the maths teacher's topic status (untaught-base-rate outcome study)
+  parts:
+  - part: A
+    state: spent
+  - part: B
+    state: spent
+- id: codeworkout-f19
+  source: codeworkout-f19
+  label: CodeWorkout CS1 Java, Fall 2019 (2nd CSEDM Data Challenge), 490 students
+  state: untouched
+- id: ecls-k2011-half-b
+  source: ecls-k2011-k5puf
+  label: ECLS-K:2011 kindergarten to grade 5, half B (9,055 children)
+  state: untouched
+- id: oulad-half-b
+  source: oulad
+  label: Open University Learning Analytics Dataset, half B (9,083 adults)
+  state: untouched
+- id: datashop-5513
+  source: datashop-5513
+  label: DataShop 5513, university statistics practice (478 learners)
+  state: reserved
+- id: quop-l2
+  source: quop-l2
+  label: quop-L2 reading screening, 8 waves (ages 7-8)
+  state: untouched
+- id: pisa2012
+  source: pisa2012
+  label: PISA 2012 student questionnaire (age 15)
+  state: untouched
+- id: jin2026-mendeley
+  source: jin2026-mendeley
+  label: Jin et al. 2026 Mendeley data (adults)
+  state: untouched
+- id: timss2023-longitudinal-g45
+  source: timss2023-longitudinal-g45
+  label: TIMSS 2023 longitudinal, grade 4 to 5, nine systems
+  state: untouched
+- id: hsls09
+  source: hsls09
+  label: HSLS:09 (US high-school panel, 23,503 students)
+  state: untouched
+- id: timss2019-idb-student
+  source: timss2019-idb-student
+  label: TIMSS 2019 student questionnaires
+  state: untouched
+- id: kaggle-jowilder-gameplay
+  source: kaggle-jowilder-gameplay
+  label: Jo Wilder game logs (Kaggle)
+  state: untouched
+- id: pisa-irw-timing
+  source: pisa-irw-timing
+  label: PISA item response and timing (IRW)
+  state: untouched
