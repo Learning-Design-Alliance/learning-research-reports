@@ -13,7 +13,7 @@
 html{background:var(--bg)}
 body{background:none;font:16px/1.6 "DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
 body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
-background:radial-gradient(55vw 45vh at 100% 0%,var(--glow1),transparent 70%),radial-gradient(50vw 50vh at 0% 100%,var(--glow2),transparent 70%),var(--bg)}
+background:radial-gradient(55vw 45vh at 100% 0%,var(--glow2),transparent 70%),radial-gradient(50vw 50vh at 0% 100%,var(--glow2),transparent 70%),var(--bg)}
 a{text-underline-offset:3px}
 .wrap{padding-top:44px}
 h1,h2{font-family:"Baskervville",Georgia,serif;font-weight:400;color:var(--accent);letter-spacing:-.01em}

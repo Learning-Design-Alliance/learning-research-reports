@@ -3,11 +3,12 @@
     python3 scripts/build_site.py [--out _site]
 
 The site is <out>/index.html, the brand assets in site/ (served as assets/), the study-card folders at the root
-(check_releases.CARD_FOLDERS, when present; their HTML pages get the LDA brand, bar and footer in the served copy
-only, from site/bar.html, site/bar.css and site/cards/), plus a copy of every <release>/<version>/ folder, unchanged, so each
+(check_releases.CARD_FOLDERS, when present; their HTML pages get the LDA brand in the served copy
+only, from site/cards/), plus a copy of every <release>/<version>/ folder, unchanged, so each
 release's HTML report is served at <release>/<version>/report/index.html, with a breadcrumb bar back to
-the index, the current review form (site/review/) and the LDA brand and footer (site/report/) in the
-served copy only (the repository's file, which LIFT.json hashes, is unchanged). Nothing here is committed:
+the index, the current review form (site/review/) and the LDA brand (site/report/) in the
+served copy only (the repository's file, which LIFT.json hashes, is unchanged). Every page carries the header and
+footer shared with the simulator and wiki sites (scripts/lda_bar.py, site/lda-bar.css, site/lda-bar.js). Nothing here is committed:
 the workflow in .github/workflows/pages.yml builds it from main on every push, after
 check_releases.py has passed, so the site never shows a file the repository's checks have not.
 
@@ -42,6 +43,7 @@ REPO_URL = "https://github.com/Learning-Design-Alliance/learning-research-report
 
 sys.path.insert(0, str(Path(__file__).parent))
 import check_releases  # noqa: E402
+import lda_bar  # noqa: E402
 
 
 def vkey(v: str) -> tuple:
@@ -64,23 +66,20 @@ def site_head(root: str) -> str:
     """The icons, fonts and bar stylesheet of every page that is not a report. root is the path to the site's root."""
     return (f'<link rel="icon" type="image/png" sizes="32x32" href="{root}assets/lda-favicon.png">'
             f'<link rel="icon" type="image/svg+xml" href="{root}assets/lda-favicon-reports.svg">'
-            f'{FONTS}<link rel="stylesheet" href="{root}assets/bar.css">')
+            f'{FONTS}{bar_assets(root)}')
 
 
-def lda_mark() -> str:
-    """The LDA monogram, inlined so it takes the page's colour (lapis, or lavender in dark mode)."""
-    mark = re.sub(r'fill="#[0-9A-Fa-f]{6}"', 'fill="currentColor"',
-                  (ROOT / "site" / "lda-monogram.svg").read_text(encoding="utf-8").strip())
-    return mark.replace("<svg ", '<svg aria-hidden="true" focusable="false" ', 1)
+def bar_assets(root: str) -> str:
+    """The style and theme script of the header and footer every page carries (scripts/lda_bar.py)."""
+    return f'<link rel="stylesheet" href="{root}assets/lda-bar.css"><script src="{root}assets/lda-bar.js"></script>'
 
 
 def site_bar(home: str) -> str:
-    """The top bar those pages share (site/bar.html)."""
-    return (ROOT / "site" / "bar.html").read_text(encoding="utf-8").strip().format(home=home, mark=lda_mark())
+    return lda_bar.header("reports", home)
 
 
-def lda_footer() -> str:
-    return (ROOT / "site" / "report" / "footer.html").read_text(encoding="utf-8").strip()
+def lda_footer(home: str) -> str:
+    return lda_bar.footer("reports", home, '<a href="https://lazuli.design">Lazuli</a>')
 
 
 ERRATA_PAGE = """<!doctype html>
@@ -120,7 +119,7 @@ def errata_page(e: dict) -> str:
                      f'{esc(x["kind"])} · approved by {esc(str(x["approved_by"]).removeprefix("human:"))}</p>'
                      f'<p>{esc(x["note"])}</p>{locs}')
     return ERRATA_PAGE.format(title=esc(e["title"]), version=esc(e["version"]), items="".join(items),
-                              head=site_head("../../"), bar=site_bar("../../index.html"), footer=lda_footer())
+                              head=site_head("../../"), bar=site_bar("../../index.html"), footer=lda_footer("../../index.html"))
 
 
 def releases() -> list[dict]:
@@ -196,29 +195,28 @@ def card(rel: dict) -> str:
 # The bar the site adds above each report it serves. Only the served copy carries it: the repository's
 # file, which LIFT.json hashes and the DOI deposit holds, is not changed.
 NAV = """<div class="lda-crumbs" role="navigation" aria-label="Breadcrumb"><style>
-.lda-crumbs{{background:#fffbf5;color:#122fb2;border-bottom:1px solid #122fb2;font:400 12.5px/1.4 "DM Mono",ui-monospace,Menlo,monospace;letter-spacing:.07em;text-transform:uppercase}}
-.lda-crumbs .in{{display:flex;align-items:center;gap:12px;padding:10px 16px;min-width:0}}
+.lda-crumbs{{background:#fffbf5;color:#122fb2;border-bottom:1px solid rgba(18,47,178,.3);font:400 12.5px/1.4 "DM Mono",ui-monospace,Menlo,monospace;letter-spacing:.07em;text-transform:uppercase}}
+.lda-crumbs .in{{display:flex;align-items:center;gap:12px;padding:10px 24px;min-width:0}}
 .lda-crumbs a{{color:#122fb2;text-decoration:none;flex:none}}
 .lda-crumbs a:hover{{text-decoration:underline;text-underline-offset:3px}}
-.lda-crumbs svg{{height:16px;width:auto;display:block}}
 .lda-crumbs .home{{white-space:nowrap;flex:none}}
 .lda-crumbs .sep{{opacity:.5;flex:none}}
 .lda-crumbs .here{{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;flex:1;opacity:.8}}
-.lda-crumbs .doi,.lda-crumbs .more,.lda-crumbs .out{{flex:none;white-space:nowrap}}
-.lda-crumbs .out{{display:flex;gap:18px;padding-left:18px;border-left:1px solid currentColor}}
-@media (max-width:1100px){{.lda-crumbs .in{{flex-wrap:wrap}}.lda-crumbs .out{{flex-basis:100%;padding-left:0;border-left:0}}}}
+.lda-crumbs .doi,.lda-crumbs .more{{flex:none;white-space:nowrap}}
 @media (max-width:560px){{.lda-crumbs .doi{{display:none}}}}
-@media (prefers-color-scheme:dark){{:root:not([data-theme="light"]) .lda-crumbs{{background:#0b0e33;color:#c9c2ff;border-bottom-color:rgba(201,194,255,.6)}}
+@media (prefers-color-scheme:dark){{:root:not([data-theme="light"]) .lda-crumbs{{background:#0b0e33;color:#c9c2ff;border-bottom-color:rgba(201,194,255,.3)}}
   :root:not([data-theme="light"]) .lda-crumbs a{{color:#c9c2ff}}}}
-:root[data-theme="dark"] .lda-crumbs{{background:#0b0e33;color:#c9c2ff;border-bottom-color:rgba(201,194,255,.6)}}
+:root[data-theme="dark"] .lda-crumbs{{background:#0b0e33;color:#c9c2ff;border-bottom-color:rgba(201,194,255,.3)}}
 :root[data-theme="dark"] .lda-crumbs a{{color:#c9c2ff}}
 @media print{{.lda-crumbs{{display:none}}}}
+/* The reports site's glow is pink, as on its front page. */
+body::before{{background:radial-gradient(55vw 45vh at 100% 0%,var(--lda-pink),transparent 70%),radial-gradient(50vw 50vh at 0% 100%,var(--lda-pink),transparent 70%),var(--bg)}}
 /* Published reports carry the stylesheet they were rendered with. This keeps their Review button reachable:
    a paragraph's hover area runs down its right margin, so a diagonal move to the button stays on it. */
 p.para::before{{content:"";position:absolute;top:0;bottom:0;left:100%;width:74px}}
 /* Below 1160px the margin is too narrow for the button, which overflowed the page by up to 39px: put it inline. */
 @media (max-width:1160px){{p.para::before,.rv-btn::before{{display:none}}.rv-btn{{position:static;opacity:1;margin-left:6px;padding:0 6px}}}}
-</style><div class="in"><a href="https://www.learningdesignalliance.org" aria-label="Learning Design Alliance">{mark}</a><a class="home" href="../../../index.html">Research reports</a><span class="sep" aria-hidden="true">/</span><span class="here" aria-current="page">{here}{title} · v{version}</span>{more}{doi}<span class="out"><a href="https://sim.learningdesignalliance.org">Simulator <span aria-hidden="true">↗</span></a><a href="https://wiki.learningdesignalliance.org">Wiki <span aria-hidden="true">↗</span></a><a href="https://github.com/Learning-Design-Alliance/learning-research-reports">GitHub <span aria-hidden="true">↗</span></a></span></div></div>"""
+</style><div class="in"><a class="home" href="../../../index.html">All reports</a><span class="sep" aria-hidden="true">/</span><span class="here" aria-current="page">{here}{title} · v{version}</span>{more}{doi}</div></div>"""
 
 
 REVIEW_DIALOG = re.compile(r'<dialog id="review-dialog".*?</dialog>', re.S)
@@ -240,6 +238,7 @@ def update_review_form(report: Path) -> None:
     report.write_text(s, encoding="utf-8")
 
 
+REPORT_HOME = "../../../index.html"   # the front page, from a report or a brief
 LDA_FOOT = re.compile(r'<footer class="lda-foot">.*?</footer>', re.S)
 SKIP_LINK = re.compile(r'\s*<a class="skip"[^>]*>.*?</a>', re.S)
 
@@ -256,7 +255,7 @@ def brand_card_page(page: Path, out: Path) -> None:
     at = skip.end() if skip else body.end()
     s = s[:at] + site_bar(root + "index.html") + s[at:]
     s = s.replace("</head>", f'{site_head(root)}<link rel="stylesheet" href="{root}assets/cards/cards.css"></head>', 1)
-    page.write_text(s.replace("</body>", lda_footer() + "</body>", 1), encoding="utf-8")
+    page.write_text(s.replace("</body>", lda_footer(root + "index.html") + "</body>", 1), encoding="utf-8")
 
 
 def add_brand(report: Path) -> None:
@@ -266,7 +265,7 @@ def add_brand(report: Path) -> None:
     current one, so every page of the site links the same places in the same order."""
     s = report.read_text(encoding="utf-8")
     if 'class="lda-foot"' in s:
-        s, n = LDA_FOOT.subn(lambda m: lda_footer(), s)
+        s, n = LDA_FOOT.subn(lambda m: lda_footer(REPORT_HOME), s)
         if n != 1:
             sys.exit(f"{report}: {n} LDA footers found, expected one; update LDA_FOOT")
         report.write_text(s, encoding="utf-8")
@@ -276,7 +275,7 @@ def add_brand(report: Path) -> None:
     if s.count("</head>") < 1 or s.count("</article></main>") != 1:
         sys.exit(f"{report}: no </head> or </article></main> to put the LDA brand around")
     s = s.replace("</head>", head + "</head>", 1)
-    s = s.replace("</article></main>", "</article>" + lda_footer() + "</main>", 1)
+    s = s.replace("</article></main>", "</article>" + lda_footer(REPORT_HOME) + "</main>", 1)
     report.write_text(s, encoding="utf-8")
 
 
@@ -290,12 +289,13 @@ def add_nav(report: Path, e: dict, brief: bool = False) -> None:
             '<a class="more" href="../brief/index.html">Brief</a>' if not brief and e["has_brief"] else "")
     if e["errata"]:
         more += '<a class="more" href="../errata.html">Errata</a>'
-    nav = NAV.format(title=html.escape(e["title"]), version=html.escape(e["version"]), doi=doi, more=more, mark=lda_mark(),
+    nav = NAV.format(title=html.escape(e["title"]), version=html.escape(e["version"]), doi=doi, more=more,
                      here="Brief · " if brief else "")
     m = re.search(r"<body[^>]*>", s)
     if not m:
         sys.exit(f"{report}: no <body> tag to put the navigation after")
-    report.write_text(s[:m.end()] + nav + s[m.end():], encoding="utf-8")
+    s = s[:m.end()] + site_bar(REPORT_HOME) + nav + s[m.end():]
+    report.write_text(s.replace("</head>", bar_assets("../../../") + "</head>", 1), encoding="utf-8")
 
 
 PAGE = """<!doctype html>
@@ -322,7 +322,7 @@ html {{ background:var(--bg); }}
 body {{ margin:0; min-height:100vh; color:var(--text); font:16px/1.6 "DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif; position:relative; }}
 body::before {{ content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
   background:
-    radial-gradient(60vw 50vh at 100% 0%, var(--lavender), transparent 70%),
+    radial-gradient(60vw 50vh at 100% 0%, var(--pink), transparent 70%),
     radial-gradient(55vw 55vh at 0% 100%, var(--pink), transparent 70%),
     radial-gradient(30vw 30vh at 0% 100%, color-mix(in srgb, var(--orange) 35%, transparent), transparent 70%),
     var(--bg); }}
@@ -435,9 +435,9 @@ def main() -> int:
                 brand_card_page(page, out)
     (out / "index.html").write_text(PAGE.format(cards="".join(card(r) for r in rels), n=len(rels), repo=REPO_URL,
                                                 repo_short=REPO_URL.removeprefix("https://github.com/"),
-                                                head=site_head(""), bar=site_bar("./"), lda_footer=lda_footer()),
+                                                head=site_head(""), bar=site_bar("./"), lda_footer=lda_footer("./")),
                                     encoding="utf-8")
-    shutil.copytree(ROOT / "site", out / "assets", ignore=shutil.ignore_patterns("review", "report", "bar.html"))   # logos, stylesheets
+    shutil.copytree(ROOT / "site", out / "assets", ignore=shutil.ignore_patterns("review", "report"))   # logos, stylesheets
     shutil.copyfile(ROOT / "site" / "lda-favicon.png", out / "favicon.ico")   # browsers that ask for /favicon.ico take a PNG
     add_social(out)
     (out / ".nojekyll").write_text("", encoding="utf-8")   # serve folders as they are, underscores included
