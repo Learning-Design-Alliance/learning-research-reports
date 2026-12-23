@@ -31,7 +31,12 @@ run by CI on every pull request and on main, fails when:
     maintainer has lifted it with board/patent_gate.py --lift-brief), fails the checks a version
     folder does against its own LIFT.json, or is for a version that has no folder here; or, with
     --base, a brief that exists at <ref> is replaced by a different lifted brief. A brief may be
-    re-exported from the same lift, which is how its DOI's state is brought up to date.
+    re-exported from the same lift, which is how its DOI's state is brought up to date;
+  - a file in a study-card folder at the root (CARD_FOLDERS) is not listed under `cards` in some version's
+    LIFT.json, or differs from the SHA-256 in the latest lift that lists it; or a card file the latest such
+    lift lists is missing. These pages are living: each release that carries cards replaces them, so they
+    change only with a new lift. A numbered method version, methods/<id>/<n>.md, never changes once it is
+    here (checked with --base).
 
     python3 scripts/check_releases.py [--base origin/main]
 
@@ -52,6 +57,9 @@ ROOT = Path(__file__).resolve().parents[1]
 MARKER = "-".join(["LDA", "EMBARGO"]).encode()   # joined at run time: a constant would be folded into the .pyc
 SEMVER = re.compile(r"^\d+\.\d+\.\d+$")
 NOT_RELEASES = {".git", ".github", "scripts", "site", "_site", "briefs", "errata"}   # _site: the Pages build, never committed
+CARD_FOLDERS = ("cards", "glossary", "limitations", "methods", "needs")   # study cards and their registers, at the root
+NOT_RELEASES |= set(CARD_FOLDERS)
+METHOD_VERSION = re.compile(r"^methods/[^/]+/\d+\.md$")
 BRIEFS = ROOT / "briefs"
 ERRATA = ROOT / "errata"
 DOIS = ROOT / "DOIS.json"
@@ -79,7 +87,57 @@ def check_tree() -> list[str]:
                 continue
             bad += check_version(rdir.name, x)
     bad += check_briefs()
+    bad += check_cards()
     return bad
+
+
+def card_lifts() -> list[tuple[str, dict[str, str]]]:
+    """[(<release>/<version>, {path: SHA-256})] for each version whose LIFT.json lists card files, oldest lift first."""
+    out = []
+    for p in ROOT.glob("*/*/LIFT.json"):
+        if p.parts[-3] in NOT_RELEASES or not SEMVER.match(p.parts[-2]):
+            continue
+        try:
+            lift = json.loads(p.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            continue                                 # check_version reports it
+        if lift.get("cards"):
+            key = (str(lift.get("lifted_at")), tuple(int(x) for x in p.parts[-2].split(".")))
+            out.append((key, "/".join(p.parts[-3:-1]), {str(e.get("path")): e.get("sha256") for e in lift["cards"]}))
+    return [(where, files) for _key, where, files in sorted(out, key=lambda x: x[:2])]
+
+
+def check_cards() -> list[str]:
+    """Every file in the study-card folders is as the latest lift that lists it recorded it, and none is unlisted."""
+    bad, latest = [], {}
+    lifts = card_lifts()
+    for where, files in lifts:
+        for path, h in files.items():
+            parts = Path(path).parts
+            if len(parts) < 2 or parts[0] not in CARD_FOLDERS or ".." in parts:
+                bad.append(f"{where}/LIFT.json: bad card path {path!r}")
+                continue
+            latest[path] = (where, h)
+    for d in CARD_FOLDERS:
+        if (ROOT / d).exists() and not (ROOT / d).is_dir():
+            bad.append(f"{d}: a study-card folder is a folder")
+        for f in files_under(ROOT / d):
+            path = f.relative_to(ROOT).as_posix()
+            if path not in latest:
+                bad.append(f"{path}: not listed under cards in any LIFT.json")
+            elif sha(f) != latest[path][1]:
+                bad.append(f"{path}: SHA-256 differs from the one recorded at the lift of {latest[path][0]}")
+    for path in sorted(lifts[-1][1]) if lifts else []:
+        if path in latest and not (ROOT / path).is_file():
+            bad.append(f"{path}: listed under cards in {lifts[-1][0]}/LIFT.json but missing")
+    return bad
+
+
+def check_methods_unchanged(base: str) -> list[str]:
+    out = subprocess.run(["git", "diff", "--name-status", "--no-renames", "--diff-filter=a", f"{base}...HEAD", "--",
+                          "methods"], cwd=ROOT, capture_output=True, text=True, check=True).stdout
+    return [f"{path}: {status} a published method version; a changed method is a new version file"
+            for status, path in (ln.split("\t", 1) for ln in out.splitlines()) if METHOD_VERSION.match(path)]
 
 
 def check_briefs() -> list[str]:
@@ -299,15 +357,19 @@ TEXT = {".md", ".yaml", ".yml", ".txt", ".html", ".py", ".json", ".jsonl", ".csv
 
 
 def check_new_notices(base: str) -> list[str]:
-    """Files added by this change, in a version folder or brief, that state an embargo in words.
+    """Files added by this change, in a version folder or brief, that state an embargo in words; and card files it
+    adds or changes, since those are replaced by each release that carries cards.
     Published folders are left alone: they are never edited, and a correction is a new version."""
-    out = subprocess.run(["git", "diff", "--name-status", "--no-renames", "--diff-filter=A", f"{base}...HEAD"],
+    out = subprocess.run(["git", "diff", "--name-status", "--no-renames", "--diff-filter=AM", f"{base}...HEAD"],
                          cwd=ROOT, capture_output=True, text=True, check=True).stdout
     bad = []
     for line in out.splitlines():
-        path = Path(line.split("\t", 1)[1])
+        status, name = line.split("\t", 1)
+        path = Path(name)
         f = ROOT / path
-        if path.suffix not in TEXT or not f.is_file() or path.parts[0] in NOT_RELEASES - {"briefs"}:
+        if status != "A" and path.parts[0] not in CARD_FOLDERS:
+            continue
+        if path.suffix not in TEXT or not f.is_file() or path.parts[0] in NOT_RELEASES - {"briefs", *CARD_FOLDERS}:
             continue
         try:
             text = f.read_text(encoding="utf-8")
@@ -332,6 +394,7 @@ def main() -> int:
         bad += check_dois_unchanged(a.base)
         bad += check_briefs_unchanged(a.base)
         bad += check_new_notices(a.base)
+        bad += check_methods_unchanged(a.base)
         bad += check_errata_unchanged(a.base)
     n = sum(1 for r in ROOT.iterdir() if r.is_dir() and r.name not in NOT_RELEASES
             for v in r.iterdir() if v.is_dir() and SEMVER.match(v.name))

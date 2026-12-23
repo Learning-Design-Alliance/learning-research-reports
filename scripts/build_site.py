@@ -2,7 +2,8 @@
 
     python3 scripts/build_site.py [--out _site]
 
-The site is <out>/index.html, the brand assets in site/ (served as assets/), plus a copy of every <release>/<version>/ folder, unchanged, so each
+The site is <out>/index.html, the brand assets in site/ (served as assets/), the study-card folders at the root
+(check_releases.CARD_FOLDERS, when present), plus a copy of every <release>/<version>/ folder, unchanged, so each
 release's HTML report is served at <release>/<version>/report/index.html, with a breadcrumb bar back to
 the index, the current review form (site/review/) and the LDA brand and footer (site/report/) in the
 served copy only (the repository's file, which LIFT.json hashes, is unchanged). Nothing here is committed:
@@ -394,6 +395,9 @@ def main() -> int:
                 shutil.copyfile(ROOT / "briefs" / v["release"] / v["version"] / "brief.html", page)
                 add_brand(page)
                 add_nav(page, v, brief=True)
+    for d in check_releases.CARD_FOLDERS:
+        if (ROOT / d).is_dir():
+            shutil.copytree(ROOT / d, out / d)
     # The mark is inlined so it takes the page's colour (lapis, or lavender in dark mode).
     mark = re.sub(r'fill="#[0-9A-Fa-f]{6}"', 'fill="currentColor"',
                   (ROOT / "site" / "lda-monogram.svg").read_text(encoding="utf-8").strip())
