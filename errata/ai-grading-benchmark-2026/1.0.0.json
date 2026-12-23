@@ -36,6 +36,41 @@
           "reads": "learning-wiki research release"
         }
       ]
+    },
+    {
+      "id": 2,
+      "date": "2026-12-23",
+      "kind": "embargo-notice",
+      "changes_findings": false,
+      "approved_by": "human:david-porcaro",
+      "summary": "Draft wording left in the release file",
+      "note": "Comments and two titles in the release file, written before publication, called the article and the report drafts and said that nothing had been released. This version was published on 2026-10-30; the lines below read as given. No finding, number, verdict, data or code is affected.",
+      "locations": [
+        {
+          "path": "1.0.0.yaml",
+          "line": 6,
+          "published": "# Nothing has been released, so this file stays at 1.0.0 and is corrected in place until its DOI is published.",
+          "reads": "# This file was corrected in place until its DOI was published."
+        },
+        {
+          "path": "1.0.0.yaml",
+          "line": 22,
+          "published": "  # The date of this draft. Set to the date of the lift when the release is published.",
+          "reads": "  # The date this record was written up. The release was published on 2026-10-30."
+        },
+        {
+          "path": "1.0.0.yaml",
+          "line": 793,
+          "published": "this release, draft)",
+          "reads": "this release)"
+        },
+        {
+          "path": "1.0.0.yaml",
+          "line": 797,
+          "published": "recomputed from the committed outputs (draft)",
+          "reads": "recomputed from the committed outputs"
+        }
+      ]
     }
   ]
 }

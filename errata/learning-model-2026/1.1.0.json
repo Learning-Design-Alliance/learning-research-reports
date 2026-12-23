@@ -1,0 +1,160 @@
+{
+  "release": "learning-model-2026",
+  "version": "1.1.0",
+  "errata": [
+    {
+      "id": 1,
+      "date": "2026-12-23",
+      "kind": "metadata",
+      "changes_findings": false,
+      "approved_by": "human:david-porcaro",
+      "summary": "The description of the corpora was incomplete",
+      "note": "Table 1 left out Eedi and ASSISTments 2015, and the paper listed EdNet KT1 as not used although two report-only targets were computed from it. The text did not say that the program computed some targets itself from public corpora. The text also did not say that the fit of practice accuracy aimed at ranges computed from public corpora. It called the TIMSS 2023 Longitudinal study the only corpus of learners in the simulated range, although the provider of XES3G5M describes its learners as third-grade students; three targets computed from Eedi also use only answers given at ages 8.0 to 11.99. Version 1.2.0 gives the complete record. No finding, number, verdict, data or code is affected: only the description of where some targets and settings come from.",
+      "locations": [
+        {
+          "path": "article/an-open-learning-model-specification.md",
+          "line": 1193,
+          "published": "in four ways: as the sources of published findings that become targets,",
+          "reads": "in five ways: as the sources of published findings that become targets, as the corpora from which the program computed some targets itself,"
+        },
+        {
+          "path": "article/an-open-learning-model-specification.md",
+          "line": 1198,
+          "published": "Table 1 lists every corpus the results depend on.",
+          "reads": "Table 1 lists the main corpora the results depend on. It is not complete; the complete table is Table 1 of version 1.2.0 (https://doi.org/10.5281/zenodo.25579774)."
+        },
+        {
+          "path": "article/an-open-learning-model-specification.md",
+          "line": 1211,
+          "published": "Table 1. The corpora the results depend on.",
+          "reads": "Table 1. The main corpora the results depend on."
+        },
+        {
+          "path": "article/an-open-learning-model-specification.md",
+          "line": 381,
+          "published": "years, although the files do not record the learners' grades. Of the other corpora (Table 1), only the TIMSS 2023\nLongitudinal study is of learners in the simulated range (Grades 4 and 5); the ASSISTments 2012-13 logs come from",
+          "reads": "years, although the files do not record the learners' grades. Of the other corpora (Table 1), the TIMSS 2023\nLongitudinal study is of learners in the simulated range (Grades 4 and 5), and so is XES3G5M as its provider describes its learners (third-grade students); the ASSISTments 2012-13 logs come from"
+        },
+        {
+          "path": "article/an-open-learning-model-specification.md",
+          "line": 2718,
+          "published": "are of older learners or adults. Its outputs outside that range are extrapolations. Of the corpora in Table 1, only the\nTIMSS 2023 Longitudinal study is of learners in the simulated range (Grades 4 and 5). The ASSISTments 2012-13 logs on",
+          "reads": "are of older learners or adults. Its outputs outside that range are extrapolations. Of the corpora in Table 1, the\nTIMSS 2023 Longitudinal study is of learners in the simulated range (Grades 4 and 5), and so is XES3G5M as its provider describes its learners (third-grade students). The ASSISTments 2012-13 logs on"
+        },
+        {
+          "path": "article/an-open-learning-model-specification.md",
+          "line": 2824,
+          "published": "EdNet KT1 (not used)",
+          "reads": "EdNet KT1"
+        },
+        {
+          "path": "article/an-open-learning-model-specification.md",
+          "line": 2824,
+          "published": "none: no setting or target is derived from it (Disclosure 1)",
+          "reads": "two report-only targets; no setting, and no target the simulator is calibrated or scored against, is derived from it (Disclosure 1)"
+        },
+        {
+          "path": "article/an-open-learning-model-specification.md",
+          "line": 2838,
+          "published": "only as report-only evidence beside a",
+          "reads": "only as the source of two report-only targets (`TREP0_same_day_repeat_adv` and `TREP1_same_day_repeat_adv`), as report-only evidence beside a"
+        },
+        {
+          "path": "article/an-open-learning-model-specification.md",
+          "line": 518,
+          "published": "A fitted setting was calibrated to published findings by a recorded fit.",
+          "reads": "A fitted setting was calibrated by a recorded fit to targets, most of them published findings and some computed by the program from public corpora; one fit (LearnerSim decision D0064) also aimed at ranges of accuracy the program computed from public corpora."
+        },
+        {
+          "path": "report/index.html",
+          "line": 1481,
+          "published": "in four ways: as the sources of published findings that become targets,",
+          "reads": "in five ways: as the sources of published findings that become targets, as the corpora from which the program computed some targets itself,"
+        },
+        {
+          "path": "report/index.html",
+          "line": 1485,
+          "published": "Table 1 lists every corpus the results depend on.",
+          "reads": "Table 1 lists the main corpora the results depend on. It is not complete; the complete table is Table 1 of version 1.2.0 (https://doi.org/10.5281/zenodo.25579774)."
+        },
+        {
+          "path": "report/index.html",
+          "line": 1549,
+          "published": "Table 1. The corpora the results depend on.",
+          "reads": "Table 1. The main corpora the results depend on."
+        },
+        {
+          "path": "report/index.html",
+          "line": 559,
+          "published": "years, although the files do not record the learners' grades. Of the other corpora (Table 1), only the TIMSS 2023\nLongitudinal study is of learners in the simulated range (Grades 4 and 5); the ASSISTments 2012-13 logs come from",
+          "reads": "years, although the files do not record the learners' grades. Of the other corpora (Table 1), the TIMSS 2023\nLongitudinal study is of learners in the simulated range (Grades 4 and 5), and so is XES3G5M as its provider describes its learners (third-grade students); the ASSISTments 2012-13 logs come from"
+        },
+        {
+          "path": "report/index.html",
+          "line": 4844,
+          "published": "are of older learners or adults. Its outputs outside that range are extrapolations. Of the corpora in Table 1, only the\nTIMSS 2023 Longitudinal study is of learners in the simulated range (Grades 4 and 5). The ASSISTments 2012-13 logs on",
+          "reads": "are of older learners or adults. Its outputs outside that range are extrapolations. Of the corpora in Table 1, the\nTIMSS 2023 Longitudinal study is of learners in the simulated range (Grades 4 and 5), and so is XES3G5M as its provider describes its learners (third-grade students). The ASSISTments 2012-13 logs on"
+        },
+        {
+          "path": "report/index.html",
+          "line": 4991,
+          "published": "EdNet KT1 (not used)",
+          "reads": "EdNet KT1"
+        },
+        {
+          "path": "report/index.html",
+          "line": 4992,
+          "published": "none: no setting or target is derived from it (Disclosure 1)",
+          "reads": "two report-only targets; no setting, and no target the simulator is calibrated or scored against, is derived from it (Disclosure 1)"
+        },
+        {
+          "path": "report/index.html",
+          "line": 5024,
+          "published": "only as report-only evidence beside a",
+          "reads": "only as the source of two report-only targets (<code>TREP0_same_day_repeat_adv</code> and <code>TREP1_same_day_repeat_adv</code>), as report-only evidence beside a"
+        },
+        {
+          "path": "report/index.html",
+          "line": 758,
+          "published": "A fitted setting was calibrated to published findings by a recorded fit.",
+          "reads": "A fitted setting was calibrated by a recorded fit to targets, most of them published findings and some computed by the program from public corpora; one fit (LearnerSim decision D0064) also aimed at ranges of accuracy the program computed from public corpora."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "date": "2026-12-23",
+      "kind": "metadata",
+      "changes_findings": false,
+      "approved_by": "human:david-porcaro",
+      "summary": "The analysis behind the quitting curve did not ship with this version",
+      "note": "The paper said that the analysis of ASSISTments 2012-13 behind the quitting curve ships with this release, and the release file said that it and the analyses behind item memory's short boost were published with another release. Neither was so. The code and aggregate outputs of the quitting curve, and the code of the check of item memory on ASSISTments 2012-13, ship from version 1.2.0. No finding, number, verdict, data or code is affected.",
+      "locations": [
+        {
+          "path": "article/an-open-learning-model-specification.md",
+          "line": 2312,
+          "published": "errors in a row. Both sizes come from the program's own analysis of ASSISTments 2012-13 practice logs, which ships with\nthis release and is not published elsewhere. The analysis is a within-learner Mantel-Haenszel analysis, which estimates one odds ratio pooled over strata (here,",
+          "reads": "errors in a row. Both sizes come from the program's own analysis of ASSISTments 2012-13 practice logs, which does not ship with\nthis release and is not published elsewhere; its code and aggregate outputs ship from version 1.2.0 (https://doi.org/10.5281/zenodo.25579774). The analysis is a within-learner Mantel-Haenszel analysis, which estimates one odds ratio pooled over strata (here,"
+        },
+        {
+          "path": "report/index.html",
+          "line": 4130,
+          "published": "errors in a row. Both sizes come from the program's own analysis of ASSISTments 2012-13 practice logs, which ships with\nthis release and is not published elsewhere. The analysis is a within-learner Mantel-Haenszel analysis, which estimates one odds ratio pooled over strata (here,",
+          "reads": "errors in a row. Both sizes come from the program's own analysis of ASSISTments 2012-13 practice logs, which does not ship with\nthis release and is not published elsewhere; its code and aggregate outputs ship from version 1.2.0 (https://doi.org/10.5281/zenodo.25579774). The analysis is a within-learner Mantel-Haenszel analysis, which estimates one odds ratio pooled over strata (here,"
+        },
+        {
+          "path": "1.1.0.yaml",
+          "line": 285,
+          "published": "      memory's short boost (Disclosure 12); its analyses are published with\n      release answer-generation-2026 and the stopping-hazard study, and are\n      cited here as inputs to settings.",
+          "reads": "      memory's short boost (Disclosure 12); its analyses are the program's own\n      and do not ship with this version (their code ships from version 1.2.0,\n      doi:10.5281/zenodo.25579774). They are cited here as inputs to settings."
+        },
+        {
+          "path": "1.1.0.yaml",
+          "line": 304,
+          "published": "      memory's short boost (Disclosure 2); the analysis is published with\n      release answer-generation-2026.",
+          "reads": "      memory's short boost (Disclosure 2); the analysis is the program's own and\n      is not published."
+        }
+      ]
+    }
+  ]
+}

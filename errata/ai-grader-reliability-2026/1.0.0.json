@@ -42,6 +42,59 @@
           "reads": ""
         }
       ]
+    },
+    {
+      "id": 2,
+      "date": "2026-12-23",
+      "kind": "embargo-notice",
+      "changes_findings": false,
+      "approved_by": "human:david-porcaro",
+      "summary": "Draft wording left in the published files",
+      "note": "A draft banner above the title, a draft status and header comments written before publication said that this version was a draft or had not been released. It was published on 2026-10-19; the lines below read as given. Version 1.0.1 already removed the banner and the draft status from the article. No finding, number, verdict, data or code is affected.",
+      "locations": [
+        {
+          "path": "article/attainment-bias-in-llm-grading.md",
+          "line": 2,
+          "published": "status: draft",
+          "reads": "status: published"
+        },
+        {
+          "path": "article/attainment-bias-in-llm-grading.md",
+          "line": 11,
+          "published": "**Draft — not published.** Every number",
+          "reads": "Every number"
+        },
+        {
+          "path": "report/index.html",
+          "line": 134,
+          "published": "<strong>Draft — not published.</strong> Every number",
+          "reads": "Every number"
+        },
+        {
+          "path": "1.0.0.yaml",
+          "line": 5,
+          "published": "# `released_at` is the date this was written up, not the date it became public,\n# because it has not. The embargo is a decision about commercial and patent\n# exposure; the protocol this names permits publication (CC-BY-4.0 corpora).\n# Those are different things, recorded separately, and nothing in this file\n# changes when the embargo lifts.",
+          "reads": "# `released_at` is the date this was written up. The protocol this names permits\n# publication (CC-BY-4.0 corpora)."
+        },
+        {
+          "path": "1.0.0.yaml",
+          "line": 11,
+          "published": "# NOTHING HAS BEEN RELEASED, so this version was corrected in place on",
+          "reads": "# Before it was published, this version was corrected in place on"
+        },
+        {
+          "path": "1.0.0.yaml",
+          "line": 1443,
+          "published": "(the article of this release, draft)",
+          "reads": "(the article of this release)"
+        },
+        {
+          "path": "protocol/open-graded-short-answer-corpora/1.0.0.yaml",
+          "line": 9,
+          "published": "# SCOPE EXPANDED 2026-10-06 (maintainer), still 1.0.0 because nothing here has\n# been published: HARMOGEN-R, Menagerie's student programs and ASAP 2.0 (with",
+          "reads": "# SCOPE EXPANDED 2026-10-06 (maintainer), still 1.0.0 because nothing here had\n# been published then: HARMOGEN-R, Menagerie's student programs and ASAP 2.0 (with"
+        }
+      ]
     }
   ]
 }
