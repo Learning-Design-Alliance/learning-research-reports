@@ -24,6 +24,64 @@
           "reads": "forecast with two options that are off by default (free item loadings and a model-coded graph of similar skills); part of each may rest on answers that share a timestamp with the answer forecast, card"
         }
       ]
+    },
+    {
+      "id": 2,
+      "date": "2026-12-24",
+      "kind": "metadata",
+      "changes_findings": false,
+      "approved_by": "human:david-porcaro",
+      "summary": "The OECD's acknowledgement for PISA data was missing",
+      "note": "The article reports the program's study of PISA 2022, and two of the study cards read PISA data. The OECD asks for this acknowledgement wherever its data are used. No finding, number, verdict, data or code is affected.",
+      "locations": [
+        {
+          "path": "article/an-open-learning-model-specification.md",
+          "line": 3403,
+          "published": "redistributed, and no claim rests on them.",
+          "reads": "redistributed, and no claim rests on them. PISA data are acknowledged in the form the OECD asks for: Programme for International Student Assessment (PISA) Organisation for Economic Co-operation and Development (OECD), Paris."
+        },
+        {
+          "path": "report/index.html",
+          "line": 5021,
+          "published": "redistributed, and no claim rests on them.",
+          "reads": "redistributed, and no claim rests on them. PISA data are acknowledged in the form the OECD asks for: Programme for International Student Assessment (PISA) Organisation for Economic Co-operation and Development (OECD), Paris."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "date": "2026-12-24",
+      "kind": "metadata",
+      "changes_findings": false,
+      "approved_by": "human:david-porcaro",
+      "summary": "The statement that the code behind the ASSISTments results is public did not say which study cards it covers",
+      "note": "It covers the study cards in this version's snapshot (cards-snapshot.json). Cards for later studies have since been added to the program's card page, and the code of those that read ASSISTments data is not in this release. No finding, number, verdict, data or code is affected.",
+      "locations": [
+        {
+          "path": "article/an-open-learning-model-specification.md",
+          "line": 3200,
+          "published": "(this article with its appendix, its claims, the settings and targets of the simulator and the study cards) that code is",
+          "reads": "(this article with its appendix, its claims, the settings and targets of the simulator and the study cards in this version's snapshot) that code is"
+        },
+        {
+          "path": "report/index.html",
+          "line": 4731,
+          "published": "(this article with its appendix, its claims, the settings and targets of the simulator and the study cards) that code is",
+          "reads": "(this article with its appendix, its claims, the settings and targets of the simulator and the study cards in this version's snapshot) that code is"
+        },
+        {
+          "path": "article/an-open-learning-model-specification.md",
+          "line": 3201,
+          "published": "public. LearnerSim's",
+          "reads": "public. Study cards added to the program's card page after this version are not covered. LearnerSim's"
+        },
+        {
+          "path": "report/index.html",
+          "line": 4732,
+          "published": "public. LearnerSim's",
+          "reads": "public. Study cards added to the program's card page after this version are not covered. LearnerSim's"
+        }
+      ]
     }
   ]
 }
