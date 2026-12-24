@@ -31,6 +31,7 @@ Reads the release files with PyYAML; otherwise standard library only.
 from __future__ import annotations
 
 import argparse
+import datetime as dt
 import html
 import json
 import re
@@ -122,6 +123,23 @@ def errata_page(e: dict) -> str:
                               head=site_head("../../"), bar=site_bar("../../index.html"), footer=lda_footer("../../index.html"))
 
 
+def daily_record(vdir: Path) -> dict:
+    """The front page's fields for a daily version: it has RELEASE.json and its own index.html, not a release file and
+    a report."""
+    d = json.loads((vdir / "RELEASE.json").read_text(encoding="utf-8"))
+    count = lambda k, one: f"{len(d[k])} {one}{'' if len(d[k]) == 1 else 's'}"
+    ls = d.get("learnersim")
+    day = dt.date.fromisoformat(d["date"])
+    # RELEASE.json names authors as Zenodo does, "Family, Given"
+    plain = lambda n: " ".join(x.strip() for x in reversed(n.split(",", 1)))
+    return {"release": {"title": "Open learning model, daily versions",
+                        "question": f"What passed its checks by {day.day} {day:%B %Y}: {count('cards_released', 'study card')} and "
+                                    f"{count('claims_released', 'claim')} new or revised"
+                                    + (f", and LearnerSim {ls['tag']}" if ls else "") + ". A new version comes out on days "
+                                    "when something changed, between the larger releases that carry the paper."},
+            "provenance": {"authors": [{"name": plain(n)} for n in d.get("authors") or []]}}
+
+
 def releases() -> list[dict]:
     import yaml
     dois = json.loads((ROOT / "DOIS.json").read_text(encoding="utf-8")) if (ROOT / "DOIS.json").is_file() else {}
@@ -131,14 +149,15 @@ def releases() -> list[dict]:
                           key=lambda v: vkey(v.name), reverse=True)
         entries = []
         for vdir in versions:
-            rec = yaml.safe_load((vdir / f"{vdir.name}.yaml").read_text(encoding="utf-8")) or {}
+            daily = not (vdir / f"{vdir.name}.yaml").is_file() and (vdir / "RELEASE.json").is_file()
+            rec = daily_record(vdir) if daily else yaml.safe_load((vdir / f"{vdir.name}.yaml").read_text(encoding="utf-8")) or {}
             lift = json.loads((vdir / "LIFT.json").read_text(encoding="utf-8"))
             r = rec.get("release") or {}
             prov = rec.get("provenance") or {}
             articles = sorted((vdir / "article").glob("*.md")) if (vdir / "article").is_dir() else []
             doi = dois.get(f"{rdir.name}/{vdir.name}") or {}
             entries.append({
-                "release": rdir.name, "version": vdir.name,
+                "release": rdir.name, "version": vdir.name, "daily": daily,
                 "title": " ".join(str(r.get("title") or rdir.name).split()),
                 "question": " ".join(str(r.get("question") or "").split()),
                 "authors": [a["name"] for a in prov.get("authors") or [] if isinstance(a, dict) and a.get("name")],
@@ -160,14 +179,19 @@ def card(rel: dict) -> str:
     e = rel["versions"][0]
     esc = html.escape
     base = f"{e['release']}/{e['version']}"
+    front = f"{base}/index.html" if e["daily"] else f"{base}/report/index.html"
     links = []
+    if e["daily"]:
+        links.append(f'<a class="pill primary" href="{front}">What changed</a>')
+        links.append(f'<a class="pill" href="{base}/cards/index.html">Study cards</a>')
     if e["has_report"]:
         links.append(f'<a class="pill primary" href="{base}/report/index.html">Read the report</a>')
     if e["has_brief"]:
         links.append(f'<a class="pill" href="{base}/brief/index.html">Read the brief</a>')
     if e["article"]:
         links.append(f'<a class="pill" href="{REPO_URL}/blob/main/{e["article"]}">Article <span aria-hidden="true">↗</span></a>')
-    links.append(f'<a class="pill" href="{REPO_URL}/blob/main/{base}/{e["version"]}.yaml">Release file <span aria-hidden="true">↗</span></a>')
+    if not e["daily"]:
+        links.append(f'<a class="pill" href="{REPO_URL}/blob/main/{base}/{e["version"]}.yaml">Release file <span aria-hidden="true">↗</span></a>')
     if e["has_code"]:
         links.append(f'<a class="pill" href="{REPO_URL}/tree/main/{base}/code">Code <span aria-hidden="true">↗</span></a>')
     links.append(f'<a class="pill" href="{REPO_URL}/tree/main/{base}">All files <span aria-hidden="true">↗</span></a>')
@@ -181,11 +205,14 @@ def card(rel: dict) -> str:
     if len(rel["versions"]) > 1:
         older = ('<p class="label older">Earlier versions: ' + ", ".join(
             f'<a href="{v["release"]}/{v["version"]}/report/index.html">{esc(v["version"])}</a>'
-            if v["has_report"] else esc(v["version"]) for v in rel["versions"][1:]) + "</p>")
+            if v["has_report"] else f'<a href="{REPO_URL}/tree/main/{v["release"]}/{v["version"]}">{esc(v["version"])}</a>'
+            for v in rel["versions"][1:11])
+                 + (f', and <a href="{REPO_URL}/tree/main/{e["release"]}">{len(rel["versions"]) - 11} more</a>'
+                    if len(rel["versions"]) > 11 else "") + "</p>")
     return f"""
   <article class="release">
     <p class="label">{esc(e['release'])} · v{esc(e['version'])} · published {esc(e['lifted_at'])} · {doi}{errata}</p>
-    <h2><a href="{base}/report/index.html">{esc(e['title'])}</a></h2>
+    <h2><a href="{front}">{esc(e['title'])}</a></h2>
     <p class="byline">{esc(', '.join(e['authors']))}</p>
     <p class="question">{esc(q)}</p>
     <p class="links">{' '.join(links)}</p>{older}
@@ -415,11 +442,17 @@ def main() -> int:
     out.mkdir(parents=True)
     for rel in rels:
         for v in rel["versions"]:
+            if v["daily"] and v is not rel["versions"][0]:
+                continue                                  # the site serves the newest daily version; the rest are on GitHub
             shutil.copytree(ROOT / v["release"] / v["version"], out / v["release"] / v["version"])
             if v["has_report"]:
                 update_review_form(out / v["release"] / v["version"] / "report" / "index.html")
                 add_brand(out / v["release"] / v["version"] / "report" / "index.html")
                 add_nav(out / v["release"] / v["version"] / "report" / "index.html", v)
+            if v["daily"]:
+                vout = out / v["release"] / v["version"]
+                for page in [vout / "index.html", *(vout / "cards").rglob("*.html")]:
+                    brand_card_page(page, out)
             if v["errata"]:
                 (out / v["release"] / v["version"] / "errata.html").write_text(errata_page(v), encoding="utf-8")
             if v["has_brief"]:
