@@ -1,0 +1,29 @@
+{
+  "release": "learning-model-2026",
+  "version": "1.2.0",
+  "errata": [
+    {
+      "id": 1,
+      "date": "2026-12-23",
+      "kind": "metadata",
+      "changes_findings": false,
+      "approved_by": "human:david-porcaro",
+      "summary": "One forecast was described as E3's own although two optional settings were on",
+      "note": "The gain of +0.00040 nats was measured over a learner's general level and a forecast by E3 with two options switched on: free item loadings, and a model-coded graph of similar skills. Both options are off by default in LearnerSim, so \"E3's own forecast\" did not say which E3 it was. The statement of claim CLM-ktl-claim-scope uses the same words. The number is unchanged, and so is the claim: its bounds are as wide at smaller gains. No finding, number, verdict, data or code is affected.",
+      "locations": [
+        {
+          "path": "article/an-open-learning-model-specification.md",
+          "line": 1988,
+          "published": "own forecast; part of each may rest on answers that share a timestamp with the answer forecast, card",
+          "reads": "forecast with two options that are off by default (free item loadings and a model-coded graph of similar skills); part of each may rest on answers that share a timestamp with the answer forecast, card"
+        },
+        {
+          "path": "report/index.html",
+          "line": 2856,
+          "published": "own forecast; part of each may rest on answers that share a timestamp with the answer forecast, card",
+          "reads": "forecast with two options that are off by default (free item loadings and a model-coded graph of similar skills); part of each may rest on answers that share a timestamp with the answer forecast, card"
+        }
+      ]
+    }
+  ]
+}
