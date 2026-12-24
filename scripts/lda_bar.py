@@ -2,7 +2,10 @@
 
 lda_bar.py, lda-bar.css and lda-bar.js are the same three files, byte for byte, in learning-research-reports,
 LearnerSim and learning-wiki. Change them in one and copy them to the other two in the same change; what only one
-site needs goes in that site's own stylesheet."""
+site needs goes in that site's own stylesheet.
+
+lda-bar.js also builds the bar that says where a reader is on a long page and opens its contents, from the page's own
+headings: nothing here writes it."""
 LDA = "https://www.learningdesignalliance.org"
 GITHUB = "https://github.com/Learning-Design-Alliance/"
 SITES = {  # key: (label in the links, name beside the mark, address, repository)
