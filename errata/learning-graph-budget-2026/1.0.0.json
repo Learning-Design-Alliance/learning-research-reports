@@ -42,6 +42,65 @@
           "reads": ""
         }
       ]
+    },
+    {
+      "id": 2,
+      "date": "2026-12-23",
+      "kind": "embargo-notice",
+      "changes_findings": false,
+      "approved_by": "human:david-porcaro",
+      "summary": "A placeholder subtitle and draft wording left in the published files",
+      "note": "The article's subtitle was published as a placeholder, its front matter still called it a skeleton, and header comments written before publication said that nothing had been released. This version was published on 2026-10-19; the lines below read as given. The subtitle is the one version 1.0.1 (https://doi.org/10.5281/zenodo.23488368) carries, drawn from this article's own conclusion. No finding, number, verdict, data or code is affected.",
+      "locations": [
+        {
+          "path": "article/what-learner-records-can-say-about-a-prerequisite-edge.md",
+          "line": 13,
+          "published": "PLACEHOLDER 1 (subtitle): one sentence stating the answer.",
+          "reads": "On most platforms, learner records cannot say whether a prerequisite edge exists: too few learners meet a skill without its prerequisite, and the statistic that seems to orient an edge sorts skills by difficulty; what the records do identify is dependence between skills."
+        },
+        {
+          "path": "report/index.html",
+          "line": 125,
+          "published": "PLACEHOLDER 1 (subtitle): one sentence stating the answer.",
+          "reads": "On most platforms, learner records cannot say whether a prerequisite edge exists: too few learners meet a skill without its prerequisite, and the statistic that seems to orient an edge sorts skills by difficulty; what the records do identify is dependence between skills."
+        },
+        {
+          "path": "report/index.html",
+          "line": 134,
+          "published": "PLACEHOLDER 1 (subtitle): one sentence stating the answer.",
+          "reads": "On most platforms, learner records cannot say whether a prerequisite edge exists: too few learners meet a skill without its prerequisite, and the statistic that seems to orient an edge sorts skills by difficulty; what the records do identify is dependence between skills."
+        },
+        {
+          "path": "article/what-learner-records-can-say-about-a-prerequisite-edge.md",
+          "line": 2,
+          "published": "status: skeleton (2026-10-07); replaces limits-of-inferring-prerequisite-structure.md and reliability-and-validity-of-an-empirical-prerequisite-graph.md when complete",
+          "reads": "status: published"
+        },
+        {
+          "path": "article/what-learner-records-can-say-about-a-prerequisite-edge.md",
+          "line": 8,
+          "published": "placeholders: 1",
+          "reads": "placeholders: 0"
+        },
+        {
+          "path": "1.0.0.yaml",
+          "line": 5,
+          "published": "# `released_at` is the date this was written up, not the date it became public,\n# because it has not. The embargo is our decision about commercial and patent\n# exposure; the protocol this names permits publication. Those are different\n# things, recorded separately, and nothing in this file changes when the\n# embargo lifts.",
+          "reads": "# `released_at` is the date this was written up. The protocol this names permits\n# publication."
+        },
+        {
+          "path": "1.0.0.yaml",
+          "line": 11,
+          "published": "# NOTHING HAS BEEN RELEASED, so 1.0.0 is corrected in place. On 2026-10-14",
+          "reads": "# Before it was published, 1.0.0 was corrected in place. On 2026-10-14"
+        },
+        {
+          "path": "1.0.0.yaml",
+          "line": 3325,
+          "published": "article of this release, draft)",
+          "reads": "article of this release)"
+        }
+      ]
     }
   ]
 }
