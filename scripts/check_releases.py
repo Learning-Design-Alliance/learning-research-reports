@@ -55,7 +55,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 MARKER = "-".join(["LDA", "EMBARGO"]).encode()   # joined at run time: a constant would be folded into the .pyc
-SEMVER = re.compile(r"^\d+\.\d+\.\d+$")
+SEMVER = re.compile(r"^\d+\.\d+\.\d+(\.\d+)?$")   # a daily version is a date, with .1, .2 for a second one that day
 NOT_RELEASES = {".git", ".github", "scripts", "site", "_site", "briefs", "errata"}   # _site: the Pages build, never committed
 CARD_FOLDERS = ("cards", "glossary", "limitations", "methods", "needs")   # study cards and their registers, at the root
 NOT_RELEASES |= set(CARD_FOLDERS)
@@ -83,7 +83,7 @@ def check_tree() -> list[str]:
     for rdir in sorted(d for d in ROOT.iterdir() if d.is_dir() and d.name not in NOT_RELEASES):
         for x in sorted(rdir.iterdir()):
             if not (x.is_dir() and SEMVER.match(x.name)):
-                bad.append(f"{x.relative_to(ROOT)}: a release folder holds only version folders (x.y.z)")
+                bad.append(f"{x.relative_to(ROOT)}: a release folder holds only version folders (x.y.z, or x.y.z.n for a second daily version)")
                 continue
             bad += check_version(rdir.name, x)
     bad += check_briefs()
