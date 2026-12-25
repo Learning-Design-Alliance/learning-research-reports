@@ -15,7 +15,7 @@ run by CI on every pull request and on main, fails when:
     version folder whose release file says what it supersedes;
   - with --base <ref>, a file added in a new version folder or brief states an embargo in words (an
     `embargo:` front-matter field, "EMBARGOED", "not for circulation", "awaiting the lift", "staged in
-    learning-engineering-research"). Only the marker comes off at the lift, so such a notice would be
+    <the private research repository>"). Only the marker comes off at the lift, so such a notice would be
     published as written; it was, in five releases, before 2026-11-24. The patterns match NOTICE in the
     research repository's board/patent_gate.py, which refuses the lift first; keep the two in step;
   - an erratum (errata/<release>/<version>.json) is for a version folder that does not exist, is not
@@ -351,7 +351,7 @@ NOTICE = re.compile(
     r"\bEMBARGOED\b|\bNOT PUBLISHED\b|\bNOT in learning-wiki\b"
     r"|(?i:^\s*#?\s*embargo\s*:)"
     r"|(?i:awaiting the lift|\bat embargo lift|not for circulation)"
-    r"|(?i:staged in learning-engineering-research|staged under research/wiki)",
+    r"|(?i:staged in learning-[a-z]+-research|staged under research/wiki)",
     re.M)
 TEXT = {".md", ".yaml", ".yml", ".txt", ".html", ".py", ".json", ".jsonl", ".csv", ".svg", ".ipynb", ".R", ".r"}
 
