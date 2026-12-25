@@ -32,6 +32,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import hashlib
 import html
 import json
 import re
@@ -70,9 +71,15 @@ def site_head(root: str) -> str:
             f'{FONTS}{bar_assets(root)}')
 
 
+def asset(root: str, name: str) -> str:
+    """The address of a script or stylesheet in site/, with ?v=<hash of the file>. Browsers keep those files for four
+    hours, so without it a returning reader gets a new page with the old script."""
+    return f'{root}assets/{name}?v={hashlib.sha256((ROOT / "site" / name).read_bytes()).hexdigest()[:8]}'
+
+
 def bar_assets(root: str) -> str:
     """The style and theme script of the header and footer every page carries (scripts/lda_bar.py)."""
-    return f'<link rel="stylesheet" href="{root}assets/lda-bar.css"><script src="{root}assets/lda-bar.js"></script>'
+    return f'<link rel="stylesheet" href="{asset(root, "lda-bar.css")}"><script src="{asset(root, "lda-bar.js")}"></script>'
 
 
 def site_bar(home: str) -> str:
@@ -281,7 +288,7 @@ def brand_card_page(page: Path, out: Path) -> None:
     skip = SKIP_LINK.match(s, body.end())
     at = skip.end() if skip else body.end()
     s = s[:at] + site_bar(root + "index.html") + s[at:]
-    s = s.replace("</head>", f'{site_head(root)}<link rel="stylesheet" href="{root}assets/cards/cards.css"></head>', 1)
+    s = s.replace("</head>", f'{site_head(root)}<link rel="stylesheet" href="{asset(root, "cards/cards.css")}"></head>', 1)
     page.write_text(s.replace("</body>", lda_footer(root + "index.html") + "</body>", 1), encoding="utf-8")
 
 
