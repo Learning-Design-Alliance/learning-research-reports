@@ -16,6 +16,10 @@ For each version the index shows the title, authors, lift date and question from
 links to the report, the article (rendered on GitHub), the release file, the code and the folder,
 and the DOI once DOIS.json marks it published. A reserved DOI is not shown: it does not resolve.
 
+A daily version is shown once its DOI is published. Until then it is still being put together: it is in no list, the daily version before
+it stays the newest, none of its files is served, and its address holds one sentence that says so. Numbered releases are not
+affected.
+
 Where a version has a brief (briefs/<release>/<version>/, its plain-language summary, exported with
 its own LIFT.json by board/export_release.py --brief), the brief's page, standalone HTML in the reports'
 brand, is served at <release>/<version>/brief/index.html with the same breadcrumb bar, and the index
@@ -147,6 +151,28 @@ def daily_record(vdir: Path) -> dict:
             "provenance": {"authors": [{"name": plain(n)} for n in d.get("authors") or []]}}
 
 
+WAITING_PAGE = """<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Being published · {title}</title>
+{head}
+<style>
+body{{margin:0;background:#fffbf5;color:#0e1240;font:16px/1.55 "DM Sans",system-ui,sans-serif}}
+main{{max-width:860px;margin:0 auto;padding:32px 16px}} a{{color:#122fb2}}
+@media (prefers-color-scheme:dark){{:root:not([data-theme="light"]) body{{background:#0b0e33;color:#ece9ff}}:root:not([data-theme="light"]) a{{color:#c9c2ff}}}}
+:root[data-theme="dark"] body{{background:#0b0e33;color:#ece9ff}} :root[data-theme="dark"] a{{color:#c9c2ff}}
+</style></head><body>{bar}<main>
+<p>Version {version} is being published. Until that is done, see <a href="../../index.html">all published reports</a>.</p>
+</main>{footer}</body></html>
+"""
+
+
+def waiting_page(e: dict) -> str:
+    """The only page of a daily version whose DOI is not published yet."""
+    return WAITING_PAGE.format(title=html.escape(e["title"]), version=html.escape(e["version"]), head=site_head("../../"),
+                               bar=site_bar("../../index.html"), footer=lda_footer("../../index.html"))
+
+
 def releases() -> list[dict]:
     import yaml
     dois = json.loads((ROOT / "DOIS.json").read_text(encoding="utf-8")) if (ROOT / "DOIS.json").is_file() else {}
@@ -176,8 +202,15 @@ def releases() -> list[dict]:
                 "has_brief": (ROOT / "briefs" / rdir.name / vdir.name / "brief.html").is_file(),
                 "errata": errata_for(rdir.name, vdir.name),
             })
+        waiting = [e for e in entries if e["daily"] and not e["doi"]]
         if entries:
-            out.append({"release": rdir.name, "versions": entries})
+            out.append({"release": rdir.name, "versions": [e for e in entries if e not in waiting], "waiting": waiting})
+    return out
+
+
+def shown(rels: list[dict]) -> list[dict]:
+    """The releases with a version to show, newest first."""
+    out = [r for r in rels if r["versions"]]
     out.sort(key=lambda x: x["versions"][0]["lifted_at"], reverse=True)
     return out
 
@@ -443,7 +476,8 @@ def main() -> int:
     out = a.out.resolve()
     if out == ROOT or out in ROOT.parents or (out.parent == ROOT and out.name != "_site"):
         sys.exit("--out must be _site at the repository root, or a folder outside the repository")
-    rels = releases()
+    every = releases()
+    rels = shown(every)
     if out.exists():
         shutil.rmtree(out)
     out.mkdir(parents=True)
@@ -468,6 +502,10 @@ def main() -> int:
                 shutil.copyfile(ROOT / "briefs" / v["release"] / v["version"] / "brief.html", page)
                 add_brand(page)
                 add_nav(page, v, brief=True)
+    for v in (v for rel in every for v in rel["waiting"]):
+        page = out / v["release"] / v["version"] / "index.html"
+        page.parent.mkdir(parents=True)
+        page.write_text(waiting_page(v), encoding="utf-8")
     for d in check_releases.CARD_FOLDERS:
         if (ROOT / d).is_dir():
             shutil.copytree(ROOT / d, out / d)
