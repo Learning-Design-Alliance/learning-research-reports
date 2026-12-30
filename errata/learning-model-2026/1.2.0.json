@@ -88,7 +88,7 @@
       "date": "2026-12-30",
       "kind": "metadata",
       "changes_findings": false,
-      "approved_by": "",
+      "approved_by": "human:david-porcaro",
       "summary": "How one tuned finding was chosen was not stated",
       "note": "Disclosure added after publication. The tuned finding MF_longgap_drop, the fall in accuracy after a gap of 60 days or more, was chosen partly with knowledge of how the simulator behaves under a rival explanation whose own test, to our knowledge, was already held back for the final check. This was not stated at the time. Its target comes from a tutor's log and was not affected, and no setting of the released simulator was fitted to it. When that rival's test is read, it should not be counted as fully blind. No number, finding, verdict, data or code in this version changes.",
       "locations": [
